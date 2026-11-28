@@ -71043,7 +71043,7 @@ H2|Dropped By
 L|1|•|«White Bunny»
 L|1|•|«White Rabbit»</Wiki>
     </Quest>
-    <Quest name="Worcer" link="https://www.leaftidewiki.com/Worcer" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="10" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box)" needsReview="false">
+    <Quest name="Worcer" link="https://www.leaftidewiki.com/Worcer" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="1" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box)" needsReview="false">
         <Flag>Even_The_WeirdOnes_Need_Help_Sometimes</Flag>
         <Wiki page="Worcer">I|Type|Quest NPC
 I|Coordinates|42.1N 33.8E
