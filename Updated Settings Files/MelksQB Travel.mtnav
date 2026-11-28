@@ -1,5 +1,4 @@
 <MelkTankRoute name="MelksQB Travel" mode="0" arrive="2.5" stuck="2" stuckback="2" stuckafter="1">
-  <Step kind="Point" ns="87.33333333333333" ew="-70.76666666666667" z="80" text="" wait="1000" />
-  <Step kind="Point" ns="87.36666666666667" ew="-70.63333333333334" z="80" text="" wait="1000" />
-  <Step kind="Point" ns="87.4" ew="-70.5" z="80" text="" wait="1000" />
+  <Step kind="Point" ns="68.77916666666667" ew="-21.712500000000002" z="78" text="" wait="1000" />
+  <Step kind="Point" ns="68.9" ew="-21.6" z="78" text="" wait="1000" />
 </MelkTankRoute>

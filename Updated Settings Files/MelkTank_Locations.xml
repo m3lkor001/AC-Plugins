@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639314607780364168" updated="639314607780364171" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639314726908025748" updated="639314726908025750" />
   <L lb="002C" default="Forgotten Chasm" seen="639314003270041448" updated="639314003270041450" />
   <L lb="0031" default="Creepy Canyons" seen="639297615410012666" updated="639297615410012666" />
+  <L lb="004F" default="Temple of the Black Spear" seen="639314669324416874" updated="639314669324416875" />
   <L lb="0070" default="Unknown" name="Harbringers Liar" seen="639297617207682306" updated="639297617224732492" />
   <L lb="009C" default="Kor-Gursha" name="Bur" seen="639300132952527799" updated="639300133451773089" />
   <L lb="00AF" default="Statue" name="Colosseum" seen="639307848403280979" updated="639307848403280980" />
   <L lb="00B8" default="Stronghold" seen="639300139092311129" updated="639300139092311129" />
   <L lb="00CE" default="Unknown" seen="639305268460660647" updated="639305268460660650" />
+  <L lb="00EF" default="Temple Entrance" seen="639314660698515286" updated="639314660698515319" />
   <L lb="010A" default="Unknown" name="Black Dominion" seen="639309723818613306" updated="639309723818613307" />
   <L lb="010D" default="2500 QB Room" name="2500 QB Lounge" seen="639313893474151739" updated="639313893474151740" />
   <L lb="0110" default="Nexus" seen="639301744166404915" updated="639301744166404915" />
@@ -27,6 +29,11 @@
   <L lb="01EF" default="Unknown" name="Arwic Mines" seen="639296893122452357" updated="639296900029709226" />
   <L lb="01F7" default="Unknown" name="Tyrant's Quarry" seen="639290560477712281" updated="639290560518352689" />
   <L lb="027E" default="Unknown" name="Martinate Holding" seen="639309726525683657" updated="639309726525683658" />
+  <L lb="0289" default="Unknown" name="Tiny Hive" seen="639314707547671992" updated="639314710853924629" />
+  <L lb="028A" default="Unknown" name="Small Hive" seen="639314697313317513" updated="639314702590779284" />
+  <L lb="028B" default="Unknown" name="Simple Hive" seen="639314704091116548" updated="639314704134492698" />
+  <L lb="028C" default="Unknown" name="Shallow Hive" seen="639314718191470276" updated="639314718274401826" />
+  <L lb="028D" default="Unknown" name="New Hive" seen="639314713214728959" updated="639314718302256793" />
   <L lb="0294" default="Unknown" name="Directors Private Chambers" seen="639301709514182576" updated="639301709583823332" />
   <L lb="0296" default="Unknown" name="South Quiddity Dungeon" seen="639301693085881097" updated="639301693637856948" />
   <L lb="0297" default="Unknown" name="North Quiddity Dungeon" seen="639297607291145164" updated="639297607458216928" />

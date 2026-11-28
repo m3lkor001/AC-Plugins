@@ -1,9 +1,9 @@
 <MQT_PortalBots>
-  <bot n="Korway" a="-97.02583,-101.625" al="7" z="-6.06" c="00070107" t="639314895761508015">
+  <bot n="Korway" a="-97.02583,-101.625" al="7" z="-6.06" c="00070107" t="639314969068428547">
     <dest w="pk" d="Old Talisman Dungeon for PK Flagging" t="639302015046005798" />
     <dest w="swamp" d="East Direlands Swamp" e="-39.74812,-54.06763" el="-1" g="1" t="639302015046385803" />
     <dest w="land" d="Land Bridge Villas" pn="Land Bridge Villas Portal" e="-87.2,3.4" el="-1" t="639305165123319063" />
-    <dest w="flat" d="Empyrean Mine" t="639302015046895809" />
+    <dest w="flat" d="Empyrean Mine" e="-96.611,-101.63105" el="7" g="1" t="639302015046895809" />
     <dest w="pooky" d="Pooky's Cave" t="639302015047135812" />
     <dest w="hosh" d="Hoshino Fortress Walls" pn="Hoshino Walls Portal" e="78.7,-41.7" el="-1" t="639305165123320443" />
     <dest w="vod" d="Vod Encampment" e="-33,-63.5" el="-1" g="1" t="639302015047625818" />
