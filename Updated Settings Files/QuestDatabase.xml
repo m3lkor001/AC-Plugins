@@ -68359,6 +68359,12 @@ L|1|•|After killing a Crystal Lord you can travel the north direlands and spea
 L|1|•|Upon turn in to «Aun Tahuirea» ⟦CrystalLordHunterComplete⟧</Wiki>
     </Quest>
     <Quest name="Cull the Drudges" link="https://www.leaftidewiki.com/Cull_the_Drudges" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="6" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box)" needsReview="false">
+        <Flag>DrudgeKillTasks_Start</Flag>
+        <Flag>KillTaskDrudgeLurkers_0507</Flag>
+        <Flag>KillTaskDrudgeStalkers_0507</Flag>
+        <Flag>KillTaskDrudgeRaveners_0507</Flag>
+        <Flag>KillTaskAlteredDrudges_0507</Flag>
+        <Flag>KillTaskAugmentedDrudges_0507</Flag>
         <Wiki page="Cull the Drudges">I|Type|Text item
 I|QB|6 stamps
 H2|Notes
