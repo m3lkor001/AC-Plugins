@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639314977276144684" updated="639314977276144687" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639315048635264914" updated="639315048635264916" />
   <L lb="002C" default="Forgotten Chasm" seen="639314003270041448" updated="639314003270041450" />
   <L lb="0031" default="Creepy Canyons" seen="639297615410012666" updated="639297615410012666" />
   <L lb="004F" default="Temple of the Black Spear" seen="639314669324416874" updated="639314669324416875" />
@@ -55,6 +55,7 @@
   <L lb="02F3" default="Halls of Metos" seen="639296906434258084" updated="639296906434258084" />
   <L lb="02F4" default="Halls of Metos" seen="639290819371484858" updated="639290819371484858" />
   <L lb="02FA" default="7500 QB Nook" seen="639301491643417591" updated="639301753720689974" />
+  <L lb="039C" default="Unknown" seen="639315049422477302" updated="639315049422477304" />
   <L lb="0C09" default="Unknown" seen="639314107874924220" updated="639314107874924222" />
   <L lb="1134" default="Unknown" seen="639304896225739418" updated="639304896225740043" />
   <L lb="24C0" default="Roots of Skuld, Urd and Verdandi" seen="639314926470967563" updated="639314926470967564" />
