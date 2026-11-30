@@ -1610,4 +1610,8 @@
     <Flag name="QuestExplorerWeek48" firstSeen="2026-11-26T09:49:40.7808767-08:00" />
     <Flag name="VPN_BAN" firstSeen="2026-11-26T09:49:40.7808933-08:00" />
     <Flag name="ReturnToCandeth!" firstSeen="2026-11-27T16:59:14.2159503-08:00" />
+    <Flag name="MinorStoneWrit@2" firstSeen="2026-11-29T13:52:54.0559413-08:00" />
+    <Flag name="MinorStoneWrit@3" firstSeen="2026-11-29T13:52:54.0559427-08:00" />
+    <Flag name="Received 1,282 Enlightened Coins from Melkoran" firstSeen="2026-11-29T19:51:58.9538922-08:00" />
+    <Flag name="Received 31,737,643,394 luminance from Melkoran" firstSeen="2026-11-29T19:51:58.9538933-08:00" />
 </MQT_NewFlags>
