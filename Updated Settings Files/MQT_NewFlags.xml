@@ -1612,6 +1612,6 @@
     <Flag name="ReturnToCandeth!" firstSeen="2026-11-27T16:59:14.2159503-08:00" />
     <Flag name="MinorStoneWrit@2" firstSeen="2026-11-29T13:52:54.0559413-08:00" />
     <Flag name="MinorStoneWrit@3" firstSeen="2026-11-29T13:52:54.0559427-08:00" />
-    <Flag name="Received 1,282 Enlightened Coins from Melkoran" firstSeen="2026-11-29T19:51:58.9538922-08:00" />
-    <Flag name="Received 31,737,643,394 luminance from Melkoran" firstSeen="2026-11-29T19:51:58.9538933-08:00" />
+    <Flag name="ArantahBoon4" firstSeen="2026-11-30T16:46:46.1930150-08:00" />
+    <Flag name="ArwicBalladStarted" firstSeen="2026-11-30T16:46:46.1930167-08:00" />
 </MQT_NewFlags>
