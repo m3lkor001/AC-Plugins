@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <QuestDatabase>
-    <Quest name="Dynamic-Quest" link="https://www.leaftidewiki.com/Dynamic_Stamps" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="1136" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Hand Parchment to an NPC" needsReview="false">
+    <Quest name="Dynamic-Quest" link="https://www.leaftidewiki.com/Dynamic_Stamps" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="1167" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Hand Parchment to an NPC" needsReview="false">
         <Flag>Dynamic_1_0eHSd9aS</Flag>
         <Flag>Dynamic_1_0eHSd9aS_d</Flag>
         <Flag>Dynamic_1_0jBwR</Flag>
@@ -1137,6 +1137,37 @@
         <Flag>Dynamic_1_fmedgOb</Flag>
         <Flag>Dynamic_1_XC5B</Flag>
         <Flag>Dynamic_1_CaSb</Flag>
+        <Flag>Dynamic_1_Z$eq7B#PkFl1p</Flag>
+        <Flag>Dynamic_1_YzN7qcuwHPxM</Flag>
+        <Flag>Dynamic_1_yFI5OpIpSfR</Flag>
+        <Flag>Dynamic_1_Y&amp;mn3z</Flag>
+        <Flag>Dynamic_1_wizo</Flag>
+        <Flag>Dynamic_1_UY2Vt</Flag>
+        <Flag>Dynamic_1_utXz_d</Flag>
+        <Flag>Dynamic_1_UIH^DADv#</Flag>
+        <Flag>Dynamic_1_PXJn!N</Flag>
+        <Flag>Dynamic_1_POiR4Ho</Flag>
+        <Flag>Dynamic_1_oOs5A&amp;_d</Flag>
+        <Flag>Dynamic_1_lc5K7</Flag>
+        <Flag>Dynamic_1_k4fUMo&amp;px^O</Flag>
+        <Flag>Dynamic_1_jPoTWsN</Flag>
+        <Flag>Dynamic_1_iJ1NDAMN</Flag>
+        <Flag>Dynamic_1_hlILE4i#fWBEJI</Flag>
+        <Flag>Dynamic_1_h0&amp;wYtH7E3HHoJ</Flag>
+        <Flag>Dynamic_1_fJIiHWfX</Flag>
+        <Flag>Dynamic_1_FFLegE#2asK_d</Flag>
+        <Flag>Dynamic_1_f#w022atjgb2X</Flag>
+        <Flag>Dynamic_1_F</Flag>
+        <Flag>Dynamic_1_eiIDkVDo5</Flag>
+        <Flag>Dynamic_1_D9SH</Flag>
+        <Flag>Dynamic_1_BJhqgIZS1qZ3_d</Flag>
+        <Flag>Dynamic_1_ATKQCEbR</Flag>
+        <Flag>Dynamic_1_6#r0h</Flag>
+        <Flag>Dynamic_1_5Pef$_d</Flag>
+        <Flag>Dynamic_1_5!r0DLs7jqcboB</Flag>
+        <Flag>Dynamic_1_1baXB6ezM^8_d</Flag>
+        <Flag>Dynamic_1_$h8VGpt4T8$7L</Flag>
+        <Flag>Dynamic_1_#dm#</Flag>
         <Wiki page="Dynamic Stamps">I|Type|Quest / area
 I|Coordinates|33.6N, 56.8E
 I|QB|1133 stamps

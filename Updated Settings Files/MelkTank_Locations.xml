@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639316631251764296" updated="639316631251764298" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639317541628261565" updated="639317541628261566" />
   <L lb="002C" default="Forgotten Chasm" seen="639314003270041448" updated="639314003270041450" />
   <L lb="0031" default="Creepy Canyons" seen="639297615410012666" updated="639297615410012666" />
   <L lb="004F" default="Temple of the Black Spear" seen="639314669324416874" updated="639314669324416875" />
@@ -17,7 +17,7 @@
   <L lb="0111" default="Unknown" name="AC Storage" seen="639316677478118278" updated="639316677478118280" />
   <L lb="013A" default="Unknown" name="Night Club" seen="639300157727906234" updated="639300157727906234" />
   <L lb="0146" default="Unknown" seen="639316622451433523" updated="639316622451433525" />
-  <L lb="016C" default="The Marketplace of Dereth" seen="639316536893494968" updated="639316536893494969" />
+  <L lb="016C" default="The Marketplace of Dereth" seen="639317568662373289" updated="639317568662375314" />
   <L lb="017A" default="Unknown" seen="639314607491086893" updated="639314607491087715" />
   <L lb="0188" default="Unknown" name="Mines of Despair" seen="639296891758547133" updated="639296900107610091" />
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639296899879507557" updated="639296899956678414" />
@@ -99,7 +99,7 @@
   <L lb="5F44" default="Unknown" name="Tusker King Sending" seen="639313994769962164" updated="639313994769962166" />
   <L lb="6143" default="The QB Penthouse Lounge" name="5000 QB Penthouse" seen="639301725674080240" updated="639301725674080240" />
   <L lb="6345" default="Unknown" seen="639314735428231504" updated="639314735428231506" />
-  <L lb="7400" default="Unknown" name="Mellas Court Appartments" seen="639315552817491850" updated="639315552817492882" />
+  <L lb="7400" default="Unknown" name="Mellas Court Appartments" seen="639317555386617222" updated="639317555386617223" />
   <L lb="77E7" default="Frozen Tomb" seen="639301931610916671" updated="639301931610916671" />
   <L lb="7D64" default="Unknown" seen="639304540475239382" updated="639304540475240154" />
   <L lb="7E02" default="The Shadows" seen="639314934820057343" updated="639314934820057345" />
@@ -133,7 +133,7 @@
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639316543504184811" updated="639316543504184812" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639301965656396934" updated="639301965656396934" />
   <L lb="00CE" v="3" default="Unknown" seen="639313174530233509" updated="639313174530233510" />
-  <L lb="00E5" v="3" default="Unknown" name="Tyrant's Quarry" seen="639317329980972308" updated="639317329980973343" />
+  <L lb="00E5" v="3" default="Unknown" name="Tyrant's Quarry" seen="639317568654558931" updated="639317568654560939" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639310867629724816" updated="639310867629724818" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639316533110251067" updated="639316533110251068" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
@@ -141,5 +141,5 @@
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639301755472467306" updated="639301755472467306" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639313925648802260" updated="639313925648804357" />
-  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639316528692818229" updated="639316528692818922" />
+  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639317563472119411" updated="639317563472119412" />
 </Locations>
