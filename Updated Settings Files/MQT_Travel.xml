@@ -986,7 +986,7 @@
   <portal n="Surface" a="60.2793,-101.14563" al="459" e="94.1,-51.8" c="01CB0360" in="-" t="639314829393992732" />
   <portal n="Surface" a="60.01916,-99.02453" al="459" e="94.1,-51.8" c="01CB0106" t="639314833537205029" />
   <portal n="Portal to Town Network" a="87.24891,-70.59661" in="-" t="639314834125910533" />
-  <portal n="Hall of Fame" a="33.57982,56.13558" t="639314876887642431" />
+  <portal n="Hall of Fame" a="33.57982,56.13558" in="-" t="639314876887642431" />
   <portal n="Banderling Hovel" a="-31.9828,72.81377" e="-4.3922,-101.02665" el="378" min="10" t="639314890269241845" />
   <portal n="Underground Passage" a="-32.79705,73.3006" min="20" c="DB560101" t="639314889971706847" />
   <portal n="East Span Way Settlement Portal" a="32.85971,59.40264" e="32.8,48.3" t="639314947334373557" />
@@ -1248,6 +1248,8 @@
   <portal n="Lakespur Gardens Residence" a="-15.84554,-101.0386" al="364" min="1" c="016C01B6" t="639317868156931588" />
   <portal n="Ivory Gate Residence" a="-15.83677,-101.03873" al="364" min="1" c="016C01B6" t="639317868165202378" />
   <portal n="Valorya Gate Residence" a="-15.84202,-101.01126" al="364" min="1" c="016C01B7" t="639317868172679902" />
+  <portal n="Linvak Extas" a="-97.01662,-101.69461" al="7" e="20.6,-73.6" c="00070100" t="639318115139318144" />
+  <portal n="Portal to Holtburg" a="-96.51647,-101.72539" al="7" e="42.07959,33.6" c="00070124" t="639318115306216381" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -3470,8 +3472,8 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
     <start k="cmd" n="/hr" e="-102.15833,-8.82507" el="29696" in="-" t="639312665016555990" />
-    <start k="spell" n="Portal Recall" e="72.06792,-60.90375" t="639317829716177319" />
-    <start k="gem" n="Portal Recall Gem" e="72.06792,-60.90375" in="-" t="639317829716177331" />
+    <start k="spell" n="Portal Recall" e="42.07959,33.6" t="639318115306217862" />
+    <start k="gem" n="Portal Recall Gem" e="42.07959,33.6" in="-" t="639318115306217898" />
     <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
     <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
