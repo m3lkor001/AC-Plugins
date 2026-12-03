@@ -152,9 +152,9 @@
   <portal n="Portal to Town Network" a="-62.0608,-51.3015" in="-" t="639302020805802561" />
   <portal n="Colossus Foundry Portal" a="-61.99445,-51.32261" c="3F310100" t="639302020813022641" />
   <portal n="Toxic Tunnels Portal" a="-59.16498,-50.96237" e="-90.19167,-100.98333" el="272" min="100" in="-" t="639302022243868432" />
-  <portal n="Wailing Cells" a="-17.23333,-30.75" al="22890" e="53.04875,-100.72304" el="450" c="596A0100" in="v3" si="v3" t="639310775826221595" />
-  <portal n="Tusgian Barracks" a="-17.15,-30.66667" al="22890" c="596A0104" in="v3" si="v3" t="639309306454693354" />
-  <portal n="Tyrant's Quarry" a="-17.31667,-30.66667" al="22890" e="79.71862,-101.66912" c="596A0108" in="v3" si="v3" t="639313462812263446" />
+  <portal n="Wailing Cells" a="-17.23333,-30.75" al="22890" e="53.04875,-100.72304" el="450" min="50" c="596A0100" in="v3" si="v3" t="639318504123583072" />
+  <portal n="Tusgian Barracks" a="-17.15,-30.66667" al="22890" min="100" c="596A0104" in="v3" si="v3" t="639318504131940502" />
+  <portal n="Tyrant's Quarry" a="-17.31667,-30.66667" al="22890" e="79.71862,-101.66912" el="229" min="5" c="596A0108" in="v3" si="v3" t="639318504170290592" />
   <portal n="Tumerok Tunnels" a="-17.26763,-30.63237" al="22890" c="596A010B" in="v3" si="v3" t="639302036087492732" />
   <portal n="Portal to Bluespire" a="-96.85006,-101.72708" al="7" e="39.4,-75.3" c="00070127" si="v3" t="639302036524130303" />
   <portal n="Portal to Yaraq" a="-96.70908,-101.78335" al="7" e="-21.5,-1.8" c="00070120" si="v3" t="639302036524130303" />
@@ -174,7 +174,7 @@
   <portal n="Portal to Samsur" a="-96.57333,-101.78347" al="7" e="-3.2,18.9" c="0007011C" si="v3" t="639302036524130303" />
   <portal n="Glenden Wood Portal" a="-96.39167,-101.72708" al="7" e="29.6,26.4" c="00070121" si="v3" t="639302036524130303" />
   <portal n="Portal to Cragstone" a="-96.47504,-101.72735" al="7" e="25.9,48.3" c="00070123" si="v3" t="639302036524130303" />
-  <portal n="Chamber of Idols" a="-17.23333,-30.58333" al="22890" e="-43.95625,-32.80613" el="22089" c="596A010C" in="v3" si="v3" t="639307189859709288" />
+  <portal n="Chamber of Idols" a="-17.23333,-30.58333" al="22890" e="-43.95625,-32.80613" el="22089" min="100" c="596A010C" in="v3" si="v3" t="639318504115226178" />
   <portal n="The Trough" a="-97.29068,-100.9413" al="262" c="01060190" si="v2" t="639302037836265812" />
   <portal n="Portal to Prof. Ruggan" a="-97.27514,-101.02589" al="262" e="-54.7,73.5" c="01060179" si="v2" t="639302037840225804" />
   <portal n="Arwic Mines Portal" a="33.83481,56.82732" in="-" t="639302039108904771" />
@@ -1248,6 +1248,8 @@
   <portal n="Lakespur Gardens Residence" a="-15.84554,-101.0386" al="364" min="1" c="016C01B6" t="639317868156931588" />
   <portal n="Ivory Gate Residence" a="-15.83677,-101.03873" al="364" min="1" c="016C01B6" t="639317868165202378" />
   <portal n="Valorya Gate Residence" a="-15.84202,-101.01126" al="364" min="1" c="016C01B7" t="639317868172679902" />
+  <portal n="Tusgian Barracks" a="-17.15,-30.66667" al="22890" min="100" c="596A0104" t="639318504091502678" />
+  <portal n="Tyrant's Quarry" a="-17.31667,-30.66667" al="22890" min="5" c="596A0108" t="639318504083705639" />
   <portal n="Humming Crystal Portal" a="65.3936,12.2533" e="-2.8,-82.8" in="-" t="639318168986419794" />
   <portal n="Mayoi Meeting Hall Portal" a="-61.39043,81.78656" c="E5320139" t="639318132047445952" />
   <portal n="Crater Caves Dungeon" a="66.68356,12.51932" in="-" t="639318144773406322" />
@@ -3463,13 +3465,6 @@
   <char key="127.0.0.1-Adventurer">
     <start k="cmd" n="/ls" e="42.10278,33.5986" t="639304482859983577" />
   </char>
-  <char key="InfiniteLeaftide-Melkoran">
-    <start k="spell" n="Portal Recall" e="79.98971,-101.31421" el="229" t="639308966439660114" />
-    <start k="gem" n="Portal Recall Gem" e="79.98971,-101.31421" el="229" t="639308966439660135" />
-    <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
-    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
-    <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
-  </char>
   <char key="InfiniteLeaftide-Melkas Mule" />
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
@@ -3481,5 +3476,12 @@
     <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
+  </char>
+  <char key="InfiniteLeaftide-Melkoran">
+    <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
+    <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
+    <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
+    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
+    <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
   </char>
 </MQT_Travel>
