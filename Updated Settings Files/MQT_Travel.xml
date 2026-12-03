@@ -26,7 +26,7 @@
   <portal n="Baishi Portal" a="-96.71016,-101.45011" al="7" e="-49.3,62.8" c="0007017A" t="639314397467882826" />
   <portal n="Portal to Hebian-To" a="-96.57343,-101.40833" al="7" e="-38.9,82.5" c="0007017B" in="-" t="639314397476016575" />
   <portal n="Portal to Yanshi" a="-96.70982,-101.40855" al="7" e="-12.6,42.3" c="0007017F" in="-" t="639316141243933770" />
-  <portal n="Portal to Sanamar" a="-96.85015,-101.5909" al="7" e="72.06792,-60.90375" c="00070166" t="639317829716177296" />
+  <portal n="Portal to Sanamar" a="-96.85015,-101.5909" al="7" e="72,-60.9" c="00070166" t="639318600057556378" />
   <portal n="Portal to Redspire" a="-96.89182,-101.58911" al="7" e="40.5,-83" c="00070167" in="-" t="639314397390149109" />
   <portal n="Portal to Westwatch" a="-96.93314,-101.59051" al="7" e="72.7,-73.4" c="00070168" t="639316141159726258" />
   <portal n="Portal to Kara" a="-96.57249,-101.3663" al="7" e="-83.5,47.5" c="00070180" t="639314397491521199" />
@@ -72,7 +72,7 @@
   <portal n="Freehold Portal" a="-96.68353,-101.33931" al="7" e="-73,91.9" c="00070187" in="-" t="639314397522684267" />
   <portal n="Portal to Kryst" a="-96.59985,-101.33949" al="7" e="-74.6,84.1" c="00070185" t="639314397506843566" />
   <portal n="Destroyed Portal to Greenspire" a="-33.57626,72.4091" e="43.1,-66.8" in="-" t="639300449058179123" />
-  <portal n="Tusker Abode" a="-100.55136,8.81795" al="35330" e="-3.2,94.9" c="8A020123" t="639304870433615238" />
+  <portal n="Tusker Abode" a="-100.55136,8.81795" al="35330" e="-3.19712,94.95941" c="8A020123" t="639318594990074332" />
   <portal n="Tusker Cavern" a="-100.55833,8.78333" al="35330" e="1,96.8" c="8A02011F" t="639304870433615118" />
   <portal n="Colier" a="-100.51663,8.78329" al="35330" e="57,37.6" min="15" c="8A0201D1" in="-" t="639316005340027546" />
   <portal n="Mosswart Camp" a="-100.64167,8.74167" al="35330" e="-27.5,70.5" min="10" c="8A0201CE" in="-" t="639316005332044009" />
@@ -1248,16 +1248,22 @@
   <portal n="Lakespur Gardens Residence" a="-15.84554,-101.0386" al="364" min="1" c="016C01B6" t="639317868156931588" />
   <portal n="Ivory Gate Residence" a="-15.83677,-101.03873" al="364" min="1" c="016C01B6" t="639317868165202378" />
   <portal n="Valorya Gate Residence" a="-15.84202,-101.01126" al="364" min="1" c="016C01B7" t="639317868172679902" />
-  <portal n="Tusgian Barracks" a="-17.15,-30.66667" al="22890" min="100" c="596A0104" t="639318504091502678" />
-  <portal n="Tyrant's Quarry" a="-17.31667,-30.66667" al="22890" min="5" c="596A0108" t="639318504083705639" />
+  <portal n="Tusker Habitat" a="-0.50776,95.87388" min="25" t="639318594033400182" />
   <portal n="Humming Crystal Portal" a="65.3936,12.2533" e="-2.8,-82.8" in="-" t="639318168986419794" />
   <portal n="Mayoi Meeting Hall Portal" a="-61.39043,81.78656" c="E5320139" t="639318132047445952" />
   <portal n="Crater Caves Dungeon" a="66.68356,12.51932" in="-" t="639318144773406322" />
+  <portal n="Tusker Gauntlet" a="-9.82658,86.45207" min="100" t="639318597817851683" />
+  <portal n="Asuger Temple Portal" a="-89.99651,-101.4936" al="16" min="20" c="0010035F" si="v2" t="639318601509827371" />
+  <portal n="Fort Witshire Surface" a="-89.94781,-101.54763" al="16" e="24.8,37.6" c="00100356" si="v2" t="639318601517783669" />
+  <portal n="Portal to Minion House" a="-90.02496,-101.47246" al="16" c="00100360" si="v2" t="639318601525384715" />
+  <portal n="Portal to Farm House" a="-89.9293,-101.44697" al="16" c="00100361" si="v2" t="639318601533842419" />
+  <portal n="Darkened Halls Portal" a="-90.02524,-101.4265" al="16" min="20" c="00100364" si="v2" t="639318601541130955" />
+  <portal n="Fiend Hollow" a="-90.02414,-101.37755" al="16" c="00100366" si="v2" t="639318601548915751" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
   <start k="spell" n="Colosseum Recall" e="37.99515,-101.78333" el="175" t="639300421294641428" />
-  <start k="spell" n="Facility Hub Recall" e="-100.72468,8.69433" el="35330" in="-" t="639316004788973631" />
+  <start k="spell" n="Facility Hub Recall" e="-100.72468,8.69433" in="-" t="639318594455199920" />
   <start k="gem" n="Zerivax Recall Gem" e="-43.91491,-89.01518" t="639300422143390363" />
   <start k="gem" n="Wicked Wares Gem" e="45.59902,37.24148" t="639300422507984174" />
   <start k="gem" n="Valley of Death Encampment Gem" e="-32.98553,-63.51699" t="639300422732326512" />
@@ -3436,6 +3442,7 @@
   <vname k="00CAv2" n="Billy's Hideout" />
   <vname k="028Ev2" n="Notumah's Haven" />
   <vname k="00B6v2" n="Land Bridge Villas" />
+  <vname k="0010v2" n="Asuger Temple" />
   <indoor lb="01C2" />
   <indoor lb="7400" />
   <indoor lb="012F" />
@@ -3466,22 +3473,22 @@
     <start k="cmd" n="/ls" e="42.10278,33.5986" t="639304482859983577" />
   </char>
   <char key="InfiniteLeaftide-Melkas Mule" />
-  <char key="InfiniteLeaftide-Melka Summoner">
-    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
-    <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
-    <start k="cmd" n="/hr" e="-102.15833,-8.82507" in="-" t="639318170317523492" />
-    <start k="spell" n="Portal Recall" e="64.8,13.64801" t="639318139756074925" />
-    <start k="gem" n="Portal Recall Gem" e="64.8,13.64801" t="639318139756074948" />
-    <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
-    <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
-    <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
-    <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
-  </char>
   <char key="InfiniteLeaftide-Melkoran">
     <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
     <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
     <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
     <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
+  </char>
+  <char key="InfiniteLeaftide-Melka Summoner">
+    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
+    <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
+    <start k="cmd" n="/hr" e="-102.15833,-8.82507" in="-" t="639318170317523492" />
+    <start k="spell" n="Portal Recall" e="-3.19712,94.95941" t="639318594990074349" />
+    <start k="gem" n="Portal Recall Gem" e="-3.19712,94.95941" t="639318594990074366" />
+    <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
+    <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
+    <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
+    <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
   </char>
 </MQT_Travel>
