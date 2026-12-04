@@ -1289,9 +1289,6 @@
   <portal n="Firey Refuge" a="-95.33429,-94.16521" min="150" in="-" t="639319469373573932" />
   <portal n="The Orphanage" a="-96.14745,-95.33381" min="90" t="639319470405501696" />
   <portal n="Artifex Collegium" a="-91.89167,-93.7" t="639319475157554073" />
-  <portal n="Portal to Arwic" a="-91.5647,-101.16484" al="269" e="33.2,56.5" c="010D0100" in="-" t="639319878055442769" />
-  <portal n="The QB Penthouse Lounge" a="98.03511,-100.33514" al="762" c="02FA0100" in="v3" t="639319878797522233" />
-  <portal n="Linvak Extas" a="-97.01662,-101.69461" al="7" e="20.6,-73.6" c="00070100" t="639319880555688367" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -3515,10 +3512,6 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
     <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
   </char>
-  <char key="127.0.0.1-Melka test">
-    <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
-    <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
-  </char>
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
@@ -3529,5 +3522,9 @@
     <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
+  </char>
+  <char key="127.0.0.1-Melka test">
+    <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
+    <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
   </char>
 </MQT_Travel>
