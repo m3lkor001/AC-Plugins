@@ -1,28 +1,63 @@
 # AC-Plugins
 
-Asheron's Call plugins, clients and tools, packaged. Each zip unpacks to a folder of its own. The plugins and the loot editor work in either client; the clients and MelkTank Remote are in `Linux/` and `Windows/`; the sources are in `source/`.
+Asheron's Call plugins, clients and tools, packaged. Each zip unpacks to a folder of its own. The plugins work in either
+client (each has a retail zip and an ACGodot zip); the clients and MelkTank Remote are in `Linux/` and `Windows/`; the
+sources are in `source/`. Each zip has a README inside with its own install steps.
+
+## Plugins
 
 | Package | What |
 |---|---|
-| `MelkTank-Retail.zip` | MelkTank for the retail client (Decal): `MelkTank.dll` (the loader) and `MelkTankCore.dll` |
+| `MelkTank-Retail.zip` | MelkTank for the retail client (Decal): `MelkTank.dll` (the loader - add this one in Decal) and `MelkTankCore.dll` |
 | `MelkTank-ACGodot.zip` | MelkTank for ACGodot (`plugins/MelksTank`) - works in ACGodot on Linux and Windows |
-| `MelksQB-Retail.zip` | MelksQB quest tracker for the retail client |
-| `MelksQB-ACGodot.zip` | MelksQB for ACGodot (`plugins/MelksQB`) |
-| `MelksQB_Maps1.zip`, `MelksQB_Maps2.zip` | MelksQB's dungeon map pictures (its `Maps` folder, in two parts) |
-| `Linux/ACGodot-Client.zip` | ACGodot, the Godot-based AC client, for Linux (needs Godot 4.7.2 .NET and the .NET 10 runtime) |
-| `Windows/ACGodotWin-Client.zip` | ACGodot for Windows: `Start ACGodot.bat` fetches Godot the first time (see `README-Windows.md` inside) |
-| `Linux/MelkTankRemote.zip` | MelkTank Remote for Linux: the launcher, the phone service and the Android app |
-| `Windows/MelkTankRemote_Windows-2.20.zip` | MelkTank Remote for Windows, for Asheron's Call with Decal |
-| `Windows/MelkTankRemote_Windows_ACGodot-2.20.zip` | MelkTank Remote for Windows, for ACGodot |
+| `MelksQB-Retail.zip` | MelksQB quest tracker for the retail client: `MelksQuestTracker.dll` (the loader - add this one in Decal) and `MelksQuestTrackerCore.dll`, with the quest database and travel data |
+| `MelksQB-ACGodot.zip` | MelksQB for ACGodot (`plugins/MelksQB`), with the quest database and travel data |
+| `MelksQB_Maps1.zip`, `MelksQB_Maps2.zip` | MelksQB's dungeon map pictures (its `Maps` folder, in two parts) - for either client |
 | `LootEditor.zip` | The MelkTank loot editor, outside the game (Linux and Windows) |
 
-`source/` holds each one's source as a zip.
+MelkTank replaces Virindi Tank (combat, navigation, metas, looting, buffs, pets, crafting, vendoring, bounties). MelksQB
+tracks quests and quest flags, and finds the fastest way anywhere by portals, gems and recalls.
+
+### Installing a retail plugin (Decal)
+
+You need Decal (2.9.8 or newer), **UtilityBelt** (both plugins draw their windows through it) and .NET Framework 4.8.
+
+1. Right-click the zip > Properties > tick **Unblock**, *then* unzip it into your Decal plugins folder (not OneDrive,
+   Documents or Downloads). Unblocking one DLL after unzipping isn't enough.
+2. Run **Decal as administrator**, click **Add** and pick the **loader**: `MelkTank.dll` or `MelksQuestTracker.dll`.
+   The `...Core.dll` files are loaded by the loaders - picking one of those in Decal gives "Failed to register".
+
+### Installing an ACGodot plugin
+
+The Windows ACGodot download already has MelkTank and MelksQB in it. Otherwise unzip the plugin into ACGodot's `plugins`
+folder and start ACGodot; it loads what's there.
+
+## Clients and tools
+
+| Package | What |
+|---|---|
+| `Linux/ACGodot-Client.zip` | ACGodot, the Godot-based AC client, for Linux (needs Godot 4.7.2 .NET and the .NET 10 runtime). Add the plugins from their ACGodot zips |
+| `Windows/ACGodotWin-Client.zip` | ACGodot for Windows, with MelkTank and MelksQB included: `Start ACGodot.bat` fetches Godot the first time (see `README-Windows.md` inside) |
+| `Linux/MelkTankRemote.zip` | MelkTank Remote for Linux: the ACGodot Launcher, the phone service and the Android app |
+| `Windows/MelkTankRemote_Windows-<version>.zip` | MelkTank Remote for Windows, for Asheron's Call with Decal |
+| `Windows/MelkTankRemote_Windows_ACGodot-<version>.zip` | MelkTank Remote for Windows, for ACGodot |
+
+## Sources
+
+`source/` holds each one's source as a zip: `MelkTank-source.zip` and `MelksQB-source.zip` (one source each, building both
+the retail and the ACGodot version), `ACGodot-source.zip` and `ACGodotWin-source.zip`, `DecalShim-source.zip` (the layer
+that lets Decal-style plugins run in ACGodot), `MelkTankRemote-source.zip` and `MelkTankRemote_Windows-source.zip`, and
+`LootEditor-source.zip`.
 
 ## Updated Settings Files
 
-Data files that save you typing it all in yourself: monster info, dungeon and zone names, portals and travel points. Copy each one into your plugin folder at the place shown, replacing the file that's there. Close the game first, because the plugins save over some of these files while running. If you've added entries of your own, back up your copy first.
+Data files that save you typing it all in yourself: monster info, dungeon and zone names, portals and travel points, the
+quest database. Copy each one into your plugin folder at the place shown, replacing the file that's there. Close the game
+first, because the plugins save over some of these files while running. If you've added entries of your own, back up
+your copy first.
 
-The plugin folder is `plugins/MelksTank` or `plugins/MelksQB` inside ACGodot, or the `MelksTank` / `MelksQB` folder you unzipped for Decal. The places are the same in both.
+The plugin folder is `plugins/MelksTank` or `plugins/MelksQB` inside ACGodot, or the `MelksTank` / `MelksQB` folder you
+unzipped for Decal. The places are the same in both.
 
 ### MelkTank (`MelksTank` folder)
 
@@ -40,6 +75,7 @@ The plugin folder is `plugins/MelksTank` or `plugins/MelksQB` inside ACGodot, or
 
 | File | Goes in | What it does |
 |---|---|---|
+| `QuestDatabase.xml` | (the folder itself) | The quest database: every quest, its QB flags, timers and wiki link (the newest copy - the plugin zips have it too) |
 | `locations.xml` | `Travel/` | The full list of towns, portals and places used by the map and auto-travel |
 | `MQT_Travel.xml` | (the folder itself) | What MelksQB has learned in the game: portals seen or used and where recalls, gems and commands take you |
 | `MQT_PortalBots.xml` | (the folder itself) | Portal bots: who to send a tell to and which portal they open |
