@@ -1649,4 +1649,12 @@
     <Flag name="IncandescentZefirKillCount" firstSeen="2026-12-01T20:32:19.1283931-08:00" />
     <Flag name="MoltenGolemKillCount" firstSeen="2026-12-01T20:32:19.1283935-08:00" />
     <Flag name="TuskerTyrantKillCount" firstSeen="2026-12-01T20:32:19.1283950-08:00" />
+    <Flag name="chestchoriziteSet23Chest8" firstSeen="2026-12-03T18:04:42.4880174-08:00" />
+    <Flag name="ChestQuestLockedHighSet23" firstSeen="2026-12-03T18:04:42.4880192-08:00" />
+    <Flag name="ChestQuestLockedLowSet23" firstSeen="2026-12-03T18:04:42.4880199-08:00" />
+    <Flag name="ChestQuestLockedMidSet23" firstSeen="2026-12-03T18:04:42.4880206-08:00" />
+    <Flag name="ChestQuestUnlockedHighSet23" firstSeen="2026-12-03T18:04:42.4880216-08:00" />
+    <Flag name="ChestQuestUnlockedLowSet23" firstSeen="2026-12-03T18:04:42.4880224-08:00" />
+    <Flag name="ChestQuestUnlockedMidSet23" firstSeen="2026-12-03T18:04:42.4880229-08:00" />
+    <Flag name="SuviTakedown" firstSeen="2026-12-03T18:04:42.4880603-08:00" />
 </MQT_NewFlags>
