@@ -59583,7 +59583,7 @@ L|1|•|+145% Mana Regeneration «Battlemage's Boon»,«Major Mana Gain»</Wiki>
         <Flag>SplinterUlgrimUziz</Flag>
         <Flag>SplinterUlgrimYanshi</Flag>
     </Quest>
-    <Quest name="Runed Chests" link="https://www.leaftidewiki.com/Runed_Chest" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="124" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0" notes="randomly spawning outdoor loot chest" needsReview="false">
+    <Quest name="Runed Chests" link="https://www.leaftidewiki.com/Runed_Chest" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="131" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0" notes="randomly spawning outdoor loot chest" needsReview="false">
         <Flag>CoffinQuestLockedLowHoltburgDungeon</Flag>
         <Flag>ChestQuestCoinAttachment</Flag>
         <Flag>ChestQuestDeepCaverns</Flag>
@@ -59708,6 +59708,13 @@ L|1|•|+145% Mana Regeneration «Battlemage's Boon»,«Major Mana Gain»</Wiki>
         <Flag>ChestQuestLockedLowSet22</Flag>
         <Flag>ChestQuestLockedHighSet22</Flag>
         <Flag>chestchoriziteSet22Chest8</Flag>
+        <Flag>ChestQuestUnlockedMidSet23</Flag>
+        <Flag>ChestQuestUnlockedLowSet23</Flag>
+        <Flag>ChestQuestUnlockedHighSet23</Flag>
+        <Flag>ChestQuestLockedMidSet23</Flag>
+        <Flag>ChestQuestLockedLowSet23</Flag>
+        <Flag>ChestQuestLockedHighSet23</Flag>
+        <Flag>chestchoriziteSet23Chest8</Flag>
         <Wiki page="Runed Chest">I|Type|Chest
 I|QB|118 stamps
 TR|	
@@ -64742,7 +64749,7 @@ L|1||Hidden Cavern (Harraag, Banderling Champion)⸩ ⸨Guard Hrothgar tells you
 L|1||Candeth Keep (Grocer - Dojiro Sargi)⸩ ⸨As the month rolls around to April on another world far away, the world of Dereth becomes...more surreal.⸩ ⸨Yet even amongst all the surreality, a tragedy occurs. Yet another kidnappin has occurred, this time in Candeth Keep itself!⸩ ⸨Guard Hrothgar tells you, "Greetings, traveler. If you'll excuse me, I am in the middle of examining a crime scene here."⸩ ⸨Guard Hrothgar tells you, "This is at least a more conventional crime, even if we have no leads yet. Dojiro Sargi has been the grocer here in Candeth Keep for some time, but no one is aware of any enemies that he may have made. One night, Talira Dain's servant, Gilly, went out to pick up cheese for her mistress's late night snack, and discovered that Grocer Sargi was missing."⸩ ⸨Guard Hrothgar tells you, "The local guard report that they might have seen the purple glow of someone portalling earlier that evening, but they assumed it was one of the many adventurers who often come here to reprovision."⸩ ⸨You give Guard Hrothgar Shred of Blue Cloth.⸩ ⸨Guard Hrothgar tells you, "We're beginning to develop a collection of these, I must say. We'll take a look and see what it means."
 P|You've earned 3,289,118 experience.⸩</Wiki>
     </Quest>
-    <Quest name="Monthly Other Game Hunter" link="https://Leaftidewiki.com/Monthly_Other_Game_Hunter" startTown="Holtburg" questGiver="Pand, The Other Game Hunter" repeatable="true" repeatNote="20hr" possibleQb="112" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest name="Monthly Other Game Hunter" link="https://Leaftidewiki.com/Monthly_Other_Game_Hunter" startTown="Holtburg" questGiver="Pand, The Other Game Hunter" repeatable="true" repeatNote="20hr" possibleQb="116" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>TimberSiraluunKillCount</Flag>
         <Flag>TimberSiraluunKillTask</Flag>
         <Flag>SlithayrEyeStalkKillCount</Flag>
@@ -64855,6 +64862,10 @@ P|You've earned 3,289,118 experience.⸩</Wiki>
         <Flag>AllMonthlyKTs11</Flag>
         <Flag>MonthlyKT12Completions</Flag>
         <Flag>AllMonthlyKTs12</Flag>
+        <Flag>TuskerTyrantKillCount</Flag>
+        <Flag>MoltenGolemKillCount</Flag>
+        <Flag>IncandescentZefirKillCount</Flag>
+        <Flag>DrudgeExterminatorKillCount</Flag>
         <Wiki page="Monthly Other Game Hunter">I|Level|Any
 I|Type|Solo
 I|Starts With|«Pand, The Other Game Hunter»
@@ -64964,10 +64975,10 @@ TR|* Complete One **⟦MonthlyKT11Completions⟧ * Complete All ** ⟦AllMonthly
 TE
 TH|Group 12
 TR|Creatures	Count
-TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
-TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
-TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
-TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** {{stamped|}} ** {{stamped|}}	?
+TR|* [[]] ** {{stamped|}} ** {{stamped|}}	?
+TR|* [[]] ** {{stamped|}} ** {{stamped|}}	?
+TR|* [[]] ** {{stamped|}} ** {{stamped|}}	?
 TR|* Complete One **⟦MonthlyKT12Completions⟧ * Complete All ** ⟦AllMonthlyKTs12⟧
 TE
 
@@ -78460,10 +78471,8 @@ TR|«Wuo Ha the Provisioner»	68	«Nanto»	52.6S, 82.1E
 TR|«Zalphoos the Shopkeeper»	78	«Mount Alphus»	19.3N, 17.6E
 TE</Wiki>
     </Quest>
-    <Quest name="A Guide to Gearcrafting (Page 1)" link="https://www.leaftidewiki.com/A_Guide_to_Gearcrafting_(Page_1)" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Tinkering Guides) from the wiki" needsReview="false">
-    </Quest>
-    <Quest name="A Guide to Gearcrafting (Page 2)" link="https://www.leaftidewiki.com/A_Guide_to_Gearcrafting_(Page_2)" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Tinkering Guides) from the wiki" needsReview="false">
-    </Quest>
+    <Quest name="A Guide to Gearcrafting (Page 1)" link="https://www.leaftidewiki.com/A_Guide_to_Gearcrafting_(Page_1)" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Tinkering Guides) from the wiki" needsReview="false"></Quest>
+    <Quest name="A Guide to Gearcrafting (Page 2)" link="https://www.leaftidewiki.com/A_Guide_to_Gearcrafting_(Page_2)" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Tinkering Guides) from the wiki" needsReview="false"></Quest>
     <Quest name="A Treatise on the Combat Uses of Alchemical Phials" link="https://www.leaftidewiki.com/A_Treatise_on_the_Combat_Uses_of_Alchemical_Phials" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Alchemy Guides) from the wiki" needsReview="false">
         <Wiki page="A Treatise on the Combat Uses of Alchemical Phials">H2|Notes
 L|1|•|Sold by «Janier al-Evv» in «Xarabydun» and «Jinmi al-Evv» in «Mar'uun».</Wiki>

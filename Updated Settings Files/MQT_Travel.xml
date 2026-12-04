@@ -64,7 +64,7 @@
   <portal n="Night Club Portal" a="64.90805,13.57366" e="-55.71667,-100.56667" el="314" in="-" t="639300445724046195" />
   <portal n="Portal to Linvak Tukal" a="-96.97496,-101.59065" al="7" e="-77.8,27.9" c="00070169" in="-" t="639316141167004761" />
   <portal n="Danby's Outpost" a="-97.01667,-101.58992" al="7" e="23.1,-29.9" c="0007016A" t="639317813470407690" />
-  <portal n="Fiun Outpost" a="-97.05841,-101.72583" al="7" e="95.8,-56.8" c="0007012C" t="639316863100037993" />
+  <portal n="Fiun Outpost" a="-97.05841,-101.72583" al="7" e="95.875,-56.77083" c="0007012C" t="639319880687480846" />
   <portal n="Base of the Timaru Plateau Portal" a="-97.0852,-101.69992" al="7" e="44.1,-78.5" c="0007013C" t="639300446693595772" />
   <portal n="Portal to Eastwatch" a="-97.05914,-101.5876" al="7" e="90.2,-43.3" min="80" c="0007016B" in="-" t="639316863236214693" />
   <portal n="Oolutanga's Refuge" a="-97.08451,-101.6167" al="7" e="2.2,95.4" min="10" c="0007015F" in="-" t="639314397335411295" />
@@ -1289,6 +1289,9 @@
   <portal n="Firey Refuge" a="-95.33429,-94.16521" min="150" in="-" t="639319469373573932" />
   <portal n="The Orphanage" a="-96.14745,-95.33381" min="90" t="639319470405501696" />
   <portal n="Artifex Collegium" a="-91.89167,-93.7" t="639319475157554073" />
+  <portal n="Portal to Arwic" a="-91.5647,-101.16484" al="269" e="33.2,56.5" c="010D0100" in="-" t="639319878055442769" />
+  <portal n="The QB Penthouse Lounge" a="98.03511,-100.33514" al="762" c="02FA0100" in="v3" t="639319878797522233" />
+  <portal n="Linvak Extas" a="-97.01662,-101.69461" al="7" e="20.6,-73.6" c="00070100" t="639319880555688367" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -3512,19 +3515,19 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
     <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
   </char>
+  <char key="127.0.0.1-Melka test">
+    <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
+    <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
+  </char>
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
     <start k="cmd" n="/hr" e="-102.15833,-8.82507" in="-" t="639318170317523492" />
-    <start k="spell" n="Portal Recall" e="64.8,13.64801" t="639319445105675206" />
-    <start k="gem" n="Portal Recall Gem" e="64.8,13.64801" t="639319445105675224" />
+    <start k="spell" n="Portal Recall" e="95.875,-56.77083" t="639319880687483192" />
+    <start k="gem" n="Portal Recall Gem" e="95.875,-56.77083" t="639319880687483210" />
     <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
     <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
-  </char>
-  <char key="127.0.0.1-Melka test">
-    <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
-    <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
   </char>
 </MQT_Travel>
