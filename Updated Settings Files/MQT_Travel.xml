@@ -1286,9 +1286,6 @@
   <portal n="Lugian Quarry Portal" a="-64.38483,55.47699" e="81.44167,-100.01667" el="744" t="639319439336054376" />
   <portal n="Surface Portal" a="81.37083,-100.01667" al="744" e="-64.5,55.5" c="02E80238" in="-" t="639319439324529608" />
   <portal n="Mountain Sewer Portal" a="-60.86389,81.99658" min="15" t="639319444208875485" />
-  <portal n="7500 QB Nook" a="-48.35744,-24.3086" al="24899" c="61430100" in="v2" t="639319464576078514" />
-  <portal n="Siraluun Burrow" a="-100.47762,8.74918" al="35330" c="8A020118" t="639319468741610576" />
-  <portal n="Siraluun Lodge" a="-100.517,8.73061" al="35330" min="5" c="8A020119" t="639319468749954331" />
   <portal n="Firey Refuge" a="-95.33429,-94.16521" min="150" in="-" t="639319469373573932" />
   <portal n="The Orphanage" a="-96.14745,-95.33381" min="90" t="639319470405501696" />
   <portal n="Artifex Collegium" a="-91.89167,-93.7" t="639319475157554073" />
@@ -3504,10 +3501,6 @@
     <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" t="639305168121260541" />
   </char>
   <char key="InfiniteLeaftide-Adventurer" />
-  <char key="127.0.0.1-Melka test">
-    <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
-    <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
-  </char>
   <char key="127.0.0.1-Adventurer">
     <start k="cmd" n="/ls" e="42.10278,33.5986" t="639304482859983577" />
   </char>
@@ -3529,5 +3522,9 @@
     <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
+  </char>
+  <char key="127.0.0.1-Melka test">
+    <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
+    <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
   </char>
 </MQT_Travel>
