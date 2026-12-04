@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639319122905845792" updated="639319122905845794" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639319133780864226" updated="639319133780864257" />
   <L lb="002C" default="Forgotten Chasm" seen="639314003270041448" updated="639314003270041450" />
   <L lb="0031" default="Creepy Canyons" seen="639297615410012666" updated="639297615410012666" />
   <L lb="004F" default="Temple of the Black Spear" seen="639314669324416874" updated="639314669324416875" />
@@ -57,6 +57,7 @@
   <L lb="02E1" default="Golem Sanctum" seen="639313085327067259" updated="639313085327067259" />
   <L lb="02E2" default="Unknown" seen="639309405730520069" updated="639309405730520072" />
   <L lb="02E7" default="Unknown" seen="639315780208950389" updated="639315780208950390" />
+  <L lb="02E9" default="Unknown" seen="639319135862120881" updated="639319135862120883" />
   <L lb="02EA" default="Unknown" name="Ishaq's Cellar" seen="639309652923787170" updated="639309652923788040" />
   <L lb="02F3" default="Halls of Metos" seen="639296906434258084" updated="639296906434258084" />
   <L lb="02F4" default="Halls of Metos" seen="639290819371484858" updated="639290819371484858" />
@@ -113,6 +114,7 @@
   <L lb="A9B4" default="Unknown" seen="639312780999015422" updated="639312780999018375" />
   <L lb="ACB5" default="Unknown" seen="639303689072386932" updated="639303689072387598" />
   <L lb="B6E8" default="Unknown" name="Aerlinthe Blight Node" seen="639315423313311577" updated="639315423962889574" />
+  <L lb="CFA0" default="Unknown" seen="639319147235449298" updated="639319147235450386" />
   <L lb="F25B" default="Unknown" name="T11 Tou Tou" seen="639301517113775363" updated="639301517113775363" />
   <L lb="F65D" default="Unknown" seen="639314972222702754" updated="639314972222703395" />
   <L lb="F731" default="Unknown" name="Freebooter Isle" seen="639316575453552137" updated="639316575453552138" />

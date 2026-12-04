@@ -249,7 +249,7 @@
   <portal n="Portal to Town Network" a="23.37054,-28.63357" in="-" t="639302044813294344" />
   <portal n="Dusty Hovel" a="23.35953,-25.58521" in="v4" t="639302045482508217" />
   <portal n="Direlands North Landbridge Portal" a="22.99002,-25.74225" e="16.9,-58.3" min="25" t="639302045495428294" />
-  <portal n="Victory Residential Halls Portal" a="-54.34581,73.23695" t="639302047009027766" />
+  <portal n="Victory Residential Halls Portal" a="-54.34581,73.23695" in="-" t="639302047009027766" />
   <portal n="Effigy Foundry Portal" a="-54.42025,73.19648" c="DA3B013B" t="639302047021037844" />
   <portal n="Portal to Town Network" a="-54.52996,73.20669" t="639302047033137923" />
   <portal n="Portal to Prof. Ruggan" a="61.78482,-100.98282" al="461" e="-54.7,73.5" c="01CD0145" si="v2" t="639302047329379876" />
@@ -568,7 +568,7 @@
   <portal n="Destroyed Portal to Zaikhal" a="26.38079,48.5703" t="639308139111525719" />
   <portal n="Sanctum Residential Halls Portal" a="25.4769,48.72256" in="-" t="639308139156607141" />
   <portal n="Cragstone Meeting Hall Portal" a="25.99565,49.0951" c="BC9F0169" in="-" t="639308139220941696" />
-  <portal n="Destroyed Portal to Khayyaban" a="-54.89523,73.10186" e="-47.4,25.5" t="639317831541126246" />
+  <portal n="Destroyed Portal to Khayyaban" a="-54.89523,73.10186" e="-47.4,25.5" in="-" t="639317831541126246" />
   <portal n="Outside Linvak Tukal" a="-77.41007,27.96567" e="-75.7,28.1" t="639316064478249205" />
   <portal n="Portal to Town Network" a="-77.59973,28.11532" in="-" t="639308902290303572" />
   <portal n="Rotten Lair" a="42.34854,29.37042" t="639309198933480433" />
@@ -991,17 +991,17 @@
   <portal n="Underground Passage" a="-32.79705,73.3006" min="20" c="DB560101" t="639314889971706847" />
   <portal n="East Span Way Settlement Portal" a="32.85971,59.40264" e="32.8,48.3" t="639314947334373557" />
   <portal n="Southeast Arwic Settlement Portal" a="32.86676,59.36424" e="28.6,59.6" t="639314947341699820" />
-  <portal n="Cape Feirgard Cottages Portal" a="32.90576,59.36042" e="30,65.7" t="639314947349571090" />
-  <portal n="Sennon Valley Retreat Portal" a="32.93561,59.38115" e="51.99924,64.03685" t="639315901105114876" />
+  <portal n="Cape Feirgard Cottages Portal" a="32.90576,59.36042" e="30.12568,65.81058" t="639319425437660180" />
+  <portal n="Sennon Valley Retreat Portal" a="32.93561,59.38115" e="51.9,63.9" t="639319425376250530" />
   <portal n="Norvale Portal" a="32.99108,59.43161" e="71.9,52" t="639314947365251924" />
   <portal n="South Beach Pass Villas Portal" a="32.95866,59.40819" e="35.5,65.4" t="639314947372921492" />
-  <portal n="Secluded Valley Cottages Portal" a="32.87599,59.33027" e="51.8,67.1" t="639314947381135641" />
+  <portal n="Secluded Valley Cottages Portal" a="32.87599,59.33027" e="51.8,67.1" in="-" t="639314947381135641" />
   <portal n="Jeweled Thorn Estates Portal" a="32.90577,59.318" e="53.6,70.3" t="639314947388839517" />
   <portal n="Hand-on-Sword Cottages Portal" a="32.83695,59.33752" e="50.3,69.6" t="639314947396846224" />
   <portal n="Defiant Prey Cottages Portal" a="32.81519,59.36499" e="57.7,2.3" t="639314947404671412" />
   <portal n="Far Claw Villas Portal" a="32.86825,59.43451" e="54.3,59.4" t="639314947412339191" />
   <portal n="Alvador Portal" a="32.86455,59.46779" e="68.1,40.6" t="639314947420023445" />
-  <portal n="Bleak Valley Portal" a="33.02537,59.46313" e="53.4,41.6" t="639314947427845279" />
+  <portal n="Bleak Valley Portal" a="33.02537,59.46313" e="53.4,41.6" in="-" t="639314947427845279" />
   <portal n="Eotensfang Cottages Portal" a="32.86714,59.49964" e="40.9,60.6" t="639314947436116520" />
   <portal n="Lost Wish Cottages Portal" a="33.0651,59.49121" e="39.9,63.1" t="639314947444119482" />
   <portal n="Baron's Domain Portal" a="33.1024,59.51729" e="64.8,37.5" t="639314947451953388" />
@@ -1259,30 +1259,30 @@
   <portal n="Portal to Farm House" a="-89.9293,-101.44697" al="16" c="00100361" si="v2" t="639318601533842419" />
   <portal n="Darkened Halls Portal" a="-90.02524,-101.4265" al="16" min="20" c="00100364" si="v2" t="639318601541130955" />
   <portal n="Fiend Hollow" a="-90.02414,-101.37755" al="16" c="00100366" si="v2" t="639318601548915751" />
-  <portal n="Linvak Extas" a="-97.01662,-101.69461" al="7" e="20.6,-73.6" c="00070100" in="-" t="639319409341428802" />
-  <portal n="Al-Jalima Portal" a="-96.6,-101.93336" al="7" e="7.1,4.9" c="0007010A" t="639319411319446937" />
-  <portal n="Tufa Portal" a="-96.68333,-101.93296" al="7" e="-14.8,6" c="0007010C" t="639319411326964750" />
-  <portal n="Portal to Zaikhal" a="-96.57422,-101.90859" al="7" e="13.4,0.6" c="0007010D" t="639319411334639012" />
-  <portal n="Uziz Portal" a="-96.71055,-101.9089" al="7" e="-24.8,28.3" c="00070111" t="639319411342200388" />
-  <portal n="Portal to Xarabydun" a="-96.57442,-101.86637" al="7" e="-41.9,16" c="00070112" t="639319411349941246" />
-  <portal n="Qalaba'r Portal" a="-96.57375,-101.82495" al="7" e="-74.6,19.5" c="00070117" t="639319411366915088" />
-  <portal n="Portal to Al-Arqas" a="-96.70975,-101.82524" al="7" e="-31.3,13.1" c="0007011B" t="639319411373452777" />
-  <portal n="Portal to Samsur" a="-96.57333,-101.78347" al="7" e="-3.2,18.9" c="0007011C" t="639319411380785744" />
-  <portal n="Portal to Yaraq" a="-96.70907,-101.78335" al="7" e="-21.5,-1.8" c="00070120" t="639319411389001419" />
-  <portal n="Glenden Wood Portal" a="-96.39167,-101.72708" al="7" e="29.6,26.4" c="00070121" t="639319411396496740" />
-  <portal n="Lytelthorpe Portal" a="-96.43333,-101.72748" al="7" e="1,51.6" c="00070122" t="639319411404208385" />
-  <portal n="Portal to Cragstone" a="-96.47504,-101.72735" al="7" e="25.9,48.3" c="00070123" t="639319411412334059" />
-  <portal n="Portal to Holtburg" a="-96.51647,-101.72539" al="7" e="42,33.5" c="00070124" t="639319411420411994" />
-  <portal n="Portal to Facility Hub" a="-96.76665,-101.72686" al="7" min="10" c="00070126" t="639319411427926546" />
-  <portal n="Portal to Bluespire" a="-96.85006,-101.72708" al="7" e="39.4,-75.3" c="00070127" t="639319411435036972" />
-  <portal n="Portal to Greenspire" a="-96.89215,-101.72596" al="7" e="43.1,-66.8" c="00070128" t="639319411442558583" />
-  <portal n="Ahurenga Portal" a="-96.9331,-101.7258" al="7" e="46,-89.8" c="00070129" t="639319411450939690" />
-  <portal n="Portal to Rithwic" a="-96.475,-101.59066" al="7" e="10.7,59.2" c="00070162" t="639319411544221041" />
-  <portal n="Portal to Arwic" a="-96.51665,-101.5881" al="7" e="33.2,56.5" c="00070163" t="639319411551857460" />
-  <portal n="The Marketplace of Dereth" a="-96.76659,-101.59113" al="7" c="00070165" t="639319411560199091" />
-  <portal n="Portal to Shoushi" a="-96.57343,-101.53333" al="7" e="-33.5,72.7" c="0007016C" t="639319411615231654" />
-  <portal n="Portal to Tou-Tou" a="-96.7096,-101.53342" al="7" e="-30.4,94.6" c="00070170" t="639319411622908730" />
-  <portal n="Mayoi Portal" a="-96.57237,-101.49167" al="7" e="-61.9,82.4" c="00070171" t="639319411630396023" />
+  <portal n="High Mountain Valley" a="26.35033,63.8488" e="-65.1975,60.31792" c="CFA00108" in="-" t="639319435621195183" />
+  <portal n="Surface Portal" a="84.45,-99.75625" al="745" e="-73.7,39" c="02E901FF" in="-" t="639319423845988376" />
+  <portal n="Lugian Mines Portal" a="-73.87415,38.9811" e="84.36667,-99.725" el="745" t="639319423857412539" />
+  <portal n="Sanam Batal Villas Portal" a="-74.78499,17.63752" e="31.1,-11.9" in="-" t="639319422766743146" />
+  <portal n="Axefall Glen Portal" a="-74.87547,17.62762" e="30.4,-40.7" t="639319422758992012" />
+  <portal n="Ebbing Tide Villas Portal" a="-74.82712,17.67042" e="-61.7,14.4" t="639319422751178286" />
+  <portal n="Gredaline Villas Portal" a="-74.86267,17.70206" e="-60.1,32" t="639319422743439686" />
+  <portal n="Mattekar Slopes Cottages Portal" a="-74.88068,17.73208" e="-68.8,30.5" t="639319422735495346" />
+  <portal n="Stormbrow Portal" a="-74.76399,17.72897" e="-85.7,16.9" t="639319422727711067" />
+  <portal n="Simda'r Villas Portal" a="-74.79561,17.74102" e="-81.9,17" t="639319422719943699" />
+  <portal n="Qalabar Oasis Settlement Portal" a="-74.82573,17.76483" e="-66.4,21.7" t="639319422712122466" />
+  <portal n="Linvak Tukal Foothills Settlement Portal" a="-74.8989,17.80177" e="-82.4,31.3" t="639319422704438648" />
+  <portal n="Southern Park Portal" a="-74.89843,17.8352" e="-75.77133,36.97526" t="639319423367378992" />
+  <portal n="Villalabar Portal" a="-74.85805,17.82962" e="-60.5,18.4" t="639319422688752241" />
+  <portal n="Brigands Bay Settlement Portal" a="-74.83656,17.79261" e="-89.5,30.9" t="639319422680921674" />
+  <portal n="Land Bridge Villas Portal" a="-74.87984,17.87658" e="-87.2,3.4" t="639319422641397067" />
+  <portal n="Qalaba'r Seaside Villas Portal" a="-74.79645,17.86461" e="-67.6,14.5" t="639319422633528462" />
+  <portal n="Ro-Nan Portal" a="-74.83376,17.86265" e="-63.1,35.3" t="639319422625650521" />
+  <portal n="Azaroth Cottages Portal" a="-74.8369,17.89949" e="84,-31.1" in="-" t="639319422285495831" />
+  <portal n="Scimitar Lake Cottages Portal" a="-74.80259,17.91606" e="-86.4,37.6" t="639319422276005826" />
+  <portal n="Northreach Portal" a="-74.76251,17.862" e="83.1,35.3" t="639319422258672992" />
+  <portal n="Sand Shallow Cottages Portal" a="-74.77133,17.92736" e="-12.6,0.8" in="-" t="639319422233072575" />
+  <portal n="Destroyed Portal to Arwic" a="26.25229,63.85063" e="33.2,56.5" c="CFA0010B" t="639319426028456726" />
+  <portal n="Desert Ridge Border" a="-65.17917,60.4" e="-5.6,39.9" c="CA2D0101" in="-" t="639319435607191678" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -3508,8 +3508,8 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
     <start k="cmd" n="/hr" e="-102.15833,-8.82507" in="-" t="639318170317523492" />
-    <start k="spell" n="Portal Recall" e="74.44258,-46.32555" t="639318991809088581" />
-    <start k="gem" n="Portal Recall Gem" e="74.44258,-46.32555" in="-" t="639318991809088593" />
+    <start k="spell" n="Portal Recall" e="-65.1975,60.31792" t="639319435621198550" />
+    <start k="gem" n="Portal Recall Gem" e="-65.1975,60.31792" t="639319435621198628" />
     <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
     <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
