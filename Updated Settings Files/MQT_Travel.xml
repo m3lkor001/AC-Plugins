@@ -18,7 +18,7 @@
   <portal n="Portal to Nanto" a="-96.70835,-101.49174" al="7" e="-52.2,82.4" c="00070175" t="639314397452319620" />
   <portal n="Plateau Portal" a="-96.36451,-101.7" al="7" e="44.4,-43.1" c="0007012D" in="-" t="639314397296523013" />
   <portal n="Portal to Silyun" a="-97.01655,-101.72667" al="7" e="87.2,-70.8" c="0007012B" t="639315265815341426" />
-  <portal n="Fort Tethana Portal" a="-96.36484,-101.65838" al="7" e="1.70042,-71.22625" c="0007013D" in="-" t="639320339127123399" />
+  <portal n="Fort Tethana Portal" a="-96.36484,-101.65838" al="7" e="1.6,-71.2" c="0007013D" in="-" t="639320730521873791" />
   <portal n="Stonehold Portal" a="-96.36389,-101.61554" al="7" e="68.6,-21.8" c="00070150" in="-" t="639316141089141365" />
   <portal n="Portal to Dryreach" a="-96.39167,-101.58994" al="7" e="-8.1,72.9" c="00070160" in="-" t="639316141105215065" />
   <portal n="Lin Portal" a="-96.57263,-101.45" al="7" e="-53.9,74.2" c="00070176" t="639314397460346608" />
@@ -521,7 +521,7 @@
   <portal n="Portal to Town Network" a="95.71491,-56.80525" in="-" t="639306548978894184" />
   <portal n="Portal to Silyun" a="95.62873,-56.20943" e="87.2,-70.9" in="-" t="639314793767386498" />
   <portal n="Lair of the Ancient Queen" a="13.19941,0.81995" in="-" t="639306622474621899" />
-  <portal n="Sanctum Residential Halls Portal" a="13.39378,0.58271" t="639306622481022530" />
+  <portal n="Sanctum Residential Halls Portal" a="13.39378,0.58271" in="-" t="639306622481022530" />
   <portal n="Effigy Foundry Portal" a="13.7799,0.56848" c="80900138" t="639306622481023623" />
   <portal n="Zaikhal Meeting Hall Portal" a="13.37377,0.69408" c="8090015D" in="-" t="639306622481023906" />
   <portal n="Portal to Town Network" a="13.59847,0.60643" t="639306622481024224" />
@@ -544,9 +544,9 @@
   <portal n="Direlands Desert Northeast Portal" a="-86.50901,45.75594" in="-" t="639308035654646405" />
   <portal n="A Mosswart Hideout" a="-72.71076,90.7244" e="41.63333,-100.01667" el="692" in="-" t="639308043937895147" />
   <portal n="Surface Portal" a="41.65526,-99.96472" al="692" c="02B40249" in="-" t="639308043921811078" />
-  <portal n="Radiant Blood Stronghold" a="12.78315,0.6823" t="639308047998331621" />
-  <portal n="Radiant Blood Gauntlet" a="12.81031,0.72788" in="-" t="639308047998331721" />
-  <portal n="Anachonistic Portal" a="12.48057,0.43044" in="-" t="639308047998331886" />
+  <portal n="Radiant Blood Stronghold" a="12.78315,0.6823" min="180" t="639321018107316235" />
+  <portal n="Radiant Blood Gauntlet" a="12.81031,0.72788" min="180" in="-" t="639321017488551083" />
+  <portal n="Anachonistic Portal" a="12.48057,0.43044" min="5" in="-" t="639321018125185306" />
   <portal n="Moss Chamber" a="14.11541,-0.68416" e="73,-100.9" el="475" in="-" t="639308049274480891" />
   <portal n="Surface" a="28.3202,-100.30878" al="675" c="02A30107" in="-" t="639308050738086941" />
   <portal n="Surface Portal" a="-94.39839,-100.2701" al="266" c="010A0147" in="-" t="639308076720876929" />
@@ -1247,7 +1247,7 @@
   <portal n="Heartland Yard Residence" a="-15.8281,-101.03005" al="364" min="1" c="016C01B5" t="639317868149266574" />
   <portal n="Lakespur Gardens Residence" a="-15.84554,-101.0386" al="364" min="1" c="016C01B6" t="639317868156931588" />
   <portal n="Ivory Gate Residence" a="-15.83677,-101.03873" al="364" min="1" c="016C01B6" t="639317868165202378" />
-  <portal n="Valorya Gate Residence" a="-15.84202,-101.01126" al="364" min="1" c="016C01B7" t="639317868172679902" />
+  <portal n="Valorya Gate Residence" a="-15.84202,-101.01126" al="364" min="1" c="016C01B7" in="-" t="639317868172679902" />
   <portal n="Tusker Habitat" a="-0.50776,95.87388" min="25" t="639318594033400182" />
   <portal n="Humming Crystal Portal" a="65.3936,12.2533" e="-2.8,-82.8" in="-" t="639318168986419794" />
   <portal n="Mayoi Meeting Hall Portal" a="-61.39043,81.78656" c="E5320139" t="639318132047445952" />
@@ -1308,6 +1308,31 @@
   <portal n="Surface" a="84.08385,-100.70125" al="489" e="21.2,53.8" c="01E90193" in="-" t="639320360689896851" />
   <portal n="Surface" a="83.87196,-100.90128" al="489" e="21.34709,53.92874" c="01E90100" in="-" t="639320361781373374" />
   <portal n="House Portal" a="-60.59006,73.81183" c="DB330134" t="639320377063934362" />
+  <portal n="Beach Fort" a="-17.13588,-30.66675" al="22890" e="75.9,-49" c="596A0104" in="-" si="v4" t="639320734837662961" />
+  <portal n="Hidden Infiltrator Keep" a="-17.16499,-30.65149" al="22890" min="180" c="596A0104" si="v4" t="639320736500358811" />
+  <portal n="Old Talisman Dungeon Portal" a="-17.18595,-30.63871" al="22890" c="596A0109" si="v4" t="639320734859522664" />
+  <portal n="Hoshino Fortress Walls" a="-17.20771,-30.61695" al="22890" e="78.7,-41.7" c="596A0109" si="v4" t="639320734873356754" />
+  <portal n="Relic Town" a="-17.21855,-30.59469" al="22890" e="86.5,45.5" c="596A010C" in="-" si="v4" t="639320734909511837" />
+  <portal n="Mountains Near Elemental Caverns" a="-17.28,-30.638" al="22890" e="-82.6,-47.5" c="596A010B" si="v4" t="639320734918760867" />
+  <portal n="Empyrean Mine" a="-17.23208,-30.57725" al="22890" c="596A010C" si="v4" t="639320734926295394" />
+  <portal n="VoD Camp" a="-17.25811,-30.61611" al="22890" e="-33,-63.5" c="596A010B" si="v4" t="639320734926814362" />
+  <portal n="Precarious Sojourn" a="-17.24851,-30.59544" al="22890" e="-38.1,-60.3" c="596A010C" si="v4" t="639320734935522613" />
+  <portal n="Rynthid Platfom Base" a="-17.23396,-30.76518" al="22890" e="-62.6,-65.5" c="596A0100" si="v4" t="639320734958129953" />
+  <portal n="Forgotten Past" a="-17.24653,-30.73277" al="22890" min="10" c="596A0100" in="v2" si="v4" t="639320734966679324" />
+  <portal n="Frozen Death" a="-17.21842,-30.73396" al="22890" min="300" c="596A0100" si="v4" t="639320734973427430" />
+  <portal n="Covetous Fiun Mine" a="-17.18647,-30.69393" al="22890" c="596A0101" si="v4" t="639320734981216068" />
+  <portal n="Frost Haven" a="-17.20651,-30.71518" al="22890" e="-68.6,25.4" c="596A0101" in="-" si="v4" t="639320734988887399" />
+  <portal n="East Direlands Swamp" a="-17.283,-30.69234" al="22890" e="-39.7,-54.1" min="12" c="596A0103" si="v4" t="639320734996619541" />
+  <portal n="TouTou Beach Camp" a="-17.26243,-30.7129" al="22890" e="-26,94.6" c="596A0103" si="v4" t="639320735004380968" />
+  <portal n="Paradox Olthoi Camp" a="-17.16309,-30.68184" al="22890" e="43.6,54.8" c="596A0104" si="v4" t="639320735027798416" />
+  <portal n="Enter at Own Risk" a="-17.30416,-30.65198" al="22890" min="90" c="596A0108" si="v4" t="639320735029901024" />
+  <portal n="Portal Servitor" a="-17.33184,-30.66702" al="22890" e="67.4,30.5" c="596A0108" si="v4" t="639320735035696554" />
+  <portal n="Land Bridge Villas Portal" a="-17.30282,-30.68184" al="22890" e="-87.2,3.4" c="596A0108" si="v4" t="639320735043558336" />
+  <portal n="Surface" a="85.04128,-100.90752" al="490" e="-2.4975,-85.49958" c="01EA041D" t="639320737514239293" />
+  <portal n="Mount Ingot" a="-67.82287,25.39157" e="-44.48652,-21.74167" el="25672" in="-" t="639320740710532403" />
+  <portal n="Surface" a="-44.5,-21.74167" al="25672" e="-67.8,25.3" c="64480186" in="-" t="639320741383089038" />
+  <portal n="Olthoi Tunnel" a="12.538,-0.00033" e="67.3,80.2" c="7F8F0123" t="639321018114675200" />
+  <portal n="Copper Legion Keep" a="12.10417,0.58333" min="50" t="639321018294183102" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -1321,7 +1346,7 @@
   <start k="gem" n="Timaru Portal Sending Gem" e="44.05875,-78.33958" t="639300423604915557" />
   <start k="gem" n="Thaelaryn Lassel Recall Gem" e="-15.63084,95.83224" t="639314011796390477" />
   <start k="gem" n="Restored Portal Gem" e="-45.68865,-73.64688" t="639300423818477760" />
-  <start k="gem" n="Prestige Palace Gem" e="-33.48314,-31.89166" in="v2" t="639320319109068170" />
+  <start k="gem" n="Prestige Palace Gem" e="-33.48314,-31.89166" el="22358" in="v2" t="639321020331543492" />
   <start k="gem" n="Penthouse Penthouse Recall Gem" e="-48.35009,-24.30517" el="24899" in="v2" t="639302036940418447" />
   <start k="gem" n="Mhoire Castle Portal Sending Gem" e="-65.23764,-46.08839" t="639300425009119976" />
   <start k="gem" n="Mellas Court Recall Gem" e="-102.34063,-8.80108" el="29696" t="639300425118341091" />
@@ -1336,12 +1361,12 @@
   <start k="gem" n="Camp Ruggan" e="-54.65157,73.57059" t="639302046755876122" />
   <start k="spell" n="Viridian Rise Recall" e="-43.28208,41.53042" t="639300426896829154" />
   <start k="gem" n="Eldrytch Web Stronghold Portal Gem" e="45.16667,-101.49167" el="184" t="639300427089441100" />
-  <start k="gem" n="Town Network Sending Gem" e="-96.68333,-101.65833" el="7" o="1" in="-" t="639320375403279595" />
+  <start k="gem" n="Town Network Sending Gem" e="-96.68333,-101.65833" el="7" in="-" t="639320729926089969" />
   <start k="spell" n="Return to the Keep" e="-87.54354,-67.04733" t="639308062199236005" />
   <start k="spell" n="Ulgrim's Recall" e="-59.69742,-87.99996" t="639301985353585595" />
   <start k="spell" n="Gear Knight Invasion Area Camp Recall" e="-12.29014,-74.94372" in="-" t="639302275415726105" />
   <start k="spell" n="Radiant Blood Stronghold Recall" e="12.79716,0.68254" t="639308048013886000" />
-  <start k="gem" n="Portal Recall Gem" e="-95.6504,-94.49775" t="639319470532026220" />
+  <start k="gem" n="Portal Recall Gem" e="-44.48652,-21.74167" el="25672" o="1" t="639320742052578719" />
   <start k="spell" n="Glenden Wood Recall" e="29.74937,26.45126" t="639309210366718803" />
   <start k="spell" n="Celestial Hand Stronghold Recall" e="-39.66667,83.6312" in="-" t="639313309124262190" />
   <start k="spell" n="Viridian Rise Great Tree Recall" e="-42.70167,42.84917" t="639313343895941827" />
@@ -3475,6 +3500,17 @@
   <point n="Blacksmith Bulidurg" ty="Vendor" c="79.88,59.09" auto="1" />
   <point n="The Deep" ty="NPC" c="77.81,67.1" auto="1" />
   <point n="Adrenkus" ty="NPC" c="-37.55,-62.36" auto="1" />
+  <point n="David" ty="NPC" c="-68.65,25.37" auto="1" />
+  <point n="Natalie" ty="NPC" c="-74.36,19.19" auto="1" />
+  <point n="Isaac" ty="NPC" c="45,37.23" auto="1" />
+  <point n="Zerivax" ty="NPC" c="-43.9,-89.01" auto="1" />
+  <point n="Keltharion, Binder of Essence" ty="Vendor" c="-43.92,-88.99" auto="1" />
+  <point n="Syntherax, The Unbroken" ty="NPC" c="-43.9,-88.99" auto="1" />
+  <point n="Ithaenc Quiddity Seed" ty="NPC" c="-43.89,-88.98" auto="1" />
+  <point n="Quiddity Seed" ty="NPC" c="-43.88,-89.02" auto="1" />
+  <point n="Alchemy Forge" ty="NPC" c="-43.86,-89.05" auto="1" />
+  <point n="Quorvex, Weaver of Essence" ty="Vendor" c="-43.88,-89.05" auto="1" />
+  <point n="Vioxz the Set Enchanter" ty="Vendor" c="-43.87,-89.06" auto="1" />
   <boundary k="tier11+" pts="-33.10378,93.44498;-33.09833,93.33494;-33.10546,93.2752;-33.09536,92.97287;-33.10355,92.90133;-33.10332,92.83536;-33.07158,92.78073;-33.05315,92.7615;-33.0528,92.74958;-33.09754,92.67893;-33.10269,92.63671;-33.09517,92.28528;-33.10245,92.172;-33.09765,92.07896;-33.1051,91.99235;-33.10088,91.91155;-33.10669,91.85976;-33.10126,91.74711;-33.10723,91.7143;-33.09651,91.51711;-33.10314,91.48469;-33.09558,91.34978;-33.0992,91.0183;-33.08009,90.91866;-33.08165,90.87918;-33.07261,90.82575;-33.09112,90.80898;-33.15379,90.77341;-33.1086,90.74757;-33.02792,90.75559;-33.00643,90.75;-32.9778,90.71414;-32.94751,90.7036;-32.90978,90.71049;-32.86421,90.72732;-32.84978,90.74032;-32.84491,90.77659;-32.83165,90.79712;-32.79427,90.81587;-32.70252,90.89749;-32.56773,90.88179;-32.53173,90.90477;-32.49235,90.91492;-32.4544,90.93406;-32.3789,90.90593;-32.29504,90.89509;-32.01299,90.89515;-31.80893,90.90232;-31.78591,90.89714;-31.55767,90.90541;-31.53023,90.89923;-31.29083,90.9027;-31.26192,90.89619;-31.12735,90.90107;-31.10421,90.89586;-30.94905,90.90148;-30.86412,90.89193;-30.75118,90.89603|-33.10145,96.44811;-33.10378,93.44498" t="639300585855428779" />
   <random k="Stabilized Island Portal@-15.69305,95.80537" />
   <random k="Test Portal: A Red Rat Lair@42.09917,33.62209" />
@@ -3507,6 +3543,7 @@
   <vname k="028Ev2" n="Notumah's Haven" />
   <vname k="00B6v2" n="Land Bridge Villas" />
   <vname k="0010v2" n="Asuger Temple" />
+  <vname k="596Av4" n="VoD Camp" />
   <indoor lb="01C2" />
   <indoor lb="7400" />
   <indoor lb="012F" />
@@ -3533,6 +3570,10 @@
     <start k="cmd" n="/ls" e="42.10278,33.5986" t="639304482859983577" />
   </char>
   <char key="InfiniteLeaftide-Melkas Mule" />
+  <char key="127.0.0.1-Melka test">
+    <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
+    <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
+  </char>
   <char key="InfiniteLeaftide-Melkoran">
     <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
     <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
@@ -3540,16 +3581,12 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
     <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
   </char>
-  <char key="127.0.0.1-Melka test">
-    <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
-    <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
-  </char>
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
     <start k="cmd" n="/hr" e="-102.15833,-8.82507" in="-" t="639318170317523492" />
-    <start k="spell" n="Portal Recall" e="-61.09435,73.72412" t="639320375994379071" />
-    <start k="gem" n="Portal Recall Gem" e="-61.09435,73.72412" t="639320375994379089" />
+    <start k="spell" n="Portal Recall" e="-74.64742,19.55147" t="639320744280494616" />
+    <start k="gem" n="Portal Recall Gem" e="-74.64742,19.55147" in="-" t="639320744280494634" />
     <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
     <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
