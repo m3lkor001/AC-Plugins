@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639320456189607938" updated="639320456189607978" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639321344231240158" updated="639321344231240159" />
   <L lb="002C" default="Forgotten Chasm" seen="639314003270041448" updated="639314003270041450" />
   <L lb="0031" default="Creepy Canyons" seen="639320070507008401" updated="639320070507008403" />
   <L lb="004F" default="Temple of the Black Spear" seen="639314669324416874" updated="639314669324416875" />
