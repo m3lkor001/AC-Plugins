@@ -1658,4 +1658,6 @@
     <Flag name="ChestQuestUnlockedMidSet23" firstSeen="2026-12-03T18:04:42.4880229-08:00" />
     <Flag name="SuviTakedown" firstSeen="2026-12-03T18:04:42.4880603-08:00" />
     <Flag name="ChestQuestLockedExtremeSet23" firstSeen="2026-12-05T15:01:13.0485606-08:00" />
+    <Flag name="DrudgeExterminatorKillTask" firstSeen="2026-12-06T06:20:01.7184526-08:00" />
+    <Flag name="TuskerTyrantKillTask" firstSeen="2026-12-06T06:20:01.7184860-08:00" />
 </MQT_NewFlags>

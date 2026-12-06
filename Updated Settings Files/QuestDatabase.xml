@@ -64866,6 +64866,8 @@ P|You've earned 3,289,118 experience.⸩</Wiki>
         <Flag>MoltenGolemKillCount</Flag>
         <Flag>IncandescentZefirKillCount</Flag>
         <Flag>DrudgeExterminatorKillCount</Flag>
+        <Flag>TuskerTyrantKillTask</Flag>
+        <Flag>DrudgeExterminatorKillTask</Flag>
         <Wiki page="Monthly Other Game Hunter">I|Level|Any
 I|Type|Solo
 I|Starts With|«Pand, The Other Game Hunter»

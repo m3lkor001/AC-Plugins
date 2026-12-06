@@ -49,12 +49,12 @@
   <portal n="Northfire Estates Portal" a="69.73493,-20.17919" e="83,-28" t="639300438211021928" />
   <portal n="Thyrinn Cant Cottages Portal" a="69.71699,-20.13633" e="81.5,-20.7" t="639300438217801995" />
   <portal n="East Morntide Settlement Portal" a="69.69008,-20.11165" e="35.2,-15.1" in="-" t="639315017330027239" />
-  <portal n="Candeth Keep Portal" a="58.77593,-100.63482" al="457" e="-87.5,-67" c="01C901F1" t="639314327044579297" />
+  <portal n="Candeth Keep Portal" a="58.77593,-100.63482" al="457" e="-87.5,-67" c="01C901F1" t="639321634322804123" />
   <portal n="Singularity Caul" a="58.79643,-100.66518" al="457" e="-98,-94.7" c="01C901F0" in="-" t="639300443496714191" />
   <portal n="Ayan Baqur Portal" a="58.79432,-100.63482" al="457" e="-60.5,-88" c="01C901F0" in="-" t="639300443497674201" />
-  <portal n="Wai Jhou Portal" a="58.73116,-100.63482" al="457" e="-62.1,-51.5" c="01C901F2" in="-" t="639300443501314237" />
+  <portal n="Wai Jhou Portal" a="58.73116,-100.63482" al="457" e="-62.1,-51.5" c="01C901F2" in="-" t="639321674707734078" />
   <portal n="Mid Direlands Portal" a="58.75739,-100.66518" al="457" e="-37.1,-66" min="18" c="01C901F1" in="-" t="639318139733199126" />
-  <portal n="Vissidal Island" a="58.73539,-100.66518" al="457" e="78.9,58.5" min="130" c="01C901F2" in="-" t="639320358168143294" />
+  <portal n="Vissidal Island" a="58.73539,-100.66518" al="457" e="78.9,58.5" min="130" c="01C901F2" in="-" t="639321674730969070" />
   <portal n="Dark Isle" a="58.71422,-100.66518" al="457" e="84.6,58.1" min="150" c="01C901F2" in="-" t="639318139757102294" />
   <portal n="Withered" a="58.71154,-100.63482" al="457" e="-87.3,-79.6" c="01C901F2" in="-" t="639300443505184275" />
   <portal n="Sho Roadside" a="64.92083,13.6" e="-27.9,68.3" c="90D00116" t="639300444094710100" />
@@ -146,8 +146,8 @@
   <portal n="Insatiable Vault" a="58.53185,-100.86808" al="457" min="125" c="01C901D7" in="-" t="639315219354981629" />
   <portal n="Deeper Forest Mines" a="58.30675,-100.89961" al="457" min="650" c="01C901D4" t="639302013237595789" />
   <portal n="Bronze Statue of a Virindi" a="-48.47535,-24.35927" c="6143010E" t="639302013725180761" />
-  <portal n="Nexus Portal" a="-96.61095,-101.63261" al="7" e="-40.16042,-79.13833" c="00070155" t="639302015961396913" />
-  <portal n="Nexus Portal" a="-40.14339,-79.13936" e="-90.18282,-100.98333" el="272" min="100" t="639302016075458281" />
+  <portal n="Nexus Portal" a="-96.61095,-101.63261" al="7" e="-40.2,-79.1" c="00070155" t="639321654565345294" />
+  <portal n="Nexus Portal" a="-40.14339,-79.13936" e="-90.18282,-100.98333" el="272" min="100" in="-" t="639302016075458281" />
   <portal n="Surface Portal" a="-90.275,-100.98333" al="272" e="-40.2,-79.1" c="011002E2" in="-" t="639302015999847375" />
   <portal n="Portal to Town Network" a="-62.0608,-51.3015" in="-" t="639302020805802561" />
   <portal n="Colossus Foundry Portal" a="-61.99445,-51.32261" c="3F310100" t="639302020813022641" />
@@ -187,9 +187,9 @@
   <portal n="Wicked Wares Portal" a="-88.35815,-101.11823" al="273" e="45.5,37.1" c="01110105" in="-" t="639302040148675832" />
   <portal n="Asheron's Castle" a="-88.39899,-101.053" al="273" e="21.2,69.1" c="0111010A" in="-" t="639315219477790173" />
   <portal n="Shendolain Portal" a="-88.38046,-101.15458" al="273" e="69.925,-100.225" el="727" min="60" c="01110100" in="-" t="639315219493784127" />
-  <portal n="Ulgrim's Island Portal" a="-88.38452,-101.13161" al="273" e="-94.8,-9.7" c="01110100" t="639302040177705883" />
+  <portal n="Ulgrim's Island Portal" a="-88.38452,-101.13161" al="273" e="-94.8,-9.7" c="01110100" in="-" t="639302040177705883" />
   <portal n="Bandit Castle Portal" a="-88.39885,-101.15747" al="273" e="64.9,49.2" c="01110100" in="-" t="639302040183415893" />
-  <portal n="Humming Crystal Portal" a="-88.41848,-101.16026" al="273" e="-2.8,-82.8" c="01110101" in="-" t="639315219517741141" />
+  <portal n="Humming Crystal Portal" a="-88.41848,-101.16026" al="273" e="-2.8,-82.8" c="01110101" in="-" t="639321658354280880" />
   <portal n="Bronze Statue of a Virindi" a="-48.47535,-24.35927" al="24899" c="6143010E" si="v2" t="639302041316308657" />
   <portal n="Access Door" a="-48.3853,-24.2832" al="24899" c="61430120" si="v2" t="639302041329128696" />
   <portal n="7500 QB Nook" a="-48.35744,-24.3086" al="24899" e="-48.33592,-24.29634" el="24899" c="61430100" si="v2" t="639312075332625354" />
@@ -197,7 +197,7 @@
   <portal n="Mnemosyne" a="98.03144,-100.36882" al="762" c="02FA0100" in="v3" t="639302041395388902" />
   <portal n="Strange Shell" a="98.06876,-100.35214" al="762" c="02FA0100" si="v3" t="639302041482779180" />
   <portal n="The QB Penthouse Lounge" a="98.03511,-100.33514" al="762" c="02FA0100" in="v2" si="v3" t="639302041490419204" />
-  <portal n="Grimnie Chasm" a="-100.37669,8.70303" al="35330" min="20" c="8A020114" si="v2" t="639302042444442706" />
+  <portal n="Grimnie Chasm" a="-100.37669,8.70303" al="35330" min="20" c="8A020114" in="-" si="v2" t="639302042444442706" />
   <portal n="Gromnie Vault" a="-100.38505,8.7246" al="35330" min="40" c="8A020116" si="v2" t="639302042456342755" />
   <portal n="Gromnie Catacombs" a="-100.40406,8.74454" al="35330" min="110" c="8A020116" si="v2" t="639302042468122803" />
   <portal n="Gromnie Warrens" a="-100.43436,8.72892" al="35330" min="70" c="8A020117" in="v2" si="v2" t="639302042480222853" />
@@ -226,7 +226,6 @@
   <portal n="Siraluun Quarters" a="-100.47966,8.82032" al="35330" min="30" c="8A020121" si="v2" t="639302042708273811" />
   <portal n="Siraluun Habitat" a="-100.51697,8.83874" al="35330" min="25" c="8A020122" si="v2" t="639302042714513838" />
   <portal n="Siraluun Abode" a="-100.55131,8.81806" al="35330" min="20" c="8A020123" si="v2" t="639302042720113862" />
-  <portal n="Daily Portals" a="-64.47407,-101.14303" al="303" c="012F0100" in="v5" t="639302042797884199" />
   <portal n="Enlightened Facility Hub" a="-64.47484,-100.91574" al="303" e="89.2,42.7" c="012F0116" si="v5" t="639302042888254596" />
   <portal n="Portal to Town Network" a="-64.55135,-101.08185" al="303" c="012F011F" si="v5" t="639302042896084631" />
   <portal n="Graveyard" a="-48.8413,-21.40825" al="25668" c="64440191" si="v3" t="639302043397006943" />
@@ -272,7 +271,7 @@
   <portal n="Assault on Drudge Fort" a="-100.6418,8.95019" al="35330" e="25.5,49.2" c="8A02020B" in="v2" si="v2" t="639302102732426509" />
   <portal n="K'nath Farm" a="-100.5589,8.52032" al="35330" min="50" c="8A020196" si="v2" t="639302102740636552" />
   <portal n="Caulcano Camp" a="-100.64177,8.57517" al="35330" e="-95.7,-94.5" c="8A0201A1" in="-" si="v2" t="639302102748146590" />
-  <portal n="The Dark" a="-100.51009,8.624" al="35330" min="200" c="8A0201A4" in="v2" si="v2" t="639302102755886631" />
+  <portal n="The Dark" a="-100.51009,8.624" al="35330" min="200" c="8A0201A4" in="-" si="v2" t="639302102755886631" />
   <portal n="Destroyed Portal to Khayyaban" a="7.50151,5.06333" e="-47.4,25.5" t="639302251402358495" />
   <portal n="Destroyed Portal to Tou-Tou" a="7.08872,4.50778" e="-30.4,94.6" in="-" t="639302250988595223" />
   <portal n="Portal to Town Network" a="7.43983,4.83172" t="639302250973795107" />
@@ -1311,7 +1310,7 @@
   <portal n="Beach Fort" a="-17.13588,-30.66675" al="22890" e="75.9,-49" c="596A0104" in="-" si="v4" t="639320734837662961" />
   <portal n="Hidden Infiltrator Keep" a="-17.16499,-30.65149" al="22890" min="180" c="596A0104" si="v4" t="639320736500358811" />
   <portal n="Old Talisman Dungeon Portal" a="-17.18595,-30.63871" al="22890" c="596A0109" si="v4" t="639320734859522664" />
-  <portal n="Hoshino Fortress Walls" a="-17.20771,-30.61695" al="22890" e="78.7,-41.7" c="596A0109" si="v4" t="639320734873356754" />
+  <portal n="Hoshino Fortress Walls" a="-17.20771,-30.61695" al="22890" e="78.7,-41.7" c="596A0109" in="-" si="v4" t="639320734873356754" />
   <portal n="Relic Town" a="-17.21855,-30.59469" al="22890" e="86.5,45.5" c="596A010C" in="-" si="v4" t="639320734909511837" />
   <portal n="Mountains Near Elemental Caverns" a="-17.28,-30.638" al="22890" e="-82.6,-47.5" c="596A010B" si="v4" t="639320734918760867" />
   <portal n="Empyrean Mine" a="-17.23208,-30.57725" al="22890" c="596A010C" si="v4" t="639320734926295394" />
@@ -1334,7 +1333,16 @@
   <portal n="Olthoi Tunnel" a="12.538,-0.00033" e="67.3,80.2" c="7F8F0123" t="639321018114675200" />
   <portal n="Copper Legion Keep" a="12.10417,0.58333" min="50" t="639321018294183102" />
   <portal n="10k QB Hall" a="4.3163,95.82432" t="639321627926451545" />
+  <portal n="Rynthid Platforms Portal" a="-96.60967,-101.63271" al="7" e="-62.6,-65.5" c="00070155" t="639321649740905036" />
+  <portal n="Samsur Meeting Hall Portal" a="-2.80951,19.70875" c="987B0101" t="639321683074637068" />
+  <portal n="Portal to Town Network" a="-2.92808,19.43513" in="-" t="639321682425949506" />
+  <portal n="Victory Residential Halls Portal" a="-3.21209,19.08301" t="639321682419801995" />
+  <portal n="Mannikin Foundry Portal" a="-2.88442,19.37726" c="977B015E" t="639321682412276657" />
+  <portal n="Daily Portals" a="-64.47407,-101.14303" al="303" c="012F0100" si="v5" t="639321681980587004" />
   <portal n="Focus Stone Shortcut" a="-96.64182,-101.33786" al="7" c="00070186" t="639321629990751532" />
+  <portal n="Surface Portal" a="-89.275,-100.98333" al="272" e="-40.16042,-79.13833" c="0110025F" t="639321656278084969" />
+  <portal n="Basement" a="-94.79196,-9.723" c="73080105" t="639321658361781235" />
+  <portal n="Destroyed Sawato Portal" a="-62.14987,-51.46464" e="-29.1,58.8" in="-" t="639321663133010738" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -1359,7 +1367,7 @@
   <start k="gem" n="Gaerlan's Library Portal Sending Gem" e="-35.59568,-33.02043" t="639300425958709648" />
   <start k="gem" n="Frozen Valley Everlasting Portal Gem" e="83.7757,-4.2732" t="639300426152381614" />
   <start k="gem" n="Enlightened Facility Hub Portal Gem" e="-100.7248,8.69494" el="35330" o="1" in="v2" t="639302222189174554" />
-  <start k="gem" n="Abandoned Mines Portal Sending Gem" e="58.72417,-100.84625" el="457" in="-" t="639319444994033622" />
+  <start k="gem" n="Abandoned Mines Portal Sending Gem" e="58.72417,-100.84625" in="-" t="639321674472773023" />
   <start k="gem" n="Camp Ruggan" e="-54.65157,73.57059" t="639302046755876122" />
   <start k="spell" n="Viridian Rise Recall" e="-43.28208,41.53042" t="639300426896829154" />
   <start k="gem" n="Eldrytch Web Stronghold Portal Gem" e="45.16667,-101.49167" el="184" t="639300427089441100" />
@@ -3514,6 +3522,25 @@
   <point n="Quorvex, Weaver of Essence" ty="Vendor" c="-43.88,-89.05" auto="1" />
   <point n="Vioxz the Set Enchanter" ty="Vendor" c="-43.87,-89.06" auto="1" />
   <point n="Exploration Marker" ty="NPC" c="2.64,95.17" auto="1" />
+  <point n="The Chicken" ty="NPC" c="41.77,33.33" auto="1" />
+  <point n="Ulgrim the Unappreciated" ty="NPC" c="-94.81,-9.73" auto="1" />
+  <point n="Exploration Marker" ty="NPC" c="-94.06,-11.16" auto="1" />
+  <point n="Mysterious Hatch" ty="NPC" c="-94.13,-11.17" auto="1" />
+  <point n="Fountain" ty="NPC" c="-61.8,-51.3" auto="1" />
+  <point n="Resonant Portal" ty="NPC" c="-14.56,-62.2" auto="1" />
+  <point n="Crystal" ty="NPC" c="-16.64,-62.17" auto="1" />
+  <point n="Fountain" ty="NPC" c="-2.83,19.57" auto="1" />
+  <point n="Wedding Planner" ty="Vendor" c="-3.07,19.21" auto="1" />
+  <point n="Journeyman Scrivener of Creature Magic" ty="Vendor" c="-2.98,19.43" auto="1" />
+  <point n="Journeyman Scrivener of Life Magic" ty="Vendor" c="-2.97,19.41" auto="1" />
+  <point n="Journeyman Scrivener of War Magic" ty="Vendor" c="-3,19.41" auto="1" />
+  <point n="Journeyman Scrivener of Item Magic" ty="Vendor" c="-3.03,19.39" auto="1" />
+  <point n="Lala al-La'ud" ty="NPC" c="-2.92,19.26" auto="1" />
+  <point n="Trophy Smith" ty="NPC" c="-2.82,19.49" auto="1" />
+  <point n="Collector" ty="NPC" c="-2.82,19.55" auto="1" />
+  <point n="Agent of the Arcanum" ty="NPC" c="-3.08,19.22" auto="1" />
+  <point n="Apprentice Fletcher" ty="NPC" c="-2.9,19.59" auto="1" />
+  <point n="Exploration Marker" ty="NPC" c="-2.68,20.41" auto="1" />
   <boundary k="tier11+" pts="-33.10378,93.44498;-33.09833,93.33494;-33.10546,93.2752;-33.09536,92.97287;-33.10355,92.90133;-33.10332,92.83536;-33.07158,92.78073;-33.05315,92.7615;-33.0528,92.74958;-33.09754,92.67893;-33.10269,92.63671;-33.09517,92.28528;-33.10245,92.172;-33.09765,92.07896;-33.1051,91.99235;-33.10088,91.91155;-33.10669,91.85976;-33.10126,91.74711;-33.10723,91.7143;-33.09651,91.51711;-33.10314,91.48469;-33.09558,91.34978;-33.0992,91.0183;-33.08009,90.91866;-33.08165,90.87918;-33.07261,90.82575;-33.09112,90.80898;-33.15379,90.77341;-33.1086,90.74757;-33.02792,90.75559;-33.00643,90.75;-32.9778,90.71414;-32.94751,90.7036;-32.90978,90.71049;-32.86421,90.72732;-32.84978,90.74032;-32.84491,90.77659;-32.83165,90.79712;-32.79427,90.81587;-32.70252,90.89749;-32.56773,90.88179;-32.53173,90.90477;-32.49235,90.91492;-32.4544,90.93406;-32.3789,90.90593;-32.29504,90.89509;-32.01299,90.89515;-31.80893,90.90232;-31.78591,90.89714;-31.55767,90.90541;-31.53023,90.89923;-31.29083,90.9027;-31.26192,90.89619;-31.12735,90.90107;-31.10421,90.89586;-30.94905,90.90148;-30.86412,90.89193;-30.75118,90.89603|-33.10145,96.44811;-33.10378,93.44498" t="639300585855428779" />
   <random k="Stabilized Island Portal@-15.69305,95.80537" />
   <random k="Test Portal: A Red Rat Lair@42.09917,33.62209" />
@@ -3588,8 +3615,8 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
     <start k="cmd" n="/hr" e="-102.15833,-8.82507" in="-" t="639318170317523492" />
-    <start k="spell" n="Portal Recall" e="42.07959,33.6" t="639321632582349069" />
-    <start k="gem" n="Portal Recall Gem" e="42.07959,33.6" in="-" t="639321632582349089" />
+    <start k="spell" n="Portal Recall" e="-62.12667,-51.45417" t="639321663133011307" />
+    <start k="gem" n="Portal Recall Gem" e="-62.12667,-51.45417" t="639321663133011322" />
     <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
     <start k="spell" n="Primary Portal Recall" e="-16.5721,-35.31268" el="21355" t="639309929287597128" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
