@@ -511,7 +511,7 @@
   <portal n="Covetous Fiun Mine Portal" a="-96.60656,-101.62873" al="7" c="00070155" in="-" t="639305162448961457" />
   <portal n="Ring of Crystals Estates Portal" a="-96.60846,-101.63246" al="7" c="00070155" in="-" t="639305156165425561" />
   <portal n="Portal to Town Network" a="-15.56416,-101.08738" al="364" c="016C0161" t="639305160037535063" />
-  <portal n="Destroyed Uziz Portal" a="-60.57335,-88.09413" in="-" t="639305174220843450" />
+  <portal n="Destroyed Uziz Portal" a="-60.57335,-88.09413" e="-24.8,28.3" in="-" t="639322458469399674" />
   <portal n="Asuger Temple Portal" a="-96.61276,-101.63218" al="7" e="44.95197,30.42758" c="00070155" t="639313315002106710" />
   <portal n="House Portal" a="-86.9081,3.01029" c="83120153" in="-" t="639306519494925457" />
   <portal n="Inner Sanctum" a="-45.3735,-27.31511" al="23879" c="5D470104" t="639306548360747971" />
@@ -1075,7 +1075,7 @@
   <portal n="The Bone Zone" a="84.96995,44.37218" min="5" t="639315697907913432" />
   <portal n="Ancient Masonry" a="88.09373,47.60373" min="100" t="639315696951072964" />
   <portal n="Coral Tunnels" a="84.10073,46.88172" min="40" c="BAE80106" in="-" t="639315695941108652" />
-  <portal n="Northwest Direlands Portal" a="84.10833,47.2" e="5.4,-87.5" min="35" t="639315695933442329" />
+  <portal n="Northwest Direlands Portal" a="84.10833,47.2" e="5.53333,-87.50833" min="35" t="639322456543561125" />
   <portal n="Aerlinthe Reservoir Portal" a="85.5292,43.3995" min="40" c="B5EA0102" in="-" t="639315710051889613" />
   <portal n="Coral Tunnels" a="84.2009,46.01932" min="40" c="B8E80103" t="639315716529838565" />
   <portal n="North Tumerok Vanguard Outpost" a="-7.50205,-0.00132" e="27.21667,-100.1" el="677" min="12" t="639315732692720895" />
@@ -1429,6 +1429,19 @@
   <portal n="Surface" a="47.23963,-99.98621" al="699" e="-69.4,94.4" c="02BB0191" in="-" t="639322107409272605" />
   <portal n="Slithis Pit" a="-70.17988,94.32562" t="639322106133508573" />
   <portal n="Moars" a="-70.12917,93.09583" c="F3270100" in="-" t="639322105469706833" />
+  <portal n="Obsidian Rim Portal" a="5.50417,-87.52083" e="-48,-65" min="35" in="-" t="639322456528857012" />
+  <portal n="Inculcation Cells Portal" a="-68.77655,-62.48435" min="40" t="639322455301628199" />
+  <portal n="Black Spear Temple Upper Levels" a="-68.39167,-66.10005" min="100" c="2C290101" t="639322454659957860" />
+  <portal n="Path of Sorrows" a="-63.52142,-66.30023" min="180" t="639322453277383281" />
+  <portal n="Presk's Bunker" a="-63.5839,-66.35274" min="180" t="639322453270976803" />
+  <portal n="Spirited Halls" a="-63.17484,-66.69416" min="180" t="639322453075159437" />
+  <portal n="Rynthid Genesis" a="-62.7907,-66.72808" min="180" t="639322453067518403" />
+  <portal n="Creepy Canyons" a="4.58521,-89.46554" min="100" t="639322458136230230" />
+  <portal n="The Orphanage" a="-94.26512,-99.14187" min="90" t="639322471052924057" />
+  <portal n="The Orphanage" a="-94.0677,-98.47372" min="90" in="-" t="639322471298256330" />
+  <portal n="The Orphanage" a="-95.03758,-96.45756" min="90" t="639322477108876258" />
+  <portal n="The Orphanage" a="-94.56354,-95.8501" min="90" t="639322478672737786" />
+  <portal n="Tunnel of Love" a="-94.40636,-96.55901" min="120" t="639322478716083994" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -1462,7 +1475,7 @@
   <start k="spell" n="Ulgrim's Recall" e="-59.69742,-87.99996" t="639301985353585595" />
   <start k="spell" n="Gear Knight Invasion Area Camp Recall" e="-12.29014,-74.94372" in="-" t="639302275415726105" />
   <start k="spell" n="Radiant Blood Stronghold Recall" e="12.79716,0.68254" t="639308048013886000" />
-  <start k="gem" n="Portal Recall Gem" e="-30.41333,94.68579" t="639321939626595521" />
+  <start k="gem" n="Portal Recall Gem" e="5.53333,-87.50833" o="1" t="639322458897600635" />
   <start k="spell" n="Glenden Wood Recall" e="29.74937,26.45126" t="639309210366718803" />
   <start k="spell" n="Celestial Hand Stronghold Recall" e="-39.66667,83.6312" in="-" t="639313309124262190" />
   <start k="spell" n="Viridian Rise Great Tree Recall" e="-42.70167,42.84917" t="639313343895941827" />
@@ -3665,6 +3678,16 @@
   <point n="Obsidian Enchantress" ty="NPC" c="-39.09,81.01" auto="1" />
   <point n="Cursed Plunderer Battlemage" ty="NPC" c="-28.25,93.38" auto="1" si="tier11+" />
   <point n="Kai Mallan, Sho Enchanter" ty="NPC" c="69.2,-17.22" auto="1" />
+  <point n="Rynthid Cow" ty="NPC" c="-63.19,-66.58" auto="1" />
+  <point n="Rynthid Cow" ty="NPC" c="-63.46,-66.03" auto="1" />
+  <point n="Resonant Portal" ty="NPC" c="-60.6,-87.3" auto="1" />
+  <point n="Diseased Tainted Carenzi Liver" ty="NPC" c="-94.37,-98.03" auto="1" />
+  <point n="Diseased Tainted Carenzi Liver" ty="NPC" c="-94.7,-97.75" auto="1" />
+  <point n="Diseased Tainted Carenzi Liver" ty="NPC" c="-94.96,-97.49" auto="1" />
+  <point n="Diseased Tainted Carenzi Liver" ty="NPC" c="-94.46,-98.33" auto="1" />
+  <point n="Diseased Tainted Carenzi Liver" ty="NPC" c="-95.65,-96.7" auto="1" />
+  <point n="Diseased Tainted Carenzi Liver" ty="NPC" c="-93.97,-96.88" auto="1" />
+  <point n="Diseased Tainted Carenzi Liver" ty="NPC" c="-93.42,-98.31" auto="1" />
   <boundary k="tier11+" pts="-33.10378,93.44498;-33.09833,93.33494;-33.10546,93.2752;-33.09536,92.97287;-33.10355,92.90133;-33.10332,92.83536;-33.07158,92.78073;-33.05315,92.7615;-33.0528,92.74958;-33.09754,92.67893;-33.10269,92.63671;-33.09517,92.28528;-33.10245,92.172;-33.09765,92.07896;-33.1051,91.99235;-33.10088,91.91155;-33.10669,91.85976;-33.10126,91.74711;-33.10723,91.7143;-33.09651,91.51711;-33.10314,91.48469;-33.09558,91.34978;-33.0992,91.0183;-33.08009,90.91866;-33.08165,90.87918;-33.07261,90.82575;-33.09112,90.80898;-33.15379,90.77341;-33.1086,90.74757;-33.02792,90.75559;-33.00643,90.75;-32.9778,90.71414;-32.94751,90.7036;-32.90978,90.71049;-32.86421,90.72732;-32.84978,90.74032;-32.84491,90.77659;-32.83165,90.79712;-32.79427,90.81587;-32.70252,90.89749;-32.56773,90.88179;-32.53173,90.90477;-32.49235,90.91492;-32.4544,90.93406;-32.3789,90.90593;-32.29504,90.89509;-32.01299,90.89515;-31.80893,90.90232;-31.78591,90.89714;-31.55767,90.90541;-31.53023,90.89923;-31.29083,90.9027;-31.26192,90.89619;-31.12735,90.90107;-31.10421,90.89586;-30.94905,90.90148;-30.86412,90.89193;-30.75118,90.89603|-33.10145,96.44811;-33.10378,93.44498" t="639300585855428779" />
   <random k="Stabilized Island Portal@-15.69305,95.80537" />
   <random k="Test Portal: A Red Rat Lair@42.09917,33.62209" />
@@ -3740,8 +3763,8 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
     <start k="cmd" n="/hr" e="-102.15833,-8.82507" in="-" t="639318170317523492" />
-    <start k="spell" n="Portal Recall" e="-74.64742,19.55147" t="639322120549675528" />
-    <start k="gem" n="Portal Recall Gem" e="-74.64742,19.55147" in="-" t="639322120549675550" />
+    <start k="spell" n="Portal Recall" e="5.53333,-87.50833" t="639322456543562315" />
+    <start k="gem" n="Portal Recall Gem" e="5.53333,-87.50833" t="639322456543562335" />
     <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
     <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
