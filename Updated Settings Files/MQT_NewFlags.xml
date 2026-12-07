@@ -1660,4 +1660,6 @@
     <Flag name="ChestQuestLockedExtremeSet23" firstSeen="2026-12-05T15:01:13.0485606-08:00" />
     <Flag name="DrudgeExterminatorKillTask" firstSeen="2026-12-06T06:20:01.7184526-08:00" />
     <Flag name="TuskerTyrantKillTask" firstSeen="2026-12-06T06:20:01.7184860-08:00" />
+    <Flag name="PetRegistry175" firstSeen="2026-12-06T18:27:38.6087098-08:00" />
+    <Flag name="Your fellow Grumpy Old Man has died!" firstSeen="2026-12-06T18:27:38.6087346-08:00" />
 </MQT_NewFlags>
