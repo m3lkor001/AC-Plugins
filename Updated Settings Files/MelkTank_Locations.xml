@@ -165,7 +165,7 @@
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639321779599398399" updated="639321779599398400" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639321390250570822" updated="639321390250570824" />
   <L lb="00CE" v="3" default="Unknown" seen="639320868658156370" updated="639320868658157476" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639322197018950868" updated="639322197018952097" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639322657047509087" updated="639322657047510028" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639310867629724816" updated="639310867629724818" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639321775139116860" updated="639321775139116861" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
@@ -174,5 +174,5 @@
   <L lb="596A" v="4" default="Unknown" name="Korway" seen="639321358611547765" updated="639321358611547768" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
-  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639321773783768103" updated="639321773783768104" />
+  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639322658765443078" updated="639322658765443851" />
 </Locations>
