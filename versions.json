@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "packages": {
+  "acgodot-linux": {
+   "path": "Linux/ACGodot-Client.zip",
+   "top": "ACGodot",
+   "stamp": "d9bbbbc3988f8d83",
+   "label": "ACGodot b268"
+  },
+  "acgodot-win": {
+   "path": "Windows/ACGodotWin-Client.zip",
+   "top": "ACGodotWin",
+   "stamp": "2307b44850100655",
+   "label": "ACGodot b268"
+  },
+  "melksqb-acgodot": {
+   "path": "MelksQB-ACGodot.zip",
+   "top": "MelksQB",
+   "stamp": "9807508bdfee3cfa",
+   "label": "MelksQB b39"
+  },
+  "melksqb-retail": {
+   "path": "MelksQB-Retail.zip",
+   "top": "MelksQB",
+   "stamp": "f392df0779e1e6d4",
+   "label": "MelksQB b39"
+  },
+  "melktank-acgodot": {
+   "path": "MelkTank-ACGodot.zip",
+   "top": "MelksTank",
+   "stamp": "177df20e01e13d71",
+   "label": "MelkTank b827"
+  },
+  "melktank-retail": {
+   "path": "MelkTank-Retail.zip",
+   "top": "MelksTank",
+   "stamp": "ac8a7dd01e9956ef",
+   "label": "MelkTank b827"
+  },
+  "remote-linux": {
+   "path": "Linux/MelkTankRemote.zip",
+   "top": "MelkTankRemote",
+   "stamp": "590ad61929615355",
+   "label": "MelkTank Remote 2.29 (Dec 9)"
+  },
+  "remote-win-acgodot": {
+   "path": "Windows/MelkTankRemote_Windows_ACGodot-2.29.zip",
+   "top": "MelkTankRemote_Windows",
+   "stamp": "7acaa6b72ec5a909",
+   "label": "MelkTank Remote 2.29 (Dec 9)"
+  },
+  "remote-win-retail": {
+   "path": "Windows/MelkTankRemote_Windows-2.29.zip",
+   "top": "MelkTankRemote_Windows",
+   "stamp": "aeb008f1689f6fc3",
+   "label": "MelkTank Remote 2.29 (Dec 9)"
+  }
+ }
+}
