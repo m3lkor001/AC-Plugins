@@ -26,7 +26,7 @@
   <portal n="Baishi Portal" a="-96.71016,-101.45011" al="7" e="-49.3,62.8" c="0007017A" t="639322078235010858" />
   <portal n="Portal to Hebian-To" a="-96.57343,-101.40833" al="7" e="-38.9,82.5" c="0007017B" in="-" t="639322078241595050" />
   <portal n="Portal to Yanshi" a="-96.70982,-101.40855" al="7" e="-12.6,42.3" c="0007017F" in="-" t="639316141243933770" />
-  <portal n="Portal to Sanamar" a="-96.85015,-101.5909" al="7" e="72,-60.9" c="00070166" in="-" t="639318600057556378" />
+  <portal n="Portal to Sanamar" a="-96.85015,-101.5909" al="7" e="72,-60.9" c="00070166" in="v3" t="639318600057556378" />
   <portal n="Portal to Redspire" a="-96.89182,-101.58911" al="7" e="40.5,-83" c="00070167" in="-" t="639314397390149109" />
   <portal n="Portal to Westwatch" a="-96.93314,-101.59051" al="7" e="72.7,-73.4" c="00070168" t="639316141159726258" />
   <portal n="Portal to Kara" a="-96.57249,-101.3663" al="7" e="-83.5,47.5" c="00070180" in="-" t="639321901988440035" />
@@ -1461,7 +1461,11 @@
   <portal n="House Portal" a="-44.0198,46.32349" c="B9480152" in="-" t="639323338228955263" />
   <portal n="Swamp Temple" a="-37.57874,-46.07713" min="15" c="4550011F" t="639323343946074508" />
   <portal n="The Orphanage" a="-99.14976,-94.51752" min="90" t="639323795467195005" />
+  <portal n="Breach Zero Overflow" a="-20.54672,-30.73741" al="22374" c="576602B5" si="v3" t="639324162499065181" />
+  <portal n="Middle of the Breach" a="-20.69639,-30.74104" al="22374" c="576602B8" si="v3" t="639324162492164836" />
   <portal n="Mysterious Portal" a="-6.89331,-75.42215" min="150" c="21760110" t="639323907130778173" />
+  <portal n="Breach Depths" a="-20.54675,-30.71047" al="22374" c="576602B5" si="v3" t="639324162506431471" />
+  <portal n="Breach Core" a="-20.63812,-30.70869" al="22374" c="576602B7" in="v3" si="v3" t="639324162516143245" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -3764,6 +3768,7 @@
   <vname k="00B6v2" n="Land Bridge Villas" />
   <vname k="0010v2" n="Asuger Temple" />
   <vname k="596Av4" n="VoD Camp" />
+  <vname k="5766v3" n="Sanamar" />
   <indoor lb="01C2" />
   <indoor lb="7400" />
   <indoor lb="012F" />
@@ -3805,8 +3810,8 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
     <start k="cmd" n="/hr" e="-102.15833,-8.82507" el="29696" in="-" t="639323317485744924" />
-    <start k="spell" n="Portal Recall" e="-41.92458,16.10125" t="639323898027014082" />
-    <start k="gem" n="Portal Recall Gem" e="-41.92458,16.10125" in="-" t="639323898027014096" />
+    <start k="spell" n="Portal Recall" e="33.26758,56.64502" t="639324162143601256" />
+    <start k="gem" n="Portal Recall Gem" e="33.26758,56.64502" in="-" t="639324162143601279" />
     <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
     <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />

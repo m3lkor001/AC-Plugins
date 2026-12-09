@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639323609948991874" updated="639323609948991875" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639323874046576326" updated="639323874046576327" />
   <L lb="002C" default="Forgotten Chasm" seen="639314003270041448" updated="639314003270041450" />
   <L lb="0031" default="Creepy Canyons" seen="639320070507008401" updated="639320070507008403" />
   <L lb="0044" default="Collegium Occultus" seen="639321637260422544" updated="639321637260422547" />
@@ -167,14 +167,15 @@
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639321779599398399" updated="639321779599398400" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639321390250570822" updated="639321390250570824" />
   <L lb="00CE" v="3" default="Unknown" seen="639320868658156370" updated="639320868658157476" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639323665575656531" updated="639323665575659266" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639323906181681552" updated="639323906181682304" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639310867629724816" updated="639310867629724818" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639321775139116860" updated="639321775139116861" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
+  <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
   <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639323510479860428" updated="639323510479860472" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
   <L lb="596A" v="4" default="Unknown" name="Korway" seen="639323053950321471" updated="639323053950321472" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
-  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639323483415669244" updated="639323483415669250" />
+  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639323871042828881" updated="639323871042829556" />
 </Locations>
