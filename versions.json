@@ -69,7 +69,7 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "d1f40ab7bb9359d2",
+   "stamp": "56888ebb4618c6a1",
    "label": "ACGodot b272",
    "files": {
     ".gitignore": "a3385c320223",
@@ -119,7 +119,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "fa2b75cee957",
+    "plugins/MelksTank/MelksTank.dll": "2ab5fa9557aa",
     "plugins/lib/ACGodot.DecalShim.dll": "969c71c3edac",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "22c104b96390",
@@ -759,21 +759,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "177df20e01e13d71",
-   "label": "MelkTank b827",
+   "stamp": "5597cdc44601cd89",
+   "label": "MelkTank b830",
    "files": {
-    "MelksTank.dll": "fa2b75cee957",
+    "MelksTank.dll": "2ab5fa9557aa",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "ac8a7dd01e9956ef",
-   "label": "MelkTank b827",
+   "stamp": "8c4427e8f3fae283",
+   "label": "MelkTank b830",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "43c52086455b",
+    "MelkTankCore.dll": "37d792178849",
     "README.md": "802e794c3db5"
    }
   },
@@ -1758,7 +1758,7 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "7676db228149"
+   "sha": "5580fd06149d"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
