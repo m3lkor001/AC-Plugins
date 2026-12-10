@@ -9,7 +9,7 @@
   <portal n="Tusker Lodge" a="-100.51667,8.74167" al="35330" e="0.1,97.9" min="15" c="8A020119" in="-" t="639316005206300281" />
   <portal n="Tusker Cave" a="-100.55182,8.75287" al="35330" e="0.3,97.2" min="15" c="8A02011A" in="-" t="639316005214059248" />
   <portal n="Tusker Barracks" a="-100.51667,8.78333" al="35330" e="-0.4,90.7" min="40" c="8A02011E" in="-" t="639316005222396123" />
-  <portal n="Wicked Wares Portal" a="33.57977,56.81931" e="0.40833,-101.61667" el="128" in="-" ex="45.5,37.1@-1;72.87415,32.75309@-1;0.40833,-101.61667@128" t="639324812063864924" />
+  <portal n="Wicked Wares Portal" a="33.57977,56.81931" e="45.5,37.1" in="-" ex="45.5,37.1@-1;72.87415,32.75309@-1;0.40833,-101.61667@128" t="639324995529207817" />
   <portal n="Mountainside Mischief" a="33.6152,56.74706" e="-82.8,-10.2" min="150" in="-" t="639314339163372871" />
   <portal n="Tou Tou Tier 13" a="-29.12259,91.6489" e="-30.3,94.7" c="F25B010A" in="tier12" t="639300421914377961" />
   <portal n="Olthoi Tunnel" a="-62.76366,96.20041" e="64,80.5" c="F7300128" t="639300427665806915" />
@@ -1484,7 +1484,7 @@
   <start k="gem" n="Timaru Portal Sending Gem" e="44.05875,-78.33958" t="639300423604915557" />
   <start k="gem" n="Thaelaryn Lassel Recall Gem" e="-15.63084,95.83224" t="639314011796390477" />
   <start k="gem" n="Restored Portal Gem" e="-45.68865,-73.64688" t="639300423818477760" />
-  <start k="gem" n="Prestige Palace Gem" e="-33.48314,-31.89166" in="v2" t="639323892937866506" />
+  <start k="gem" n="Prestige Palace Gem" e="-33.48314,-31.89166" el="22358" in="v2" t="639324999692987581" />
   <start k="gem" n="Penthouse Penthouse Recall Gem" e="-48.35009,-24.30517" el="24899" in="v2" t="639302036940418447" />
   <start k="gem" n="Mhoire Castle Portal Sending Gem" e="-65.23764,-46.08839" t="639300425009119976" />
   <start k="gem" n="Mellas Court Recall Gem" e="-102.34063,-8.80108" el="29696" t="639300425118341091" />
