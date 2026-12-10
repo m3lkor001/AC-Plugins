@@ -4,6 +4,29 @@ Asheron's Call plugins, clients and tools, packaged. Each zip unpacks to a folde
 client (each has a retail zip and an ACGodot zip); the clients and MelkTank Remote are in `Linux/` and `Windows/`; the
 sources are in `source/`. Each zip has a README inside with its own install steps.
 
+## Installing (the easy way)
+
+Download one file and run it. It asks whether you play Asheron's Call with Decal or ACGodot, then gets and sets up
+everything: the ACGodot Launcher and phone service, MelkTank and MelksQB, MelksQB's dungeon maps and the settings files
+below. For Decal it also adds the plugins to Decal's list (Windows asks for an admin's OK once). Run it again any time to
+repair an install; your settings, profiles and routes are kept.
+
+| | |
+|---|---|
+| **Windows** | [`Install/Install-MelkTank.bat`](Install/Install-MelkTank.bat) - open it, click **Download raw file**, then double-click it (Windows may ask whether to run it: More info > Run anyway). Nothing else to install first - it brings its own Python |
+| **Linux** | [`Install/install-melktank.sh`](Install/install-melktank.sh) - download it, then run `bash install-melktank.sh` in a terminal |
+
+What it can't install for you, it tells you about and opens the download page:
+
+- **Asheron's Call with Decal**: Asheron's Call, **Decal** 2.9.8 or newer, **UtilityBelt** and .NET Framework 4.8 (on
+  Linux, in your Wine prefix)
+- **ACGodot**: the AC data files (`client_portal.dat` ...) and the **.NET 10 runtime**. Godot is downloaded for you
+
+Afterwards the launcher's **Setup checklist** (it opens by itself while anything is missing, and from Settings) shows
+what's ticked and has a button for whatever isn't. Updates come through Settings > Updates.
+
+The rest of this page is for installing things one at a time by hand.
+
 ## Plugins
 
 | Package | What |
