@@ -59349,6 +59349,130 @@ L|1||Handing in Zombie Butler (Tiny Mnemosyne)⸩ ⸨You give Ungrim the Unpleas
     <Quest name="Olthoi Slasher Kill Task" link="https://Leaftidewiki.com/Olthoi Slasher Kill Task" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false" />
     <Quest name="Olthoi Slayer Kill Task" link="https://Leaftidewiki.com/Olthoi Slayer Kill Task" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="1" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>OlthoiLancerM9KillCount</Flag>
+        <Wiki page="Monthly Other Game Hunter">H2|Overview
+P|Speak to «Pand, The Other Game Hunter» each month to receive a new group of kill tasks.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Pand will tell you the creatures he has currently tagged to test your skill.
+L|1|2.|Kill Pand's tagged creatures.
+L|1|3.|Return to him to receive your «#Rewards¦rewards».
+
+H3|Kill Tasks
+TH|Group 1	
+TR|Creatures	Count
+TR|* «Timber Siraluun» ** ⟦TimberSiraluunKillCount⟧ ** ⟦TimberSiraluunKillTask⟧	35
+TR|* «Slithayr Eye Stalk» ** ⟦SlithayrEyeStalkKillCount⟧ ** ⟦SlithayrEyeStalkKillTask⟧	35
+TR|* «Invading Copper Cog Knight» ** ⟦InvadingCopperCogKnightKillCount⟧ ** ⟦InvadingCopperCogKnightKillTask⟧	25
+TR|* «Chicken» ** ⟦LittleChickenKillCount⟧ ** ⟦LittleChickenKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT1Completions⟧ * Complete All ** ⟦AllMonthlyKTs1⟧
+TE
+TH|Group 2	
+TR|Creatures	Count
+TR|* «Kithless Siraluun» ** ⟦KithlessSiraluunKillCount⟧ ** ⟦KithlessSiraluunKillTask⟧	50
+TR|* «Black Phyntos Swarm» ** ⟦BlackPhyntosSwarmKillCount⟧ ** ⟦BlackPhyntosSwarmKillTask⟧	25
+TR|* «Contagion Rat» ** ⟦ContagionRatKillCount⟧ ** ⟦ContagionRatKillTask⟧	35
+TR|* «Carrion Shreth» ** ⟦CarrionShrethKillCount⟧ ** ⟦CarrionShrethKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT2Completions⟧ * Complete All ** ⟦AllMonthlyKTs2⟧
+TE
+TH|Group 3	
+TR|Creatures	Count
+TR|* «Badlands Siraluun» ** ⟦BadlandsSiraluunKillCount⟧ ** ⟦BadlandsSiraluunKillTask⟧	40
+TR|* «Ancient Diamond Golem» ** ⟦AncientDiamondGolemKillCount⟧ ** ⟦AncientDiamondGolemKillTask⟧	25
+TR|* «Dark Zefir» ** ⟦DarkZefirKillCount⟧ ** ⟦DarkZefirKillTask⟧	30
+TR|* «Drudge Mystic» ** ⟦DrudgeMysticKillCount⟧ ** ⟦DrudgeMysticKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT3Completions⟧ * Complete All ** ⟦AllMonthlyKTs3⟧
+TE
+TH|Group 4	
+TR|Creatures	Count
+TR|* «Tidal Siraluun» ** ⟦TidalSiraluunKillCount⟧ ** ⟦TidalSiraluunKillTask⟧	40
+TR|* «Copper Golem» ** ⟦CopperGolemKillCount⟧ ** ⟦CopperGolemKillTask⟧	25
+TR|* «Dusk Zefir» ** ⟦DuskZefirKillCount⟧ ** ⟦DuskZefirKillTask⟧	30
+TR|* «Murk Drudge» ** ⟦DrudgeMurkKillCount⟧ ** ⟦DrudgeMurkKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT4Completions⟧ * Complete All ** ⟦AllMonthlyKTs4⟧
+TE
+TH|Group 5	
+TR|Creatures	Count
+TR|* «Mud Golem» ** ⟦MudGolemKillCount⟧ ** ⟦MudGolemKillTask⟧	35
+TR|* «Marsh Siraluun» ** ⟦MarshSiraluunKillCount⟧ ** ⟦MarshSiraluunKillTask⟧	25
+TR|* «Malevolent Zefir» ** ⟦MalevolentZefirKillCount⟧ ** ⟦MalevolentZefirKillTask⟧	25
+TR|* «Drudge Bloodletter» ** ⟦DrudgeBloodletterKillCount⟧ ** ⟦DrudgeBloodletterKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT5Completions⟧ * Complete All ** ⟦AllMonthlyKTs5⟧
+TE
+TH|Group 6	
+TR|Creatures	Count
+TR|* «Untamed Siraluun» ** ⟦UntamedSiraluunKillCount⟧ ** ⟦UntamedSiraluunKillTask⟧	25
+TR|* «Limestone Golem» ** ⟦LimestoneGolemKillCount⟧ ** ⟦LimestoneGolemKillTask⟧	35
+TR|* «Jibrit Zefir» ** ⟦JibritZefirKillCount⟧ ** ⟦JibritZefirKillTask⟧	25
+TR|* «Gloom Drudge» ** ⟦DrudgeGloomKillCount⟧ ** ⟦DrudgeGloomKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT6Completions⟧ * Complete All ** ⟦AllMonthlyKTs6⟧
+TE
+TH|Group 7	
+TR|Creatures	Count
+TR|* «Grave Rat» ** ⟦GraveRatM7KillCount⟧ ** ⟦GraveRatM7KillTask⟧	?
+TR|* «Occult Child» ** ⟦OccultChildM7KillCount⟧ ** ⟦OccultChildM7KillTask⟧	?
+TR|* «Snow Tusker» ** ⟦SnowTuskerM7KillCount⟧ ** ⟦SnowTuskerM7KillTask⟧	?
+TR|* «Tuskie Gunner» ** ⟦TuskieGunnerM7KillCount⟧ ** ⟦TuskieGunnerM7KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT7Completions⟧ * Complete All ** ⟦AllMonthlyKTs7⟧
+TE
+
+TH|Group 8	
+TR|Creatures	Count
+TR|* «Shambling Undead Ruschk» ** ⟦ShamblingUndeadRuschkM8KillCount⟧ ** ⟦ShamblingUndeadRuschkM8KillTask⟧	25
+TR|* «Portobello Thrungus» ** ⟦PortobelloThrungusM8KillCount⟧ ** ⟦PortobelloThrungusM8KillTask⟧	50
+TR|* «Sand Lurker» ** ⟦SandLurkerM8KillCount⟧ ** ⟦SandLurkerM8KillTask⟧	40
+TR|* «Guardian Armoredillo» ** ⟦GuardianArmoredilloM8KillCount⟧ ** ⟦GuardianArmoredilloM8KillTask⟧	35
+TR|* Complete One **⟦MonthlyKT8Completions⟧ * Complete All ** ⟦AllMonthlyKTs8⟧
+TE
+
+TH|Group 9	
+TR|Creatures	Count
+TR|* «Green Phyntos Wasp» ** ⟦GreenPhyntosWaspM9KillCount⟧ ** ⟦GreenPhyntosWaspM9KillTask⟧	?
+TR|* «Hea Itealuan» ** ⟦HeaItealuanM9KillCount⟧ ** ⟦HeaItealuanM9KillTask⟧	?
+TR|* «Olthoi Lancer» ** ⟦OlthoiLancerM9KillCount⟧ ** ⟦OlthoiLancerM9KillTask⟧	?
+TR|* «Wave Golem» ** ⟦WaveGolemM9KillCount⟧ ** ⟦WaveGolemM9KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT9Completions⟧ * Complete All ** ⟦AllMonthlyKTs9⟧
+TE
+
+TH|Group 10	
+TR|Creatures	Count
+TR|* «Biaka» ** ⟦BiakaM10KillCount⟧ ** ⟦BiakaM10KillTask⟧	?
+TR|* «Island Armoredillo» ** ⟦IslandArmoredilloM10KillCount⟧ ** ⟦IslandArmoredilloM10KillTask⟧	?
+TR|* «Magma Golem» ** ⟦MagmaGolemM10KillCount⟧ ** ⟦MagmaGolemM10KillTask⟧	?
+TR|* «Putrid Moarsman» ** ⟦PutridMoarsmanM10KillCount⟧ ** ⟦PutridMoarsmanM10KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT10Completions⟧ * Complete All ** ⟦AllMonthlyKTs10⟧
+TE
+
+TH|Group 11	
+TR|Creatures	Count
+TR|* «Gigas Raider» ** ⟦GigasRaiderM11KillCount⟧ ** ⟦GigasRaiderM11KillTask⟧	50
+TR|* «Spectral Bloodmage» ** ⟦SpectralBloodmageM11KillCount⟧ ** ⟦SpectralBloodmageM11KillTask⟧	25
+TR|* «Siessa Sclavus Soldier» ** ⟦SiessaSclavusSoldierM11KillCount⟧ ** ⟦SiessaSclavusSoldierM11KillTask⟧	35
+TR|* «Uber Penguin» ** ⟦UberPenguinM11KillCount⟧ ** ⟦UberPenguinM11KillTask⟧	40
+TR|* Complete One **⟦MonthlyKT11Completions⟧ * Complete All ** ⟦AllMonthlyKTs11⟧
+TE
+TH|Group 12	
+TR|Creatures	Count
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* Complete One **⟦MonthlyKT12Completions⟧ * Complete All ** ⟦AllMonthlyKTs12⟧
+TE
+
+H2|Dungeons &amp; Maps
+P|No quest dungeons.
+
+H2|Rewards
+
+R|Complete kill task
+RK|Items|
+RI|«Enlightenment Token»
+RE
+
+H2|Dialog
+H3|Opening Dialog
+
+H3|Completing a Kill Task</Wiki>
     </Quest>
     <Quest name="Tusker Menace Kill Task" link="https://Leaftidewiki.com/Tusker Menace Kill Task" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false" />
     <Quest name="Fishing" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="11" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0" notes="Auto-generated from Qb List bucket that did not match a Quest List row by name. Needs manual review/merge." needsReview="false">
@@ -59474,6 +59598,40 @@ L|1||Reaching Maximum Skill⸩ ⸨You have become as skilled as you can at this 
     <Quest name="Hunt_for_Aun_Ralirea" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0" notes="Auto-generated from Qb List bucket that did not match a Quest List row by name. Needs manual review/merge." needsReview="false">
         <Flag>ArantahKill1</Flag>
         <Flag>ChampionKillQuest1</Flag>
+        <Wiki page="Hunting Aun Ralirea">H2|Overview
+P|Quest to gain an additional «Skill Credit» to purchase «Skills» with.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Hunt «Aun Ralirea» on the «Marescent Plateau», he is a rare random spawn and can appear anywhere on the plateau, though he is more commonly found in the northern half.
+L|2|•|Note: Because the spawn is rare, hours can be spent trying to find him unsuccessfully. One strategy to greatly increase the odds is to drop all five bells for the «Olthoi Queen Quest». This causes the plateau to be overrun with olthoi spawns. Because there are far more spawn points, Ralirea has a much higher chance of spawning. If you also choose to kill the olthoi for «Tesserae», it isn't uncommon to see «Aun Ralirea» three or more times.
+L|2|•|Note: From Severlin on 03/05/10| "Your best bet is to actually kill spawns. Since he is a random spawn off generators in the area the more generator activity the more likely you are to find him. If you just run around looking for him and don't clear any spawns it is possible he just hasn't spawned at all."
+L|1|2.|«Aun Ralirea» speaks in open chat when you are near him. Be sure the person that needs the skill credit kills him.
+L|2|•|On Kill: ⟦ChampionKillQuest1⟧
+L|1|3.|He drops a «Clay Figurine» that you take back to «Hea Arantah» in «Ahurenga» for the skill credit and if the person handing did not kill him (ID corpse if uncertain), no credit will be given.
+L|2|•|⟦ArantahKill1⟧ and ⟦ArantahKill1@GiveFigurine⟧ are the same stamp, but the @GiveFigurine is only visible at https://infiniteleaftide.online
+L|2|•|Note: You must hand the figurine to Arantah within 20 hours of looting it to gain the skill credit.
+
+H2|Dungeons &amp; Maps
+P|No quest dungeons.
+
+H2|Rewards
+
+R|
+RK|Items|
+RI|«Ebon Spine Harpoon (Missile Weapons)»
+RI|«Ebon Spine Harpoon (Heavy Weapons)»
+RE
+
+H2|Dialog
+P|⸨;Opening Dialog⸩ ⸨Young Arantah glowers at you⸩ ⸨Hea Arantah tells you, "What do you want, man-thing? Be quick, and do not lie, for the atual arutoa have given me many eyes to see the truth with. Annoy me at your own risk, for my anger is quick and my power great... As the Aun have learned."⸩ ⸨Young Arantah looks annoyed - which seems to be his natural state⸩ ⸨Hea Arantah tells you, "What? Can't you see I'm busy? I have many responsibilities here!⸩ ⸨Hea Arantah tells you, "That Aun hunter, for one. What's his name?⸩ ⸨Arantah belches loudly as Nyrinua calls over, "Ralirea, my Tah.⸩ ⸨Hea Arantah tells you, "Ralirea, yes. Don't CORRECT me, Nyri.⸩ ⸨Hea Arantah tells you, "Anyway, this old Aun dustongue - Ralirea - poaches the gromnies of my plateau! If someone would kill him, and bring me that figurine he wears within a day as proof..."
+
+L|1||Hea Arantah (After killing Aun Ralirea)⸩ ⸨Hea Arantah tells you, "You're [Player Name]! They told me what you did - you killed that poacher Ralirea! Give me his figurine. Quickly, quickly!"
+
+L|1||Handing in Clay Figurine (Earned)⸩ ⸨You give Hea Arantah Clay Figurine⸩ ⸨Hea Arantah tells you, "Wow, great! Ha ha! I warned them not to send their hunters on to my plateau!⸩ ⸨Young Arantah clutches his fist around the little figurine, so tightly the veins in his wrist stand in relief. His eyes flash violet, and after a muffled crunch, clay dust begins to trickle through his fingers. He looks up at you and grins boyishly⸩ ⸨Hea Arantah tells you, "That was a trick my friends taught me, way back when I was driven from Timaru. I could do the same to your head, you know.⸩ ⸨Hea Arantah tells you, "I'm kidding! You've been a friend the Hea, and I reward my friends. Here...⸩ ⸨Arantah places his hand on your forehead and his eyes glow blue-white. You feel... enlightened...⸩ ⸨You have gained a skill point!
+
+L|1||Handing in Clay Figurine (Unearned)⸩ ⸨Hea Arantah tells you, "Ha! Your keh is all wrong! You were not the one who slew Ralirea this day - someone else did, and gave you his totem. Tell your friend to come and collect my reward himself, I am too important to deal with errand-runners."
+
+L|1||Quest Repeat⸩ ⸨You give Hea Arantah Clay Figurine⸩ ⸨A suspicious scowl lumbers across the young Tumerok chieftain's face⸩ ⸨Hea Arantah tells you, "Now wait. My memory isn't what it used to be since the atual arutoa... bettered me, but I do remember your face, [Player Name].⸩ ⸨Hea Arantah tells you, "Yes... I rewarded you for Ralirea's death before. That means this figurine must be a fake! You dare try to fool the mighty friend of the atual? Go away before I use my Grip on you!"⸩</Wiki>
     </Quest>
     <Quest name="Olthoi_Armor" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="9" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0" notes="Auto-generated from Qb List bucket that did not match a Quest List row by name. Needs manual review/merge." needsReview="false">
         <Flag>PickedUpBroodMatronTail</Flag>
@@ -59485,9 +59643,52 @@ L|1||Reaching Maximum Skill⸩ ⸨You have become as skilled as you can at this 
         <Flag>PickedUpBroodQueenFemur</Flag>
         <Flag>PickedUpBroodQueenHead</Flag>
         <Flag>PickedUpBroodQueenMetathorax</Flag>
+        <Wiki page="Olthoi Armor">P|See:
+
+P|**Suits**
+L|1|•|«Lesser Olthoi Armor» (20+)
+L|1|•|«Good Olthoi Armor» (40+)
+L|1|•|«Fine Olthoi Armor» (60+)
+L|1|•|«Greater Olthoi Armor» (80+)
+
+P|**Shields**
+L|1|•|«Lesser Olthoi Shield»
+L|1|•|«Good Olthoi Shield»
+L|1|•|«Fine Olthoi Shield»
+L|1|•|«Greater Olthoi Shield»
+
+P|**Cuirass and Helms**
+L|1|•|«Olthoi Cuirass»
+L|1|•|«Olthoi Helm»
+L|1|•|«Olthoi Helm (Eviscerator)»</Wiki>
     </Quest>
     <Quest name="Olthoi_Pincers" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="1" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0" notes="Auto-generated from Qb List bucket that did not match a Quest List row by name. Needs manual review/merge." needsReview="false">
         <Flag>BroodPincerPickup</Flag>
+        <Wiki page="Olthoi Pincers">P|For individual quest guides, see:
+L|1|•|«Harvester Pincer Quest»
+L|1|•|«Gardener Pincer Quest»
+L|1|•|«Worker Pincer Quest»
+L|1|•|«Soldier Pincer Quest»
+L|1|•|«Legionary Pincer Quest»
+L|1|•|«Eviscerator Pincer Quest»
+L|1|•|«Warrior Pincer Quest»
+L|1|•|«Mutilator Pincer Quest»
+L|1|•|«Hive Eviscerator Pincer Quest»
+L|1|•|«Hive Warrior Pincer Quest»
+
+TH|Summary table						
+TR|Pincer	Level Req	Max XP	Title	Rewards	Location	Dungeon
+TR|«Harvester Pincer»	Any	500,000	Bugstomper	«Ring of Piercing Protection» «Trade Note (10,000)» «Treated Healing Kit» x2	42.0N, 82.2W	«Abandoned Tumerok Site» -
+TR|«Gardener Pincer»	Any	750,000	Gardener Weeder	«A Ring of Acid Protection» «Trade Note (50,000)» «Treated Healing Kit» x2	43.8N, 68.4W	«The Dark Lair»-
+TR|«Worker Pincer»	Any	850,000	Worker Obliterator	«Glittering Bracelet of Acid Protection» «Trade Note (50,000)» «Treated Healing Kit» x2	46.8N, 67.8W	«Crumbling Empyrean Mansion» -
+TR|«Soldier Pincer»	30	300,000 700,000	Soldier Slaughterer	«A Bracelet of Piercing Protection» «Trade Note (50,000)» «Treated Healing Kit» x2	45.2N, 76.3W	«An Olthoi Soldier Nest» -
+TR|«Legionary Pincer»	40	830,000 1,670,000	Exterminator	«Glittering Necklace of Acid and Piercing Protection» «Trade Note (75,000)» «Treated Healing Kit» x2 «Gem of Purity» x2	52.6N, 73.1W	«Ancient Empyrean Grotto» -
+TR|«Eviscerator Pincer»	50	1,600,000 3,400,000	Bug Butcher	«Sublime Necklace of Acid and Piercing Protection» «Trade Note (100,000)» «Treated Healing Kit» x2 «Gem of Stillness» x2	53.7N, 76.6W	«Lair of the Eviscerators» -
+TR|«Warrior Pincer»	70	2,600,000 5,400,000	Warrior Vanquisher	«Sublime Ring of Piercing Protection» «Trade Note (100,000)» «Treated Healing Kit» x2 «Gem of Stillness» x2	46.9N, 81.2W	«Olthoi Warrior Nest» -
+TR|«Mutilator Pincer»	80	3,600,000 7,400,000	Annihilator	«Sublime Bracelet of Acid Protection» «Trade Note (100,000)» x2 «Treated Healing Kit» x2 «Gem of Stillness» x3	52.8N, 78.1W	«Mutilator Tunnels» -
+TR|«Hive Eviscerator Pincer»	200	50,000,000	Eviscerator Decimator	«Bracelet of Thorns» «Plentiful Healing Kit» x2 «Trade Note (250,000)» x2	48.6N, 73.7W	«Hive Eviscerator Burrow»
+TR|«Hive Warrior Pincer»	200	65,000,000	Ultimate Warrior	«Bracelet of Storms» «Hive Gem of Dispelling» x2 «Trade Note (250,000)» x3	49.3N, 81.2W	«Hive Warrior Mound»
+TE</Wiki>
     </Quest>
     <Quest name="Relic_Armor" link="https://www.leaftidewiki.com/Relic_Armor" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="5" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0" notes="Turn in Lesser/Corrupted Essence found on Dark Isle Creature pod bosses" needsReview="false">
         <Flag>CorruptedEssenceCount</Flag>
@@ -59582,6 +59783,283 @@ L|1|•|+145% Mana Regeneration «Battlemage's Boon»,«Major Mana Gain»</Wiki>
         <Flag>SplinterUlgrimTouTou</Flag>
         <Flag>SplinterUlgrimUziz</Flag>
         <Flag>SplinterUlgrimYanshi</Flag>
+        <Wiki page="Ulgrim's Bathrobe Quest">H2|Quest Overview
+P|**Retired** quest that was only active for 1 week as part of an April Fools event.
+
+P|During the «Across the Vast Divide» event, Ulgrim had managed to kill himself repeatedly due to his faulty wand. Unfortunately, he also attuned to the «7.1S, 71.6E - Broken Lifestone¦broken lifestone» near Dryeach resulting in each of his 10 bodies becoming reanimated.
+
+P|You had to retrieve 9 pieces of his broken wand from Ulgrim's "copies" so he could restore himself.
+
+H2|Walkthrough
+L|1|1.|Each of the 10 Ulgrims were found in various cities and would hand over a splinter from his wand if given their correct favorite drink. The real Ulgrim could be found in «Dryreach».
+L|2|•|«Ulgrim the Unintelligible» - «Mead»
+L|3|•|Original Retail: Rithwic - 10.8N, 58.9E
+L|3|•|July 2024 Limited Run: Lighthouse - 4.0N, 73.6W
+L|3|•|⟦SplinterUlgrimRithwic⟧
+L|2|•|«Ulgrim the Underdressed» - «Wah Chon's Winter Lager»
+L|3|•|Original Retail: Shoushi - 33.5S, 72.9E
+L|3|•|July 2024 Limited Run: Ulgrim's Island
+L|3|•|⟦SplinterUlgrimShoushi⟧
+L|2|•|«Ulgrim the Unbalanced» - «Sake»
+L|3|•|Original Retail: Yanshi - 12.7S, 46.6E
+L|3|•|July 2024 Limited Run: Yanshi Floating Platforms - 12.8S, 41.5E
+L|3|•|⟦SplinterUlgrimYanshi⟧
+L|2|•|«Ulgrim the Uncooperative» - «Filled Beer Stein»
+L|3|•|Original Retail: Samsur - 2.8S, 19.6E
+L|3|•|July 2024 Limited Run: Singularity Caul 98.0S, 94.7W
+L|3|•|⟦SplinterUlgrimSamsur⟧
+L|2|•|«Ulgrim the Uncertain» - «Red Wine»
+L|3|•|Original Retail: Lytelthorpe - 0.5N, 51.4E
+L|3|•|July 2024 Limited Run: Frost Haven - 68.6S, 25.4E
+L|3|•|⟦SplinterUlgrimLytelthorpe⟧
+L|2|•|«Ulgrim the Unreal» - «Ale»
+L|3|•|Original Retail: Tou-Tou - 28.0S, 95.5E
+L|3|•|July 2024 Limited Run: Vissidal Island - 79.0N, 58.8E
+L|3|•|⟦SplinterUlgrimTouTou⟧
+L|2|•|«Ulgrim the Unlucky» - «Red Wine»
+L|3|•|Original Retail: Uziz - 25.7S, 28.2E
+L|3|•|July 2024 Limited Run: Underground City
+L|3|•|⟦SplinterUlgrimUziz⟧
+L|2|•|«Ulgrim the Unclean» - «Small Beer»
+L|3|•|Original Retail: Sawato - 28.9S, 59.1E
+L|3|•|July 2024 Limited Run: Dark Island - 84.6N, 58.7E
+L|3|•|⟦SplinterUlgrimSawato⟧
+L|2|•|«Ulgrim the Underhanded» - «Palm Wine»
+L|3|•|Original Retail: Eastham - 17.7N, 63.2E
+L|3|•|July 2024 Limited Run: Sanamar Palace - 70.0N, 62.4W
+L|3|•|⟦SplinterUlgrimEastham⟧
+L|2|•|«Ulgrim the Unruly» (additional splinter after defeat)
+L|3|•|Original Retail: Ulgrim's Isle - 94.8S, 9.7W
+L|3|•|July 2024 Limited Run: Arwic - 34.9N, 54.5E (Subway Entrance)
+L|3|•|⟦SplinterUlgrimCombat⟧
+L|1|2.|After handing «Ulgrim the Unpleasant» the nine splinters he gave you a «Bathrobe».
+L|2|•|Frist Splinter Hand In: ⟦SplintersGivenUlgrim⟧
+L|2|•|**Note:** During the «Tricks and Treats» halloween event, Splinters of Wood began dropping on «Scarecrows» that could be handed to Ulgrim for the «Bathrobe of Ordinary Comfort».
+
+H2|Items
+
+P|Splinter of Wood
+
+P|Bathrobe Bathrobe of Ordinary Comfort
+
+H2|Lore &amp; Dialog
+P|**Speaking with Ulgrim the Unpleasant**
+L|1||Ulgrim the Unpleasant tells you, "After what I've been through, I could sure use a drink."
+L|1||Ulgrim the Unpleasant says, "Oh, my head. I need a drink!"
+L|1||You give Ulgrim the Unpleasant Filled Beer Stein.
+L|1||Ulgrim the Unpleasant tells you, "Oh, I'm so vitae'd up, still I suppose I'm lucky to be alive."
+L|1||Ulgrim the Unpleasant tells you, "It all started a week ago when I decided to go on a trip. I was tired of all the the sun and relaxation, you know how it is. Anyway, I traveled around for awhile visiting pubs and inns and ended up in Dryreach, where I was astonished to find a wonderful house brew made by my friend Mordomor. He's downstairs."
+L|1||Ulgrim the Unpleasant tells you, "I decided to spend awhile getting to know the drink better so I went to find the old lifestone NW of town. Yeah, I know there's a new lifestone now, but I didn't know that then. The old lifestone looked broken, but by this time I was heavily in my cups and unconcerned with trivial things."
+L|1||Ulgrim the Unpleasant tells you, "Now, I'm going to give you a very important bit of information here. Never ever, under ANY circumstances, bind to a lifestone when your drunk. And if you have an old faulty wand. And if it looks like the lifestone's broken... especially if it looks like the lifestone is broken. I remember wondering why the lifestone was sparking like that, then why my wand was sparking like that. Then my wand caught fire, shot from my hand and exploded... then things got weird."
+L|1||Ulgrim the Unpleasant tells you, "Everything after that is fuzzy, but I remember dying repeatedly. Not something I recommend, but what with all the explosions and electric shocks it seemed like the thing to do. My life flashed before my eyes, at least the part that involved being repeatedly killed and revived by a demented lifestone."
+L|1||Ulgrim the Unpleasant tells you, "When I came to I found that the bodies I had left during my reincarnations hadn't died. In fact there were nine copies of myself standing around arguing with each other. I could have sworn that I died more than nine times, but like I said before I was pretty vitae'd up."
+L|1||Ulgrim the Unpleasant tells you, "I've heard of similar lifestone malfunctions before. Usually the duplicate is just a creepy standing corpse of sorts that hasn't forgotten how to breathe. In most cases unbinding from your lifestone will return that corpses lifeforce or vitae back to its owner."
+L|1||Ulgrim the Unpleasant tells you, "But to unbind from the lifestone I needed to use the same casting device that I tied to it with. By the time I found one of my wand's splinters in the pocket of my robe I realized the duplicates of me had run off. I am fairly certain that they each have a splinter from my wand."
+L|1||Ulgrim the Unpleasant tells you, "I need you to seek out my copies and acquire their splinters. Luckily they don't appear to be as smart as I am. Get them good and drunk and you should be able to trick them into giving you the splinter. Once I have all of the splinters I'll be able to recraft the wand, unbind from that damned lifestone and pull myself together."
+L|1||Ulgrim the Unpleasant tells you, "Succeed and I'm sure I can find a little something to reward your help."
+P|**Bringing the first Splinter of Wood to Ulgrim the Unpleasant**
+L|1||You Give Ulgrim the Unpleasant a Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "Thank you. The first of many I hope."
+L|1||Ulgrim the Unpleasant tells you, "Boy, am I bored. The brew is good here, but there aren't a lot of stimulating people to talk to. I don't mean you of course, you're fascinating."
+L|1||Ulgrim the Unpleasant says, "I have a splitting headache, literally!"
+P|**Ulgrim the Unintelligible**
+L|1||You give Ulgrim the Unintelligible Mead.
+L|1||Ulgrim the Unintelligible tells you, "Sodding jackson ring! Feh! Dumb electric criers!"
+L|1||You give Ulgrim the Unintelligible Mead.
+L|1||Ulgrim the Unintelligible tells you, "Lucky apple tinker flakes."
+L|1||You give Ulgrim the Unintelligible Mead.
+L|1||Ulgrim the Unintelligible tells you, "Super pogo lake-insect nappy trouser eagle ring!"
+L|1||Ulgrim the Unintelligible gives you Splinter of Wood.
+L|1||Ulgrim the Unintelligible says, "Girls!"
+L|1||Ulgrim the Unintelligible says, "Sumperbumperhuggies... soddin yipwangler!"
+P|**Ulgrim the Underdressed**
+L|1||Ulgrim the Underdressed tells you, "Can you buy me a drink? I seem to have left my money in my other pants."
+L|1||Ulgrim the Underdressed tells you, "Oh, and get me a drink with a bit of zing to it."
+L|1||You give Ulgrim the Underdressed Wah Chon's Winter Lager.
+L|1||Ulgrim the Underdressed tells you, "Nope, it's just a nanner."
+L|1||You give Ulgrim the Underdressed Wah Chon's Winter Lager.
+L|1||Ulgrim the Underdressed tells you, "Clothes are for the weak. I save all my money for lager."
+L|1||You give Ulgrim the Underdressed Wah Chon's Winter Lager.
+L|1||Ulgrim the Underdressed tells you, "No, I'm not a sheriff. Why do you ask?"
+L|1||Ulgrim the Underdressed tells you, "Ummm, I don't think so. What's a wardrobe malfunction?"
+L|1||Ulgrim the Underdressed tells you, "Thanks!"
+L|1||Ulgrim the Underdressed tells you, "Say, what's a Ursuin Shot? I heard someone talking about one. Are they a good drink?"
+L|1||You give Ulgrim the Underdressed Wah Chon's Winter Lager.
+L|1||Ulgrim the Underdressed tells you, "I'm naked as a Siraluun!"
+L|1||Ulgrim the Underdressed tells you, "Hmph! I hear they aren't so prudish on Tusker Island."
+L|1||You give Ulgrim the Underdressed Wah Chon's Winter Lager.
+L|1||Ulgrim the Underdressed tells you, "Sure I have a toothpick."
+L|1||Ulgrim the Underdressed tells you, "Here you go."
+L|1||Ulgrim the Underdressed tells you, "Go on, take it."
+L|1||Ulgrim the Underdressed gives you Splinter of Wood.
+L|1||Ulgrim the Underdressed tells you, "Where did I pull that from?"
+L|1||Ulgrim the Underdressed tells you, "You don't want to know."
+P|**Ulgrim the Unclean**
+L|1||Ulgrim the Unclean tells you, "Look, I'm thirsty, get me somethin' to drink, will ya?"
+L|1||Ulgrim the Unintelligible says, "Sumperbumperhuggies... soddin yipwangler!"
+L|1||You give Ulgrim the Unclean Small Beer.
+L|1||Ulgrim the Unclean tells you, "Do you smell something?"
+L|1||Ulgrim the Unclean tells you, "Phew! You should think about taking a bath there."
+L|1||Ulgrim the Unclean tells you, "Cheers!"
+L|1||You give Ulgrim the Unclean Small Beer.
+L|1||Ulgrim the Unclean tells you, "What's with all these lugians in our towns. Don't get me wrong, they deserve all the freedoms and stuff, but just not around here."
+L|1||You give Ulgrim the Unclean Small Beer.
+L|1||Ulgrim the Unclean tells you, "See what I've done der? I've made it so this cup is empty. There should be beer there, but there's not. Heh?"
+L|1||You give Ulgrim the Unclean Small Beer.
+L|1||Ulgrim stirs the beer with a bit of wood and tosses it aside.
+L|1||Ulgrim the Unclean gives you Splinter of Wood.
+P|**Ulgrim the Uncertain**
+L|1||You give Ulgrim the Uncertain Red Wine.
+L|1||Ulgrim the Uncertain tells you, "Yes, I agree."
+L|1||Ulgrim the Uncertain tells you, "Wait, no I don't."
+L|1||Ulgrim the Uncertain tells you, "On second thought."
+L|1||Ulgrim the Uncertain tells you, "Well, maybe."
+L|1||You give Ulgrim the Uncertain Red Wine.
+L|1||Ulgrim the Uncertain tells you, "Should I stay or should I go?"
+L|1||You give Ulgrim the Uncertain Red Wine.
+L|1||Ulgrim the Uncertain tells you, "Thanks."
+L|1||Ulgrim the Uncertain tells you, "What would you do if you were a duplicate of someone else?"
+L|1||Ulgrim the Uncertain tells you, "Really? But..."
+L|1||Ulgrim the Uncertain tells you, "Where would I get a pair of oven mitts that large?"
+L|1||You give Ulgrim the Uncertain Red Wine.
+L|1||Ulgrim the Uncertain tells you, "I think you should have this."
+L|1||Ulgrim the Uncertain gives you Splinter of Wood.
+P|**Ulgrim the Uncooperative**
+L|1||You give Ulgrim the Uncooperative Filled Beer Stein.
+L|1||Ulgrim the Uncooperative tells you, "No!"
+L|1||You give Ulgrim the Uncooperative Filled Beer Stein.
+L|1||Ulgrim the Uncooperative tells you, "I'll kill you to death if you don't stop pestering me. See if I dont!"
+L|1||You give Ulgrim the Uncooperative Filled Beer Stein.
+L|1||Ulgrim the Uncooperative tells you, "Stop bothering me with your stupid problems."
+L|1||You give Ulgrim the Uncooperative Filled Beer Stein.
+L|1||Ulgrim the Uncooperative tells you, "What part of the word NO don't you understand?"
+L|1||You give Ulgrim the Uncooperative Filled Beer Stein.
+L|1||Ulgrim the Uncooperative tells you, "Do you know what you sound like?"
+L|1||Ulgrim fakes a whiny voice, "I'm looking for a splinter. I want a piece of wood. Me, me, me! Look at me, I'm a flippin' ponce!"
+L|1||Ulgrim the Uncooperative tells you, "Fine! Take it! Just stop talking."
+L|1||Ulgrim the Uncooperative gives you Splinter of Wood.
+P|**Ulgrim the Unreal**
+L|1||You give Ulgrim the Unreal Ale.
+L|1||Ulgrim seems to be yelling something, but you only hear a faint whisper.
+L|1||You give Ulgrim the Unreal Ale.
+L|1||Ulgrim the Unreal tells you, "The floor feels like sand almost."
+L|1||Ulgrim the Unreal tells you, "I almost fell through a little while ago. I'm afraid to think where I might end up if that happens."
+L|1||You give Ulgrim the Unreal Ale.
+L|1||Ulgrim the Unreal tells you, "Ah, I could taste that one."
+L|1||Ulgrim the Unreal tells you, "I just want you to know that I'm thankful for everything you've done."
+L|1||Ulgrim the Unreal tells you, "Whatever happens, it wasn't your fault."
+L|1||You give Ulgrim the Unreal Ale.
+L|1||Ulgrim the Unreal tells you, "Not long now."
+L|1||Ulgrim the Unreal tells you, "They... can definitely see something."
+L|1||Ulgrim the Unreal tells you, "It's when they brush against me that I want to scream."
+L|1||You give Ulgrim the Unreal Ale.
+L|1||Ulgrim the Unreal tells you, "Oh, thank you!"
+L|1||Ulgrim the Unreal tells you, "I don't know how much more of this I can handle. You have to help me."
+L|1||Ulgrim the Unreal tells you, "Here, take this, it's the only thing I have that seems to still be solid. Maybe it has something to do with what happened to me."
+L|1||Ulgrim the Unreal gives you Splinter of Wood.
+L|1||Ulgrim the Unreal tells you, "Please hurry, those things seem to be looking for me. They're getting closer!"
+P|**Ulgrim the Unbalanced**
+L|1||You give Ulgrim the Unbalanced Sake.
+L|1||Ulgrim the Unbalanced tells you, "I'm tellin' you fellows, you're gonna want that cowbell."
+L|1||You give Ulgrim the Unbalanced Sake.
+L|1||Ulgrim the Unbalanced tells you, "I gotta have more cowbell, baby!"
+L|1||You give Ulgrim the Unbalanced Sake.
+L|1||Ulgrim the Unbalanced tells you, "Easy guys, I drink my stout just like the rest of you - one sip at a time. Except, once my mugs empty, I make gold gromnies."
+L|1||You give Ulgrim the Unbalanced Sake.
+L|1||Ulgrim the Unbalanced tells you, "Listen, before you walk away from here you'll be wearin' gold girths."
+L|1||Ulgrim the Unbalanced tells you, "Never question Ulgrim!"
+L|1||You give Ulgrim the Unbalanced Sake.
+L|1||Ulgrim the Unbalanced tells you, "Sweet nectar, thy name is sake."
+L|1||Ulgrim the Unbalanced tells you, "I bet you ten sakes you'll never guess where this came from."
+L|1||Ulgrim the Unbalanced gives you Splinter of Wood.
+L|1||Ulgrim the Unbalanced tells you, "You don't know do you?"
+L|1||Ulgrim the Unbalanced tells you, "I'm not telling you. You owe me ten sakes!"
+P|**Ulgrim the Underhanded**
+L|1||Ulgrim the Underhanded tells you, "If it's no bother, would you be kind enough to buy me something to wet my thirst? Byrdara seems to have locked up the liquor for some reason."
+L|1||You give Ulgrim the Underhanded Palm Wine.
+L|1||Ulgrim the Underhanded tells you, "You look at me expectantly. You think this drink puts me in your debt? I would think again my friend. It is you who are in my debt. I have graced you with knowledge that you cannot acquire anywhere else. I would step carefully were I you."
+L|1||You give Ulgrim the Underhanded Palm Wine.
+L|1||Ulgrim the Underhanded tells you, "So, are you looking to earn a little extra pyreal on the side? We could perhaps enter into a mutually beneficial arrangement."
+L|1||Ulgrim the Underhanded tells you, "Now kiss the ring."
+L|1||Ulgrim the Underhanded tells you, "Think about it. I'm always looking for bright new people to join my allegiance."
+L|1||Ulgrim the Underhanded tells you, "Very Good."
+L|1||You give Ulgrim the Underhanded Palm Wine.
+L|1||Ulgrim the Underhanded tells you, "What's that over there, behind you?!"
+L|1||Ulgrim the Underhanded tells you, "What, nothing? My mistake, I thought I saw something. Well never mind, here let us drink to our continued friendship."
+L|1||Ulgrim watches you expectantly from over his mug.
+L|1||You give Ulgrim the Underhanded Palm Wine.
+L|1||Ulgrim the Underhanded tells you, "Yes and what would you like my friend?"
+L|1||Ulgrim the Underhanded tells you, "Drink? I'm sure I don't know what drink you are talking of."
+L|1||Ulgrim the Underhanded tells you, "No, you are mistaken, but if you were to bring me more drink I might be able to devise of an elaborate plan to track down the culprit."
+L|1||You give Ulgrim the Underhanded Palm Wine.
+L|1||Ulgrim the Underhanded tells you, "Yes, yes, I think I'm remembering something..."
+L|1||Ulgrim the Underhanded tells you, "No, I've lost it."
+L|1||Ulgrim the Underhanded tells you, "Perhaps one more wine will help me cogitate."
+L|1||You give Ulgrim the Underhanded Palm Wine.
+L|1||Ulgrim the Underhanded tells you, "Mmmmm..Mmmmm..Ow!!!"
+L|1||Ulgrim the Underhanded tells you, "Vers thomfing thuck in ma mouf!"
+L|1||Ulgrim the Underhanded tells you, "A splinter? I guess they add all sorts of stuff to wine to give it that woody flavor."
+L|1||Ulgrim tosses the splinter aside.
+L|1||Ulgrim the Underhanded gives you Splinter of Wood.
+P|**Ulgrim the Unlucky**
+L|1||You give Ulgrim the Unlucky Red Wine.
+L|1||Ulgrim the Unlucky tells you, "I went to visit the fortune shrine today. Want to hear my fortune?"
+L|1||Ulgrim the Unlucky tells you, "You will fall into a very deep hole and your broken body will slowly be devoured by the foul things that reside in the lightless places."
+L|1||Ulgrim the Unlucky tells you, "That didn't sound so good."
+L|1||Ulgrim the Unlucky tells you, "My lucky numbers are 6,6,6."
+L|1||You give Ulgrim the Unlucky Red Wine.
+L|1||Ulgrim the Unlucky tells you, "After I clear up this whole bar tab mess I think I'll go and spend some quiet time in Yanshi. It's so nice and peaceful there. Someone else suggested the Singularity Caul too. That might be nice. I haven't been there in a long time."
+L|1||You give Ulgrim the Unlucky Red Wine.
+L|1||Ulgrim the Unlucky tells you, "I bet you don't know that some magical components are quite deadly if ingested."
+L|1||Ulgrim the Unlucky tells you, "I sure didn't."
+L|1||You give Ulgrim the Unlucky Red Wine.
+L|1||Ulgrim the Unlucky tells you, "Maryata says that as long as I don't break any more mugs today I can go."
+L|1||Ulgrim the Unlucky tells you, "I was so happy, I dropped another mug."
+L|1||Ulgrim the Unlucky tells you, "She's so nice. She said that didn't count since I wasn't ready. And when I was leaving her office she pretended not to notice when I tripped over that table of mugs."
+L|1||You give Ulgrim the Unlucky Red Wine.
+L|1||Ulgrim the Unlucky tells you, "Maryata says that as long as I don't break any more mugs today I can go."
+L|1||Ulgrim the Unlucky tells you, "I was so happy, I dropped another mug."
+L|1||Ulgrim the Unlucky tells you, "She's so nice. She said that didn't count since I wasn't ready. And when I was leaving her office she pretended not to notice when I tripped over that table of mugs."
+L|1||You give Ulgrim the Unlucky Red Wine.
+L|1||Ulgrim the Unlucky tells you, "Ahhh!!! That should help with the gout."
+L|1||Ulgrim the Unlucky tells you, "Oh joy! Things are looking up! That splinter embedded in my neck has finally come out!"
+L|1||Ulgrim the Unlucky tells you, "Here, take it as a good luck charm."
+L|1||Ulgrim the Unlucky gives you Splinter of Wood.
+P|**Giving the 9 Splinters to Ulgrim the Unpleasant**
+L|1||You give Ulgrim the Unpleasant Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "That's two pieces. Can you believe someone brought me a stick? Apparently one of my reflections tricked the silly bugger."
+
+L|1||You give Ulgrim the Unpleasant Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "Hmmm, even with this third splinter I don't know how they go together. I guess I'll need them all before I can figure out where they fit. There must be more of me out there, they couldn't have gone far. Unless they remember my house recall spell... But how likely is that?"
+
+L|1||You give Ulgrim the Unpleasant Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "The fourth splinter! Thanks! Any word on my doppelgangers activities? I've heard that one of them is running around naked, heh heh!"
+
+L|1||You give Ulgrim the Unpleasant Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "Half way there! Well, OK, five ninths of the way there."
+
+L|1||You give Ulgrim the Unpleasant Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "Oh, good. Thanks."
+L|1||Ulgrim the Unpleasant tells you, "It's odd, as much as I dislike having those imposters run around smearing my good name, I'll be a little sad to see them go. I never had any brothers before."
+
+L|1||You give Ulgrim the Unpleasant Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "Please hurry! The longer this lasts the stranger I feel. There are only two more pieces to find."
+
+L|1||You give Ulgrim the Unpleasant Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "Didn't you bring me any stout? Oh... well, this is fine. I'm not that thirsty. Not really. It's good to have the eighth piece though. One more and I can rebuild the wand!"
+
+L|1||You give Ulgrim the Unpleasant Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "Aha!"
+L|1||Ulgrim the Unpleasant tells you, "Ow!"
+L|1||Ulgrim the Unpleasant tells you, "That should be the last piece I need. You are a... um... good Samaritan and a... a well read individual and all that sort of thing. I bestow upon you the Robe of Extraordinary Comfort!"
+L|1||Ulgrim the Unpleasant gives you Bathrobe.
+L|1||Ulgrim the Unpleasant tells you, "Oh my head!"
+L|1||Ulgrim the Unpleasant tells you, "I'll try unbinding from the lifestone as soon as I've recrafted this wand. With any luck the rest of those imposters will be dispelled. Thank you for your help, and won't you please help the poor beggars here, they need the pyreal so very much."
+L|1||Ulgrim the Unpleasant tells you, "This could take awhile..."
+L|1||Ulgrim the Unpleasant says, "Oh, my head. I need a drink!"
+
+L|1||You give Ulgrim the Unpleasant Splinter of Wood.
+L|1||Ulgrim the Unpleasant tells you, "Who the! Oh, this must be an extra piece. There's always extra pieces leftover when I put things together. Nothing to worry about I'm sure. Thanks though."</Wiki>
     </Quest>
     <Quest name="Runed Chests" link="https://www.leaftidewiki.com/Runed_Chest" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="131" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0" notes="randomly spawning outdoor loot chest" needsReview="false">
         <Flag>CoffinQuestLockedLowHoltburgDungeon</Flag>
@@ -60746,6 +61224,72 @@ L|1|•|⟦QuestExplorerWeek48⟧</Wiki>
     <Quest name="Pyro Capped Thrungus Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>KillTaskPyroCappedThrungusWait</Flag>
         <Flag>KillTaskPyroCappedThrungus</Flag>
+        <Wiki page="Kinoko’s Mushroom Collection">H2|Overview
+P|This is great quest for newer players, total quest rewards are 60 x «Enlightened Coin»s and 6 x 250m «ILT Token of Luminance». This quest can be completed without needing many (any?) custom augmentations.
+
+H2|Walkthrough &amp; Notes
+H2|Intro
+L|1|1.|Talk to «Kinoko» in «Baishi» at 49.4S, 62.4E
+L|2|•|⟦AFungusAmongUs⟧
+L|1|2.|Run east to 49.3S, 64.5e. The order in which you complete the following 3 kill tasks is not important
+H2|Kill Tasks
+L|1|1.|Speak to «Pyro Capped Hunter»
+L|2|•|⟦KillTaskPyroCappedThrungus⟧
+L|2|1.|Enter «Sporefire Hollow» and kill 100 x «Pyro Capped Thrungus» (Note: These can only be damaged with Missile attacks)
+L|2|2.|Loot a «Blazing Mushroom», 4% drop rate
+L|3|•|⟦BlazingMushroomPickup⟧
+L|2|3.|Return to the «Pyro Capped Hunter» for your rewards
+L|2|4.|Pyro Capped Hunter gives you 10 Enlightened Coins.
+L|2|5.|Pyro Capped Hunter gives you ILT Token of Luminance 250 Million Lum
+L|3|•|⟦KillTaskPyroCappedThrungusWait⟧
+L|1|2.|Speak to «Caustic Hunter»
+L|2|•|⟦KillTaskCausticThrungus⟧
+L|2|1.|Enter «Caustic Undergrove» and kill 100 x «Caustic Thrungus» (Note: These can only be damaged with Magic attacks)
+L|2|2.|Loot a «Neon Mushroom», 4% drop rate
+L|3|•|⟦NeonMushroomPickup⟧
+L|2|3.|Return to the «Caustic Hunter» for your rewards
+L|2|4.|Pyro Capped Hunter gives you 10 Enlightened Coins.
+L|2|5.|Pyro Capped Hunter gives you ILT Token of Luminance 250 Million Lum
+L|3|•|⟦KillTaskCausticThrungusWait⟧
+L|1|3.|Speak to «Glacial Spored Hunter»
+L|2|•|⟦KillTaskGlacialSporedThrungus⟧
+L|2|1.|Enter «Frostbloom Caverns» and kill 100 x «Glacial Spored Thrungus» (Note: These can only be damaged with Melee attacks)
+L|2|2.|Loot a «Shimmering Mushroom», 4% drop rate
+L|3|•|⟦ShimmeringMushroomPickup⟧
+L|2|3.|Return to the «Glacial Spored Hunter» for your rewards
+L|2|4.|Pyro Capped Hunter gives you 10 Enlightened Coins.
+L|2|5.|Pyro Capped Hunter gives you ILT Token of Luminance 250 Million Lum
+L|3|•|⟦KillTaskGlacialSporedThrungusWait⟧
+
+H2|Return to Kinoko
+L|1|1.|Return to «Kinoko» in «Baishi» at 49.4S, 62.4E, and hand him the three mushrooms.
+L|2|•|⟦BlazingMushroomTurnIn⟧
+L|2|•|⟦NeonMushroomTurnIn⟧
+L|2|•|⟦ShimmeringMushroomTurnIn⟧
+P|Each hand in gives:
+P|Kinoko gives you 10 Enlightened Coins.
+P|Kinoko gives you ILT Token of Luminance 250 Lum.
+
+H2|Dungeons &amp; Maps
+
+TH|Dungeon	Coordinates	Wiki Map	ACmaps
+TR|«Sporefire Hollow»	49.3S, 64.5e	--	--
+
+TR|«Caustic Undergrove»	49.3S, 64.5e	--	--
+
+TR|«Frostbloom Caverns»	49.3S, 64.5e	--	--
+TE
+
+H2|Rewards
+
+R|
+RK|Items|
+RI|«Enlightened_Coin» (x60)
+RI|«ILT_Token_of_Luminance» (x6)
+RE
+
+H2|Dialog
+P|⸨=== Opening Dialog ===⸩ ⸨Kinoko tells you, "Ah! A seeker of fortune... or folly? No matter, you've arrived just in time. I require ingredients of... delicate volatility."⸩ ⸨Kinoko tells you, "There are three mushrooms, rare and unruly things, that bloom only under the strangest of conditions. Guarded by the Thrungus Among Us."⸩ ⸨Pyro Capped Hunter tells you, "So, you wish to prove your Dedication to terminating the terrible ones? Well then. Track down and slay 100 Pyro Capped Thrungus for me, and I will reward you appropriately."⸩ ⸨Glacial Spored Hunter tells you, "So, you wish to prove your Dedication to terminating the terrible ones? Well then. Track down and slay 100 Glacial Spored Thrungus for me, and I will reward you appropriately."⸩ ⸨Pyro Capped Hunter tells you, "Excellent work, friend! You have slain many of the Pyro Capped Thungus! Allow me to reward you!"⸩ ⸨Caustic Hunter tells you, "Excellent work, friend! You have slain many of the Pyro Capped Thungus! Allow me to reward you!"⸩ ⸨Glacial Spored Hunter tells you, "Excellent work, friend! You have slain many of the Pyro Capped Thungus! Allow me to reward you!"⸩ ⸨You found one! These are quite delicious. Spicy, but not too spicy. Ill use this in a soup!⸩ ⸨You found one! I hope you were careful, these release a cloud of poisonous spores when crushed⸩ ⸨You found one! These are known for their ability to boost immunity to cold-based attacks.⸩</Wiki>
     </Quest>
     <Quest name="Egg Orchard Olthoi Slayer" link="" startTown="" questGiver="" repeatable="true" repeatNote="12hr" cooldownHours="12" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>KillTaskOlthoiSlayerWait</Flag>
@@ -60778,6 +61322,72 @@ L|1|•|⟦QuestExplorerWeek48⟧</Wiki>
     <Quest name="Glacial Spored Thrungus Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>KillTaskGlacialSporedThrungusWait</Flag>
         <Flag>KillTaskGlacialSporedThrungus</Flag>
+        <Wiki page="Kinoko’s Mushroom Collection">H2|Overview
+P|This is great quest for newer players, total quest rewards are 60 x «Enlightened Coin»s and 6 x 250m «ILT Token of Luminance». This quest can be completed without needing many (any?) custom augmentations.
+
+H2|Walkthrough &amp; Notes
+H2|Intro
+L|1|1.|Talk to «Kinoko» in «Baishi» at 49.4S, 62.4E
+L|2|•|⟦AFungusAmongUs⟧
+L|1|2.|Run east to 49.3S, 64.5e. The order in which you complete the following 3 kill tasks is not important
+H2|Kill Tasks
+L|1|1.|Speak to «Pyro Capped Hunter»
+L|2|•|⟦KillTaskPyroCappedThrungus⟧
+L|2|1.|Enter «Sporefire Hollow» and kill 100 x «Pyro Capped Thrungus» (Note: These can only be damaged with Missile attacks)
+L|2|2.|Loot a «Blazing Mushroom», 4% drop rate
+L|3|•|⟦BlazingMushroomPickup⟧
+L|2|3.|Return to the «Pyro Capped Hunter» for your rewards
+L|2|4.|Pyro Capped Hunter gives you 10 Enlightened Coins.
+L|2|5.|Pyro Capped Hunter gives you ILT Token of Luminance 250 Million Lum
+L|3|•|⟦KillTaskPyroCappedThrungusWait⟧
+L|1|2.|Speak to «Caustic Hunter»
+L|2|•|⟦KillTaskCausticThrungus⟧
+L|2|1.|Enter «Caustic Undergrove» and kill 100 x «Caustic Thrungus» (Note: These can only be damaged with Magic attacks)
+L|2|2.|Loot a «Neon Mushroom», 4% drop rate
+L|3|•|⟦NeonMushroomPickup⟧
+L|2|3.|Return to the «Caustic Hunter» for your rewards
+L|2|4.|Pyro Capped Hunter gives you 10 Enlightened Coins.
+L|2|5.|Pyro Capped Hunter gives you ILT Token of Luminance 250 Million Lum
+L|3|•|⟦KillTaskCausticThrungusWait⟧
+L|1|3.|Speak to «Glacial Spored Hunter»
+L|2|•|⟦KillTaskGlacialSporedThrungus⟧
+L|2|1.|Enter «Frostbloom Caverns» and kill 100 x «Glacial Spored Thrungus» (Note: These can only be damaged with Melee attacks)
+L|2|2.|Loot a «Shimmering Mushroom», 4% drop rate
+L|3|•|⟦ShimmeringMushroomPickup⟧
+L|2|3.|Return to the «Glacial Spored Hunter» for your rewards
+L|2|4.|Pyro Capped Hunter gives you 10 Enlightened Coins.
+L|2|5.|Pyro Capped Hunter gives you ILT Token of Luminance 250 Million Lum
+L|3|•|⟦KillTaskGlacialSporedThrungusWait⟧
+
+H2|Return to Kinoko
+L|1|1.|Return to «Kinoko» in «Baishi» at 49.4S, 62.4E, and hand him the three mushrooms.
+L|2|•|⟦BlazingMushroomTurnIn⟧
+L|2|•|⟦NeonMushroomTurnIn⟧
+L|2|•|⟦ShimmeringMushroomTurnIn⟧
+P|Each hand in gives:
+P|Kinoko gives you 10 Enlightened Coins.
+P|Kinoko gives you ILT Token of Luminance 250 Lum.
+
+H2|Dungeons &amp; Maps
+
+TH|Dungeon	Coordinates	Wiki Map	ACmaps
+TR|«Sporefire Hollow»	49.3S, 64.5e	--	--
+
+TR|«Caustic Undergrove»	49.3S, 64.5e	--	--
+
+TR|«Frostbloom Caverns»	49.3S, 64.5e	--	--
+TE
+
+H2|Rewards
+
+R|
+RK|Items|
+RI|«Enlightened_Coin» (x60)
+RI|«ILT_Token_of_Luminance» (x6)
+RE
+
+H2|Dialog
+P|⸨=== Opening Dialog ===⸩ ⸨Kinoko tells you, "Ah! A seeker of fortune... or folly? No matter, you've arrived just in time. I require ingredients of... delicate volatility."⸩ ⸨Kinoko tells you, "There are three mushrooms, rare and unruly things, that bloom only under the strangest of conditions. Guarded by the Thrungus Among Us."⸩ ⸨Pyro Capped Hunter tells you, "So, you wish to prove your Dedication to terminating the terrible ones? Well then. Track down and slay 100 Pyro Capped Thrungus for me, and I will reward you appropriately."⸩ ⸨Glacial Spored Hunter tells you, "So, you wish to prove your Dedication to terminating the terrible ones? Well then. Track down and slay 100 Glacial Spored Thrungus for me, and I will reward you appropriately."⸩ ⸨Pyro Capped Hunter tells you, "Excellent work, friend! You have slain many of the Pyro Capped Thungus! Allow me to reward you!"⸩ ⸨Caustic Hunter tells you, "Excellent work, friend! You have slain many of the Pyro Capped Thungus! Allow me to reward you!"⸩ ⸨Glacial Spored Hunter tells you, "Excellent work, friend! You have slain many of the Pyro Capped Thungus! Allow me to reward you!"⸩ ⸨You found one! These are quite delicious. Spicy, but not too spicy. Ill use this in a soup!⸩ ⸨You found one! I hope you were careful, these release a cloud of poisonous spores when crushed⸩ ⸨You found one! These are known for their ability to boost immunity to cold-based attacks.⸩</Wiki>
     </Quest>
     <Quest name="Snowman Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="6" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>SnowmanKillTask</Flag>
@@ -60852,10 +61462,77 @@ L|1||Completing Kill Task⸩</Wiki>
     <Quest name="Caustic Thrungus Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>KillTaskCausticThrungusWait</Flag>
         <Flag>KillTaskCausticThrungus</Flag>
+        <Wiki page="Kinoko’s Mushroom Collection">H2|Overview
+P|This is great quest for newer players, total quest rewards are 60 x «Enlightened Coin»s and 6 x 250m «ILT Token of Luminance». This quest can be completed without needing many (any?) custom augmentations.
+
+H2|Walkthrough &amp; Notes
+H2|Intro
+L|1|1.|Talk to «Kinoko» in «Baishi» at 49.4S, 62.4E
+L|2|•|⟦AFungusAmongUs⟧
+L|1|2.|Run east to 49.3S, 64.5e. The order in which you complete the following 3 kill tasks is not important
+H2|Kill Tasks
+L|1|1.|Speak to «Pyro Capped Hunter»
+L|2|•|⟦KillTaskPyroCappedThrungus⟧
+L|2|1.|Enter «Sporefire Hollow» and kill 100 x «Pyro Capped Thrungus» (Note: These can only be damaged with Missile attacks)
+L|2|2.|Loot a «Blazing Mushroom», 4% drop rate
+L|3|•|⟦BlazingMushroomPickup⟧
+L|2|3.|Return to the «Pyro Capped Hunter» for your rewards
+L|2|4.|Pyro Capped Hunter gives you 10 Enlightened Coins.
+L|2|5.|Pyro Capped Hunter gives you ILT Token of Luminance 250 Million Lum
+L|3|•|⟦KillTaskPyroCappedThrungusWait⟧
+L|1|2.|Speak to «Caustic Hunter»
+L|2|•|⟦KillTaskCausticThrungus⟧
+L|2|1.|Enter «Caustic Undergrove» and kill 100 x «Caustic Thrungus» (Note: These can only be damaged with Magic attacks)
+L|2|2.|Loot a «Neon Mushroom», 4% drop rate
+L|3|•|⟦NeonMushroomPickup⟧
+L|2|3.|Return to the «Caustic Hunter» for your rewards
+L|2|4.|Pyro Capped Hunter gives you 10 Enlightened Coins.
+L|2|5.|Pyro Capped Hunter gives you ILT Token of Luminance 250 Million Lum
+L|3|•|⟦KillTaskCausticThrungusWait⟧
+L|1|3.|Speak to «Glacial Spored Hunter»
+L|2|•|⟦KillTaskGlacialSporedThrungus⟧
+L|2|1.|Enter «Frostbloom Caverns» and kill 100 x «Glacial Spored Thrungus» (Note: These can only be damaged with Melee attacks)
+L|2|2.|Loot a «Shimmering Mushroom», 4% drop rate
+L|3|•|⟦ShimmeringMushroomPickup⟧
+L|2|3.|Return to the «Glacial Spored Hunter» for your rewards
+L|2|4.|Pyro Capped Hunter gives you 10 Enlightened Coins.
+L|2|5.|Pyro Capped Hunter gives you ILT Token of Luminance 250 Million Lum
+L|3|•|⟦KillTaskGlacialSporedThrungusWait⟧
+
+H2|Return to Kinoko
+L|1|1.|Return to «Kinoko» in «Baishi» at 49.4S, 62.4E, and hand him the three mushrooms.
+L|2|•|⟦BlazingMushroomTurnIn⟧
+L|2|•|⟦NeonMushroomTurnIn⟧
+L|2|•|⟦ShimmeringMushroomTurnIn⟧
+P|Each hand in gives:
+P|Kinoko gives you 10 Enlightened Coins.
+P|Kinoko gives you ILT Token of Luminance 250 Lum.
+
+H2|Dungeons &amp; Maps
+
+TH|Dungeon	Coordinates	Wiki Map	ACmaps
+TR|«Sporefire Hollow»	49.3S, 64.5e	--	--
+
+TR|«Caustic Undergrove»	49.3S, 64.5e	--	--
+
+TR|«Frostbloom Caverns»	49.3S, 64.5e	--	--
+TE
+
+H2|Rewards
+
+R|
+RK|Items|
+RI|«Enlightened_Coin» (x60)
+RI|«ILT_Token_of_Luminance» (x6)
+RE
+
+H2|Dialog
+P|⸨=== Opening Dialog ===⸩ ⸨Kinoko tells you, "Ah! A seeker of fortune... or folly? No matter, you've arrived just in time. I require ingredients of... delicate volatility."⸩ ⸨Kinoko tells you, "There are three mushrooms, rare and unruly things, that bloom only under the strangest of conditions. Guarded by the Thrungus Among Us."⸩ ⸨Pyro Capped Hunter tells you, "So, you wish to prove your Dedication to terminating the terrible ones? Well then. Track down and slay 100 Pyro Capped Thrungus for me, and I will reward you appropriately."⸩ ⸨Glacial Spored Hunter tells you, "So, you wish to prove your Dedication to terminating the terrible ones? Well then. Track down and slay 100 Glacial Spored Thrungus for me, and I will reward you appropriately."⸩ ⸨Pyro Capped Hunter tells you, "Excellent work, friend! You have slain many of the Pyro Capped Thungus! Allow me to reward you!"⸩ ⸨Caustic Hunter tells you, "Excellent work, friend! You have slain many of the Pyro Capped Thungus! Allow me to reward you!"⸩ ⸨Glacial Spored Hunter tells you, "Excellent work, friend! You have slain many of the Pyro Capped Thungus! Allow me to reward you!"⸩ ⸨You found one! These are quite delicious. Spicy, but not too spicy. Ill use this in a soup!⸩ ⸨You found one! I hope you were careful, these release a cloud of poisonous spores when crushed⸩ ⸨You found one! These are known for their ability to boost immunity to cold-based attacks.⸩</Wiki>
     </Quest>
     <Quest name="Augmented Swarm Demon KT" link="" startTown="" questGiver="" repeatable="true" repeatNote="12hr" cooldownHours="12" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>KillTaskAugmentedSwarmDemonWait</Flag>
         <Flag>KillTaskAugmentedSwarmDemon</Flag>
+        <Wiki page="Augmented Swarm Demon Kill Task">P|The Augmented Swarm Demon kill task NPC can be found in Eastwatch.</Wiki>
     </Quest>
     <Quest name="Swarthy Mattekar Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="3" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>SwarthyMattekarKillTask</Flag>
@@ -60892,6 +61569,130 @@ L|1||Completing Kill Task⸩</Wiki>
     <Quest name="Drudge Mystic Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="720hr" cooldownHours="720" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>DrudgeMysticKillTask</Flag>
         <Flag>DrudgeMysticKillCount</Flag>
+        <Wiki page="Monthly Other Game Hunter">H2|Overview
+P|Speak to «Pand, The Other Game Hunter» each month to receive a new group of kill tasks.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Pand will tell you the creatures he has currently tagged to test your skill.
+L|1|2.|Kill Pand's tagged creatures.
+L|1|3.|Return to him to receive your «#Rewards¦rewards».
+
+H3|Kill Tasks
+TH|Group 1	
+TR|Creatures	Count
+TR|* «Timber Siraluun» ** ⟦TimberSiraluunKillCount⟧ ** ⟦TimberSiraluunKillTask⟧	35
+TR|* «Slithayr Eye Stalk» ** ⟦SlithayrEyeStalkKillCount⟧ ** ⟦SlithayrEyeStalkKillTask⟧	35
+TR|* «Invading Copper Cog Knight» ** ⟦InvadingCopperCogKnightKillCount⟧ ** ⟦InvadingCopperCogKnightKillTask⟧	25
+TR|* «Chicken» ** ⟦LittleChickenKillCount⟧ ** ⟦LittleChickenKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT1Completions⟧ * Complete All ** ⟦AllMonthlyKTs1⟧
+TE
+TH|Group 2	
+TR|Creatures	Count
+TR|* «Kithless Siraluun» ** ⟦KithlessSiraluunKillCount⟧ ** ⟦KithlessSiraluunKillTask⟧	50
+TR|* «Black Phyntos Swarm» ** ⟦BlackPhyntosSwarmKillCount⟧ ** ⟦BlackPhyntosSwarmKillTask⟧	25
+TR|* «Contagion Rat» ** ⟦ContagionRatKillCount⟧ ** ⟦ContagionRatKillTask⟧	35
+TR|* «Carrion Shreth» ** ⟦CarrionShrethKillCount⟧ ** ⟦CarrionShrethKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT2Completions⟧ * Complete All ** ⟦AllMonthlyKTs2⟧
+TE
+TH|Group 3	
+TR|Creatures	Count
+TR|* «Badlands Siraluun» ** ⟦BadlandsSiraluunKillCount⟧ ** ⟦BadlandsSiraluunKillTask⟧	40
+TR|* «Ancient Diamond Golem» ** ⟦AncientDiamondGolemKillCount⟧ ** ⟦AncientDiamondGolemKillTask⟧	25
+TR|* «Dark Zefir» ** ⟦DarkZefirKillCount⟧ ** ⟦DarkZefirKillTask⟧	30
+TR|* «Drudge Mystic» ** ⟦DrudgeMysticKillCount⟧ ** ⟦DrudgeMysticKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT3Completions⟧ * Complete All ** ⟦AllMonthlyKTs3⟧
+TE
+TH|Group 4	
+TR|Creatures	Count
+TR|* «Tidal Siraluun» ** ⟦TidalSiraluunKillCount⟧ ** ⟦TidalSiraluunKillTask⟧	40
+TR|* «Copper Golem» ** ⟦CopperGolemKillCount⟧ ** ⟦CopperGolemKillTask⟧	25
+TR|* «Dusk Zefir» ** ⟦DuskZefirKillCount⟧ ** ⟦DuskZefirKillTask⟧	30
+TR|* «Murk Drudge» ** ⟦DrudgeMurkKillCount⟧ ** ⟦DrudgeMurkKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT4Completions⟧ * Complete All ** ⟦AllMonthlyKTs4⟧
+TE
+TH|Group 5	
+TR|Creatures	Count
+TR|* «Mud Golem» ** ⟦MudGolemKillCount⟧ ** ⟦MudGolemKillTask⟧	35
+TR|* «Marsh Siraluun» ** ⟦MarshSiraluunKillCount⟧ ** ⟦MarshSiraluunKillTask⟧	25
+TR|* «Malevolent Zefir» ** ⟦MalevolentZefirKillCount⟧ ** ⟦MalevolentZefirKillTask⟧	25
+TR|* «Drudge Bloodletter» ** ⟦DrudgeBloodletterKillCount⟧ ** ⟦DrudgeBloodletterKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT5Completions⟧ * Complete All ** ⟦AllMonthlyKTs5⟧
+TE
+TH|Group 6	
+TR|Creatures	Count
+TR|* «Untamed Siraluun» ** ⟦UntamedSiraluunKillCount⟧ ** ⟦UntamedSiraluunKillTask⟧	25
+TR|* «Limestone Golem» ** ⟦LimestoneGolemKillCount⟧ ** ⟦LimestoneGolemKillTask⟧	35
+TR|* «Jibrit Zefir» ** ⟦JibritZefirKillCount⟧ ** ⟦JibritZefirKillTask⟧	25
+TR|* «Gloom Drudge» ** ⟦DrudgeGloomKillCount⟧ ** ⟦DrudgeGloomKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT6Completions⟧ * Complete All ** ⟦AllMonthlyKTs6⟧
+TE
+TH|Group 7	
+TR|Creatures	Count
+TR|* «Grave Rat» ** ⟦GraveRatM7KillCount⟧ ** ⟦GraveRatM7KillTask⟧	?
+TR|* «Occult Child» ** ⟦OccultChildM7KillCount⟧ ** ⟦OccultChildM7KillTask⟧	?
+TR|* «Snow Tusker» ** ⟦SnowTuskerM7KillCount⟧ ** ⟦SnowTuskerM7KillTask⟧	?
+TR|* «Tuskie Gunner» ** ⟦TuskieGunnerM7KillCount⟧ ** ⟦TuskieGunnerM7KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT7Completions⟧ * Complete All ** ⟦AllMonthlyKTs7⟧
+TE
+
+TH|Group 8	
+TR|Creatures	Count
+TR|* «Shambling Undead Ruschk» ** ⟦ShamblingUndeadRuschkM8KillCount⟧ ** ⟦ShamblingUndeadRuschkM8KillTask⟧	25
+TR|* «Portobello Thrungus» ** ⟦PortobelloThrungusM8KillCount⟧ ** ⟦PortobelloThrungusM8KillTask⟧	50
+TR|* «Sand Lurker» ** ⟦SandLurkerM8KillCount⟧ ** ⟦SandLurkerM8KillTask⟧	40
+TR|* «Guardian Armoredillo» ** ⟦GuardianArmoredilloM8KillCount⟧ ** ⟦GuardianArmoredilloM8KillTask⟧	35
+TR|* Complete One **⟦MonthlyKT8Completions⟧ * Complete All ** ⟦AllMonthlyKTs8⟧
+TE
+
+TH|Group 9	
+TR|Creatures	Count
+TR|* «Green Phyntos Wasp» ** ⟦GreenPhyntosWaspM9KillCount⟧ ** ⟦GreenPhyntosWaspM9KillTask⟧	?
+TR|* «Hea Itealuan» ** ⟦HeaItealuanM9KillCount⟧ ** ⟦HeaItealuanM9KillTask⟧	?
+TR|* «Olthoi Lancer» ** ⟦OlthoiLancerM9KillCount⟧ ** ⟦OlthoiLancerM9KillTask⟧	?
+TR|* «Wave Golem» ** ⟦WaveGolemM9KillCount⟧ ** ⟦WaveGolemM9KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT9Completions⟧ * Complete All ** ⟦AllMonthlyKTs9⟧
+TE
+
+TH|Group 10	
+TR|Creatures	Count
+TR|* «Biaka» ** ⟦BiakaM10KillCount⟧ ** ⟦BiakaM10KillTask⟧	?
+TR|* «Island Armoredillo» ** ⟦IslandArmoredilloM10KillCount⟧ ** ⟦IslandArmoredilloM10KillTask⟧	?
+TR|* «Magma Golem» ** ⟦MagmaGolemM10KillCount⟧ ** ⟦MagmaGolemM10KillTask⟧	?
+TR|* «Putrid Moarsman» ** ⟦PutridMoarsmanM10KillCount⟧ ** ⟦PutridMoarsmanM10KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT10Completions⟧ * Complete All ** ⟦AllMonthlyKTs10⟧
+TE
+
+TH|Group 11	
+TR|Creatures	Count
+TR|* «Gigas Raider» ** ⟦GigasRaiderM11KillCount⟧ ** ⟦GigasRaiderM11KillTask⟧	50
+TR|* «Spectral Bloodmage» ** ⟦SpectralBloodmageM11KillCount⟧ ** ⟦SpectralBloodmageM11KillTask⟧	25
+TR|* «Siessa Sclavus Soldier» ** ⟦SiessaSclavusSoldierM11KillCount⟧ ** ⟦SiessaSclavusSoldierM11KillTask⟧	35
+TR|* «Uber Penguin» ** ⟦UberPenguinM11KillCount⟧ ** ⟦UberPenguinM11KillTask⟧	40
+TR|* Complete One **⟦MonthlyKT11Completions⟧ * Complete All ** ⟦AllMonthlyKTs11⟧
+TE
+TH|Group 12	
+TR|Creatures	Count
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* Complete One **⟦MonthlyKT12Completions⟧ * Complete All ** ⟦AllMonthlyKTs12⟧
+TE
+
+H2|Dungeons &amp; Maps
+P|No quest dungeons.
+
+H2|Rewards
+
+R|Complete kill task
+RK|Items|
+RI|«Enlightenment Token»
+RE
+
+H2|Dialog
+H3|Opening Dialog
+
+H3|Completing a Kill Task</Wiki>
     </Quest>
     <Quest name="Tremendous Monouga Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="3" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>TremendousMonougaKillTask</Flag>
@@ -60914,10 +61715,158 @@ L|1||Completing Kill Task⸩</Wiki>
     <Quest name="Dark Zefir Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="720hr" cooldownHours="720" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>DarkZefirKillTask</Flag>
         <Flag>DarkZefirKillCount</Flag>
+        <Wiki page="Monthly Other Game Hunter">H2|Overview
+P|Speak to «Pand, The Other Game Hunter» each month to receive a new group of kill tasks.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Pand will tell you the creatures he has currently tagged to test your skill.
+L|1|2.|Kill Pand's tagged creatures.
+L|1|3.|Return to him to receive your «#Rewards¦rewards».
+
+H3|Kill Tasks
+TH|Group 1	
+TR|Creatures	Count
+TR|* «Timber Siraluun» ** ⟦TimberSiraluunKillCount⟧ ** ⟦TimberSiraluunKillTask⟧	35
+TR|* «Slithayr Eye Stalk» ** ⟦SlithayrEyeStalkKillCount⟧ ** ⟦SlithayrEyeStalkKillTask⟧	35
+TR|* «Invading Copper Cog Knight» ** ⟦InvadingCopperCogKnightKillCount⟧ ** ⟦InvadingCopperCogKnightKillTask⟧	25
+TR|* «Chicken» ** ⟦LittleChickenKillCount⟧ ** ⟦LittleChickenKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT1Completions⟧ * Complete All ** ⟦AllMonthlyKTs1⟧
+TE
+TH|Group 2	
+TR|Creatures	Count
+TR|* «Kithless Siraluun» ** ⟦KithlessSiraluunKillCount⟧ ** ⟦KithlessSiraluunKillTask⟧	50
+TR|* «Black Phyntos Swarm» ** ⟦BlackPhyntosSwarmKillCount⟧ ** ⟦BlackPhyntosSwarmKillTask⟧	25
+TR|* «Contagion Rat» ** ⟦ContagionRatKillCount⟧ ** ⟦ContagionRatKillTask⟧	35
+TR|* «Carrion Shreth» ** ⟦CarrionShrethKillCount⟧ ** ⟦CarrionShrethKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT2Completions⟧ * Complete All ** ⟦AllMonthlyKTs2⟧
+TE
+TH|Group 3	
+TR|Creatures	Count
+TR|* «Badlands Siraluun» ** ⟦BadlandsSiraluunKillCount⟧ ** ⟦BadlandsSiraluunKillTask⟧	40
+TR|* «Ancient Diamond Golem» ** ⟦AncientDiamondGolemKillCount⟧ ** ⟦AncientDiamondGolemKillTask⟧	25
+TR|* «Dark Zefir» ** ⟦DarkZefirKillCount⟧ ** ⟦DarkZefirKillTask⟧	30
+TR|* «Drudge Mystic» ** ⟦DrudgeMysticKillCount⟧ ** ⟦DrudgeMysticKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT3Completions⟧ * Complete All ** ⟦AllMonthlyKTs3⟧
+TE
+TH|Group 4	
+TR|Creatures	Count
+TR|* «Tidal Siraluun» ** ⟦TidalSiraluunKillCount⟧ ** ⟦TidalSiraluunKillTask⟧	40
+TR|* «Copper Golem» ** ⟦CopperGolemKillCount⟧ ** ⟦CopperGolemKillTask⟧	25
+TR|* «Dusk Zefir» ** ⟦DuskZefirKillCount⟧ ** ⟦DuskZefirKillTask⟧	30
+TR|* «Murk Drudge» ** ⟦DrudgeMurkKillCount⟧ ** ⟦DrudgeMurkKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT4Completions⟧ * Complete All ** ⟦AllMonthlyKTs4⟧
+TE
+TH|Group 5	
+TR|Creatures	Count
+TR|* «Mud Golem» ** ⟦MudGolemKillCount⟧ ** ⟦MudGolemKillTask⟧	35
+TR|* «Marsh Siraluun» ** ⟦MarshSiraluunKillCount⟧ ** ⟦MarshSiraluunKillTask⟧	25
+TR|* «Malevolent Zefir» ** ⟦MalevolentZefirKillCount⟧ ** ⟦MalevolentZefirKillTask⟧	25
+TR|* «Drudge Bloodletter» ** ⟦DrudgeBloodletterKillCount⟧ ** ⟦DrudgeBloodletterKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT5Completions⟧ * Complete All ** ⟦AllMonthlyKTs5⟧
+TE
+TH|Group 6	
+TR|Creatures	Count
+TR|* «Untamed Siraluun» ** ⟦UntamedSiraluunKillCount⟧ ** ⟦UntamedSiraluunKillTask⟧	25
+TR|* «Limestone Golem» ** ⟦LimestoneGolemKillCount⟧ ** ⟦LimestoneGolemKillTask⟧	35
+TR|* «Jibrit Zefir» ** ⟦JibritZefirKillCount⟧ ** ⟦JibritZefirKillTask⟧	25
+TR|* «Gloom Drudge» ** ⟦DrudgeGloomKillCount⟧ ** ⟦DrudgeGloomKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT6Completions⟧ * Complete All ** ⟦AllMonthlyKTs6⟧
+TE
+TH|Group 7	
+TR|Creatures	Count
+TR|* «Grave Rat» ** ⟦GraveRatM7KillCount⟧ ** ⟦GraveRatM7KillTask⟧	?
+TR|* «Occult Child» ** ⟦OccultChildM7KillCount⟧ ** ⟦OccultChildM7KillTask⟧	?
+TR|* «Snow Tusker» ** ⟦SnowTuskerM7KillCount⟧ ** ⟦SnowTuskerM7KillTask⟧	?
+TR|* «Tuskie Gunner» ** ⟦TuskieGunnerM7KillCount⟧ ** ⟦TuskieGunnerM7KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT7Completions⟧ * Complete All ** ⟦AllMonthlyKTs7⟧
+TE
+
+TH|Group 8	
+TR|Creatures	Count
+TR|* «Shambling Undead Ruschk» ** ⟦ShamblingUndeadRuschkM8KillCount⟧ ** ⟦ShamblingUndeadRuschkM8KillTask⟧	25
+TR|* «Portobello Thrungus» ** ⟦PortobelloThrungusM8KillCount⟧ ** ⟦PortobelloThrungusM8KillTask⟧	50
+TR|* «Sand Lurker» ** ⟦SandLurkerM8KillCount⟧ ** ⟦SandLurkerM8KillTask⟧	40
+TR|* «Guardian Armoredillo» ** ⟦GuardianArmoredilloM8KillCount⟧ ** ⟦GuardianArmoredilloM8KillTask⟧	35
+TR|* Complete One **⟦MonthlyKT8Completions⟧ * Complete All ** ⟦AllMonthlyKTs8⟧
+TE
+
+TH|Group 9	
+TR|Creatures	Count
+TR|* «Green Phyntos Wasp» ** ⟦GreenPhyntosWaspM9KillCount⟧ ** ⟦GreenPhyntosWaspM9KillTask⟧	?
+TR|* «Hea Itealuan» ** ⟦HeaItealuanM9KillCount⟧ ** ⟦HeaItealuanM9KillTask⟧	?
+TR|* «Olthoi Lancer» ** ⟦OlthoiLancerM9KillCount⟧ ** ⟦OlthoiLancerM9KillTask⟧	?
+TR|* «Wave Golem» ** ⟦WaveGolemM9KillCount⟧ ** ⟦WaveGolemM9KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT9Completions⟧ * Complete All ** ⟦AllMonthlyKTs9⟧
+TE
+
+TH|Group 10	
+TR|Creatures	Count
+TR|* «Biaka» ** ⟦BiakaM10KillCount⟧ ** ⟦BiakaM10KillTask⟧	?
+TR|* «Island Armoredillo» ** ⟦IslandArmoredilloM10KillCount⟧ ** ⟦IslandArmoredilloM10KillTask⟧	?
+TR|* «Magma Golem» ** ⟦MagmaGolemM10KillCount⟧ ** ⟦MagmaGolemM10KillTask⟧	?
+TR|* «Putrid Moarsman» ** ⟦PutridMoarsmanM10KillCount⟧ ** ⟦PutridMoarsmanM10KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT10Completions⟧ * Complete All ** ⟦AllMonthlyKTs10⟧
+TE
+
+TH|Group 11	
+TR|Creatures	Count
+TR|* «Gigas Raider» ** ⟦GigasRaiderM11KillCount⟧ ** ⟦GigasRaiderM11KillTask⟧	50
+TR|* «Spectral Bloodmage» ** ⟦SpectralBloodmageM11KillCount⟧ ** ⟦SpectralBloodmageM11KillTask⟧	25
+TR|* «Siessa Sclavus Soldier» ** ⟦SiessaSclavusSoldierM11KillCount⟧ ** ⟦SiessaSclavusSoldierM11KillTask⟧	35
+TR|* «Uber Penguin» ** ⟦UberPenguinM11KillCount⟧ ** ⟦UberPenguinM11KillTask⟧	40
+TR|* Complete One **⟦MonthlyKT11Completions⟧ * Complete All ** ⟦AllMonthlyKTs11⟧
+TE
+TH|Group 12	
+TR|Creatures	Count
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* Complete One **⟦MonthlyKT12Completions⟧ * Complete All ** ⟦AllMonthlyKTs12⟧
+TE
+
+H2|Dungeons &amp; Maps
+P|No quest dungeons.
+
+H2|Rewards
+
+R|Complete kill task
+RK|Items|
+RI|«Enlightenment Token»
+RE
+
+H2|Dialog
+H3|Opening Dialog
+
+H3|Completing a Kill Task</Wiki>
     </Quest>
     <Quest name="Lich Oppressor Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>DarkGuardianKillTask</Flag>
         <Flag>DarkGuardianKillTaskStarted</Flag>
+        <Wiki page="Dark Guardian Kill Task">H2|Overview
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Speak with «Num» to receive your daily «Kill Task»
+L|2|•|⟦DarkGuardianKillTask⟧
+L|2|•|⟦DarkGuardianKillCount⟧
+L|2|•|⟦DarkGuardianKillTaskStarted⟧
+L|1|2.|Kill 15 «Dark Guardian»
+L|1|3.|Return to «Num» for your rewards.
+L|2|•|Note: These Dark Guardians are upgraded for custom ILT «Valley of Death» hunting. Proceed with caution. Also, «Num» will provide a different kill task each day.
+
+H2|Dungeons &amp; Maps
+P|No related dungeons.
+
+H2|Rewards
+
+R|
+RK|Items|
+RI|«Valley Monougat» (x15)
+RI|«Mythical Valley Key» (x2)
+RE
+
+H2|Dialog
+P|⸨=== Opening Dialog ===⸩ ⸨Num tells you, "Those Dark Guardian's continue to plague us. Blasted beasts, but you may just be strong enough."⸩ ⸨Num tells you, "Seek out 15 Dark Guardian's and kill them, return to me when you are finished with the bloody task."⸩ ⸨??⸩ ⸨Num tells you, "Those Dark Guardian's can be found anywhere in the Valley of Death."⸩</Wiki>
     </Quest>
     <Quest name="Vermis Shreth Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="7" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>VermisShrethKillTask</Flag>
@@ -60986,6 +61935,130 @@ H2|Dialog</Wiki>
     <Quest name="Badlands Siraluun Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="720hr" cooldownHours="720" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>BadlandsSiraluunKillTask</Flag>
         <Flag>BadlandsSiraluunKillCount</Flag>
+        <Wiki page="Monthly Other Game Hunter">H2|Overview
+P|Speak to «Pand, The Other Game Hunter» each month to receive a new group of kill tasks.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Pand will tell you the creatures he has currently tagged to test your skill.
+L|1|2.|Kill Pand's tagged creatures.
+L|1|3.|Return to him to receive your «#Rewards¦rewards».
+
+H3|Kill Tasks
+TH|Group 1	
+TR|Creatures	Count
+TR|* «Timber Siraluun» ** ⟦TimberSiraluunKillCount⟧ ** ⟦TimberSiraluunKillTask⟧	35
+TR|* «Slithayr Eye Stalk» ** ⟦SlithayrEyeStalkKillCount⟧ ** ⟦SlithayrEyeStalkKillTask⟧	35
+TR|* «Invading Copper Cog Knight» ** ⟦InvadingCopperCogKnightKillCount⟧ ** ⟦InvadingCopperCogKnightKillTask⟧	25
+TR|* «Chicken» ** ⟦LittleChickenKillCount⟧ ** ⟦LittleChickenKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT1Completions⟧ * Complete All ** ⟦AllMonthlyKTs1⟧
+TE
+TH|Group 2	
+TR|Creatures	Count
+TR|* «Kithless Siraluun» ** ⟦KithlessSiraluunKillCount⟧ ** ⟦KithlessSiraluunKillTask⟧	50
+TR|* «Black Phyntos Swarm» ** ⟦BlackPhyntosSwarmKillCount⟧ ** ⟦BlackPhyntosSwarmKillTask⟧	25
+TR|* «Contagion Rat» ** ⟦ContagionRatKillCount⟧ ** ⟦ContagionRatKillTask⟧	35
+TR|* «Carrion Shreth» ** ⟦CarrionShrethKillCount⟧ ** ⟦CarrionShrethKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT2Completions⟧ * Complete All ** ⟦AllMonthlyKTs2⟧
+TE
+TH|Group 3	
+TR|Creatures	Count
+TR|* «Badlands Siraluun» ** ⟦BadlandsSiraluunKillCount⟧ ** ⟦BadlandsSiraluunKillTask⟧	40
+TR|* «Ancient Diamond Golem» ** ⟦AncientDiamondGolemKillCount⟧ ** ⟦AncientDiamondGolemKillTask⟧	25
+TR|* «Dark Zefir» ** ⟦DarkZefirKillCount⟧ ** ⟦DarkZefirKillTask⟧	30
+TR|* «Drudge Mystic» ** ⟦DrudgeMysticKillCount⟧ ** ⟦DrudgeMysticKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT3Completions⟧ * Complete All ** ⟦AllMonthlyKTs3⟧
+TE
+TH|Group 4	
+TR|Creatures	Count
+TR|* «Tidal Siraluun» ** ⟦TidalSiraluunKillCount⟧ ** ⟦TidalSiraluunKillTask⟧	40
+TR|* «Copper Golem» ** ⟦CopperGolemKillCount⟧ ** ⟦CopperGolemKillTask⟧	25
+TR|* «Dusk Zefir» ** ⟦DuskZefirKillCount⟧ ** ⟦DuskZefirKillTask⟧	30
+TR|* «Murk Drudge» ** ⟦DrudgeMurkKillCount⟧ ** ⟦DrudgeMurkKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT4Completions⟧ * Complete All ** ⟦AllMonthlyKTs4⟧
+TE
+TH|Group 5	
+TR|Creatures	Count
+TR|* «Mud Golem» ** ⟦MudGolemKillCount⟧ ** ⟦MudGolemKillTask⟧	35
+TR|* «Marsh Siraluun» ** ⟦MarshSiraluunKillCount⟧ ** ⟦MarshSiraluunKillTask⟧	25
+TR|* «Malevolent Zefir» ** ⟦MalevolentZefirKillCount⟧ ** ⟦MalevolentZefirKillTask⟧	25
+TR|* «Drudge Bloodletter» ** ⟦DrudgeBloodletterKillCount⟧ ** ⟦DrudgeBloodletterKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT5Completions⟧ * Complete All ** ⟦AllMonthlyKTs5⟧
+TE
+TH|Group 6	
+TR|Creatures	Count
+TR|* «Untamed Siraluun» ** ⟦UntamedSiraluunKillCount⟧ ** ⟦UntamedSiraluunKillTask⟧	25
+TR|* «Limestone Golem» ** ⟦LimestoneGolemKillCount⟧ ** ⟦LimestoneGolemKillTask⟧	35
+TR|* «Jibrit Zefir» ** ⟦JibritZefirKillCount⟧ ** ⟦JibritZefirKillTask⟧	25
+TR|* «Gloom Drudge» ** ⟦DrudgeGloomKillCount⟧ ** ⟦DrudgeGloomKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT6Completions⟧ * Complete All ** ⟦AllMonthlyKTs6⟧
+TE
+TH|Group 7	
+TR|Creatures	Count
+TR|* «Grave Rat» ** ⟦GraveRatM7KillCount⟧ ** ⟦GraveRatM7KillTask⟧	?
+TR|* «Occult Child» ** ⟦OccultChildM7KillCount⟧ ** ⟦OccultChildM7KillTask⟧	?
+TR|* «Snow Tusker» ** ⟦SnowTuskerM7KillCount⟧ ** ⟦SnowTuskerM7KillTask⟧	?
+TR|* «Tuskie Gunner» ** ⟦TuskieGunnerM7KillCount⟧ ** ⟦TuskieGunnerM7KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT7Completions⟧ * Complete All ** ⟦AllMonthlyKTs7⟧
+TE
+
+TH|Group 8	
+TR|Creatures	Count
+TR|* «Shambling Undead Ruschk» ** ⟦ShamblingUndeadRuschkM8KillCount⟧ ** ⟦ShamblingUndeadRuschkM8KillTask⟧	25
+TR|* «Portobello Thrungus» ** ⟦PortobelloThrungusM8KillCount⟧ ** ⟦PortobelloThrungusM8KillTask⟧	50
+TR|* «Sand Lurker» ** ⟦SandLurkerM8KillCount⟧ ** ⟦SandLurkerM8KillTask⟧	40
+TR|* «Guardian Armoredillo» ** ⟦GuardianArmoredilloM8KillCount⟧ ** ⟦GuardianArmoredilloM8KillTask⟧	35
+TR|* Complete One **⟦MonthlyKT8Completions⟧ * Complete All ** ⟦AllMonthlyKTs8⟧
+TE
+
+TH|Group 9	
+TR|Creatures	Count
+TR|* «Green Phyntos Wasp» ** ⟦GreenPhyntosWaspM9KillCount⟧ ** ⟦GreenPhyntosWaspM9KillTask⟧	?
+TR|* «Hea Itealuan» ** ⟦HeaItealuanM9KillCount⟧ ** ⟦HeaItealuanM9KillTask⟧	?
+TR|* «Olthoi Lancer» ** ⟦OlthoiLancerM9KillCount⟧ ** ⟦OlthoiLancerM9KillTask⟧	?
+TR|* «Wave Golem» ** ⟦WaveGolemM9KillCount⟧ ** ⟦WaveGolemM9KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT9Completions⟧ * Complete All ** ⟦AllMonthlyKTs9⟧
+TE
+
+TH|Group 10	
+TR|Creatures	Count
+TR|* «Biaka» ** ⟦BiakaM10KillCount⟧ ** ⟦BiakaM10KillTask⟧	?
+TR|* «Island Armoredillo» ** ⟦IslandArmoredilloM10KillCount⟧ ** ⟦IslandArmoredilloM10KillTask⟧	?
+TR|* «Magma Golem» ** ⟦MagmaGolemM10KillCount⟧ ** ⟦MagmaGolemM10KillTask⟧	?
+TR|* «Putrid Moarsman» ** ⟦PutridMoarsmanM10KillCount⟧ ** ⟦PutridMoarsmanM10KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT10Completions⟧ * Complete All ** ⟦AllMonthlyKTs10⟧
+TE
+
+TH|Group 11	
+TR|Creatures	Count
+TR|* «Gigas Raider» ** ⟦GigasRaiderM11KillCount⟧ ** ⟦GigasRaiderM11KillTask⟧	50
+TR|* «Spectral Bloodmage» ** ⟦SpectralBloodmageM11KillCount⟧ ** ⟦SpectralBloodmageM11KillTask⟧	25
+TR|* «Siessa Sclavus Soldier» ** ⟦SiessaSclavusSoldierM11KillCount⟧ ** ⟦SiessaSclavusSoldierM11KillTask⟧	35
+TR|* «Uber Penguin» ** ⟦UberPenguinM11KillCount⟧ ** ⟦UberPenguinM11KillTask⟧	40
+TR|* Complete One **⟦MonthlyKT11Completions⟧ * Complete All ** ⟦AllMonthlyKTs11⟧
+TE
+TH|Group 12	
+TR|Creatures	Count
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* Complete One **⟦MonthlyKT12Completions⟧ * Complete All ** ⟦AllMonthlyKTs12⟧
+TE
+
+H2|Dungeons &amp; Maps
+P|No quest dungeons.
+
+H2|Rewards
+
+R|Complete kill task
+RK|Items|
+RI|«Enlightenment Token»
+RE
+
+H2|Dialog
+H3|Opening Dialog
+
+H3|Completing a Kill Task</Wiki>
     </Quest>
     <Quest name="Winning Idol Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="7" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Winning Idol, Shiny Winning Idol" needsReview="false">
         <Flag>WinningIdolKillTask</Flag>
@@ -61000,6 +62073,130 @@ H2|Dialog</Wiki>
     <Quest name="Ancient Diamond Golem Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="720hr" cooldownHours="720" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>AncientDiamondGolemKillTask</Flag>
         <Flag>AncientDiamondGolemKillCount</Flag>
+        <Wiki page="Monthly Other Game Hunter">H2|Overview
+P|Speak to «Pand, The Other Game Hunter» each month to receive a new group of kill tasks.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Pand will tell you the creatures he has currently tagged to test your skill.
+L|1|2.|Kill Pand's tagged creatures.
+L|1|3.|Return to him to receive your «#Rewards¦rewards».
+
+H3|Kill Tasks
+TH|Group 1	
+TR|Creatures	Count
+TR|* «Timber Siraluun» ** ⟦TimberSiraluunKillCount⟧ ** ⟦TimberSiraluunKillTask⟧	35
+TR|* «Slithayr Eye Stalk» ** ⟦SlithayrEyeStalkKillCount⟧ ** ⟦SlithayrEyeStalkKillTask⟧	35
+TR|* «Invading Copper Cog Knight» ** ⟦InvadingCopperCogKnightKillCount⟧ ** ⟦InvadingCopperCogKnightKillTask⟧	25
+TR|* «Chicken» ** ⟦LittleChickenKillCount⟧ ** ⟦LittleChickenKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT1Completions⟧ * Complete All ** ⟦AllMonthlyKTs1⟧
+TE
+TH|Group 2	
+TR|Creatures	Count
+TR|* «Kithless Siraluun» ** ⟦KithlessSiraluunKillCount⟧ ** ⟦KithlessSiraluunKillTask⟧	50
+TR|* «Black Phyntos Swarm» ** ⟦BlackPhyntosSwarmKillCount⟧ ** ⟦BlackPhyntosSwarmKillTask⟧	25
+TR|* «Contagion Rat» ** ⟦ContagionRatKillCount⟧ ** ⟦ContagionRatKillTask⟧	35
+TR|* «Carrion Shreth» ** ⟦CarrionShrethKillCount⟧ ** ⟦CarrionShrethKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT2Completions⟧ * Complete All ** ⟦AllMonthlyKTs2⟧
+TE
+TH|Group 3	
+TR|Creatures	Count
+TR|* «Badlands Siraluun» ** ⟦BadlandsSiraluunKillCount⟧ ** ⟦BadlandsSiraluunKillTask⟧	40
+TR|* «Ancient Diamond Golem» ** ⟦AncientDiamondGolemKillCount⟧ ** ⟦AncientDiamondGolemKillTask⟧	25
+TR|* «Dark Zefir» ** ⟦DarkZefirKillCount⟧ ** ⟦DarkZefirKillTask⟧	30
+TR|* «Drudge Mystic» ** ⟦DrudgeMysticKillCount⟧ ** ⟦DrudgeMysticKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT3Completions⟧ * Complete All ** ⟦AllMonthlyKTs3⟧
+TE
+TH|Group 4	
+TR|Creatures	Count
+TR|* «Tidal Siraluun» ** ⟦TidalSiraluunKillCount⟧ ** ⟦TidalSiraluunKillTask⟧	40
+TR|* «Copper Golem» ** ⟦CopperGolemKillCount⟧ ** ⟦CopperGolemKillTask⟧	25
+TR|* «Dusk Zefir» ** ⟦DuskZefirKillCount⟧ ** ⟦DuskZefirKillTask⟧	30
+TR|* «Murk Drudge» ** ⟦DrudgeMurkKillCount⟧ ** ⟦DrudgeMurkKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT4Completions⟧ * Complete All ** ⟦AllMonthlyKTs4⟧
+TE
+TH|Group 5	
+TR|Creatures	Count
+TR|* «Mud Golem» ** ⟦MudGolemKillCount⟧ ** ⟦MudGolemKillTask⟧	35
+TR|* «Marsh Siraluun» ** ⟦MarshSiraluunKillCount⟧ ** ⟦MarshSiraluunKillTask⟧	25
+TR|* «Malevolent Zefir» ** ⟦MalevolentZefirKillCount⟧ ** ⟦MalevolentZefirKillTask⟧	25
+TR|* «Drudge Bloodletter» ** ⟦DrudgeBloodletterKillCount⟧ ** ⟦DrudgeBloodletterKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT5Completions⟧ * Complete All ** ⟦AllMonthlyKTs5⟧
+TE
+TH|Group 6	
+TR|Creatures	Count
+TR|* «Untamed Siraluun» ** ⟦UntamedSiraluunKillCount⟧ ** ⟦UntamedSiraluunKillTask⟧	25
+TR|* «Limestone Golem» ** ⟦LimestoneGolemKillCount⟧ ** ⟦LimestoneGolemKillTask⟧	35
+TR|* «Jibrit Zefir» ** ⟦JibritZefirKillCount⟧ ** ⟦JibritZefirKillTask⟧	25
+TR|* «Gloom Drudge» ** ⟦DrudgeGloomKillCount⟧ ** ⟦DrudgeGloomKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT6Completions⟧ * Complete All ** ⟦AllMonthlyKTs6⟧
+TE
+TH|Group 7	
+TR|Creatures	Count
+TR|* «Grave Rat» ** ⟦GraveRatM7KillCount⟧ ** ⟦GraveRatM7KillTask⟧	?
+TR|* «Occult Child» ** ⟦OccultChildM7KillCount⟧ ** ⟦OccultChildM7KillTask⟧	?
+TR|* «Snow Tusker» ** ⟦SnowTuskerM7KillCount⟧ ** ⟦SnowTuskerM7KillTask⟧	?
+TR|* «Tuskie Gunner» ** ⟦TuskieGunnerM7KillCount⟧ ** ⟦TuskieGunnerM7KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT7Completions⟧ * Complete All ** ⟦AllMonthlyKTs7⟧
+TE
+
+TH|Group 8	
+TR|Creatures	Count
+TR|* «Shambling Undead Ruschk» ** ⟦ShamblingUndeadRuschkM8KillCount⟧ ** ⟦ShamblingUndeadRuschkM8KillTask⟧	25
+TR|* «Portobello Thrungus» ** ⟦PortobelloThrungusM8KillCount⟧ ** ⟦PortobelloThrungusM8KillTask⟧	50
+TR|* «Sand Lurker» ** ⟦SandLurkerM8KillCount⟧ ** ⟦SandLurkerM8KillTask⟧	40
+TR|* «Guardian Armoredillo» ** ⟦GuardianArmoredilloM8KillCount⟧ ** ⟦GuardianArmoredilloM8KillTask⟧	35
+TR|* Complete One **⟦MonthlyKT8Completions⟧ * Complete All ** ⟦AllMonthlyKTs8⟧
+TE
+
+TH|Group 9	
+TR|Creatures	Count
+TR|* «Green Phyntos Wasp» ** ⟦GreenPhyntosWaspM9KillCount⟧ ** ⟦GreenPhyntosWaspM9KillTask⟧	?
+TR|* «Hea Itealuan» ** ⟦HeaItealuanM9KillCount⟧ ** ⟦HeaItealuanM9KillTask⟧	?
+TR|* «Olthoi Lancer» ** ⟦OlthoiLancerM9KillCount⟧ ** ⟦OlthoiLancerM9KillTask⟧	?
+TR|* «Wave Golem» ** ⟦WaveGolemM9KillCount⟧ ** ⟦WaveGolemM9KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT9Completions⟧ * Complete All ** ⟦AllMonthlyKTs9⟧
+TE
+
+TH|Group 10	
+TR|Creatures	Count
+TR|* «Biaka» ** ⟦BiakaM10KillCount⟧ ** ⟦BiakaM10KillTask⟧	?
+TR|* «Island Armoredillo» ** ⟦IslandArmoredilloM10KillCount⟧ ** ⟦IslandArmoredilloM10KillTask⟧	?
+TR|* «Magma Golem» ** ⟦MagmaGolemM10KillCount⟧ ** ⟦MagmaGolemM10KillTask⟧	?
+TR|* «Putrid Moarsman» ** ⟦PutridMoarsmanM10KillCount⟧ ** ⟦PutridMoarsmanM10KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT10Completions⟧ * Complete All ** ⟦AllMonthlyKTs10⟧
+TE
+
+TH|Group 11	
+TR|Creatures	Count
+TR|* «Gigas Raider» ** ⟦GigasRaiderM11KillCount⟧ ** ⟦GigasRaiderM11KillTask⟧	50
+TR|* «Spectral Bloodmage» ** ⟦SpectralBloodmageM11KillCount⟧ ** ⟦SpectralBloodmageM11KillTask⟧	25
+TR|* «Siessa Sclavus Soldier» ** ⟦SiessaSclavusSoldierM11KillCount⟧ ** ⟦SiessaSclavusSoldierM11KillTask⟧	35
+TR|* «Uber Penguin» ** ⟦UberPenguinM11KillCount⟧ ** ⟦UberPenguinM11KillTask⟧	40
+TR|* Complete One **⟦MonthlyKT11Completions⟧ * Complete All ** ⟦AllMonthlyKTs11⟧
+TE
+TH|Group 12	
+TR|Creatures	Count
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* Complete One **⟦MonthlyKT12Completions⟧ * Complete All ** ⟦AllMonthlyKTs12⟧
+TE
+
+H2|Dungeons &amp; Maps
+P|No quest dungeons.
+
+H2|Rewards
+
+R|Complete kill task
+RK|Items|
+RI|«Enlightenment Token»
+RE
+
+H2|Dialog
+H3|Opening Dialog
+
+H3|Completing a Kill Task</Wiki>
     </Quest>
     <Quest name="Aluvian Beef Kill Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="7" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>AluvianBeefCattleKillTask</Flag>
@@ -61128,6 +62325,10 @@ P|Carenzi Race Bookie gives you Grand Casino Key.</Wiki>
     <Quest name="Crafting Forges" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>CraftingForgeCompleted0710</Flag>
         <Flag>ForgeEssenceGiven1204</Flag>
+        <Wiki page="Crafting Forges">P|See:
+L|1|•|Level 40+: «Crafting Forges (Low)»
+L|1|•|Level 70+: «Crafting Forges (Mid)»
+L|1|•|Level 100+ «Crafting Forges (High)»</Wiki>
     </Quest>
     <Quest name="Infinite Leaftide Trick or Treat" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>DardanteTrickOrTreat</Flag>
@@ -61145,10 +62346,251 @@ P|Carenzi Race Bookie gives you Grand Casino Key.</Wiki>
         <Flag>SlithayrEyeStalkKillTask</Flag>
         <Flag>TimberSiraluunKillCount</Flag>
         <Flag>TimberSiraluunKillTask</Flag>
+        <Wiki page="Monthly Other Game Hunter">H2|Overview
+P|Speak to «Pand, The Other Game Hunter» each month to receive a new group of kill tasks.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Pand will tell you the creatures he has currently tagged to test your skill.
+L|1|2.|Kill Pand's tagged creatures.
+L|1|3.|Return to him to receive your «#Rewards¦rewards».
+
+H3|Kill Tasks
+TH|Group 1	
+TR|Creatures	Count
+TR|* «Timber Siraluun» ** ⟦TimberSiraluunKillCount⟧ ** ⟦TimberSiraluunKillTask⟧	35
+TR|* «Slithayr Eye Stalk» ** ⟦SlithayrEyeStalkKillCount⟧ ** ⟦SlithayrEyeStalkKillTask⟧	35
+TR|* «Invading Copper Cog Knight» ** ⟦InvadingCopperCogKnightKillCount⟧ ** ⟦InvadingCopperCogKnightKillTask⟧	25
+TR|* «Chicken» ** ⟦LittleChickenKillCount⟧ ** ⟦LittleChickenKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT1Completions⟧ * Complete All ** ⟦AllMonthlyKTs1⟧
+TE
+TH|Group 2	
+TR|Creatures	Count
+TR|* «Kithless Siraluun» ** ⟦KithlessSiraluunKillCount⟧ ** ⟦KithlessSiraluunKillTask⟧	50
+TR|* «Black Phyntos Swarm» ** ⟦BlackPhyntosSwarmKillCount⟧ ** ⟦BlackPhyntosSwarmKillTask⟧	25
+TR|* «Contagion Rat» ** ⟦ContagionRatKillCount⟧ ** ⟦ContagionRatKillTask⟧	35
+TR|* «Carrion Shreth» ** ⟦CarrionShrethKillCount⟧ ** ⟦CarrionShrethKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT2Completions⟧ * Complete All ** ⟦AllMonthlyKTs2⟧
+TE
+TH|Group 3	
+TR|Creatures	Count
+TR|* «Badlands Siraluun» ** ⟦BadlandsSiraluunKillCount⟧ ** ⟦BadlandsSiraluunKillTask⟧	40
+TR|* «Ancient Diamond Golem» ** ⟦AncientDiamondGolemKillCount⟧ ** ⟦AncientDiamondGolemKillTask⟧	25
+TR|* «Dark Zefir» ** ⟦DarkZefirKillCount⟧ ** ⟦DarkZefirKillTask⟧	30
+TR|* «Drudge Mystic» ** ⟦DrudgeMysticKillCount⟧ ** ⟦DrudgeMysticKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT3Completions⟧ * Complete All ** ⟦AllMonthlyKTs3⟧
+TE
+TH|Group 4	
+TR|Creatures	Count
+TR|* «Tidal Siraluun» ** ⟦TidalSiraluunKillCount⟧ ** ⟦TidalSiraluunKillTask⟧	40
+TR|* «Copper Golem» ** ⟦CopperGolemKillCount⟧ ** ⟦CopperGolemKillTask⟧	25
+TR|* «Dusk Zefir» ** ⟦DuskZefirKillCount⟧ ** ⟦DuskZefirKillTask⟧	30
+TR|* «Murk Drudge» ** ⟦DrudgeMurkKillCount⟧ ** ⟦DrudgeMurkKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT4Completions⟧ * Complete All ** ⟦AllMonthlyKTs4⟧
+TE
+TH|Group 5	
+TR|Creatures	Count
+TR|* «Mud Golem» ** ⟦MudGolemKillCount⟧ ** ⟦MudGolemKillTask⟧	35
+TR|* «Marsh Siraluun» ** ⟦MarshSiraluunKillCount⟧ ** ⟦MarshSiraluunKillTask⟧	25
+TR|* «Malevolent Zefir» ** ⟦MalevolentZefirKillCount⟧ ** ⟦MalevolentZefirKillTask⟧	25
+TR|* «Drudge Bloodletter» ** ⟦DrudgeBloodletterKillCount⟧ ** ⟦DrudgeBloodletterKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT5Completions⟧ * Complete All ** ⟦AllMonthlyKTs5⟧
+TE
+TH|Group 6	
+TR|Creatures	Count
+TR|* «Untamed Siraluun» ** ⟦UntamedSiraluunKillCount⟧ ** ⟦UntamedSiraluunKillTask⟧	25
+TR|* «Limestone Golem» ** ⟦LimestoneGolemKillCount⟧ ** ⟦LimestoneGolemKillTask⟧	35
+TR|* «Jibrit Zefir» ** ⟦JibritZefirKillCount⟧ ** ⟦JibritZefirKillTask⟧	25
+TR|* «Gloom Drudge» ** ⟦DrudgeGloomKillCount⟧ ** ⟦DrudgeGloomKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT6Completions⟧ * Complete All ** ⟦AllMonthlyKTs6⟧
+TE
+TH|Group 7	
+TR|Creatures	Count
+TR|* «Grave Rat» ** ⟦GraveRatM7KillCount⟧ ** ⟦GraveRatM7KillTask⟧	?
+TR|* «Occult Child» ** ⟦OccultChildM7KillCount⟧ ** ⟦OccultChildM7KillTask⟧	?
+TR|* «Snow Tusker» ** ⟦SnowTuskerM7KillCount⟧ ** ⟦SnowTuskerM7KillTask⟧	?
+TR|* «Tuskie Gunner» ** ⟦TuskieGunnerM7KillCount⟧ ** ⟦TuskieGunnerM7KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT7Completions⟧ * Complete All ** ⟦AllMonthlyKTs7⟧
+TE
+
+TH|Group 8	
+TR|Creatures	Count
+TR|* «Shambling Undead Ruschk» ** ⟦ShamblingUndeadRuschkM8KillCount⟧ ** ⟦ShamblingUndeadRuschkM8KillTask⟧	25
+TR|* «Portobello Thrungus» ** ⟦PortobelloThrungusM8KillCount⟧ ** ⟦PortobelloThrungusM8KillTask⟧	50
+TR|* «Sand Lurker» ** ⟦SandLurkerM8KillCount⟧ ** ⟦SandLurkerM8KillTask⟧	40
+TR|* «Guardian Armoredillo» ** ⟦GuardianArmoredilloM8KillCount⟧ ** ⟦GuardianArmoredilloM8KillTask⟧	35
+TR|* Complete One **⟦MonthlyKT8Completions⟧ * Complete All ** ⟦AllMonthlyKTs8⟧
+TE
+
+TH|Group 9	
+TR|Creatures	Count
+TR|* «Green Phyntos Wasp» ** ⟦GreenPhyntosWaspM9KillCount⟧ ** ⟦GreenPhyntosWaspM9KillTask⟧	?
+TR|* «Hea Itealuan» ** ⟦HeaItealuanM9KillCount⟧ ** ⟦HeaItealuanM9KillTask⟧	?
+TR|* «Olthoi Lancer» ** ⟦OlthoiLancerM9KillCount⟧ ** ⟦OlthoiLancerM9KillTask⟧	?
+TR|* «Wave Golem» ** ⟦WaveGolemM9KillCount⟧ ** ⟦WaveGolemM9KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT9Completions⟧ * Complete All ** ⟦AllMonthlyKTs9⟧
+TE
+
+TH|Group 10	
+TR|Creatures	Count
+TR|* «Biaka» ** ⟦BiakaM10KillCount⟧ ** ⟦BiakaM10KillTask⟧	?
+TR|* «Island Armoredillo» ** ⟦IslandArmoredilloM10KillCount⟧ ** ⟦IslandArmoredilloM10KillTask⟧	?
+TR|* «Magma Golem» ** ⟦MagmaGolemM10KillCount⟧ ** ⟦MagmaGolemM10KillTask⟧	?
+TR|* «Putrid Moarsman» ** ⟦PutridMoarsmanM10KillCount⟧ ** ⟦PutridMoarsmanM10KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT10Completions⟧ * Complete All ** ⟦AllMonthlyKTs10⟧
+TE
+
+TH|Group 11	
+TR|Creatures	Count
+TR|* «Gigas Raider» ** ⟦GigasRaiderM11KillCount⟧ ** ⟦GigasRaiderM11KillTask⟧	50
+TR|* «Spectral Bloodmage» ** ⟦SpectralBloodmageM11KillCount⟧ ** ⟦SpectralBloodmageM11KillTask⟧	25
+TR|* «Siessa Sclavus Soldier» ** ⟦SiessaSclavusSoldierM11KillCount⟧ ** ⟦SiessaSclavusSoldierM11KillTask⟧	35
+TR|* «Uber Penguin» ** ⟦UberPenguinM11KillCount⟧ ** ⟦UberPenguinM11KillTask⟧	40
+TR|* Complete One **⟦MonthlyKT11Completions⟧ * Complete All ** ⟦AllMonthlyKTs11⟧
+TE
+TH|Group 12	
+TR|Creatures	Count
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* Complete One **⟦MonthlyKT12Completions⟧ * Complete All ** ⟦AllMonthlyKTs12⟧
+TE
+
+H2|Dungeons &amp; Maps
+P|No quest dungeons.
+
+H2|Rewards
+
+R|Complete kill task
+RK|Items|
+RI|«Enlightenment Token»
+RE
+
+H2|Dialog
+H3|Opening Dialog
+
+H3|Completing a Kill Task</Wiki>
     </Quest>
     <Quest name="XP Augmentation" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>LesserBenedictionAug</Flag>
         <Flag>LumAugSkillQuest</Flag>
+        <Wiki page="XP Augmentation">H2|Overview
+P|These gems provide unique ways to enhance your characters. By completing a quest to acquire a gem and paying an experience point cost, you can add a new permanent ability to your character. These gems are a new form of character advancement for the most powerful heroes in Dereth, and can only be found in the Throne of Destiny expansion pack.
+P|To acquire an Augmentation, you first need to obtain a «Blank Augmentation Gem». Once you've found one of these, bring it to one of the NPCs listed below. Each NPC carries a different Augmentation Gem, which he or she will exchange for a Blank Gem or one of the other Augmentation Gems.
+P|Once you have the Augmentation Gem you want, and enough unassigned experience points to pay for it, simply use the Gem and the new Augmentation will be added to your character! Some types of Gems can be used more than once to further increase your new ability, others can only be used one time. You can always open your «Status Panels¦Character Information panel» to see which Augmentations your character has acquired.
+
+L|1|•|In addition to the standard augmentations listed below, there are also new «Luminance Augmentation»s for players over level 200+.
+
+L|1|•|you will need 54 total aug gems and ~84 Billion XP to get every augmentation since you start with one.
+
+H2|Getting Augmentation Items
+H3|Blank Augmentation Gem Quests
+P|The Sir Bellas quest is the traditional quest for the blank gem and is also the easiest to complete.
+
+L|1|•|«Aug Gem: Diemos»
+L|1|•|«Aug Gem: Luminance»
+L|1|•|«Aug Gem: Sir Bellas»
+L|1|•|«Aug Gem: Society»
+L|1|•|«Aug Gem: Farmer Noah»
+L|1|•|«Stipends»
+
+H3|Exchanging Augmentation Items
+P|«Blank Augmentation Gem»s are treated the same way as non-blank ones, so if you turn one in only to find that you cannot use it you can still give it to any trainer in exchange for the desired augmentation. Alternatively, you can return any augmentation gem to «Donatello Linante» («Silyun») or «Arianna the Adept» («Bandit Castle») to receive a «Blank Augmentation Gem».
+
+H2|Augmentation Items by Enhancement
+P|Below is a full listing of possible augmentation gem usage. There is no limit to the number of augmentations you can get. You are only limited by the amount of experience you have to spend. Note that each character race begins with one free augmentation. See «Character Races» for more details.
+
+H3|Burden and Pack Slots
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Might of the Seventh Mule»	+20% burden capacity	1 billion	5 times	«Husoon»	«Zaikhal»
+TR|«Shadow of the Seventh Mule»	Eighth pack slot - (When you acquire this augmentation you will need to use a portal, relog, or buy/pick up another pack for the extra pack slot to show up as part of your inventory.)	4 billion	No	«Dumida bint Ruminre»	«Zaikhal»
+TR|«Infused War Magic»	You no longer need any «Foci» or component to cast «War Magic» spells, though you still require scarabs and tapers. **(Foci of Strife)**	2 billion	No	«Raphel Detante»	«Silyun»
+TR|«Infused Life Magic»	You no longer need any «Foci» or component to cast «Life Magic» spells, though you still require scarabs and tapers. **(Foci of Verdancy)**	2 billion	No	«Akemi Fei»	«Hebian-To»
+TR|«Infused Item Magic»	You no longer need any «Foci» or component to cast «Item Magic» spells, though you still require scarabs and tapers. **(Foci of Artifice)**	2 billion	No	«Gan Fo»	«Hebian-To»
+TR|«Infused Creature Magic»	You no longer need any «Foci» or component to cast «Creature Magic» spells, though you still require scarabs and tapers. **(Foci of Enchantment)**	2 billion	No	«Gustuv Lansdown»	«Cragstone»
+TR|«Infused Void Magic»	You no longer need any «Foci» or component to cast «Void Magic» spells, though you still require scarabs and tapers. **(Foci of Shadow)**	2 billion	No	«Morathe»	«Candeth Keep»
+TE
+
+H3|Death Penalties
+P|These augmentations **do not** apply to «Player Killer» deaths. Enduring Enchantment does apply to «Player Killer Lite» deaths.
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Clutch of the Miser»	-5 items dropped on death	2 billion	3 times	«Rohula bint Ludun»	«Ayan Baqur»
+TR|«Enduring Enchantment»	Spells not lost on death	4 billion	No	«Erik Festus»	«Ayan Baqur»
+TE
+
+H3|Experience Bonus
+P|The Quick Learner augmentation applies only to experience earned via hunting/killing creatures.
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Quick Learner»	+5% experience bonus	4 billion	No	«Rickard Dumalia»	«Silyun»
+TE
+
+H3|Health, Armor and Regeneration
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Asheron's Lesser Benediction»	Health bonus: +10% of base	2 billion	No	«Donatello Linante»	«Silyun»
+TR|«Asheron's Benediction»	Health bonus: +10% of base	«ToD» Preorder	No	N/A	N/A
+TR|«Blackmoor's Favor»	+50 Natural Armor cantrip	«ToD» Preorder	No	N/A	N/A
+TR|«Innate Renewal»	100% bonus to regenerations while lying down	1 billion	2 times	«Alison Dulane»	«Bandit Castle»
+TE
+
+H3|Innate Attribute
+P|You cannot raise any one innate attribute above 100. Click on the pack icon in the «Status Bar» to view your current innate values for each attribute.
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Reinforcement of the Lugians»	+5 innate «Strength»	500 million	10 times (across all, not each type)	«Fiun Luunere»	«Fiun Outpost»
+TR|«Bleeargh's Fortitude»	+5 innate «Endurance»	500 million		«Fiun Ruun»	
+TR|«Oswald's Enhancement»	+5 innate «Coordination»	500 million		«Fiun Bayaas»	
+TR|«Siraluun's Blessing»	+5 innate «Quickness»	500 million		«Fiun Riish»	
+TR|«Enduring Calm»	+5 innate «Focus»	500 million		«Fiun Vasherr»	
+TR|«Steadfast Will»	+5 innate «Self»	500 million		«Fiun Noress»	
+TE
+
+H3|Innate Resistance
+P|These are the only augmentations which can be changed/removed after getting them. See «Token of Resistance Augmentation Changing» for details.
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Enhancement of the Mace Turner»	+10% innate resistance to Bludgeoning	2 billion	2 times (across all, not each type)	«Nawamara Dia»	«Hebian-To»
+TR|«Enhancement of the Blade Turner»	+10% innate resistance to Slashing	2 billion		«Ilin Wis»	
+TR|«Enhancement of the Arrow Turner»	+10% innate resistance to Piercing	2 billion		«Kyujo Rujen»	
+TR|«Storm's Enhancement»	+10% innate resistance to Electric	2 billion		«Enli Yuo»	
+TR|«Fiery Enhancement»	+10% innate resistance to Fire	2 billion		«Rikshen Ri»	
+TR|«Icy Enhancement»	+10% innate resistance to Cold	2 billion		«Lu Bao»	
+TR|«Caustic Enhancement»	+10% innate resistance to Acid	2 billion		«Shujio Milao»	
+TE
+
+H3|Rating
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Critical Protection»	25% negation of critical hits (5% PvP)	1 billion	No	«Piersanti Linante»	«Sanamar»
+TR|«Frenzy of the Slayer»	Damage rating of 3 which increases all damage you do with any attack	2 billion	No	«Neela Nashua»	«Bandit Castle»
+TR|«Iron Skin of the Invincible»	Damage reduction rating of 3 which reduces all damage you take	2 billion	No	«Emily Yarow»	«Cragstone»
+TR|«Eye of the Remorseless»	1% increased chance of a critical hit	4 billion	No	«Anfram Mellow»	«Ayan Baqur»
+TR|«Hand of the Remorseless»	Critical Damage Rating of 3 which increases damage of all critical hits.	4 billion	No	«Alishia bint Aldan»	«Ayan Baqur»
+TE
+
+H3|Salvaging and Tinkering
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Ciandra's Fortune»	25% extra salvage material	1 billion	4 times	«Kris Cennis»	«Cragstone»
+TR|«Charmed Smith»	+5% chance of imbue	2 billion	No	«Lug»	«Oolutanga's Refuge»
+TR|«Jibril's Essence»	Specialize Armor Tinkering	1 billion	No	«Joshun Felden»	«Cragstone»
+TR|«Yoshi's Essence»	Specialize Item Tinkering	1 billion	No	«Brienne Carlus»	
+TR|«Celdiseth's Essence»	Specialize Magic Item Tinkering	1 billion	No	«Burrell Sammrun»	
+TR|«Koga's Essence»	Specialize Weapon Tinkering	1 billion	No	«Lenor Turk»	
+TR|«Ciandra's Essence»	Specialize Salvaging	1 billion	No	«Robert Crow»	
+TE
+
+H3|Skills
+P|These augmentations were changed during the «Balance of Power» event to apply to base skill value rather than as a buff.
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Master of the Steel Circle»	Your effective melee skill when using any melee weapon is increased by +10.	2 billion	No	«Carlito Gallo»	«Silyun»
+TR|«Master of the Five Fold Path»	Your effective magic skill when casting any spell is increased by +10.	2 billion	No	«Rahina bint Zalanis»	«Zaikhal»
+TR|«Master of the Focused Eye»	Your effective missile skill when using any missile weapon is increased by +10.	2 billion	No	«Kilaf»	«Zaikhal»
+TR|«Jack of All Trades»	Use this gem to gain an extra 5 points to all of your skills. Be sure to read the gem's inscription for further details on its usage.	4 billion	No	«Arianna the Adept»	«Bandit Castle»
+TE
+
+H3|Spell Duration
+TH|Name	Effect	Experience Cost	Repeat?	NPC	Location
+TR|«Archmage's Endurance»	+20% spell duration	1 billion	5 times	«Nawamara Ujio»	«Mayoi»
+TE
+
+H2|Known Issues
+P|When acquiring the «Shadow of the Seventh Mule» augmentation the 8th pack slot may not appear until you log off and back on again.</Wiki>
     </Quest>
     <Quest name="Derethian Combat Arena" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="6" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>DCAAccess</Flag>
@@ -61157,6 +62599,77 @@ P|Carenzi Race Bookie gives you Grand Casino Key.</Wiki>
         <Flag>DCALumStatueBitfield</Flag>
         <Flag>DCALumStatueCooldown</Flag>
         <Flag>DCALumStatueTimeout</Flag>
+        <Wiki page="Derethian Combat Arena">H2|Notes
+P|A «Player Killer» only arena that rewards killing other PKs.
+
+H3|Statues of Death
+L|1|1.|Rewards are given for collecting 20 «Mark of a Kill» or surviving and using the «Statue of Death» every 5 minutes.
+L|1|2.|Give 2 MMD to the «Derethian Combat Arena Master» in the middle of «Baishi» then enter the «Derethian Combat Pit».
+L|2|•|{WARN} The NPC will take your MMDs even if you are under 150 and cannot enter the portal.
+L|1|3.|You will be given a «Mark of a Kill» upon entering. Collect more marks by killing other PKs inside.
+L|1|4.|Collect 20 marks and turn in to the statue at the bottom of the dungeon for a «Mana Forge Key».
+L|1|5.|All marks drop on death (to be looted by the killer), if reentering the arena, any marks you have on you will be stripped and you'll be given 2 MMD for each one.
+L|1|6.|Additionally, using the «Statue of Death» every 5 minutes has chance of a reward for a «Mana Forge Key».
+
+H3|Luminance Statues
+L|1|•|There are 4 statues in the bottom room of the arena.
+L|1|•|When a player uses one of these statues it becomes controlled by them and they are awarded 250 luminance. They have to wait at least 30 seconds to use the statue again at which point they are awarded another 250 luminance.
+L|1|•|If they wait longer than a minute to use the statue again, they lose control and someone else can "take" the statue.
+L|1|•|While you control a statue, no one else can gain luminance off of that statue. This means if all of the statues are controlled, you will need to get rid of a player in order to free up a spot and start gaining luminance.
+L|1|•|A player can only control 1 statue at a time.
+L|1|•|The dungeon is no log and if you try to recall out of the dungeon and run back down, you lose your control over the statue.
+L|1|•|If you were to use a statue exactly on time every 30 seconds you would make 30k luminance an hour and there is no cap.
+
+H4|Statue Times
+L|1|•|1 Statue will be active at all hours along with the mark turn in statue.
+L|1|•|2 additional statues will be active during the nighttime (3pm est to 3am est).
+L|1|•|2 additional statues will be active during weekends.
+L|1|•|1 bonus statues which awards 834 luminance per use has a chance to spawn whenever the nighttime statues are active.
+L|1|•|Also an additional arena will be created. Some weeks the current arena will be used and other weeks the new arena will be used to add some variation in play. The new arena will closely resemble the PK Arena.
+
+L|1|•|Examples:
+L|2|•|Thursday at 1 pm - 1 statue active
+L|2|•|Thursday at 10 pm - 3 statues active - chance of a bonus statue
+L|2|•|Friday at 1 pm - 3 statues active
+L|2|•|Friday at 10 pm - 5 statues active - chance of a bonus statue
+
+H3|Title Rewards
+
+R|Hand in 100 marks of a kill
+RK|Title|Player Slayer
+RE
+
+R|Hand in 200 marks of a kill?
+RK|Title|Bathed in Blood
+RE
+
+R|Hand in 300 marks of a kill?
+RK|Title|I Am Darktide
+RE
+
+R|Hand in 400 marks of a kill?
+RK|Title|Darkness in the Light
+RE
+
+H2|Maps
+L|1|•|Wiki Map:
+
+H2|NPCs
+P|None
+
+H2|Creatures
+P|None
+
+H2|Items and Objects
+L|1|•|«Mark of a Kill» - Dropped by opponents that you kill. Collect 20 and give to the Statue of Death for a MFK.
+L|1|•|«Statue of Death» - Numerous statues spawn in the bottom of the arena depending on the day and time, see «Derethian Combat Arena Quest» for details.
+
+P|Arena Heal Arena Mana Arena Stamina Arena Max Health Arena Max Mana Arena Max Stamina
+
+P|Arena Atlatl Arena Axe Arena Bow Arena Claw Arena Crossbow Arena Dagger Arena Mace Arena Spear Arena Staff Arena Sword Arena Wand
+
+H2|Portals
+L|1|•|Surface -</Wiki>
     </Quest>
     <Quest name="Black Marrow Reliquary" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="7" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>ChestBlackMarrowBurningTower0205</Flag>
@@ -61166,6 +62679,8 @@ P|Carenzi Race Bookie gives you Grand Casino Key.</Wiki>
         <Flag>ChestBlackMarrowFloatingTower0205</Flag>
         <Flag>chestblackmarrownightmaregate0205</Flag>
         <Flag>chestblackmarrowtunneloflove0205</Flag>
+        <Wiki page="Black Marrow Reliquary">TR|== Notes == * Found as locked random spawns on the «Singularity Caul». * Locked chests can be unlocked using «Black Marrow Key»s. * Also found unlocked in fixed locations (see below). * Unlocked chests have the description: "An ancient and disturbing reliquary, similar to the ones found in the Singularity Caul.". == Items == == Locations == * «Gateway to the Deep: Part 2» * «Gateway to the Deep: Part 3» * «Gateway to the Deep: Part 4» * «Repository» * «Tunnel of Love» (behind a lock pick door) * «Nightmare Gate»
+TE</Wiki>
     </Quest>
     <Quest name="Chorizite Chest" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="15" lockpickRequired="true" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>chestchorizite48745</Flag>
@@ -61183,6 +62698,70 @@ P|Carenzi Race Bookie gives you Grand Casino Key.</Wiki>
         <Flag>ChoriziteA</Flag>
         <Flag>ChoriziteB</Flag>
         <Flag>ChoriziteC</Flag>
+        <Wiki page="Chorizite Chest">H2|Notes
+L|1|•|Unlocked using lockpick skill (cannot be debuffed).
+L|1|•|Each chest has a unique timer, as each chest tends to be in the same area as a quest, the chest timer usually matches the quest timer.
+
+L|1|•|Located in:
+L|2|•|Just before the entrance to the 5th and final room, there is a path leading down to the left inside «Bah'Ktar's Tower».
+L|2|•|⟦chestchorizite72060⟧
+L|2|•|South hall of «Mhoire Castle» (connecting SW tower to SE tower, midway in room with Noble Remains).
+L|2|•|⟦chestchorizite48766⟧
+L|2|•|Inside «Count Phainor's Tomb», in one of the areas before the Spirit of Protection.
+L|2|•|⟦chestchorizite48773⟧
+L|2|•|Inside the «Desert Dwelling», make a left at the dungeon's only split.
+L|2|•|⟦chestchorizite48824⟧
+L|2|•|In a room within the «Fear Factory» dungeon.
+L|2|•|⟦chestchorizite51687⟧
+L|2|•|Foundry of Izexi.
+L|2|•|⟦chestchorizite48913⟧
+L|2|•|Guarded by an Algid Warrior in the «Frigid Grotto».
+L|2|•|⟦chestchorizite73155⟧
+L|2|•|Behind the desk in the Wight Captain room in the S section of «Geraine's Study».
+L|2|•|⟦chestchorizite72326⟧
+L|2|•|Hive Warrior Mound.
+L|2|•|⟦chestchorizite51327⟧
+L|2|•|Inside the «Masked Preface» dungeon at 48.1S 10.7E. part of the «Dream Reaver Investigation» quest.
+L|2|•|⟦chestchorizite51280⟧
+L|2|•|The 2nd to last dungeon of the «Oubliette of Mhoire Castle», easily found along the way.
+L|2|•|⟦chestchorizite48767⟧
+L|2|•|Inside «Presk's Bunker» the 3rd room after going left at the 1st T Intersection.
+L|2|•|⟦chestchorizite72153⟧
+L|2|•|Inside the 4th large room (the room with red lightning coursing over the ground) which is part of the «Seed of Power» quest.
+L|2|•|⟦chestchorizite51643⟧
+L|2|•|Rynthid Foundry.
+L|2|•|⟦chestchorizite51662⟧
+L|2|•|Inside the «Sanctuary of the Recluse» take the path to the west. It is a series of rooms and T paths with dead ends one way, and the hall continuing the other. At the end is a room with 4 dust golems and the Chorizite Chest.
+L|2|•|⟦chestchorizite87509⟧
+L|2|•|Tanada Toresen Temple.
+L|2|•|⟦chestchorizite72616⟧
+L|2|•|Catacombs of Torment.
+L|2|•|⟦chestchorizite72172⟧
+L|2|•|In the basement of the «Temple» on the «Slave Master Quest».
+L|2|•|⟦chestchorizite48760⟧
+L|2|•|Also on the «Slave Master Quest» - jump to a balcony.
+L|2|•|⟦chestchorizite48745⟧
+L|2|•|Curator of Torment's Study.
+L|2|•|⟦chestchorizite72171⟧
+L|2|•|A room accessed from the acid pit in the final dungeon of «Hoshino Must Die».
+L|2|•|⟦chestchorizite72526⟧
+L|2|•|East section of the Venerable Mausoleum of «Hoshino Fortress Infiltration».
+L|2|•|⟦chestchorizite48757⟧
+L|2|•|Falacot Temple during «Hoshino Fortress Infiltration».
+L|2|•|⟦chestchorizite48759⟧
+L|2|•|A hallway accessed from above the magma pit in «Third Sister». Must jump up to find it.
+L|2|•|⟦chestchorizite87566⟧
+L|2|•|The Following Chests need confirmation. Please note that Two Chest Locations are Unaccounted for but the stamps have been discovered due to the now retired Wicked Wares chest rotation. Please update this page if found.
+L|2|•|Somewhere in the «Samurai Bushi» (might be a random spawn?).
+L|2|•|[Stamp Unknown Possibly ⟦chestchorizite51427⟧ or ⟦chestchorizite72698⟧ or ⟦chestchorizite72137⟧ or ⟦chestchorizite72061⟧]
+L|2|•|In the room on «Hive Queen Assault» with the void olthoi grubs.
+L|2|•|[Stamp Unknown Possibly ⟦chestchorizite51427⟧ or ⟦chestchorizite72698⟧ or ⟦chestchorizite72137⟧ or ⟦chestchorizite72061⟧]
+L|2|•|Unknown Chest #1.
+L|2|•|[Stamp Unknown Possibly ⟦chestchorizite51427⟧ or ⟦chestchorizite72698⟧ or ⟦chestchorizite72137⟧ or ⟦chestchorizite72061⟧]
+L|2|•|Unknown Chest #2.
+L|2|•|[Stamp Unknown Possibly ⟦chestchorizite51427⟧ or ⟦chestchorizite72698⟧ or ⟦chestchorizite72137⟧ or ⟦chestchorizite72061⟧]
+
+H2|Skill Check</Wiki>
     </Quest>
     <Quest name="Guruk Fiend Kill Task" link="https://Leaftidewiki.com/Guruk_Fiend_Kill_Task" startTown="Kor-Gursha" questGiver="Mohor" repeatable="true" repeatNote="20hr" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="100.0" timeMinutes="0.0" notes="" needsReview="false" ktMobs="Guruk Fiend">
         <Flag>gurukfiendkillcount</Flag>
@@ -61341,6 +62920,206 @@ P|You've earned 2,078,354 experience.</Wiki>
         <Flag>LoyalToKahiri</Flag>
         <Flag>LoyalToLiamOfGelid</Flag>
         <Flag>LoyalToShadeOfLadyAdja</Flag>
+        <Wiki page="Luminance Augmentation">P|Introduced during the «From Darkness, Light» event. Luminance Augs, also known as Auras, let you improve (augment) your character in a similar way to «XP Augmentation»s, but instead of experience they require luminance points.
+
+H2|Earning Luminance
+P|Before you can earn Luminance, you must first complete «Nalicana's Test».
+
+P|Luminance points can be earned from:
+L|1|•|«Luminance Creatures»
+L|1|•|«Luminance Quests»
+L|1|•|«Gem of Greater Luminance»
+L|1|•|«Gem of Lesser Luminance»
+L|1|•|«Society Gem of Lesser Luminance»
+L|1|•|Handing in «Blank Augmentation Gem»s to Nalicana (10,000 lps)
+
+H2|Sharing Luminance
+P|Introduced in the «The Risen Princess» event, Luminance can now be shared in «Fellowships». It's controlled under the same UI option as XP, but the share range is drastically shorter.
+
+H2|Luminance Seers
+P|Luminance Auras or Luminance Augmentations as they are also known, can be earned by spending your luminance points with Nalicana at Asheron's Castle and one of the other four seers. You can only use one of these seers at a time. Choose carefully, as once you purchase an augmentation from one of the four, switching to another will result in the loss of both the luminance points and all augmentations from the previous Seer.
+
+L|1||"The remaining four Seers are bitter rivals of one another. They do not relish teaching students who follow the guidance of another Seer. Though all the Seers accept (some begrudgingly) Nalicana's hand in training, they will teach no student who carries the Aura of a rival Seer."
+
+L|1|•|«Nalicana» - Seer of the Yalaini.
+L|1|•|«Shade of Lady Adja» - Seer of the Light Falatacot.
+L|2|•|⟦LoyalToShadeOfLadyAdja⟧
+L|1|•|«Ka'hiri» - Seer of the Dark Falatacot.
+L|2|•|⟦LoyalToKahiri⟧
+L|1|•|«Liam of Gelid» Seer of the Dericost.
+L|2|•|⟦LoyalToLiamOfGelid⟧
+L|1|•|«Lord Tyrager» Seer of the Haebrean.
+L|2|•|⟦LoyalToLordTyragar⟧
+
+P|You can get 1 QB for showing each Seer an MMD to align with them (except Nalicana) just make sure to end on the last seer you actually wish to align with to get your augs
+
+H2|Luminance Auras
+H3|Nalicana's Auras
+L|1|•|{WARN} Nalican's Augmentations are permanent and cannot be undone.
+L|1|•|Nalicana also accepts «Blank Augmentation Gem»'s in exchange for 10,000 Luminance.
+
+TH|Name		NPC	1st		2nd		3rd		4th		5th	
+TR|			Cost	Effect	Cost	Effect	Cost	Effect	Cost	Effect	Cost	Effect
+TR|												
+TR|	«Token of the Aura of Aetheric Vision¦Aetheric Vision»	«Nalicana»	100,000	??	150,000	??	200,000	??	250,000	??	300,000	??
+TR|		Slightly increases your chance to gain an **Aetheria Surge** on a successful hit with a weapon or spell.										
+TR|												
+TR|	«Token of the Aura of the Craftsman¦Craftsman»	«Nalicana»	100,000	+1	150,000	+2	200,000	+3	250,000	+4	300,000	+5
+TR|		Increases the effective skill level of your **Crafting and Tinkering Skills** by 1 point.										
+TR|												
+TR|	«Token of the Aura of Glory¦Glory»	«Nalicana»	100,000	+1	150,000	+2	200,000	+3	250,000	+4	300,000	+5
+TR|		Increases your **Critical Damage** rating by 1.										
+TR|												
+TR|	«Token of the Aura of Mana Flow¦Mana Flow»	«Nalicana»	100,000	+5	150,000	+10	200,000	+15	250,000	+20	300,000	+25
+TR|		Provides a reduction in the **Mana Consumption** of your items equal to 5 rating points per level.										
+TR|												
+TR|	«Token of the Aura of Mana Infusion¦Mana Infusion»	«Nalicana»	100,000	+5	150,000	+10	200,000	+15	250,000	+20	300,000	+25
+TR|		Increases the mana provided by Mana Stones to your items. The mana is increased by a rating of 5 per level.										
+TR|												
+TR|	«Token of the Aura of Protection¦Protection»	«Nalicana»	100,000	+1	150,000	+2	200,000	+3	250,000	+4	300,000	+5
+TR|		Increases your **Damage Reduction** rating by 1.										
+TR|												
+TR|	«Token of the Aura of Purity¦Purity»	«Nalicana»	100,000	+1	150,000	+2	200,000	+3	250,000	+4	300,000	+5
+TR|		Increases the amount that **Healing** affects you by 1 heal rating.										
+TR|												
+TR|	«Token of Skill¦Skill»	«Nalicana»	1,000,000	+1	1,000,000	+2	--	--	--	--	--	--
+TR|		Gain an additional **Skill Credit**.										
+TR|												
+TR|	«Token of the Aura of Temperance¦Temperance»	«Nalicana»	100,000	+1	150,000	+2	200,000	+3	250,000	+4	300,000	+5
+TR|		Increases your **Critical Damage Reduction** rating by 1.										
+TR|												
+TR|	«Token of the Aura of Valor¦Valor»	«Nalicana»	100,000	+1	150,000	+2	200,000	+3	250,000	+4	300,000	+5
+TR|		Increases your **Damage Rating** by 1.										
+TR|												
+TR|	«Token of the Aura of the World¦World»	«Nalicana»	100,000	+1	200,000	+2	300,000	+3	400,000	+4	500,000	+5
+TR|			600,000	+6	700,000	+7	800,000	+8	900,000	+9	1,000,000	+10
+TR|		Increases the effective skill level of all of your **Skills** by 1.										
+TR|												
+TE
+
+H3|Other Seer Auras
+TH|Other Seer Auras													
+TR|Name		NPC	1st		2nd		3rd		4th		5th	
+TR|			Cost	Effect	Cost	Effect	Cost	Effect	Cost	Effect	Cost	Effect
+TR|												
+TR|	«Light Falatacot Token of the Aura of Specialization¦Specialization»	«Shade of Lady Adja»	350,000	+2	400,000	+4	450,000	+6	500,000	+8	550,000	+10
+TR|		Increases your **Specialized Skills** by 2.										
+TR|												
+TR|	«Light Falatacot Token of the Aura of Invulnerability¦Invulnerability»	«Shade of Lady Adja»	350,000	+1	400,000	+2	450,000	+3	500,000	+4	550,000	+5
+TR|		Increases your **Damage Reduction** rating by 1.										
+TR|												
+TR|	«Dark Falatacot Token of the Aura of Specialization¦Specialization»	«Ka'hiri»	350,000	+2	400,000	+4	450,000	+6	500,000	+8	550,000	+10
+TR|		Increases your **Specialized Skills** by 2.										
+TR|												
+TR|	«Dark Falatacot Token of the Aura of Destruction¦Destruction»	«Ka'hiri»	350,000	+1	400,000	+2	450,000	+3	500,000	+4	550,000	+5
+TR|		Increases your **Damage Rating** by 1.										
+TR|												
+TR|	«Dericost Token of the Aura of Retribution¦Retribution»	«Liam of Gelid»	350,000	+1	400,000	+2	450,000	+3	500,000	+4	550,000	+5
+TR|		Increases your **Critical Damage** rating by 1.										
+TR|												
+TR|	«Dericost Token of the Aura of Destruction¦Destruction»	«Liam of Gelid»	350,000	+1	400,000	+2	450,000	+3	500,000	+4	550,000	+5
+TR|		Increases your **Damage Rating** by 1.										
+TR|												
+TR|	«Haebrean Token of the Aura of Hardening¦Hardening»	«Lord Tyragar»	350,000	+1	400,000	+2	450,000	+3	500,000	+4	550,000	+5
+TR|		Increases your **Critical Damage Reduction** rating by 1.										
+TR|												
+TR|	«Haebrean Token of the Aura of Invulnerability¦Invulnerability»	«Lord Tyragar»	350,000	+1	400,000	+2	450,000	+3	500,000	+4	550,000	+5
+TR|		Increases your **Damage Reduction** rating by 1.										
+TR|												
+TE
+
+H2|Luminance Items
+P|The Seers are also craftsmen and craftswomen in their own right and can fashion items from the Luminance of the world.
+P|The timer for the Augmentation Gem token can be tracked with the «Contract for Aug Gem: Luminance».
+
+TH|Luminance Items												
+TR|Name		NPC	Cost	Item									
+TR|												
+TR|	«Token of the Augmentation Gem»	«Nalicana»	100,000	«Blank Augmentation Gem»								
+TR|												
+TR|N/A		«Sakeenah Qureshi»	100,000	«Token of Resistance Augmentation Changing» x2								
+TR|		Token obtained using Luminance directly from Sakeenah, which is then used to purchase augmentations from «Carlyle Wolnoth».										
+TR|												
+TR|	«Token of the Luminous Crystal of Surging Strength¦Crystal of Surging Strength»	«Nalicana»	5,000	«Luminous Crystal of Surging Strength»								
+TR|		One-use crystal that increases **Damage Rating** for 15 seconds.										
+TR|												
+TR|	«Token of the Luminous Crystal of Towering Defense¦Crystal of Towering Defense»	«Nalicana»	5,000	«Luminous Crystal of Towering Defense»								
+TR|		One-use crystal that **Reduces Damage** for 15 seconds.										
+TR|												
+TR|	«Token of the Luminous Crystal of Vitality¦Crystal of Vitality»	«Nalicana»	25,000	**5x** «Luminous Crystal of Vitality»								
+TR|		Increase your Health by 5 for 3 hours. (5 one-use crystals)										
+TR|												
+TR|	«Token of the Draught of Revitalization¦Draught of Revitalization»	«Nalicana»	25,000	**5x** «Draught of Revitalization»								
+TR|		Restores 250 Stamina.										
+TR|												
+TR|	«Token of the Light Infused Healing Kit¦Infused Healing Kit»	«Nalicana»	25,000	«Light Infused Healing Kit»								
+TR|		Boosts your Heal Skill by 250, gives a 200% Restoration bonus and has 30 charges.										
+TR|												
+TR|	«Token of the Luminous Pearl of Blood Drinking¦Pearl of Blood Drinking»	«Nalicana»	25,000	**5x** «Luminous Pearl of Blood Drinking»								
+TR|		Cast Incantation of Blood Drinker (+24) on your equipped weapon. (5 one-use crystals)										
+TR|												
+TR|	«Token of the Luminous Pearl of Defending¦Pearl of Defending»	«Nalicana»	25,000	**5x** «Luminous Pearl of Defending»								
+TR|		Cast Incantation of Defender (+17%) on your equipped weapon. (5 one-use crystals)										
+TR|												
+TR|	«Token of the Luminous Pearl of Heart Seeking¦Pearl of Heart Seeking»	«Nalicana»	25,000	**5x** «Luminous Pearl of Heart Seeking»								
+TR|		Cast Incantation of Heartseeker (+20%) on your equipped weapon. (5 one-use crystals)										
+TR|												
+TR|	«Token of the Luminous Pearl of Spirit Drinker¦Pearl of Spirit Drinker»	«Nalicana»	25,000	**5x** «Luminous Pearl of Spirit Drinking»								
+TR|		Cast Incantation of Spirit Drinker (+8%) on your equipped magic caster. (5 one-use crystals)										
+TR|												
+TR|	«Token of Rare Armor Damage Boost V¦Rare Armor Damage Boost V»	«Nalicana»	10,000	«Luminous Crystal of Rare Armor Damage Boost V»								
+TR|		Increases your Damage Rating by 5 for 3 hours.										
+TR|												
+TR|	«Token of Rare Damage Reduction V¦Rare Damage Reduction V»	«Nalicana»	10,000	«Luminous Crystal of Rare Damage Reduction V»								
+TR|		Increases your Damage Reduction Rating by 5 for 3 hours.										
+TR|												
+TE
+
+H2|Infinite Leaftide Custom Luminance Augmentations - «Arwic»
+
+P|Purchased from An «Ancient Statue of unknown origin» Sells Each Gem for «Enlightened Coin»s. See «#Crafting_Enlightened_Coins¦Enlightened Coin»s below for details on obtaining «Enlightened Coin»s.
+
+P|A Gem of Creature Magic Augmentation 3 «Enlightened Coin»s When used will raise your Creature magic buffs by +1. Can be raised infinitely
+
+P|A Gem of Item Magic Augmentation 18 «Enlightened Coin»s Item Enchantments, while also being much more valuable and demanding on luminance, increase the item magic capabilities by 1%. Can be raised infinitely
+
+P|A Gem of Life Magic Augmentation 12 «Enlightened Coin»s When used will increase the effectiveness of Armors and Protections by 1%, or Imperils and Vulns by -1%. They will also increase the effectiveness of transfer spells, harms, drains, and regenerative enchantments.
+
+P|With Life Protections:
+P|First 10 apply +1% to protections as they do now
+P|Next 20 (11-30) apply 0.5% to protections
+P|Next 20 (31-50) apply 0.25% to protections
+P|Next 20 (51-70) apply 0.125% to protections
+P|And Onward (71+) apply 0.0625% to protections
+
+P|A Gem of War Magic Augmentation 5 «Enlightened Coin»s When used will raise your War magic Damage by +1. Can be raised infinitely
+
+P|A Gem of Void Magic Augmentation 5 «Enlightened Coin»s When used will raise your Void magic Damage by +1. Can be raised infinitely
+
+P|A Gem of Spell Duration Augmentation 5 «Enlightened Coin»s Spell Duration augmentation adds 5% to the duration and layers on top of the XP augmentations. Can be raised infinitely
+
+P|A Gem of Specialized Skill Augmentation 50 «Enlightened Coin»s Increases the total maximum specialized skillpoints cap by 1 - i.e. Skill Credits to specialize the skill the total available to Spec is increased by 1.
+
+P|A Gem of Missile Damage Augmentation 5 «Enlightened Coin»s When used will raise your Missile Damage by +1. Can be raised infinitely
+
+P|A Gem of Melee Damage Augmentation 5 «Enlightened Coin»s When used will raise your Melee Damage by +1. Can be raised infinitely
+
+P|See «Custom Luminance Augs Chart» to plan out how much luminance it will cost to raise a point.
+
+L|1|•|Augmentation Gem Luminance cost increases after reaching certain augment level thresholds.
+
+L|1|•|Creature - 2750
+
+L|1|•|Item - 1250
+
+L|1|•|Life - 1000
+
+L|1|•|War/Void/Melee/Missile - 1750
+
+L|1|•|Duration - 1000
+
+H2|Related Articles
+L|1|•|«Announcements - 11th Anniversary Preview» (rollout article)</Wiki>
     </Quest>
     <Quest name="Mana Siphon Destruction" link="https://Leaftidewiki.com/Mana_Siphon_Destruction" startTown="Direlands Gear Knight Invasion Area" questGiver="Al-Shashqa" repeatable="true" repeatNote="20hr" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="150.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>GearknightInvasionHighSiphonStart_1009</Flag>
@@ -61593,6 +63372,47 @@ L|1|•|⟦TouTouMiChiCaskStarted⟧</Wiki>
         <Flag>GaveCorruptedTQ</Flag>
         <Flag>GaveCorruptedWQ</Flag>
         <Flag>GaveCorruptedYG</Flag>
+        <Wiki page="The Abyss">TR|
+TE
+
+H2|Description
+P|Similar to The Deep on Vissidal and Dark Isle, this amorphous haze on «Thaerlyn Lassel» accepts «Chunk of Corruption» in return for rewards.
+
+P|You allow The Abyss to examine your Chunk of Corruption.
+P|You hand over 250 of your Chunks of Corruption.
+P|The Abyss tells you, "Creative way to amass the corruption. It will do just fine."
+P|The Abyss gives you Mist of the Abyss.
+
+P|«Mist of the Abyss» may be used for «Illuminated Clothing» or given back, along with salvage, for «Bag of Abyssal-Touched Gems»
+
+P|You give The Abyss Mist of the Abyss.
+P|⟦GaveAbyssMist⟧
+P|The Abyss tells you, "I still seek more."
+
+P|You give The Abyss Turquoise Salvage (100).
+P|⟦GaveCorruptedTQ⟧
+P|The Abyss tells you, "I still seek more."
+
+P|You give The Abyss White Quartz Salvage (100).
+P|⟦GaveCorruptedWQ⟧
+P|The Abyss tells you, "I still seek more."
+
+P|You give The Abyss Yellow Garnet Salvage (100).
+P|⟦GaveCorruptedYG⟧
+P|The Abyss tells you, "The cycle is complete. Stones corrupted now hold strength anew. Accept this pouch, a gift of veiled power - but beware, For mortal hands that weave unknown, may find their craft undone, o'erthrown."
+P|The Abyss tells you, "Through paths unseen where no sun shows. Take what is earned, a radiant tide - three stars' breath your soul shall bide."
+P|The Abyss gives you Bag of Abyssal-Touched Gems.
+
+H2|Route
+L|1|•|21.8S 96.2E on «Thaerlyn Lassel»
+
+H2|Rewards
+
+R|
+RK|Items|
+RI|«Mist of the Abyss»
+RI|«Bag of Abyssal-Touched Gems»
+RE</Wiki>
     </Quest>
     <Quest name="Thomas's Armor" link="" startTown="" questGiver="Thomas" repeatable="true" repeatNote="at vod drop" cooldownHours="20hr" possibleQb="5" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>GaveLostCoatToThomas</Flag>
@@ -61600,6 +63420,40 @@ L|1|•|⟦TouTouMiChiCaskStarted⟧</Wiki>
         <Flag>GaveLostHelmetToThomas</Flag>
         <Flag>GaveLostLeggingsToThomas</Flag>
         <Flag>GaveLostSollsToThomas</Flag>
+        <Wiki page="Lost Noble Armor">H2|Overview
+P|This quest does not require killing VoD mobs, but you are running through VoD to get to the items. This quest can be very difficult for characters who can't handle VoD.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Thomas Hunter» at Mid Direlands drop, 37S, 66W
+L|1|2.|From Mid Direlands drop, go to 39S, 65.8W and loot «Lost Noble Relic Sollerets»
+L|2|•|⟦THNobleSollsPickup!⟧
+L|1|3.|Portal recall to Mid-Direlands drop and go to 36.7S 67.7W and loot «Lost Noble Relic Helmet»
+L|2|•|⟦THNobleHelmetPickup!⟧
+L|1|4.|Portal recall to Mid-Direlands drop and go to 35.6S, 68.9W and loot «Lost Noble Relic Gauntlets»
+L|2|•|⟦THNobleGauntsPickup!⟧
+L|1|5.|Go to «Subway», south exit, take your first right, go in «Temple of Harvest» then loot «Lost Noble Relic Leggings» at 38.2S 62.2W
+L|2|•|⟦THNobleLeggingsPickup!⟧
+L|1|6.|For the final piece, either use «Recall to the Singularity Caul» and take «Obsidian Rim Portal» or use «Restored Portal Gem» and loot «Lost Noble Relic Coat» at 42.8S 69.0W
+L|2|•|⟦THNobleCoatPickup!⟧
+L|1|7.|Turn in all 5 pieces of armor back to «Thomas Hunter» for your reward and 3 Billion Luminance
+L|2|•|⟦GaveLostCoatToThomas⟧
+L|2|•|⟦GaveLostLeggingsToThomas⟧
+L|2|•|⟦GaveLostGauntletsToThomas⟧
+L|2|•|⟦GaveLostSollsToThomas⟧
+L|2|•|⟦GaveLostHelmetToThomas⟧
+L|2|•|Optional If you dont need «Loyalty Tunic» turn in to «Thomas Hunter» for an «Enlightenment Token»
+
+H2|Rewards
+
+R|
+RK|Items|
+RI|«Loyalty Tunic»
+RI|«Trade Note (250,000)» x150
+RI|«Promissory Note» x25
+RI|«Enlightenment Token»
+RE
+
+H2|Dialog</Wiki>
     </Quest>
     <Quest name="Illuminated Clothing" link="" startTown="Ahurenga" questGiver="Hea Trelye" repeatable="false" repeatNote="" possibleQb="5" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>IlluminatedClothing</Flag>
@@ -61721,6 +63575,49 @@ L|1|•|⟦SacrificialRequestWait⟧</Wiki>
         <Flag>Ler_Rhan_Progress</Flag>
         <Flag>Ler_Rhan_Slayer</Flag>
         <Flag>Ler_Rhan_Weapon_Obtained</Flag>
+        <Wiki page="Ler Rhan's Weapons">H2|Overview
+P|Quest to obtain and upgrade «Leh Rhan's Shadow Weapons».
+
+P|This quest is very difficult, do not expect to solo it unless you are at least soft-capped on all augs (expect to die often even at soft-capped augs)
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Speak to the «Emissary of Asheron» in «Tou-Tou» at 30.3S, 94.9E. ⟦Ler_Rhan_Progress⟧
+L|1|2.|Find «Lieutenant of Ler Rhan» at 27.5S, 96.5E. Kill him and loot «Strange Key». ⟦LerRhan_Key_Found⟧
+L|1|3.|Run to «Dark Escape» at 29.7S, 96.6E. Same map as «Pheraion's Sanctum».
+L|2|1.|Navigate to the bottom of the dungeon.
+L|2|2.|Kill «Ler Rhan» and loot «Shadow Fragment of Ler Rhan». ⟦Fragment_of_LerRhan_Found⟧
+L|2|3.|If you did the most damage, loot «Head of Ler Rhan». ⟦Head_Of_Ler_Rhan_Pickup⟧
+L|1|4.|Give «Shadow Fragment of Ler Rhan» to «Emissary of Asheron» at 30.0S, 94.8E to receive «Ler Rhan's Chest Key» and 30 «Enlightened Coin»s.
+L|1|5.|Give «Head of Ler Rhan» to «Emissary of Asheron» for 5 «Mythical Key»s and 100 «Trade Note (250,000)». ⟦Ler_Rhan_Slayer⟧
+L|1|6.|Use «Ler Rhan's Chest Key» to unlock one of Ler Rhan's Weapon Chest to acquire a weapon. ⟦Ler_Rhan_Weapon_Obtained⟧
+
+H2|«Shadows Upgrade Stone»
+L|1|1.|Enter «Shadows Strength» outside «Wai Jhou» at 62.3S, 46.4W.
+L|1|2.|Travel to the bottom of the dungeon and kill «Xainu».
+L|1|3.|Loot «Prison Door Key» from his corpse, and open the locked cell ⟦Xainu_Key_Found⟧
+L|1|4.|Pickup the «Bloody Letter» near the shadow corpse. ⟦One_Final_Goodbye⟧
+L|1|5.|Return note to «Small Shadow Prisoner» found in the upper level to receive «Shadows Upgrade Stone» and 50 «Enlightened Coin»s. ⟦upgrade_stone_aquired⟧
+
+L|1|•|«Count Phainor's Tomb»
+
+H2|«Golems Upgrade Stone»
+L|1|1.|Enter «Golem Stronghold» outside «Fort Teth» at 3.8N, 76.9W.
+L|1|2.|Travel to the bottom of the dungeon and defeat the «Frost Soldier».
+L|1|3.|On your way down kill Igneous Golem and loot the Chunk of Igneous Rock. ⟦Igneous_Rock_Pickup!⟧
+L|1|4.|Loot the «Golems Upgrade Stone» from the ground. ⟦goodbye_soldier_hello_upgradestone⟧
+
+L|1|•|«Frest Greelving's Dungeon»
+
+H2|«Virindis Upgrade Stone»
+L|1|1.|Enter «Virindi's Wisdom» outside «Ayan Baqur» at 66.5S, 82.3W.
+L|1|2.|Travel to the bottom of the dungeon and defeat the «Artifex of the Void».
+L|1|3.|Loot the «Virindis Upgrade Stone» from its corpse. ⟦Virindis_Stone_Recovered⟧
+
+H2|«Olthois Upgrade Stone»
+L|1|1.|Enter «Olthoi's Rage» near the Valley of Death Camp at 33.3S, 65.3W.
+L|1|2.|Travel to the center of the dungeon and defeat the «Olthoi King».
+L|1|3.|Loot the «Olthois Upgrade Stone» from its corpse. ⟦Olthois_Stone_Recovered⟧
+L|1|4.|{OPT} Loot Dookie's Hidden Chest in the room with «Olthoi King»- you need to jump to get to it. ⟦Holy_Shit_You_Really_Made_It_Up_Here⟧</Wiki>
     </Quest>
     <Quest name="Banished Weapons" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="11" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>BanishedAtlatlPickUp</Flag>
@@ -61783,6 +63680,192 @@ TE</Wiki>
         <Flag>BoboReceivedUnarmedTattoo</Flag>
         <Flag>BoboReceivedVoidWand</Flag>
         <Flag>BoboReceivedWeaponTinkGems</Flag>
+        <Wiki page="The Legend of the Tusker Paw">H2|Overview
+P|**Leaftide:** «Throne of the Tusker King» portal location in AC Storage Facility.
+
+H2|Walkthrough &amp; Notes
+H3|Part 1: Behind the Waterfall
+L|1|1.|Talk with «Kleeoh»
+L|2|•|⟦KingOolutangaEnter⟧
+L|1|2.|Beginning with «Behind the Waterfall» at 8.7S 85.7E, there are a series of 4 dungeons.
+L|2|•|Route: from your mansion, use the «Dangerous Portal Device» until you drop at the western end of Aphus Lassel, and then run to 8.7S 85.7E.
+L|1|3.|Follow the linear path heading east whenever possible, you will pass down a number of ramps before reaching the area with a statue of Bael'Zharon and the Tusker Warrior's Lair portal behind it.
+
+H3|Part 2: Tusker Warrior's Lair
+L|1|•|From the drop head north to the end of the room and go left at the split. At the bottom of the ramp hug the right wall untill you head down another ramp, from the small room take the west exit. From here the path is very linear: head south and you will get vulned with Tusker Gift before reaching a very long room filled with Tuskers. Simply head east from here until you reach the Tusker Food Storage portal.
+
+H3|Part 3: Tusker Food Storage
+L|1|•|From the drop, go right at the split and head down the ramp. Take the immediate right and then the third passage from the next corridor, head down the ramp to the Tusker area and hug the right wall until you reach the last area with the Legend of the Tusker King portal.
+
+H3|Part 4: Legend of the Tusker King
+L|1|•|From the drop, just follow the linear path through some small rooms containing crude Tusker paintings until you come to a split. Take either direction and head south to a large ramped room, take the ramp down and go west at the junction to the Throne of the Tusker King portal.
+
+H3|Part 5: Throne of the Tusker King
+L|1|•|Speak to «Oolutanga, the Tusker King» who will portal you to a ready room with a portal to the «Arena of the Tusker Hero» and «Mowen Udaun». Dispel any vulns before going in.
+L|2|•|⟦SpokenBobo⟧
+
+H3|Part 6: Arena of the Tusker Hero
+L|1|1.|Kill «Mowen Udaun» then quickly go into the portal that appears on the north side of the room, this flags you for the reward. If you miss the portal you will need to run all the way back and kill Mowen again.
+L|2|•|⟦MowenWinner⟧
+L|2|•|⟦MowenFighter!⟧
+L|1|2.|Speak to «Oolutanga, the Tusker King» again, don't move until you are given the «Fabled Tusker Paw». It will have one use if you were in the group and used the portal that spawns when Mowen dies. If you did the most damage you will be given a three use paw.
+L|2|•|⟦MowenWait⟧
+L|2|•|Additional Stamps depending on current number of contracts completed:
+L|3|•|⟦ContractQuestcounter_0511⟧
+L|3|•|⟦50to11BrokerContractsA⟧
+L|1|3.|To the south of Bobo are two portals, do not use the exit portal. Go inside «Idol of Wishes» in the SW corner.
+L|1|4.|Inside this dungeon are a series of tusker statues, each one corresponds to a skill and most give experience into that skill (random) or alternatively give a special reward about 3% of the time.
+L|2|•|The main exception is the «Statue of Artificer's Wish» which always gives the spell «Recall Aphus Lassel».
+L|3|•|⟦RecallTuskerIsland⟧
+L|2|•|See the table below for a complete list of possible rewards.
+L|2|•|You can also hand in various Nanner foods to Oolutanga to receive xp into your cooking skill.
+L|1|5.|The quest can be repeated every 3 days, during this period you cannot renenter the arena where Mowen spawns.
+
+H2|Dungeons &amp; Maps
+
+TH|Dungeon	Coordinates	Wiki Map	ACmaps
+TR|«Behind the Waterfall»	8.7S 85.7E	--	--
+
+TR|«Tusker Warrior's Lair»	--	--	--
+
+TR|«Tusker Food Storage»	--	--	--
+
+TR|«Legend of the Tusker King»	--	--	--
+
+TR|«Throne of the Tusker King»	--	--	--
+
+TR|«Idol of Wishes»	--	--	--
+TE
+
+H2|Rewards
+
+R|
+RK|Items|
+RI|«Trade Note (250,000)» (x3)
+RE
+
+H3|Statue Rewards
+P|The statues are mostly arranged in alphabetical order (of the skill) starting with A on the north and going south. Some statues have more than one rare reward. You have to be trained or specialized in the skill in order to successfully use a given statue.
+
+TH|Skill	Statue	Reward	Stamp
+TR|«Alchemy»	«Statue of Alchemical Wishes»	«Gem of Dispell»	⟦BoboReceivedAlchemyGem⟧
+TR|«Arcane Lore»	«Statue of Scholarly Wishes»	«Oolutanga's Crystal of Arcane Lore»	⟦BoboReceivedArcaneLoreGem⟧
+TR|«Armor Tinkering»	«Statue of Armor Tinker's Wish»	«Oolutanga's Armor Tinkering Mastery Crystals»	⟦BoboReceivedArmorTinkGems⟧
+TR|«Cooking»	«Statue of Cook's Wish»	«Oolutanga's Elaborate Dried Rations»	⟦BoboReceivedCookingRations⟧
+TR|«Creature Enchantment»	«Statue of Enchanter's Wish»	«Tusker Might» (spell)	⟦BoboReceivedCreatureSpell⟧
+TR|«Dirty Fighting»	«Statue of Dirty Fighter's Wish»	«Tusker Paws»	⟦BoboReceivedTuskerPaws⟧
+TR|«Dual Wield»	«Statue of Swashbuckler's Wish»	«Unarmed Tattoo»	⟦BoboReceivedUnarmedTattoo⟧
+TR|«Finesse Weapons»	«Statue of Swift Duelist's Wish»	«Finesse Weapons Tattoo»	⟦BoboReceivedDaggerTattoo⟧
+TR|«Fletching»	«Statue of Fletcher's Dreams»	«Oolutanga's Fletching Table»	⟦BoboReceivedFletchingTable⟧ ⟦UsedBoboFletchingTable⟧
+TR|«Healing»	«Statue of Healer's Wish»	Plentiful Healing Kit components (100 of each) «Treated Mandrake» «Soft Bandages» «Treated Hyssop»	⟦BoboReceivedHealingKits⟧
+TR|«Heavy Weapons»	«Statue of Heavy Soldier's Wish»	«Heavy Weapons Tattoo»	⟦BoboReceivedSwordTattoo⟧
+TR|«Item Magic»	«Statue of Artificer's Wish»	«Recall Aphus Lassel» (spell) «Tusker Skin» (spell)	⟦BoboReceivedItemTuskerSkin⟧ ⟦RecallTuskerIsland⟧
+TR|«Item Tinkering»	«Statue of Item Tinker's Wish»	«Oolutanga's Item Tinkering Mastery Crystals»	⟦BoboReceivedItemTinkGems⟧
+TR|«Jump»	«Statue of Leaper's Wish»	«Tusker Leap» (spell)	⟦BoboReceivedJumpSpell⟧
+TR|«Life Magic»	«Statue of Life Giver's Wish»	«Tusker Hide» (spell	⟦BoboReceivedLifeMagicSpell⟧
+TR|«Light Weapons»	«Statue of Light Duelist's Wish»	«Light Weapons Tattoo»	⟦BoboReceivedMaceTattoo⟧ ⟦BoboReceivedStaffTattoo⟧
+TR|«Lockpick»	«Statue of Lockpicker's Wish»	«Oolutanga's Lockpick»	⟦BoboReceivedLockpick⟧
+TR|«Magic Defense»	«Statue of Resistance Wishes»	«Magic Defense Tattoo»	⟦BoboReceivedMagicDTattoo⟧
+TR|«Magic Item Tinkering»	«Statue of Magic Tinker's Wish»	«Oolutanga's Magic Item Tinkering Mastery Crystal»	⟦BoboReceivedMagicItemTinkGems⟧
+TR|«Mana Conversion»	«Statue of Archmage's Wish»	«Mana Conversion Tattoo»	⟦BoboReceivedManaCTattoo⟧
+TR|«Melee Defense»	«Statue of Evasive Wishes»	«Melee Defense Tattoo»	⟦BoboReceivedMeleeDTattoo⟧
+TR|«Missile Defense»	«Statue of Dodge Wishes»	«Missile Defense Tattoo»	⟦BoboReceivedMissileDTattoo⟧
+TR|«Missile Weapons»	«Statue of Missile Specialist's Wish»	«Missile Weapons Tattoo»	⟦BoboReceivedAtlatlTattoo⟧ ⟦BoboReceivedBowTattoo⟧ ⟦BoboReceivedCrossbowTattoo⟧
+TR|N/A	«Statue of Greedy Wishes»	«Trade Note» (100) x100 (random denomination, usually low).	⟦BoboReceivedGreedyJackpot⟧
+TR|«Recklessness»	«Statue of Berzerker's Wish»	«Axe Tattoo»	⟦BoboReceivedAxeTattoo⟧
+TR|«Run»	«Statue of Sprinter's Wish»	«Tusker Sprint» (spell)	⟦BoboReceivedRunSpell⟧
+TR|«Shield»	«Statue of Shieldbearer's Wish»	«Tusker's Skin Shield»	⟦BoboReceivedTuskersShield⟧
+TR|«Sneak Attack»	«Statue of Stealther's Wish»	«Spear Tattoo»	⟦BoboReceivedSpearTattoo⟧
+TR|«Summoning»	«Statue of Summoner's Wish»	«Baby Yanga»	⟦BoboReceivedPetTusker⟧
+TR|«Thrown Weapon»	«Statue of Thrower's Wish»	Replaced by the «Statue of Dirty Fighter's Wish»	
+TR|«Two Handed Combat»	«Statue of Cleaving Warrior's Wish»	«The Bludgeoner»	⟦BoboReceivedTwoHandWeapon⟧
+TR|«Void Magic»	«Statue of Void Caster's Wish»	«Dark Tusker Wand»	⟦BoboReceivedVoidWand⟧
+TR|«War Magic»	«Statue of Sorcerer's Wish»	«Tusker Fists» (spell)	⟦BoboReceivedWarMagicSpell⟧
+TR|«Weapon Tinkering»	«Statue of Weapon Tinker's Wish»	«Oolutanga's Weapon Tinkering Mastery Crystals»	⟦BoboReceivedWeaponTinkGems⟧
+TE
+
+H3|Random Statue Rewards
+P|All experience received goes into the skill related to the statue.
+
+R|Give a Fabled Tusker Paw to a statue
+RK|Experience|100,000 (Fixed% up to level Fixed)
+RE
+
+R|Give a Fabled Tusker Paw to a statue
+RK|Experience|250,000 (Fixed% up to level Fixed)
+RE
+
+R|Give a Fabled Tusker Paw to a statue
+RK|Experience|500,000 (Fixed% up to level Fixed)
+RE
+
+R|Give a Fabled Tusker Paw to a statue
+RK|Experience|1,000,000 (Fixed% up to level Fixed)
+RE
+
+R|Give a Fabled Tusker Paw to a statue
+RK|Experience|3,000,000 (Fixed% up to level Fixed)
+RE
+
+H3|Oolutanga's Cooking Rewards
+P|All experience received for nanner items goes into your «Cooking» skill.
+
+R|Give Oolutanga «Bunch of Nanners»
+RK|Experience|100 (Fixed% up to level Fixed)
+RK|Items|
+RI|⟦GaveOolutangaBunchofNanners⟧
+RE
+
+R|Give Oolutanga «Nanner Chips».
+RK|Experience|5,000 (Fixed% up to level Fixed)
+RK|Items|
+RI|⟦GaveOolutangaNannerChips⟧
+RE
+
+R|Give Oolutanga «Nanner Cream Pie».
+RK|Experience|10,000 (Fixed% up to level Fixed)
+RK|Items|
+RI|⟦GaveOolutangaNannerCreamPie⟧
+RE
+
+R|Give Oolutanga «Nanner Split».
+RK|Experience|50,000 (Fixed% up to level Fixed)
+RK|Items|
+RI|⟦GaveOolutangaNannerSplit⟧
+RE
+
+R|Give Oolutanga «Mushed Nanners».
+RK|Items|
+RI|⟦GaveOolutangaMushedNanners⟧
+RE
+
+R|Give Oolutanga «Chocolate Covered Nanners».
+RK|Experience|20,000 (Fixed% up to level Fixed)
+RK|Items|
+RI|⟦GaveOolutangaChocolateCoveredNanners⟧
+RE
+
+H2|Dialog
+P|⸨;Opening Dialog⸩ ⸨Kleeoh tells you, "Hello child, I sense dat you be looking for high adventure here where da tusker is king, no? Well let Kleeoh give you da help den. Why ya wonder I hid from ya when first ya came to da island?⸩ ⸨Kleeoh tells you, "Well that be simple, Oolutanga don't be liking those of us dat can think for ourselves. Who's Oolutanga?⸩ ⸨Kleeoh tells you, "You come to da island of da king Oolutanga. A refugee from da halls of a cruel virindi name by Aerbax.⸩ ⸨Kleeoh tells you, "Oolutanga is a special tusker you see. Yes. He be powerful strong and powerful big and powerful smart. He be a tusker dat hates da virindi. He frees his people when he can.⸩ ⸨Kleeoh tells you, "He has a magic about him. A magic dat comes from da hand dat he lost while fighting da former owner of dis island.⸩ ⸨Kleeoh chortles⸩ ⸨Kleeoh tells you, "Dey say dat if a person get hold of da hand taken from Oolutanga dey can have three wishes granted. But only in da temple of da king.⸩ ⸨Kleeoh tells you, "You be wanting to go dere den eh?⸩ ⸨Kleeoh tells you, "Well head to da waterfall on de interior of dis island and search for da entrance. Dere you find your way... Dere you find your way.⸩ ⸨Kleeoh tells you, "Read da signs. Dey tell secrets dey do.
+
+L|1||Oolutanga, the Tusker King⸩ ⸨Oolutanga, the Tusker King tells you, "I am Oolutanga the Tusker King. You are not worthy of speaking to me. You must fight and beat our hero Mowen Udaun before you can have my magic Tusker Paw.⸩ ⸨Oolutanga, the Tusker King tells you, "Take your group and prepare for battle in the room where I will send you. Take your time and be ready to fight our champion who is very strong. Then go through the portal there and come to the isle of testing.⸩ ⸨Oolutanga, the Tusker King tells you, "I will bring the other tuskers to watch you in your fight.⸩ ⸨Oolutanga, the Tusker King tells you, "Win and I will reward you with my fabled Tusker paw, I will even make sure it has its magical powers courtesy of the other who speaks like you, Ketnan.⸩ ⸨Oolutanga, the Tusker King tells you, "Lose and your body will rot in the arena. Sorry that is the way of things around here. Make sure you armor yourself well, because your magic will help very little against Mowen.
+
+L|1||Oolutanga, the Tusker King (Defeating Mowen Udaun)⸩ ⸨Oolutanga, the Tusker King tells you, "Congratulations, you have been part of a group that bested Mowen, the tusker hero. So I, Oolutanga, give you now a reward so that you know that Oolutanga, who is me, honors his word.⸩ ⸨Oolutanga, the Tusker King gives you Fabled Tusker Paw⸩ ⸨Oolutanga, the Tusker King tells you, "Don't Worry I have more. They are a novelty item now, I had them made by that guy in the funny green suit.⸩ ⸨Oolutanga, the Tusker King tells you, "Go through the portal to the temple of wishing. But do it before three days pass or you will lose your right to enter there.
+
+L|1||Oolutanga, the Tusker King (Defeating Mowen Udaun and Inflicting Most Damage)⸩ ⸨Oolutanga, the Tusker King tells you, "Congratulations, you have bested the hero of the tusker people. So I, Oolutanga, give you now a reward so that you know that Oolutanga who is me, honors his word.⸩ ⸨Oolutanga, the Tusker King gives you Fabled Tusker Paw⸩ ⸨Oolutanga, the Tusker King tells you, "Now walk through the portal to the temple of wishing. But do it before three days pass or you will lose your right to enter there.
+
+P|Handing in Nanner Food
+L|1||Bunch of Nanners⸩ ⸨You give Oolutanga, the Tusker King Bunch of Nanners⸩ ⸨Oolutanga, the Tusker King tells you, "Mmm nanners. This is the best food.⸩ ⸨You've earned 100 experience.
+
+L|1||Nanner Split⸩ ⸨You give Oolutanga, the Tusker King Nanner Split⸩ ⸨Oolutanga swallows the ice cream nanner split whole⸩ ⸨Oolutanga, the Tusker King tells you, "My tummy chilly, but it tastes so good. How you make it so yummy? Never mind Oolutanga cannot make without opposable digits just bring me more.⸩ ⸨Oolutanga smiles⸩ ⸨You've earned 50,000 experience in your Cooking skill.
+
+L|1||Nanner Chips⸩ ⸨You give Oolutanga, the Tusker King Nanner Chips⸩ ⸨Oolutanga crunches down on the nanner chips⸩ ⸨Oolutanga, the Tusker King tells you, "Mmm crunchy like Chittick shell.⸩ ⸨Oolutanga smiles⸩ ⸨You've earned 5,000 experience in your Cooking skill.
+
+L|1||Nanner Bread⸩ ⸨You give Oolutanga, the Tusker King Nanner Bread⸩ ⸨Oolutanga, the Tusker King tells you, "Mmmm, nanners but wait you made it with a really dry shell this makes me thirsty. I am not happy.⸩ ⸨Oolutanga, the Tusker King cast Tusker's Gift on you, surpassing Tusker's Gift⸩ ⸨Oolutanga, the Tusker King tells you, "That is for ruining perfectly good food with dry goods."
+
+L|1||Chocolate Covered Nanners⸩ ⸨You give Oolutanga, the Tusker King Chocolate Covered Nanners⸩ ⸨Oolutanga tosses the chocolate covered nanner on a stick into his mouth⸩ ⸨Oolutanga, the Tusker King tells you, "What is this that tickles my tummy, the tummy that belongs to Oolutanga who is me. This is the a creation worthy of speaking of. This is the tastiest food ever.⸩ ⸨Oolutanga smiles.
+
+L|1||Nanner Cream Pie⸩ ⸨You give Oolutanga, the Tusker King Nanner Cream Pie⸩ ⸨Oolutanga tosses the pie into his mouth⸩ ⸨Oolutanga, the Tusker King tells you, "Mmm crunchy on the outside, squishy in the middle. Yummy yummy.⸩ ⸨You've earned 10,000 experience in your Cooking skill⸩ ⸨Oolutanga smiles.⸩</Wiki>
     </Quest>
     <Quest name="Event QB" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="88" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>Hidden_Event_Chest_Found!</Flag>
@@ -61878,10 +63961,170 @@ TE</Wiki>
         <Flag>GleeqeoBelt</Flag>
         <Flag>GleeqeoDemolished</Flag>
         <Flag>GleeqeoStart</Flag>
+        <Wiki page="Resolute Roodmingo's Bullying (Dusty's Hovel)">H2|Overview
+P|Talk with Resolute Roodmingo in Danby's Outpost and he'll ask you kill some bullies who have taken over his Hovel. Bring back the belt of Gleeqeo's in particular.
+
+P|Recommended VOD level of augs for Solo. Can be done with less augs in a group.
+
+P|Req ENL level: 31+
+
+P|You get 2(?) QB from this quest. One from the pickup of the belt, and turning it into Roodmingo.
+
+H2|Walkthrough &amp; Notes
+L|1|•|Talk with «Resolute Roodmingo» in «Danby's Outpost» at: 23.3N, 28.6W ⟦GleeqeoStart⟧
+L|1|•|Head to Dusty's Hovel just east of «Danby's Outpost» at: 23.4N, 25.6W - can't be tied or recalled to.
+
+P|There are only two enemies in this dungeon, «Woros» and «Gleeqeo». «Gleeqeo» has the quest item you need to bring back to Roodmingo.
+
+P|They have charge spells similar to enemies in the «Viridian Rise» that will one shot you if you let them complete the charge next to you. When you see the level up animation from either Woros or Gleeqeo, move away from them.
+
+P|Both «Woros» and «Gleegeo» are immune to Life magic debuffs.
+
+P|You can separate them both by using range attacks and pulling them away from their starting spot. They'll leash back to their spots pulling one of them on the next range hit.
+
+P|The random loot from them are on par with Tier 9/10 with decent dam, resist ratings.
+
+P|Once you kill «Gleegeo», pick up «Gleegeo's Belt» and return it to «Resolute Roodmingo» for 8 Billion lum.
+P|⟦GleeqeoBelt⟧
+P|This stamp may be from a killing blow, or from turning in the belt to «Resolute Roodmingo»
+P|⟦GleeqeoDemolished⟧
+
+H2|Dungeons &amp; Maps
+P|Drudge Fight dungeon.
+
+H2|Rewards
+
+R|
+RK|Luminance|8 Billion Luminance
+RE</Wiki>
     </Quest>
     <Quest name="Gloom Drudge KT" link="" startTown="" questGiver="" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>DrudgeGloomKillCount</Flag>
         <Flag>DrudgeGloomKillTask</Flag>
+        <Wiki page="Monthly Other Game Hunter">H2|Overview
+P|Speak to «Pand, The Other Game Hunter» each month to receive a new group of kill tasks.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Pand will tell you the creatures he has currently tagged to test your skill.
+L|1|2.|Kill Pand's tagged creatures.
+L|1|3.|Return to him to receive your «#Rewards¦rewards».
+
+H3|Kill Tasks
+TH|Group 1	
+TR|Creatures	Count
+TR|* «Timber Siraluun» ** ⟦TimberSiraluunKillCount⟧ ** ⟦TimberSiraluunKillTask⟧	35
+TR|* «Slithayr Eye Stalk» ** ⟦SlithayrEyeStalkKillCount⟧ ** ⟦SlithayrEyeStalkKillTask⟧	35
+TR|* «Invading Copper Cog Knight» ** ⟦InvadingCopperCogKnightKillCount⟧ ** ⟦InvadingCopperCogKnightKillTask⟧	25
+TR|* «Chicken» ** ⟦LittleChickenKillCount⟧ ** ⟦LittleChickenKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT1Completions⟧ * Complete All ** ⟦AllMonthlyKTs1⟧
+TE
+TH|Group 2	
+TR|Creatures	Count
+TR|* «Kithless Siraluun» ** ⟦KithlessSiraluunKillCount⟧ ** ⟦KithlessSiraluunKillTask⟧	50
+TR|* «Black Phyntos Swarm» ** ⟦BlackPhyntosSwarmKillCount⟧ ** ⟦BlackPhyntosSwarmKillTask⟧	25
+TR|* «Contagion Rat» ** ⟦ContagionRatKillCount⟧ ** ⟦ContagionRatKillTask⟧	35
+TR|* «Carrion Shreth» ** ⟦CarrionShrethKillCount⟧ ** ⟦CarrionShrethKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT2Completions⟧ * Complete All ** ⟦AllMonthlyKTs2⟧
+TE
+TH|Group 3	
+TR|Creatures	Count
+TR|* «Badlands Siraluun» ** ⟦BadlandsSiraluunKillCount⟧ ** ⟦BadlandsSiraluunKillTask⟧	40
+TR|* «Ancient Diamond Golem» ** ⟦AncientDiamondGolemKillCount⟧ ** ⟦AncientDiamondGolemKillTask⟧	25
+TR|* «Dark Zefir» ** ⟦DarkZefirKillCount⟧ ** ⟦DarkZefirKillTask⟧	30
+TR|* «Drudge Mystic» ** ⟦DrudgeMysticKillCount⟧ ** ⟦DrudgeMysticKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT3Completions⟧ * Complete All ** ⟦AllMonthlyKTs3⟧
+TE
+TH|Group 4	
+TR|Creatures	Count
+TR|* «Tidal Siraluun» ** ⟦TidalSiraluunKillCount⟧ ** ⟦TidalSiraluunKillTask⟧	40
+TR|* «Copper Golem» ** ⟦CopperGolemKillCount⟧ ** ⟦CopperGolemKillTask⟧	25
+TR|* «Dusk Zefir» ** ⟦DuskZefirKillCount⟧ ** ⟦DuskZefirKillTask⟧	30
+TR|* «Murk Drudge» ** ⟦DrudgeMurkKillCount⟧ ** ⟦DrudgeMurkKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT4Completions⟧ * Complete All ** ⟦AllMonthlyKTs4⟧
+TE
+TH|Group 5	
+TR|Creatures	Count
+TR|* «Mud Golem» ** ⟦MudGolemKillCount⟧ ** ⟦MudGolemKillTask⟧	35
+TR|* «Marsh Siraluun» ** ⟦MarshSiraluunKillCount⟧ ** ⟦MarshSiraluunKillTask⟧	25
+TR|* «Malevolent Zefir» ** ⟦MalevolentZefirKillCount⟧ ** ⟦MalevolentZefirKillTask⟧	25
+TR|* «Drudge Bloodletter» ** ⟦DrudgeBloodletterKillCount⟧ ** ⟦DrudgeBloodletterKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT5Completions⟧ * Complete All ** ⟦AllMonthlyKTs5⟧
+TE
+TH|Group 6	
+TR|Creatures	Count
+TR|* «Untamed Siraluun» ** ⟦UntamedSiraluunKillCount⟧ ** ⟦UntamedSiraluunKillTask⟧	25
+TR|* «Limestone Golem» ** ⟦LimestoneGolemKillCount⟧ ** ⟦LimestoneGolemKillTask⟧	35
+TR|* «Jibrit Zefir» ** ⟦JibritZefirKillCount⟧ ** ⟦JibritZefirKillTask⟧	25
+TR|* «Gloom Drudge» ** ⟦DrudgeGloomKillCount⟧ ** ⟦DrudgeGloomKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT6Completions⟧ * Complete All ** ⟦AllMonthlyKTs6⟧
+TE
+TH|Group 7	
+TR|Creatures	Count
+TR|* «Grave Rat» ** ⟦GraveRatM7KillCount⟧ ** ⟦GraveRatM7KillTask⟧	?
+TR|* «Occult Child» ** ⟦OccultChildM7KillCount⟧ ** ⟦OccultChildM7KillTask⟧	?
+TR|* «Snow Tusker» ** ⟦SnowTuskerM7KillCount⟧ ** ⟦SnowTuskerM7KillTask⟧	?
+TR|* «Tuskie Gunner» ** ⟦TuskieGunnerM7KillCount⟧ ** ⟦TuskieGunnerM7KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT7Completions⟧ * Complete All ** ⟦AllMonthlyKTs7⟧
+TE
+
+TH|Group 8	
+TR|Creatures	Count
+TR|* «Shambling Undead Ruschk» ** ⟦ShamblingUndeadRuschkM8KillCount⟧ ** ⟦ShamblingUndeadRuschkM8KillTask⟧	25
+TR|* «Portobello Thrungus» ** ⟦PortobelloThrungusM8KillCount⟧ ** ⟦PortobelloThrungusM8KillTask⟧	50
+TR|* «Sand Lurker» ** ⟦SandLurkerM8KillCount⟧ ** ⟦SandLurkerM8KillTask⟧	40
+TR|* «Guardian Armoredillo» ** ⟦GuardianArmoredilloM8KillCount⟧ ** ⟦GuardianArmoredilloM8KillTask⟧	35
+TR|* Complete One **⟦MonthlyKT8Completions⟧ * Complete All ** ⟦AllMonthlyKTs8⟧
+TE
+
+TH|Group 9	
+TR|Creatures	Count
+TR|* «Green Phyntos Wasp» ** ⟦GreenPhyntosWaspM9KillCount⟧ ** ⟦GreenPhyntosWaspM9KillTask⟧	?
+TR|* «Hea Itealuan» ** ⟦HeaItealuanM9KillCount⟧ ** ⟦HeaItealuanM9KillTask⟧	?
+TR|* «Olthoi Lancer» ** ⟦OlthoiLancerM9KillCount⟧ ** ⟦OlthoiLancerM9KillTask⟧	?
+TR|* «Wave Golem» ** ⟦WaveGolemM9KillCount⟧ ** ⟦WaveGolemM9KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT9Completions⟧ * Complete All ** ⟦AllMonthlyKTs9⟧
+TE
+
+TH|Group 10	
+TR|Creatures	Count
+TR|* «Biaka» ** ⟦BiakaM10KillCount⟧ ** ⟦BiakaM10KillTask⟧	?
+TR|* «Island Armoredillo» ** ⟦IslandArmoredilloM10KillCount⟧ ** ⟦IslandArmoredilloM10KillTask⟧	?
+TR|* «Magma Golem» ** ⟦MagmaGolemM10KillCount⟧ ** ⟦MagmaGolemM10KillTask⟧	?
+TR|* «Putrid Moarsman» ** ⟦PutridMoarsmanM10KillCount⟧ ** ⟦PutridMoarsmanM10KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT10Completions⟧ * Complete All ** ⟦AllMonthlyKTs10⟧
+TE
+
+TH|Group 11	
+TR|Creatures	Count
+TR|* «Gigas Raider» ** ⟦GigasRaiderM11KillCount⟧ ** ⟦GigasRaiderM11KillTask⟧	50
+TR|* «Spectral Bloodmage» ** ⟦SpectralBloodmageM11KillCount⟧ ** ⟦SpectralBloodmageM11KillTask⟧	25
+TR|* «Siessa Sclavus Soldier» ** ⟦SiessaSclavusSoldierM11KillCount⟧ ** ⟦SiessaSclavusSoldierM11KillTask⟧	35
+TR|* «Uber Penguin» ** ⟦UberPenguinM11KillCount⟧ ** ⟦UberPenguinM11KillTask⟧	40
+TR|* Complete One **⟦MonthlyKT11Completions⟧ * Complete All ** ⟦AllMonthlyKTs11⟧
+TE
+TH|Group 12	
+TR|Creatures	Count
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* Complete One **⟦MonthlyKT12Completions⟧ * Complete All ** ⟦AllMonthlyKTs12⟧
+TE
+
+H2|Dungeons &amp; Maps
+P|No quest dungeons.
+
+H2|Rewards
+
+R|Complete kill task
+RK|Items|
+RI|«Enlightenment Token»
+RE
+
+H2|Dialog
+H3|Opening Dialog
+
+H3|Completing a Kill Task</Wiki>
     </Quest>
     <Quest name="Daily - Bonecrunch" link="" startTown="" questGiver="" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="1" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>DefeatedBonecrunchRepeat</Flag>
@@ -61893,9 +64136,277 @@ TE</Wiki>
         <Flag>MonsterBONK_Pro</Flag>
         <Flag>MonsterBONK_ProPlusGold</Flag>
         <Flag>MonsterBONK_Started</Flag>
+        <Wiki page="Tamantha the Tamer">P|Tamantha the Tamer is the NPC in «Lin» who provides various levels of Bonk bat in exchange for a «Wiffle Ball Bat of Beatings»
+
+P|Level 1 is on the ground by them, the «Baby Bonk Bat»
+L|1|•|⟦MonsterBONK_Started⟧
+
+P|Level 2 is the «Bonk Starter Bat»
+L|1|•|⟦MonsterBONK⟧
+
+P|Level 3 is the «Bonk Plus Bat»
+L|1|•|⟦MonsterBONK_Plus⟧
+
+P|Level 4 is the «Bonk Pro Bat»
+L|1|•|⟦MonsterBONK_Pro⟧
+
+P|Level 5 is the «Bonk Pro Plus Gold Bat»
+L|1|•|⟦MonsterBONK_ProPlusGold⟧
+
+P|Level 6 is the «Bonk Enterprise Bat»
+L|1|•|⟦MonsterBONK_Enterprise⟧</Wiki>
     </Quest>
     <Quest name="Daily - Nightmare Minion" link="" startTown="" questGiver="" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="1" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>A_Nightmare_Comes_To_An_End</Flag>
+        <Wiki page="Enlightened Facility Hub Quests">H2|Quest Overview
+P|This quest series combines new and existing quests, points of interest, and dungeons linked together via the «Enlightened Facility Hub» with new rewards.
+
+P|To enter the hub, use the innate spell of the «Enlightened Facility Hub Portal Gem». This gem can be obtained at 89.3N 42.8E on «Aerlinthe Island». Inside the dungeon, take the third right, look up, jump to the platform, and proceed while avoiding Portal Traps. At the end, pick up the «Enlightened Facility Hub Portal Gem» from the floor.
+
+P|The Facility Hub is divided into three wings:
+L|1|•|**East Wing** - Contains wardens and portals for lower to mid-level players with only a few enlightenments.
+L|1|•|**West Wing** - Includes wardens and portals for high-level players with advanced augmentations and typically more than 50 enlightenments.
+L|1|•|**North Wing** - Offers portals to side quests and hunting areas designed for players with lower enlightenment/augmentation levels.
+L|1|•|**East:** «#Siraluun Champion Claws¦Siraluun Champion Claws»
+L|1|•|**West:** «#Elite Carenzi Fangs¦Elite Carenzi Fangs»
+L|1|•|**North:** «#Royal Gromnie Teeth¦Royal Gromnie Teeth»
+
+P|The quest numbers do not indicate level requirements but serve as navigational references.
+
+P|It is recommended to add rare mob spawns to Virindi Sense when searching for them.
+
+H2|Walkthrough &amp; Notes
+
+P|**Broken Maintenance Bot**
+L|2|•|Travel to 11.3S, 74.4W (Gear Knight Invasion Area) and kill «Enraged Maintenance Bot».
+L|2|•|Loot «Maintenance Bot Power Core».
+L|2|•|⟦Maintenance_Bot_Core⟧
+L|2|•|Go back to enl fac hub and hand the core to the Broken Maintenance Bot (He is behind the wall past the first room in the middle)
+L|2|•|⟦EFHbot⟧
+
+H3|10+ Quests
+P|**Inner Sea Gear Knights Invasion Area** - West Portal
+L|1||Warden: «Warden Perry»
+L|2|•|⟦EFH10_1portal_flag⟧
+L|1||Item required: «Warden's Crop»
+L|2|•|⟦boowwchickawaaarden⟧
+L|2|•|⟦EFH10_1⟧
+L|1||Guide:
+L|2|•|«Gearknight Lesser Lords»
+L|2|•|«Warden's Crop» is found on the ground at the tower with the «Gold Gear Lesser Lord».
+
+P|**Frozen Valley** - South Portal
+L|1||Warden: «Warden Dulain»
+L|2|•|⟦EFH10_2_2portal_flag⟧
+L|1||Item required: «Tiny Tim's Limb»
+L|2|•|⟦EFH10_2_2⟧
+L|1||Warden: «Warden Ellen»
+L|2|•|⟦EFH10_2portal_flag⟧
+L|1||Item required: «Frost Maw's Dew Claw»
+L|2|•|⟦Frost_Maws_Dew_Claw⟧
+L|2|•|⟦EFH10_2⟧
+L|1||Maps and guide:
+L|2|•|«Frost Maw» is inside the fortress at 83.5N, 6.6W.
+L|2|•|«Tiny Tim» spawns outside the fortress with «Frost Maw» after repeated clearing of spawns.
+
+P|**Hoshino** - East Portal
+L|1||Warden: «Lord Brem's Emissary»
+L|2|•|⟦EFH10_3portal_flag⟧
+L|1||Item required: «Ryoga Kuroga's throwing star»
+L|2|•|⟦Kurogas_throwing_star⟧
+L|2|•|⟦EFH10_3⟧
+L|1||Warden: «Lord Brem's Recruiter»
+L|1||Item required: «Skull of Divinity»
+L|2|•|⟦Spectral_Divinity_Skull_Found⟧
+L|2|•|⟦EFH10_3-2⟧
+L|1||Maps and guide:
+L|2|•|«Ryoga Kuroga» is found at 79.6N, 40.2W.
+L|2|•|«Spectral Divinity» spawns at 79.2N, 40.5W but may have additional locations. Clearing Hoshino mobs may be necessary for it to spawn.
+L|2|•|«Spectral Divinity» spawns at 79.8N, 40.9W (town 3). Clearing Hoshino mobs did force 3 to spawn at once.
+L|2|•|«Spectral Divinity» spawns at 78.7N, 40.7W
+H3|15+ Quests
+P|**Adamantine Golem** - West Portal
+L|1||Warden: «Neftet Desert Warden»
+L|2|•|⟦EFH15-3portal_flag⟧
+L|1||Item required: «Adamantine Golem Dust»
+L|2|•|⟦Adamantine_Dust_Acquired⟧
+L|2|•|⟦EFH15-3⟧
+L|1||Guide:
+L|2|•|Kill monsters at «Neftet» until «Adamantine Golem» spawns.
+
+P|**Viridian Mite** - North Portal
+L|1||Warden: «Warden to the Rise»
+L|2|•|⟦EFH15-2portal_flag!⟧
+L|1||Item required: «Viridian Mite Legbone»
+L|2|•|⟦Viridian_Mite_Legbone_Found⟧
+L|2|•|⟦EFH15-2⟧
+L|1||Guide:
+L|2|•|Kill mobs on Viridian Rise to spawn Viridian Mite. It has been seen at 44.0S, 43.1E, but may have other spawn locations.
+
+P|**Withered Banderling** - East Portal
+L|1||Warden: «Withered Hunter»
+L|2|•|⟦EFH15-1portal_flag⟧
+L|1||Item required: «Withered Banderling Leader Head»
+L|2|•|⟦Withered_leader_Head_Found⟧
+L|2|•|⟦EFH15-1⟧
+L|1||Guide:
+L|2|•|Head to Banderling Island at 86.3S, 80.5W. If «Withered Banderling Leader» isn't present, clear Banderlings until it spawns.
+
+H3|20+ Quests
+P|**Aerbax's Prodigal Drudge** - East Portal
+L|1||Warden: «Warden Brightwell»
+L|2|•|⟦EFH20_3portal_flag⟧
+L|1||Item required: «Protective Drudge Charm»
+L|2|•|⟦EFH20_3⟧
+L|1||Maps and guide:
+L|2|•|Complete «Aerbax's Prodigal Drudge», if you have already completed the quest, you can simply turn in «Protective Drudge Charm» to complete.
+
+P|**Crystalline Crag** - South Portal
+L|1||Warden: «Warden of the Crag»
+L|2|•|⟦EFH20_2portal_flag⟧
+L|1||Item required: «Crystalline Core»
+L|2|•|⟦Crystalline_Crag_Core⟧
+L|2|•|⟦EFH20_2⟧
+L|1||Maps and guide
+L|2|•|«Crystallius Rex» was found at 15.8S, 61.3W, may require killing wisps on the plateau before it spawns.
+
+P|**Tou-Tou Shadows** - West Portal
+L|1||Warden: «Umbral Guard Recruiter»
+L|2|•|⟦EFH20_1portal_flag⟧
+L|1||Item required: «Wing of the Pixie of Pain»
+L|2|•|⟦PixieOfPainWing⟧
+L|2|•|⟦EFH20_1⟧
+L|1||Maps and guide:
+L|2|•|«Pixie of Pain» was found at 27.7S, 95.7E, may require clearing spawns at Tou-Tou before it spawns.
+
+H3|25+ Quests
+P|**Battle Lord Gregor** - West Portal
+L|1||Warden: «Warden bridget»
+L|2|•|⟦EFH25_3portal_flag⟧
+L|1||Item required: «Carefully rolled scroll»
+L|2|•|⟦EFH25_3⟧
+L|1||Maps and guide:
+L|2|•|«Luminance Quest». Note is behind «Battle Lord Gregor»
+
+P|**Kill Sir Bellas** - North Portal
+L|1||Warden: «Warden Freeman»
+L|2|•|⟦EFH25_2portal_flag⟧
+L|1||Item required: «Blank Augmentation Gem»
+L|2|•|⟦EFH25_2⟧
+L|1||Map and guide:
+L|2|•|«Aug Gem: Sir Bellas»
+
+P|**«Death Dillo Flats»** - East Portal
+L|1||Warden: «Warden (Catacombs of the Forgotten)»
+L|2|•|⟦EFH25-1portal_flag⟧
+L|1||Item required: «King Carnivorous Hide»
+L|2|•|⟦King_Carnivorous_Hide_Found⟧
+L|2|•|⟦EFH25-1⟧
+L|1||Maps and guide:
+L|2|•|Kill dillos outside of «Candeth Keep» until «King Carnivorous» spawns.
+
+H3|30+ Quests
+P|**Enlightened Bonecrunch**
+L|1||Warden «Drudge Hunter» - East Portal
+L|2|•|⟦EFH30-3portal_flag⟧
+L|1||Item required: «Bonecrunch Loincloth»
+L|2|•|⟦EFH30-3⟧
+L|1||Maps and guide:
+L|2|•|«Enlightened Bonecrunch»
+
+P|**Chef Chilly Willy**
+L|1||Warden: «Warden (Mite Maze)» - South Portal
+L|2|•|⟦Chef_Chilly_Who⟧
+L|1||Item required: «Valley of Death Pepper»
+L|2|•|⟦Valley_Of_Death_Pepper_Found!⟧
+L|2|•|⟦Helped_Chilly_Willy⟧
+L|1||Maps and guide:
+L|2|•|«Valley of Death Pepper» found at 33.6S, 62.3W. (Climb mount at "35.0s 61.9w) Possible other locations for spawns
+
+P|**Caulcano**
+L|1||Warden: «Warden Zix'Bin» - West Portal
+L|2|•|⟦EFH30-1portal_flag⟧
+L|1||Item required: «Burning Puppeteer's Thighbone»
+L|2|•|⟦EFH30-1⟧
+L|1||Maps and guide:
+L|2|•|«Burning Puppeteer» found in Caulcano (Enter at 95.7S, 94.5W). Spawns might need to be cleared to spawn.
+L|2|•|«Burning Puppeteer» Confirmed found at 94.7S, 95.0W.
+L|2|•|⟦Burning_Puppeteer_Thighbone_Found⟧
+
+H3|35+ Quests
+P|**The Noxious One**
+L|1||Warden: «Bobby» - East Portal
+L|2|•|⟦EFH35-1portal_flag⟧
+L|1||Item required: «Lucky Hat»
+L|2|•|⟦EFH35-1⟧
+L|1||Maps and guide:
+L|1|•|«Lucky Hat»
+L|1|•|Turn in «Lucky Hat» to Bobby before turning into «Distraught Hunter»
+
+P|**The Dark**
+L|1||Warden: «Sleepy Aluvian» - North Portal
+L|2|•|⟦One_Two_Asheron_Coming_For_You⟧
+L|1||Item required: «Nightmare Minion's Head»
+L|2|•|⟦A_Nightmare_Comes_To_An_End⟧
+L|2|•|⟦Sweet_Dreams_Are_Made_Of_This⟧
+L|1||Maps and guide:
+L|2|•|Find a spot where Nightmare Minion can be hit with your bow. NW side works.
+L|2|•|Nightmare Minion will hit you for ~35k damage through shield and buffs. Dont try to melee.
+L|2|•|Stay right until you reach a small room dead end with a note on the ground.
+L|2|•|⟦A_Dreamers_Final_Request⟧
+
+H2|Siraluun Champion Claws
+
+TH|Summary table					
+TR|Claw	Siraluun Type	Dungeon	Level Req	Pickup Stamp	Turn-in Stamp
+TR|«Marsh Champion Claw»	«Marsh Siraluun»	«Siraluun Burrow»	Any	⟦Marsh_Champion_Claw⟧	⟦MarshChampion⟧
+TR|«Tidal Champion Claw»	«Tidal Siraluun»	«Siraluun Lodge»	5+	⟦Tidal_Champion_Claw⟧	⟦TidalChampion⟧
+TR|«Littoral Champion Claw»	«Littoral Siraluun»	«Siraluun Cave»	12+	⟦Littoral_Champion_Claw⟧	⟦LittoralChampion⟧
+TR|«Strand Champion Claw»	«Strand Siraluun»	«Siraluun Cavern»	15+	⟦Strand_Champion_Claw⟧	⟦StrandChampion⟧
+TR|«Timber Champion Claw»	«Timber Siraluun»	«Siraluun Abode»	20+	⟦Timber_Champion_Claw⟧	⟦TimberChampion⟧
+TR|«Kithless Champion Claw»	«Kithless Siraluun»	«Siraluun Habitat»	25+	⟦Kithless_Champion_Claw⟧	⟦KithlessChampion⟧
+TR|«Untamed Champion Claw»	«Untamed Siraluun»	«Siraluun Quarters»	30+	⟦Untamed_Champion_Claw⟧	⟦UntamedChampion⟧
+TR|«Badlands Champion Claw»	«Badlands Siraluun»	«Siraluun Barracks»	40+	⟦Badlands_Champion_Claw⟧	⟦BadlandChampion⟧
+TE
+
+H2|Elite Carenzi Fangs
+TH|Summary table					
+TR|Fangs	Carenzi Type	Dungeon	Level Req	Pickup Stamp	Turn-in Stamp
+TR|«Elite Mottled Fangs»	«Mottled Carenzi»	«Carenzi Mansion»	Any	⟦Elite_Mottled_Fangs⟧	⟦Elite_Carenzi_Mottled⟧
+TR|«Elite Polar Fangs»	«Polar Carenzi»	«Carenzi Tunnels»	Any	⟦Elite_Polar_Fangs⟧	⟦Elite_Carenzi_Polar⟧
+TR|«Elite Sentry Fangs»	«Carenzi Sentry»	«Carenzi Site»	Any	⟦Elite_Sentry_Fangs⟧	⟦Elite_Carenzi_Sentry⟧
+TR|«Elite Stalker Fangs»	«Carenzi Stalker»	«Carenzi Nest»	30+	⟦Elite_Stalker_Fangs⟧	⟦Elite_Carenzi_Stalker⟧
+TR|«Elite Burrower Fangs»	«Carenzi Burrower»	«Carenzi Grotto»	40+	⟦Elite_Burrower_Fangs⟧	⟦Elite_Carenzi_Burrower⟧
+TR|«Elite Rabid Fangs»	«Rabid Carenzi»	«Carenzi Hive»	40+	⟦Elite_Rabid_Fangs⟧	⟦Elite_Carenzi_Rabid⟧
+TR|«Elite Carnivorous Fangs»	«Carnivorous Carenzi»	«Simple Carenzi Hive»	50+	⟦Elite_Carnivorous_Fangs⟧	⟦Elite_Carenzi_Carnivorous⟧
+TR|«Elite Pouchling Fangs»	«Carenzi Pouchling»	«Lair of the Carenzi»	50+	⟦Elite_Pouchling_Fangs⟧	⟦Elite_Carenzi_Pouchling⟧
+TR|«Elite Mangy Fangs»	«Mangy Carenzi»	«Carenzi Warren»	70+	⟦Elite_Mangy_Fangs⟧	⟦Elite_Carenzi_Mangy⟧
+TR|«Elite Feral Fangs»	«Feral Carenzi»	«Carenzi Keep»	80+	⟦Elite_Feral_Fangs⟧	⟦Elite_Carenzi_Feral⟧
+TR|«Elite Ravager Fangs»	«Ravager»	«Carenzi Mound»	200+	⟦Elite_Ravager_Fangs⟧	⟦Elite_Carenzi_Ravager⟧
+TR|«Elite Savage Fangs»	«Savage Carenzi»	«Carenzi Burrow»	200+	⟦Elite_Savage_Fangs⟧	⟦Elite_Carenzi_Savage⟧
+TE
+
+H2|Royal Gromnie Teeth
+
+TH|Summary table					
+TR|Teeth	Gromnie Type	Dungeon	Level Req	Pickup Stamp	Turn-in Stamp
+TR|«Royal Copper Tooth»	«Copper Gromnie»	«Gromnie Gardens»	Any	⟦Royal_Copper_Tooth⟧	⟦Royal_copper_tooth_complete⟧
+TR|«Royal Rust Tooth»	«Rust Gromnie»	«Gromnie Mines»	Any	⟦Royal_Rust_Tooth⟧	⟦Royal_Rust_Tooth_complete⟧
+TR|«Royal Swamp Tooth»	«Swamp Gromnie»	«Gromnie Ruin»	10+	⟦Royal_Swamp_Tooth⟧	⟦Royal_Swamp_Tooth_complete⟧
+TR|«Royal Azure Tooth»	«Azure Gromnie»	«Gromnie Chasm»	20+	⟦Royal_Azure_Tooth⟧	⟦Royal_Azure_Tooth_complete⟧
+TR|«Royal Ivory Tooth»	«Ivory Gromnie»	«Gromnie Dominion»	25+	⟦Royal_Ivory_Tooth⟧	⟦Royal_Ivory_Tooth_complete⟧
+TR|«Royal Jade Tooth»	«Jade Gromnie»	«Gromnie Vault»	40+	⟦Royal_Jade_Tooth⟧	⟦Royal_Jade_Tooth_complete⟧
+TR|«Royal Sable Tooth»	«Sable Gromnie»	«Gromnie Warrens»	70+	⟦Royal_Sable_Tooth⟧	⟦Royal_Sable_Tooth_complete⟧
+TR|«Royal Ebon Tooth»	«Ebon Gromnie»	«Gromnie Den»	90+	⟦Royal_Ebon_Tooth⟧	⟦Royal_Ebon_Tooth_complete⟧
+TR|«Royal Ash Tooth»	«Ash Gromnie»	«Gromnie Catacombs»	110+	⟦Royal_Ash_Tooth⟧	⟦Royal_Ash_Tooth_complete⟧
+TR|«Royal Brass Tooth»	«Brass Gromnie»	«Gromnie Burrow»	0-999	⟦Royal_Brass_Tooth⟧	⟦Royal_Brass_Tooth_complete⟧
+TE
+
+H2|Dungeons &amp; Maps
+
+TH|Dungeon	Coordinates	Wiki Map	ACmaps
+TR|«Enlightened Facility Hub»	N/A	--	--
+TE</Wiki>
     </Quest>
     <Quest name="Shadow Forge" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="5" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>ShadowEssence</Flag>
@@ -61903,6 +64414,15 @@ TE</Wiki>
         <Flag>TenShadowyEssencesGiven</Flag>
         <Flag>TwentyFiveShadowyEssencesGiven</Flag>
         <Flag>FiveShadowyEssencesGiven</Flag>
+        <Wiki page="Shadow Forge">H2|Currency
+L|1|•|«Shadowy Essence»
+
+H2|Inventory
+H3|Infusion
+
+H2|Notes
+L|1|•|Located at «Asheron's Castle»
+L|1|•|Route: «Abandoned Mines Portal Gem» to «Ac Storage Portal» to «Asheron's Castle»</Wiki>
     </Quest>
     <Quest name="Zone Checks" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="8" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>focus_test_actually_playing</Flag>
@@ -61950,6 +64470,255 @@ TE</Wiki>
         <Flag>EFH35-1</Flag>
         <Flag>EFH35-1portal_flag</Flag>
         <Flag>EFHbot</Flag>
+        <Wiki page="Enlightened Facility Hub Quests">H2|Quest Overview
+P|This quest series combines new and existing quests, points of interest, and dungeons linked together via the «Enlightened Facility Hub» with new rewards.
+
+P|To enter the hub, use the innate spell of the «Enlightened Facility Hub Portal Gem». This gem can be obtained at 89.3N 42.8E on «Aerlinthe Island». Inside the dungeon, take the third right, look up, jump to the platform, and proceed while avoiding Portal Traps. At the end, pick up the «Enlightened Facility Hub Portal Gem» from the floor.
+
+P|The Facility Hub is divided into three wings:
+L|1|•|**East Wing** - Contains wardens and portals for lower to mid-level players with only a few enlightenments.
+L|1|•|**West Wing** - Includes wardens and portals for high-level players with advanced augmentations and typically more than 50 enlightenments.
+L|1|•|**North Wing** - Offers portals to side quests and hunting areas designed for players with lower enlightenment/augmentation levels.
+L|1|•|**East:** «#Siraluun Champion Claws¦Siraluun Champion Claws»
+L|1|•|**West:** «#Elite Carenzi Fangs¦Elite Carenzi Fangs»
+L|1|•|**North:** «#Royal Gromnie Teeth¦Royal Gromnie Teeth»
+
+P|The quest numbers do not indicate level requirements but serve as navigational references.
+
+P|It is recommended to add rare mob spawns to Virindi Sense when searching for them.
+
+H2|Walkthrough &amp; Notes
+
+P|**Broken Maintenance Bot**
+L|2|•|Travel to 11.3S, 74.4W (Gear Knight Invasion Area) and kill «Enraged Maintenance Bot».
+L|2|•|Loot «Maintenance Bot Power Core».
+L|2|•|⟦Maintenance_Bot_Core⟧
+L|2|•|Go back to enl fac hub and hand the core to the Broken Maintenance Bot (He is behind the wall past the first room in the middle)
+L|2|•|⟦EFHbot⟧
+
+H3|10+ Quests
+P|**Inner Sea Gear Knights Invasion Area** - West Portal
+L|1||Warden: «Warden Perry»
+L|2|•|⟦EFH10_1portal_flag⟧
+L|1||Item required: «Warden's Crop»
+L|2|•|⟦boowwchickawaaarden⟧
+L|2|•|⟦EFH10_1⟧
+L|1||Guide:
+L|2|•|«Gearknight Lesser Lords»
+L|2|•|«Warden's Crop» is found on the ground at the tower with the «Gold Gear Lesser Lord».
+
+P|**Frozen Valley** - South Portal
+L|1||Warden: «Warden Dulain»
+L|2|•|⟦EFH10_2_2portal_flag⟧
+L|1||Item required: «Tiny Tim's Limb»
+L|2|•|⟦EFH10_2_2⟧
+L|1||Warden: «Warden Ellen»
+L|2|•|⟦EFH10_2portal_flag⟧
+L|1||Item required: «Frost Maw's Dew Claw»
+L|2|•|⟦Frost_Maws_Dew_Claw⟧
+L|2|•|⟦EFH10_2⟧
+L|1||Maps and guide:
+L|2|•|«Frost Maw» is inside the fortress at 83.5N, 6.6W.
+L|2|•|«Tiny Tim» spawns outside the fortress with «Frost Maw» after repeated clearing of spawns.
+
+P|**Hoshino** - East Portal
+L|1||Warden: «Lord Brem's Emissary»
+L|2|•|⟦EFH10_3portal_flag⟧
+L|1||Item required: «Ryoga Kuroga's throwing star»
+L|2|•|⟦Kurogas_throwing_star⟧
+L|2|•|⟦EFH10_3⟧
+L|1||Warden: «Lord Brem's Recruiter»
+L|1||Item required: «Skull of Divinity»
+L|2|•|⟦Spectral_Divinity_Skull_Found⟧
+L|2|•|⟦EFH10_3-2⟧
+L|1||Maps and guide:
+L|2|•|«Ryoga Kuroga» is found at 79.6N, 40.2W.
+L|2|•|«Spectral Divinity» spawns at 79.2N, 40.5W but may have additional locations. Clearing Hoshino mobs may be necessary for it to spawn.
+L|2|•|«Spectral Divinity» spawns at 79.8N, 40.9W (town 3). Clearing Hoshino mobs did force 3 to spawn at once.
+L|2|•|«Spectral Divinity» spawns at 78.7N, 40.7W
+H3|15+ Quests
+P|**Adamantine Golem** - West Portal
+L|1||Warden: «Neftet Desert Warden»
+L|2|•|⟦EFH15-3portal_flag⟧
+L|1||Item required: «Adamantine Golem Dust»
+L|2|•|⟦Adamantine_Dust_Acquired⟧
+L|2|•|⟦EFH15-3⟧
+L|1||Guide:
+L|2|•|Kill monsters at «Neftet» until «Adamantine Golem» spawns.
+
+P|**Viridian Mite** - North Portal
+L|1||Warden: «Warden to the Rise»
+L|2|•|⟦EFH15-2portal_flag!⟧
+L|1||Item required: «Viridian Mite Legbone»
+L|2|•|⟦Viridian_Mite_Legbone_Found⟧
+L|2|•|⟦EFH15-2⟧
+L|1||Guide:
+L|2|•|Kill mobs on Viridian Rise to spawn Viridian Mite. It has been seen at 44.0S, 43.1E, but may have other spawn locations.
+
+P|**Withered Banderling** - East Portal
+L|1||Warden: «Withered Hunter»
+L|2|•|⟦EFH15-1portal_flag⟧
+L|1||Item required: «Withered Banderling Leader Head»
+L|2|•|⟦Withered_leader_Head_Found⟧
+L|2|•|⟦EFH15-1⟧
+L|1||Guide:
+L|2|•|Head to Banderling Island at 86.3S, 80.5W. If «Withered Banderling Leader» isn't present, clear Banderlings until it spawns.
+
+H3|20+ Quests
+P|**Aerbax's Prodigal Drudge** - East Portal
+L|1||Warden: «Warden Brightwell»
+L|2|•|⟦EFH20_3portal_flag⟧
+L|1||Item required: «Protective Drudge Charm»
+L|2|•|⟦EFH20_3⟧
+L|1||Maps and guide:
+L|2|•|Complete «Aerbax's Prodigal Drudge», if you have already completed the quest, you can simply turn in «Protective Drudge Charm» to complete.
+
+P|**Crystalline Crag** - South Portal
+L|1||Warden: «Warden of the Crag»
+L|2|•|⟦EFH20_2portal_flag⟧
+L|1||Item required: «Crystalline Core»
+L|2|•|⟦Crystalline_Crag_Core⟧
+L|2|•|⟦EFH20_2⟧
+L|1||Maps and guide
+L|2|•|«Crystallius Rex» was found at 15.8S, 61.3W, may require killing wisps on the plateau before it spawns.
+
+P|**Tou-Tou Shadows** - West Portal
+L|1||Warden: «Umbral Guard Recruiter»
+L|2|•|⟦EFH20_1portal_flag⟧
+L|1||Item required: «Wing of the Pixie of Pain»
+L|2|•|⟦PixieOfPainWing⟧
+L|2|•|⟦EFH20_1⟧
+L|1||Maps and guide:
+L|2|•|«Pixie of Pain» was found at 27.7S, 95.7E, may require clearing spawns at Tou-Tou before it spawns.
+
+H3|25+ Quests
+P|**Battle Lord Gregor** - West Portal
+L|1||Warden: «Warden bridget»
+L|2|•|⟦EFH25_3portal_flag⟧
+L|1||Item required: «Carefully rolled scroll»
+L|2|•|⟦EFH25_3⟧
+L|1||Maps and guide:
+L|2|•|«Luminance Quest». Note is behind «Battle Lord Gregor»
+
+P|**Kill Sir Bellas** - North Portal
+L|1||Warden: «Warden Freeman»
+L|2|•|⟦EFH25_2portal_flag⟧
+L|1||Item required: «Blank Augmentation Gem»
+L|2|•|⟦EFH25_2⟧
+L|1||Map and guide:
+L|2|•|«Aug Gem: Sir Bellas»
+
+P|**«Death Dillo Flats»** - East Portal
+L|1||Warden: «Warden (Catacombs of the Forgotten)»
+L|2|•|⟦EFH25-1portal_flag⟧
+L|1||Item required: «King Carnivorous Hide»
+L|2|•|⟦King_Carnivorous_Hide_Found⟧
+L|2|•|⟦EFH25-1⟧
+L|1||Maps and guide:
+L|2|•|Kill dillos outside of «Candeth Keep» until «King Carnivorous» spawns.
+
+H3|30+ Quests
+P|**Enlightened Bonecrunch**
+L|1||Warden «Drudge Hunter» - East Portal
+L|2|•|⟦EFH30-3portal_flag⟧
+L|1||Item required: «Bonecrunch Loincloth»
+L|2|•|⟦EFH30-3⟧
+L|1||Maps and guide:
+L|2|•|«Enlightened Bonecrunch»
+
+P|**Chef Chilly Willy**
+L|1||Warden: «Warden (Mite Maze)» - South Portal
+L|2|•|⟦Chef_Chilly_Who⟧
+L|1||Item required: «Valley of Death Pepper»
+L|2|•|⟦Valley_Of_Death_Pepper_Found!⟧
+L|2|•|⟦Helped_Chilly_Willy⟧
+L|1||Maps and guide:
+L|2|•|«Valley of Death Pepper» found at 33.6S, 62.3W. (Climb mount at "35.0s 61.9w) Possible other locations for spawns
+
+P|**Caulcano**
+L|1||Warden: «Warden Zix'Bin» - West Portal
+L|2|•|⟦EFH30-1portal_flag⟧
+L|1||Item required: «Burning Puppeteer's Thighbone»
+L|2|•|⟦EFH30-1⟧
+L|1||Maps and guide:
+L|2|•|«Burning Puppeteer» found in Caulcano (Enter at 95.7S, 94.5W). Spawns might need to be cleared to spawn.
+L|2|•|«Burning Puppeteer» Confirmed found at 94.7S, 95.0W.
+L|2|•|⟦Burning_Puppeteer_Thighbone_Found⟧
+
+H3|35+ Quests
+P|**The Noxious One**
+L|1||Warden: «Bobby» - East Portal
+L|2|•|⟦EFH35-1portal_flag⟧
+L|1||Item required: «Lucky Hat»
+L|2|•|⟦EFH35-1⟧
+L|1||Maps and guide:
+L|1|•|«Lucky Hat»
+L|1|•|Turn in «Lucky Hat» to Bobby before turning into «Distraught Hunter»
+
+P|**The Dark**
+L|1||Warden: «Sleepy Aluvian» - North Portal
+L|2|•|⟦One_Two_Asheron_Coming_For_You⟧
+L|1||Item required: «Nightmare Minion's Head»
+L|2|•|⟦A_Nightmare_Comes_To_An_End⟧
+L|2|•|⟦Sweet_Dreams_Are_Made_Of_This⟧
+L|1||Maps and guide:
+L|2|•|Find a spot where Nightmare Minion can be hit with your bow. NW side works.
+L|2|•|Nightmare Minion will hit you for ~35k damage through shield and buffs. Dont try to melee.
+L|2|•|Stay right until you reach a small room dead end with a note on the ground.
+L|2|•|⟦A_Dreamers_Final_Request⟧
+
+H2|Siraluun Champion Claws
+
+TH|Summary table					
+TR|Claw	Siraluun Type	Dungeon	Level Req	Pickup Stamp	Turn-in Stamp
+TR|«Marsh Champion Claw»	«Marsh Siraluun»	«Siraluun Burrow»	Any	⟦Marsh_Champion_Claw⟧	⟦MarshChampion⟧
+TR|«Tidal Champion Claw»	«Tidal Siraluun»	«Siraluun Lodge»	5+	⟦Tidal_Champion_Claw⟧	⟦TidalChampion⟧
+TR|«Littoral Champion Claw»	«Littoral Siraluun»	«Siraluun Cave»	12+	⟦Littoral_Champion_Claw⟧	⟦LittoralChampion⟧
+TR|«Strand Champion Claw»	«Strand Siraluun»	«Siraluun Cavern»	15+	⟦Strand_Champion_Claw⟧	⟦StrandChampion⟧
+TR|«Timber Champion Claw»	«Timber Siraluun»	«Siraluun Abode»	20+	⟦Timber_Champion_Claw⟧	⟦TimberChampion⟧
+TR|«Kithless Champion Claw»	«Kithless Siraluun»	«Siraluun Habitat»	25+	⟦Kithless_Champion_Claw⟧	⟦KithlessChampion⟧
+TR|«Untamed Champion Claw»	«Untamed Siraluun»	«Siraluun Quarters»	30+	⟦Untamed_Champion_Claw⟧	⟦UntamedChampion⟧
+TR|«Badlands Champion Claw»	«Badlands Siraluun»	«Siraluun Barracks»	40+	⟦Badlands_Champion_Claw⟧	⟦BadlandChampion⟧
+TE
+
+H2|Elite Carenzi Fangs
+TH|Summary table					
+TR|Fangs	Carenzi Type	Dungeon	Level Req	Pickup Stamp	Turn-in Stamp
+TR|«Elite Mottled Fangs»	«Mottled Carenzi»	«Carenzi Mansion»	Any	⟦Elite_Mottled_Fangs⟧	⟦Elite_Carenzi_Mottled⟧
+TR|«Elite Polar Fangs»	«Polar Carenzi»	«Carenzi Tunnels»	Any	⟦Elite_Polar_Fangs⟧	⟦Elite_Carenzi_Polar⟧
+TR|«Elite Sentry Fangs»	«Carenzi Sentry»	«Carenzi Site»	Any	⟦Elite_Sentry_Fangs⟧	⟦Elite_Carenzi_Sentry⟧
+TR|«Elite Stalker Fangs»	«Carenzi Stalker»	«Carenzi Nest»	30+	⟦Elite_Stalker_Fangs⟧	⟦Elite_Carenzi_Stalker⟧
+TR|«Elite Burrower Fangs»	«Carenzi Burrower»	«Carenzi Grotto»	40+	⟦Elite_Burrower_Fangs⟧	⟦Elite_Carenzi_Burrower⟧
+TR|«Elite Rabid Fangs»	«Rabid Carenzi»	«Carenzi Hive»	40+	⟦Elite_Rabid_Fangs⟧	⟦Elite_Carenzi_Rabid⟧
+TR|«Elite Carnivorous Fangs»	«Carnivorous Carenzi»	«Simple Carenzi Hive»	50+	⟦Elite_Carnivorous_Fangs⟧	⟦Elite_Carenzi_Carnivorous⟧
+TR|«Elite Pouchling Fangs»	«Carenzi Pouchling»	«Lair of the Carenzi»	50+	⟦Elite_Pouchling_Fangs⟧	⟦Elite_Carenzi_Pouchling⟧
+TR|«Elite Mangy Fangs»	«Mangy Carenzi»	«Carenzi Warren»	70+	⟦Elite_Mangy_Fangs⟧	⟦Elite_Carenzi_Mangy⟧
+TR|«Elite Feral Fangs»	«Feral Carenzi»	«Carenzi Keep»	80+	⟦Elite_Feral_Fangs⟧	⟦Elite_Carenzi_Feral⟧
+TR|«Elite Ravager Fangs»	«Ravager»	«Carenzi Mound»	200+	⟦Elite_Ravager_Fangs⟧	⟦Elite_Carenzi_Ravager⟧
+TR|«Elite Savage Fangs»	«Savage Carenzi»	«Carenzi Burrow»	200+	⟦Elite_Savage_Fangs⟧	⟦Elite_Carenzi_Savage⟧
+TE
+
+H2|Royal Gromnie Teeth
+
+TH|Summary table					
+TR|Teeth	Gromnie Type	Dungeon	Level Req	Pickup Stamp	Turn-in Stamp
+TR|«Royal Copper Tooth»	«Copper Gromnie»	«Gromnie Gardens»	Any	⟦Royal_Copper_Tooth⟧	⟦Royal_copper_tooth_complete⟧
+TR|«Royal Rust Tooth»	«Rust Gromnie»	«Gromnie Mines»	Any	⟦Royal_Rust_Tooth⟧	⟦Royal_Rust_Tooth_complete⟧
+TR|«Royal Swamp Tooth»	«Swamp Gromnie»	«Gromnie Ruin»	10+	⟦Royal_Swamp_Tooth⟧	⟦Royal_Swamp_Tooth_complete⟧
+TR|«Royal Azure Tooth»	«Azure Gromnie»	«Gromnie Chasm»	20+	⟦Royal_Azure_Tooth⟧	⟦Royal_Azure_Tooth_complete⟧
+TR|«Royal Ivory Tooth»	«Ivory Gromnie»	«Gromnie Dominion»	25+	⟦Royal_Ivory_Tooth⟧	⟦Royal_Ivory_Tooth_complete⟧
+TR|«Royal Jade Tooth»	«Jade Gromnie»	«Gromnie Vault»	40+	⟦Royal_Jade_Tooth⟧	⟦Royal_Jade_Tooth_complete⟧
+TR|«Royal Sable Tooth»	«Sable Gromnie»	«Gromnie Warrens»	70+	⟦Royal_Sable_Tooth⟧	⟦Royal_Sable_Tooth_complete⟧
+TR|«Royal Ebon Tooth»	«Ebon Gromnie»	«Gromnie Den»	90+	⟦Royal_Ebon_Tooth⟧	⟦Royal_Ebon_Tooth_complete⟧
+TR|«Royal Ash Tooth»	«Ash Gromnie»	«Gromnie Catacombs»	110+	⟦Royal_Ash_Tooth⟧	⟦Royal_Ash_Tooth_complete⟧
+TR|«Royal Brass Tooth»	«Brass Gromnie»	«Gromnie Burrow»	0-999	⟦Royal_Brass_Tooth⟧	⟦Royal_Brass_Tooth_complete⟧
+TE
+
+H2|Dungeons &amp; Maps
+
+TH|Dungeon	Coordinates	Wiki Map	ACmaps
+TR|«Enlightened Facility Hub»	N/A	--	--
+TE</Wiki>
     </Quest>
     <Quest name="T11+ Bleeding Lines" link="" startTown="T11+ Tou-Tou" questGiver="" repeatable="false" repeatNote="" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>TouTouBleedingLinesCompleted</Flag>
@@ -62073,11 +64842,187 @@ P|⸨=== Opening Dialog ===⸩</Wiki>
     <Quest name="Snow Tusker Warrior KT" link="" startTown="" questGiver="" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>snowtuskerkillwarriorcount</Flag>
         <Flag>SnowTuskerKillWarriorTask</Flag>
+        <Wiki page="Snow Tusker Kill Task">H2|Walkthrough &amp; Notes
+L|1|1.|The «Hunter» will ask you to hunt:
+L|2|•|20 «Snow Tusker»s.
+L|2|•|⟦snowtuskerkillcount⟧
+L|2|•|20 «Snow Tusker Warrior»s.
+L|2|•|⟦snowtuskerkillwarriorcount⟧
+L|2|•|10 «Snow Tusker Leader»s.
+L|2|•|⟦snowtuskerkillleadercount⟧
+L|1|2.|Return to the «Hunter» when you have completed some or all of the tasks for rewards.
+L|2|•|⟦SnowTuskerKillTask⟧
+L|2|•|⟦SnowTuskerKillWarriorTask⟧
+L|2|•|⟦SnowTuskerKillLeaderTask⟧
+
+L|1||Notes
+L|1|•|Snow Tuskers drop «Snow Tusker Blood Sample» that can be used in the quest| «Snow Tusker Blood Collection».
+
+H2|Dungeons &amp; Maps
+P|No related dungeons.
+
+H2|Rewards
+
+R|Kill 20 Snow Tuskers.
+RK|Experience|65,000,000
+RK|Luminance|3,500
+RK|Items|
+RI|«Enlightened Coin» x 2
+RI|«Trade Note (250,000)»
+RI|«Aged Legendary Key» (x5)
+RE
+
+R|Kill 20 Snow Tusker Warriors.
+RK|Experience|65,000,000
+RK|Luminance|3,500
+RK|Items|
+RI|«Enlightened Coin» x 2
+RI|«Trade Note (250,000)»
+RI|«Aged Legendary Key» (x5)
+RE
+
+R|Kill 10 Snow Tusker Leaders.
+RK|Experience|80,000,000
+RK|Luminance|3,500
+RK|Items|
+RI|«Enlightened Coin» x 2
+RI|«Trade Note (250,000)»
+RI|«Aged Legendary Key» (x5)
+RE
+
+H2|Dialog
+P|⸨;Opening Dialog⸩ ⸨Hunter tells you, "Those furry beasts must die! Mutated forms of another vile creature... and they have thumbs!! That is just plain unnatural."⸩ ⸨Hunter tells you, "Kill 20 Snow Tuskers and I will reward you for your efforts."⸩ ⸨Hunter tells you, "Kill 20 Snow Tusker Warriors and I will reward you for your efforts."⸩ ⸨Hunter tells you, "Kill 10 Snow Tusker Leaders and I will reward you for your efforts."
+
+L|1||Completing Kill Tasks⸩ ⸨Hunter tells you, "Fantastic job! Those mutated beasts need to be put down, every kill helps."⸩ ⸨You've earned 65,000,000 experience.⸩ ⸨You've earned 3,500 Luminance.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Trade Note (250,000).⸩ ⸨Hunter tells you, "Well done! Their coats remind me of the creature know as a wolf back on Ispar."⸩ ⸨You've earned 65,000,000 experience.⸩ ⸨You've earned 3,500 Luminance.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Trade Note (250,000).⸩ ⸨"Hunter tells you, "Amazing that you survived, those tusks can spear a man all the way through."⸩ ⸨You've earned 80,000,000 experience.⸩ ⸨You've earned 3,500 Luminance.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Aged Legendary Key.⸩ ⸨Hunter gives you Trade Note (250,000).⸩</Wiki>
     </Quest>
     <Quest name="Snow Tusker Leader KT" link="" startTown="" questGiver="" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false" />
     <Quest name="Untamed_Siraluun_Kill_Task" link="" startTown="" questGiver="" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>UntamedSiraluunKillCount</Flag>
         <Flag>UntamedSiraluunKillTask</Flag>
+        <Wiki page="Monthly Other Game Hunter">H2|Overview
+P|Speak to «Pand, The Other Game Hunter» each month to receive a new group of kill tasks.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Pand will tell you the creatures he has currently tagged to test your skill.
+L|1|2.|Kill Pand's tagged creatures.
+L|1|3.|Return to him to receive your «#Rewards¦rewards».
+
+H3|Kill Tasks
+TH|Group 1	
+TR|Creatures	Count
+TR|* «Timber Siraluun» ** ⟦TimberSiraluunKillCount⟧ ** ⟦TimberSiraluunKillTask⟧	35
+TR|* «Slithayr Eye Stalk» ** ⟦SlithayrEyeStalkKillCount⟧ ** ⟦SlithayrEyeStalkKillTask⟧	35
+TR|* «Invading Copper Cog Knight» ** ⟦InvadingCopperCogKnightKillCount⟧ ** ⟦InvadingCopperCogKnightKillTask⟧	25
+TR|* «Chicken» ** ⟦LittleChickenKillCount⟧ ** ⟦LittleChickenKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT1Completions⟧ * Complete All ** ⟦AllMonthlyKTs1⟧
+TE
+TH|Group 2	
+TR|Creatures	Count
+TR|* «Kithless Siraluun» ** ⟦KithlessSiraluunKillCount⟧ ** ⟦KithlessSiraluunKillTask⟧	50
+TR|* «Black Phyntos Swarm» ** ⟦BlackPhyntosSwarmKillCount⟧ ** ⟦BlackPhyntosSwarmKillTask⟧	25
+TR|* «Contagion Rat» ** ⟦ContagionRatKillCount⟧ ** ⟦ContagionRatKillTask⟧	35
+TR|* «Carrion Shreth» ** ⟦CarrionShrethKillCount⟧ ** ⟦CarrionShrethKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT2Completions⟧ * Complete All ** ⟦AllMonthlyKTs2⟧
+TE
+TH|Group 3	
+TR|Creatures	Count
+TR|* «Badlands Siraluun» ** ⟦BadlandsSiraluunKillCount⟧ ** ⟦BadlandsSiraluunKillTask⟧	40
+TR|* «Ancient Diamond Golem» ** ⟦AncientDiamondGolemKillCount⟧ ** ⟦AncientDiamondGolemKillTask⟧	25
+TR|* «Dark Zefir» ** ⟦DarkZefirKillCount⟧ ** ⟦DarkZefirKillTask⟧	30
+TR|* «Drudge Mystic» ** ⟦DrudgeMysticKillCount⟧ ** ⟦DrudgeMysticKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT3Completions⟧ * Complete All ** ⟦AllMonthlyKTs3⟧
+TE
+TH|Group 4	
+TR|Creatures	Count
+TR|* «Tidal Siraluun» ** ⟦TidalSiraluunKillCount⟧ ** ⟦TidalSiraluunKillTask⟧	40
+TR|* «Copper Golem» ** ⟦CopperGolemKillCount⟧ ** ⟦CopperGolemKillTask⟧	25
+TR|* «Dusk Zefir» ** ⟦DuskZefirKillCount⟧ ** ⟦DuskZefirKillTask⟧	30
+TR|* «Murk Drudge» ** ⟦DrudgeMurkKillCount⟧ ** ⟦DrudgeMurkKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT4Completions⟧ * Complete All ** ⟦AllMonthlyKTs4⟧
+TE
+TH|Group 5	
+TR|Creatures	Count
+TR|* «Mud Golem» ** ⟦MudGolemKillCount⟧ ** ⟦MudGolemKillTask⟧	35
+TR|* «Marsh Siraluun» ** ⟦MarshSiraluunKillCount⟧ ** ⟦MarshSiraluunKillTask⟧	25
+TR|* «Malevolent Zefir» ** ⟦MalevolentZefirKillCount⟧ ** ⟦MalevolentZefirKillTask⟧	25
+TR|* «Drudge Bloodletter» ** ⟦DrudgeBloodletterKillCount⟧ ** ⟦DrudgeBloodletterKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT5Completions⟧ * Complete All ** ⟦AllMonthlyKTs5⟧
+TE
+TH|Group 6	
+TR|Creatures	Count
+TR|* «Untamed Siraluun» ** ⟦UntamedSiraluunKillCount⟧ ** ⟦UntamedSiraluunKillTask⟧	25
+TR|* «Limestone Golem» ** ⟦LimestoneGolemKillCount⟧ ** ⟦LimestoneGolemKillTask⟧	35
+TR|* «Jibrit Zefir» ** ⟦JibritZefirKillCount⟧ ** ⟦JibritZefirKillTask⟧	25
+TR|* «Gloom Drudge» ** ⟦DrudgeGloomKillCount⟧ ** ⟦DrudgeGloomKillTask⟧	50
+TR|* Complete One **⟦MonthlyKT6Completions⟧ * Complete All ** ⟦AllMonthlyKTs6⟧
+TE
+TH|Group 7	
+TR|Creatures	Count
+TR|* «Grave Rat» ** ⟦GraveRatM7KillCount⟧ ** ⟦GraveRatM7KillTask⟧	?
+TR|* «Occult Child» ** ⟦OccultChildM7KillCount⟧ ** ⟦OccultChildM7KillTask⟧	?
+TR|* «Snow Tusker» ** ⟦SnowTuskerM7KillCount⟧ ** ⟦SnowTuskerM7KillTask⟧	?
+TR|* «Tuskie Gunner» ** ⟦TuskieGunnerM7KillCount⟧ ** ⟦TuskieGunnerM7KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT7Completions⟧ * Complete All ** ⟦AllMonthlyKTs7⟧
+TE
+
+TH|Group 8	
+TR|Creatures	Count
+TR|* «Shambling Undead Ruschk» ** ⟦ShamblingUndeadRuschkM8KillCount⟧ ** ⟦ShamblingUndeadRuschkM8KillTask⟧	25
+TR|* «Portobello Thrungus» ** ⟦PortobelloThrungusM8KillCount⟧ ** ⟦PortobelloThrungusM8KillTask⟧	50
+TR|* «Sand Lurker» ** ⟦SandLurkerM8KillCount⟧ ** ⟦SandLurkerM8KillTask⟧	40
+TR|* «Guardian Armoredillo» ** ⟦GuardianArmoredilloM8KillCount⟧ ** ⟦GuardianArmoredilloM8KillTask⟧	35
+TR|* Complete One **⟦MonthlyKT8Completions⟧ * Complete All ** ⟦AllMonthlyKTs8⟧
+TE
+
+TH|Group 9	
+TR|Creatures	Count
+TR|* «Green Phyntos Wasp» ** ⟦GreenPhyntosWaspM9KillCount⟧ ** ⟦GreenPhyntosWaspM9KillTask⟧	?
+TR|* «Hea Itealuan» ** ⟦HeaItealuanM9KillCount⟧ ** ⟦HeaItealuanM9KillTask⟧	?
+TR|* «Olthoi Lancer» ** ⟦OlthoiLancerM9KillCount⟧ ** ⟦OlthoiLancerM9KillTask⟧	?
+TR|* «Wave Golem» ** ⟦WaveGolemM9KillCount⟧ ** ⟦WaveGolemM9KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT9Completions⟧ * Complete All ** ⟦AllMonthlyKTs9⟧
+TE
+
+TH|Group 10	
+TR|Creatures	Count
+TR|* «Biaka» ** ⟦BiakaM10KillCount⟧ ** ⟦BiakaM10KillTask⟧	?
+TR|* «Island Armoredillo» ** ⟦IslandArmoredilloM10KillCount⟧ ** ⟦IslandArmoredilloM10KillTask⟧	?
+TR|* «Magma Golem» ** ⟦MagmaGolemM10KillCount⟧ ** ⟦MagmaGolemM10KillTask⟧	?
+TR|* «Putrid Moarsman» ** ⟦PutridMoarsmanM10KillCount⟧ ** ⟦PutridMoarsmanM10KillTask⟧	?
+TR|* Complete One **⟦MonthlyKT10Completions⟧ * Complete All ** ⟦AllMonthlyKTs10⟧
+TE
+
+TH|Group 11	
+TR|Creatures	Count
+TR|* «Gigas Raider» ** ⟦GigasRaiderM11KillCount⟧ ** ⟦GigasRaiderM11KillTask⟧	50
+TR|* «Spectral Bloodmage» ** ⟦SpectralBloodmageM11KillCount⟧ ** ⟦SpectralBloodmageM11KillTask⟧	25
+TR|* «Siessa Sclavus Soldier» ** ⟦SiessaSclavusSoldierM11KillCount⟧ ** ⟦SiessaSclavusSoldierM11KillTask⟧	35
+TR|* «Uber Penguin» ** ⟦UberPenguinM11KillCount⟧ ** ⟦UberPenguinM11KillTask⟧	40
+TR|* Complete One **⟦MonthlyKT11Completions⟧ * Complete All ** ⟦AllMonthlyKTs11⟧
+TE
+TH|Group 12	
+TR|Creatures	Count
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* [[]] ** ⟦⟧ ** ⟦⟧	?
+TR|* Complete One **⟦MonthlyKT12Completions⟧ * Complete All ** ⟦AllMonthlyKTs12⟧
+TE
+
+H2|Dungeons &amp; Maps
+P|No quest dungeons.
+
+H2|Rewards
+
+R|Complete kill task
+RK|Items|
+RI|«Enlightenment Token»
+RE
+
+H2|Dialog
+H3|Opening Dialog
+
+H3|Completing a Kill Task</Wiki>
     </Quest>
     <Quest name="VOD Fallen Trophy Weapons" link="" startTown="VOD Camp" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>FallenTrophy1</Flag>
@@ -62267,6 +65212,106 @@ RE</Wiki>
         <Flag>OldManWillowRedistributor</Flag>
         <Flag>OldManWillowStart</Flag>
         <Flag>OldManWillowSubTravel</Flag>
+        <Wiki page="Old Man Willow Quest">H2|Overview
+P|Leaftide Custom Content starter quest. Introduces you to all things Leaftide.
+
+L|1||Exchange Weapon
+L|1|1.|Give Tusker Hater weapon to «Old Man Willow» to get a Weapon token in exchange.
+
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Old Man Willow» in «Shoushi».
+L|2|•|⟦OldManWillowStart⟧
+L|1|2.|Talk to «Aydra the Redistributor» in Arwic.
+L|1|3.|Buy «Aydra Signet».
+L|1|4.|Return to «Old Man Willow» and hand him the signet.
+L|2|•|⟦AydraSignetGiven⟧
+L|2|•|⟦OldManWillowRedistributor⟧
+L|1|5.|Talk to «Old Man Willow» again.
+L|1|6.|Go to «Marketplace» and talk to «Infinite Leaftide Customs».
+L|1|7.|Buy a «Leaftide Signet».
+L|1|8.|Return to «Old Man Willow» and hand him the signet.
+L|2|•|⟦LeaftideSignetGiven⟧
+L|2|•|⟦OldManWillowCustomVendor⟧
+L|2|•|Given «Abandoned Mines Portal Sending Gem».
+L|1|9.|Talk to «Old Man Willow» again.
+L|1|10.|Go to «Ayan Baqur» and purchase an «Ayan Signet» from «Berkholt the Burly Barkeep».
+L|2|•|Use the portal gem you were just awarded. There is an «Ayan Baqur» portal in Subway.
+L|1|11.|Turn in to «Old Man Willow».
+L|2|•|⟦AyanSignetGiven⟧
+L|2|•|⟦OldManWillowSubTravel⟧
+L|2|•|Old Man Willow gives you 5 Stipends.
+L|1|12.|Talk to «Old Man Willow» again.
+L|1|13.|Go to «Marketplace» and give «Marty the Helper» 1 Pyreal to receive «Marty's Signet».
+L|1|14.|Then make sure to talk to «Marty the Helper» and complete the «Marty's Marketplace Tour».
+L|1|15.|(Sometimes Marty's step will bug out, and they won't ask you for a pyreal. You can move to the next step of the quest by giving Marty 1 pyreal)
+L|1|16.|Turn in to «Old Man Willow».
+L|2|•|⟦MartySignetGiven⟧
+L|2|•|⟦OldManWillowMarty⟧
+L|1|17.|You will receive a weapon token as a reward. Shop with «Branch of Old Man Willow» to choose a weapon.
+L|1|18.|Talk to «Old Man Willow» again.
+L|2|•|Go to «Arwic» at the «Ancient Statue of Unknown Origin» {33.5N 56.9E} and purchase a Green Signet with 1 Enlightened Coin
+L|1|19.|Turn in to Old Man Willow.
+L|2|•|⟦GreenSignetGiven⟧
+L|2|•|⟦OldManWillowGreenStatue⟧
+L|1|20.|Talk to «Old Man Willow» again.
+L|1|21.|Go to «Marketplace» and talk to «Chunkee Monkee» in the Northeast room and Purchase a Blue Signet with 1 Weakly Enlightened Coin.
+L|1|22.|Turn in to Old Man Willow.
+L|2|•|⟦BlueSignetGiven⟧
+L|2|•|⟦OldManWillowBlueStatue⟧
+L|1|23.|Talk to Old Man Willow, fight and kill a Demon Tusker. Loot a Tusker Signet. turn in to Old Man Willow.
+L|2|•|⟦TuskerSignetGiven⟧
+L|2|•|⟦OldManWillowComplete⟧
+
+H2|Dungeons &amp; Maps
+
+H2|Rewards
+
+R|Aydra Signet
+RK|Items|
+RI|«Trade Note (250,000)» (x2)
+RI|«Greetings Garb»
+RI|«Greetings Gauntlets»
+RE
+
+R|Leaftide Signet
+RK|Items|
+RI|«Abandoned Mines Portal Sending Gem»
+RE
+
+R|Ayan Signet
+RK|Items|
+RI|«Stipend» (x5)
+RE
+
+R|Marty's Signet
+RK|Items|
+RI|«Enlightened Coin»
+RI|«Old Willow Weapons Token»
+RE
+
+R|Green Signet
+RK|Items|
+RI|«Enlightenment Token» (x5)
+RI|«Weakly Enlightened Coin»
+RE
+
+R|Blue Signet
+RK|Items|
+RI|«Trade Note (250,000)» (x5)
+RE
+
+R|Blue Signet
+RK|Items|
+RI|«Trade Note (250,000)» (x10)
+RE
+
+R|Tusker Signet
+RK|Luminance|25,000,000
+RK|Items|
+RI|«Trade Note (250,000)» (x10)
+RE
+
+H2|Dialog</Wiki>
     </Quest>
     <Quest name="&quot;Pistol&quot; Pete Trophy Hunts" link="https://Leaftidewiki.com/%22Pistol%22_Pete_Trophy_Hunts" startTown="Halls of Introduction" questGiver="&quot;Pistol&quot; Pete" repeatable="true" repeatNote="20hr" possibleQb="15" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>ChosenLum</Flag>
@@ -67183,6 +70228,13 @@ L|1||Multiple items⸩ ⸨Wedding Gifter tells you, "I am here to reward all the
         <Flag>PrestigeFlagged</Flag>
         <Flag>StartPrestige</Flag>
         <Flag>TheodoreCrown</Flag>
+        <Wiki page="The Projection of Theo">H2|Notes
+L|1|•|Route: See «Asheron's Island»
+
+H2|Lore &amp; Dialog
+P|⸨;Opening Dialog
+P|⸩ ⸨The Projection of Theo tells you, "No... no, no, no, nononono! NO! They've done it! They managed to manipulate space. Maybe even time."⸩ ⸨The Projection of Theo tells you, "There is a version... an echo of myself that resonates through time and temporal space. They manipulated me. Confused me."⸩ ⸨The Projection of Theo tells you, "Much like Mar'uun, during Coldeve. There doth echo a version of mineself that thrives in malice and anger."⸩ ⸨The Projection of Theo tells you, "He who echoes, treats you. Deceives you. Tries to manipulate you into believing HIS greater good maybe behind this."⸩ ⸨The Projection of Theo tells you, "I feel a connection to myself with the names of Cunara or Emassen. Embraced by the safe keeping of Raina."⸩ ⸨The Projection of Theo tells you, "Bring a friend. Slay him solo. Whatever you do bring me a trinket that will allow me the strength to lead you back to me. To the Palace."⸩ ⸨⸩
+P|⟦StartPrestige⟧</Wiki>
     </Quest>
     <Quest name="Honey Hole KT" link="" startTown="" questGiver="" repeatable="false" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>HoneyHole</Flag>
@@ -78473,8 +81525,8 @@ TR|«Wuo Ha the Provisioner»	68	«Nanto»	52.6S, 82.1E
 TR|«Zalphoos the Shopkeeper»	78	«Mount Alphus»	19.3N, 17.6E
 TE</Wiki>
     </Quest>
-    <Quest name="A Guide to Gearcrafting (Page 1)" link="https://www.leaftidewiki.com/A_Guide_to_Gearcrafting_(Page_1)" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Tinkering Guides) from the wiki" needsReview="false"></Quest>
-    <Quest name="A Guide to Gearcrafting (Page 2)" link="https://www.leaftidewiki.com/A_Guide_to_Gearcrafting_(Page_2)" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Tinkering Guides) from the wiki" needsReview="false"></Quest>
+    <Quest name="A Guide to Gearcrafting (Page 1)" link="https://www.leaftidewiki.com/A_Guide_to_Gearcrafting_(Page_1)" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Tinkering Guides) from the wiki" needsReview="false" />
+    <Quest name="A Guide to Gearcrafting (Page 2)" link="https://www.leaftidewiki.com/A_Guide_to_Gearcrafting_(Page_2)" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Tinkering Guides) from the wiki" needsReview="false" />
     <Quest name="A Treatise on the Combat Uses of Alchemical Phials" link="https://www.leaftidewiki.com/A_Treatise_on_the_Combat_Uses_of_Alchemical_Phials" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Guide (Alchemy Guides) from the wiki" needsReview="false">
         <Wiki page="A Treatise on the Combat Uses of Alchemical Phials">H2|Notes
 L|1|•|Sold by «Janier al-Evv» in «Xarabydun» and «Jinmi al-Evv» in «Mar'uun».</Wiki>
