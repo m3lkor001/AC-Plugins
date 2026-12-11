@@ -1504,30 +1504,6 @@
   <portal n="Yaraq Casino VIP Portal" a="72.99583,-60.60208" e="-21.5,-0.8" t="639325584220100055" />
   <portal n="Holtburg Casino VIP Portal" a="72.99583,-60.57292" e="40.8,33.5" in="-" t="639325584228707703" />
   <portal n="Effigy Foundry Portal" a="29.92403,27.43482" c="A1A40161" t="639325936863143337" />
-  <portal n="Mayoi Portal" a="-96.57237,-101.49167" al="7" e="-61.9,82.4" c="00070171" t="639325925745484420" />
-  <portal n="Portal to Tou-Tou" a="-96.7096,-101.53342" al="7" e="-30.4,94.6" c="00070170" t="639325925738060180" />
-  <portal n="Portal to Shoushi" a="-96.57343,-101.53333" al="7" e="-33.5,72.7" c="0007016C" in="-" t="639325925730112024" />
-  <portal n="The Marketplace of Dereth" a="-96.76659,-101.59113" al="7" c="00070165" t="639325925677749366" />
-  <portal n="Portal to Arwic" a="-96.51665,-101.5881" al="7" e="33.2,56.5" c="00070163" t="639325925670708726" />
-  <portal n="Portal to Rithwic" a="-96.475,-101.59066" al="7" e="10.7,59.2" c="00070162" t="639325925663073047" />
-  <portal n="Ahurenga Portal" a="-96.9331,-101.7258" al="7" e="46,-89.8" c="00070129" t="639325925569674966" />
-  <portal n="Portal to Greenspire" a="-96.89215,-101.72596" al="7" e="43.1,-66.8" c="00070128" t="639325925562919058" />
-  <portal n="Portal to Bluespire" a="-96.85006,-101.72708" al="7" e="39.4,-75.3" c="00070127" t="639325925555258879" />
-  <portal n="Portal to Facility Hub" a="-96.76665,-101.72686" al="7" min="10" c="00070126" t="639325925546521007" />
-  <portal n="Portal to Holtburg" a="-96.51647,-101.72539" al="7" e="42,33.5" c="00070124" t="639325925538733615" />
-  <portal n="Portal to Cragstone" a="-96.47504,-101.72735" al="7" e="25.9,48.3" c="00070123" in="-" t="639325925530885098" />
-  <portal n="Lytelthorpe Portal" a="-96.43333,-101.72748" al="7" e="1,51.6" c="00070122" t="639325925522930754" />
-  <portal n="Glenden Wood Portal" a="-96.39167,-101.72708" al="7" e="29.6,26.4" c="00070121" t="639325925515485319" />
-  <portal n="Portal to Yaraq" a="-96.70907,-101.78335" al="7" e="-21.5,-1.8" c="00070120" t="639325925507394495" />
-  <portal n="Portal to Samsur" a="-96.57333,-101.78347" al="7" e="-3.2,18.9" c="0007011C" t="639325925499785592" />
-  <portal n="Portal to Al-Arqas" a="-96.70975,-101.82524" al="7" e="-31.3,13.1" c="0007011B" t="639325925493363784" />
-  <portal n="Qalaba'r Portal" a="-96.57375,-101.82495" al="7" e="-74.6,19.5" c="00070117" t="639325925484560872" />
-  <portal n="Portal to Xarabydun" a="-96.57442,-101.86637" al="7" e="-41.9,16" c="00070112" t="639325925469944013" />
-  <portal n="Uziz Portal" a="-96.71055,-101.9089" al="7" e="-24.8,28.3" c="00070111" t="639325925461559433" />
-  <portal n="Portal to Zaikhal" a="-96.57422,-101.90859" al="7" e="13.4,0.6" c="0007010D" t="639325925453508531" />
-  <portal n="Tufa Portal" a="-96.68333,-101.93296" al="7" e="-14.8,6" c="0007010C" t="639325925446795623" />
-  <portal n="Al-Jalima Portal" a="-96.6,-101.93336" al="7" e="7.24779,4.9515" c="0007010A" t="639325925439090516" />
-  <portal n="Linvak Extas" a="-97.01662,-101.69461" al="7" e="20.6,-73.6" c="00070100" in="-" t="639325925423580598" />
   <portal n="The Floating City" a="-10.06197,35.92158" min="150" t="639325922107785824" />
   <portal n="Destroyed Portal to Kara" a="-11.81199,27.98937" e="-83.5,47.5" in="-" t="639325919778125226" />
   <portal n="Destroyed Portal to Cragstone" a="-39.85482,-52.20956" e="25.9,48.3" t="639325871368725956" />
@@ -3881,9 +3857,6 @@
   <indoor lb="0296" />
   <indoor lb="0298" />
   <indoor lb="0294" />
-  <char key="ACGodot-Adventurer">
-    <start k="spell" n="Portal Recall" e="43.51711,36.08328" t="639303971622243875" />
-  </char>
   <char key="127.0.0.1-Melka Testers" />
   <char key="InfiniteLeaftide-Melkas Wrath">
     <start k="spell" n="Portal Recall" e="-64.59269,-101.06717" el="303" t="639305154595489065" />
@@ -3905,6 +3878,9 @@
     <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
     <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
+  </char>
+  <char key="ACGodot-Adventurer">
+    <start k="spell" n="Portal Recall" e="43.51711,36.08328" t="639303971622243875" />
   </char>
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
