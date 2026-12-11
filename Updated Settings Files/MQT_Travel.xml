@@ -1512,8 +1512,13 @@
   <portal n="Sho Roadside" a="-39.70784,-50.50235" e="-27.9,68.3" t="639325883083131049" />
   <portal n="Glenden Wood Meeting Hall Portal" a="29.97653,27.41617" c="A1A40167" t="639325936870932252" />
   <portal n="Portal to Town Network" a="29.74498,27.46008" in="-" t="639325936877250749" />
+  <portal n="Chamber of Idols" a="-17.23333,-30.58333" al="22890" min="100" c="596A010C" t="639326109636608423" />
+  <portal n="Wailing Cells" a="-17.23333,-30.75" al="22890" min="50" c="596A0100" in="v3" t="639326109642563871" />
+  <portal n="Tumerok Tunnels" a="-17.26764,-30.63236" al="22890" c="596A010B" t="639326109648401423" />
+  <portal n="Tyrant's Quarry" a="-17.31667,-30.66667" al="22890" e="79.71862,-101.66912" el="229" c="596A0108" t="639326109719687473" />
+  <portal n="Tusgian Barracks" a="-17.15,-30.66667" al="22890" min="100" c="596A0104" in="v3" t="639326120675070933" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
-  <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" t="639310456668194209" />
+  <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" in="v3" t="639326134789575571" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
   <start k="spell" n="Colosseum Recall" e="37.99515,-101.78333" el="175" t="639300421294641428" />
   <start k="spell" n="Facility Hub Recall" e="-100.72468,8.69433" in="-" t="639318594455199920" />
@@ -3872,13 +3877,6 @@
     <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
     <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
   </char>
-  <char key="InfiniteLeaftide-Melkoran">
-    <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
-    <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
-    <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
-    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
-    <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
-  </char>
   <char key="ACGodot-Adventurer">
     <start k="spell" n="Portal Recall" e="43.51711,36.08328" t="639303971622243875" />
   </char>
@@ -3892,5 +3890,12 @@
     <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
+  </char>
+  <char key="InfiniteLeaftide-Melkoran">
+    <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
+    <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
+    <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
+    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
+    <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
   </char>
 </MQT_Travel>
