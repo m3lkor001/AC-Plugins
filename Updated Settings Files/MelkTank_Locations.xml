@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639325581542304754" updated="639325581542304755" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639325638813912888" updated="639325638813912889" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -39,7 +39,7 @@
   <L lb="019F" default="Unknown" seen="639320050714576079" updated="639320050714576082" />
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639296899879507557" updated="639296899956678414" />
   <L lb="01C2" default="Wailing Cells" seen="639301440349846035" updated="639301440349846035" />
-  <L lb="01C9" default="Unknown" name="Subway" seen="639325298091493024" updated="639325298091493060" />
+  <L lb="01C9" default="Unknown" name="Subway" seen="639325608149977528" updated="639325608149977529" />
   <L lb="01CB" default="Penguin Cave Hatchery" seen="639314541406602376" updated="639314541406602377" />
   <L lb="01D4" default="Unknown" seen="639313312647763777" updated="639313312647763779" />
   <L lb="01D9" default="Unknown" seen="639303643962941178" updated="639303643962943224" />
@@ -149,7 +149,7 @@
   <L lb="8A04" default="Disco Inferno" seen="639301952790523466" updated="639301952790523466" />
   <L lb="8C04" default="Outer Courtyard" seen="639304585282502133" updated="639304585282502815" />
   <L lb="8E4F" default="Unknown" seen="639321563410895077" updated="639321563410895079" />
-  <L lb="90D0" default="Unknown" name="Crater" seen="639319157109174605" updated="639319157109174607" />
+  <L lb="90D0" default="Unknown" name="Crater" seen="639325608367018823" updated="639325608367018824" />
   <L lb="934B" default="Bookcase" seen="639296876936360390" updated="639296876936360390" />
   <L lb="A9B4" default="Unknown" seen="639312780999015422" updated="639312780999018375" />
   <L lb="ACB5" default="Unknown" seen="639325223570697593" updated="639325223570698591" />

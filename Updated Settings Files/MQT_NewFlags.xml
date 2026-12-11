@@ -1662,4 +1662,8 @@
     <Flag name="TuskerTyrantKillTask" firstSeen="2026-12-06T06:20:01.7184860-08:00" />
     <Flag name="PetRegistry175" firstSeen="2026-12-06T18:27:38.6087098-08:00" />
     <Flag name="Your fellow Grumpy Old Man has died!" firstSeen="2026-12-06T18:27:38.6087346-08:00" />
+    <Flag name="ArmsTurnedIn" firstSeen="2026-12-11T05:50:33.1278163-08:00" />
+    <Flag name="HeadTurnedIn" firstSeen="2026-12-11T05:50:33.1278420-08:00" />
+    <Flag name="PickedUpFletchingStamp" firstSeen="2026-12-11T05:50:33.1278582-08:00" />
+    <Flag name="TorsoTurnedIn" firstSeen="2026-12-11T05:50:33.1278701-08:00" />
 </MQT_NewFlags>
