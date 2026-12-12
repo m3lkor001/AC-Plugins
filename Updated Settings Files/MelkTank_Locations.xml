@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639326310065572179" updated="639326310065572206" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639326680082840775" updated="639326680082840778" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -33,13 +33,13 @@
   <L lb="0146" default="Unknown" seen="639316622451433523" updated="639316622451433525" />
   <L lb="0148" default="Unknown" seen="639321536219824555" updated="639321536219824556" />
   <L lb="0149" default="Unknown" seen="639321548034088276" updated="639321548034088277" />
-  <L lb="016C" default="The Marketplace of Dereth" seen="639326278890463706" updated="639326278890463709" />
+  <L lb="016C" default="The Marketplace of Dereth" seen="639326679278521449" updated="639326679278521451" />
   <L lb="017A" default="Unknown" seen="639314607491086893" updated="639314607491087715" />
   <L lb="0188" default="Unknown" name="Mines of Despair" seen="639296891758547133" updated="639296900107610091" />
   <L lb="019F" default="Unknown" seen="639320050714576079" updated="639320050714576082" />
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639296899879507557" updated="639296899956678414" />
   <L lb="01C2" default="Wailing Cells" seen="639301440349846035" updated="639301440349846035" />
-  <L lb="01C9" default="Unknown" name="Subway" seen="639326305823643938" updated="639326305823643967" />
+  <L lb="01C9" default="Unknown" name="Subway" seen="639326667124053378" updated="639326667124053411" />
   <L lb="01CB" default="Penguin Cave Hatchery" seen="639314541406602376" updated="639314541406602377" />
   <L lb="01D4" default="Unknown" seen="639313312647763777" updated="639313312647763779" />
   <L lb="01D9" default="Unknown" seen="639303643962941178" updated="639303643962943224" />
@@ -181,15 +181,15 @@
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639325580800937901" updated="639325580800937902" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639321390250570822" updated="639321390250570824" />
   <L lb="00CE" v="3" default="Unknown" seen="639325939996770623" updated="639325939996770626" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639326647442175677" updated="639326647442177903" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639326680405636861" updated="639326680405636869" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639325580992373663" updated="639325580992373664" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
-  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639326279332918929" updated="639326279332918932" />
+  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639326680337773239" updated="639326680337773243" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
   <L lb="596A" v="4" default="Unknown" name="Korway" seen="639326287159741270" updated="639326287159741273" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
-  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639326646687740177" updated="639326646687740872" />
+  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639326670481702544" updated="639326670481703450" />
 </Locations>
