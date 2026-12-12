@@ -4,7 +4,7 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "be5285903043cc64",
+   "stamp": "f9014db95c16361d",
    "label": "ACGodot b332",
    "files": {
     ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "73e38a8f67ff",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "52a72051bca9",
+    "data/ilt_levels.json": "afc47b294834",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
     "data/spawns.json.gz": "2e4979c4ea9a",
@@ -72,7 +72,7 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "e933c866542d7ecf",
+   "stamp": "5f240ffcbc05065d",
    "label": "ACGodot b332",
    "files": {
     ".gitignore": "a3385c320223",
@@ -108,7 +108,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "52a72051bca9",
+    "data/ilt_levels.json": "afc47b294834",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
     "data/spawns.json.gz": "2e4979c4ea9a",
