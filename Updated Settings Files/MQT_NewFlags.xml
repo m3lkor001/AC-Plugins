@@ -1666,4 +1666,8 @@
     <Flag name="HeadTurnedIn" firstSeen="2026-12-11T05:50:33.1278420-08:00" />
     <Flag name="PickedUpFletchingStamp" firstSeen="2026-12-11T05:50:33.1278582-08:00" />
     <Flag name="TorsoTurnedIn" firstSeen="2026-12-11T05:50:33.1278701-08:00" />
+    <Flag name="ChestQuestLockedExtremeSet24" firstSeen="2026-12-12T01:01:00.8557339-08:00" />
+    <Flag name="ChestQuestLockedLowSet24" firstSeen="2026-12-12T01:01:00.8557351-08:00" />
+    <Flag name="IncandescentZefirKillTask" firstSeen="2026-12-12T01:01:00.8557500-08:00" />
+    <Flag name="MoltenGolemKillTask" firstSeen="2026-12-12T01:01:00.8557575-08:00" />
 </MQT_NewFlags>

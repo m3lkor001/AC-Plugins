@@ -1320,7 +1320,7 @@
   <portal n="Rynthid Platfom Base" a="-17.23396,-30.76518" al="22890" e="-62.6,-65.5" c="596A0100" si="v4" t="639320734958129953" />
   <portal n="Forgotten Past" a="-17.24653,-30.73277" al="22890" min="10" c="596A0100" in="v2" si="v4" t="639320734966679324" />
   <portal n="Frozen Death" a="-17.21842,-30.73396" al="22890" min="300" c="596A0100" si="v4" t="639320734973427430" />
-  <portal n="Covetous Fiun Mine" a="-17.18647,-30.69393" al="22890" c="596A0101" si="v4" t="639320734981216068" />
+  <portal n="Covetous Fiun Mine" a="-17.18647,-30.69393" al="22890" c="596A0101" in="-" si="v4" t="639320734981216068" />
   <portal n="Frost Haven" a="-17.20651,-30.71518" al="22890" e="-68.6,25.4" c="596A0101" in="-" si="v4" t="639320734988887399" />
   <portal n="East Direlands Swamp" a="-17.283,-30.69234" al="22890" e="-39.7,-54.1" min="12" c="596A0103" in="-" si="v4" t="639320734996619541" />
   <portal n="TouTou Beach Camp" a="-17.26243,-30.7129" al="22890" e="-26,94.6" c="596A0103" si="v4" t="639320735004380968" />
@@ -1527,9 +1527,7 @@
   <portal n="Destroyed Plateau Portal" a="-42.39358,-46.81681" e="44.4,-43.1" t="639326381818047913" />
   <portal n="Vesayen Isles Portal" a="-43.26499,-49.04819" e="-72.5,81.2" t="639326382597768939" />
   <portal n="Singularity Caul" a="-62.49106,-63.64547" e="-98,-94.7" in="-" t="639326383325084219" />
-  <portal n="Chamber of Idols" a="-17.23333,-30.58333" al="22890" min="100" c="596A010C" t="639326566459463752" />
-  <portal n="Wailing Cells" a="-17.23333,-30.75" al="22890" min="50" c="596A0100" t="639326566464993530" />
-  <portal n="Tusgian Barracks" a="-17.15,-30.66667" al="22890" min="100" c="596A0104" in="v3" t="639326566473842328" />
+  <portal n="Sclavus Santa's House" a="-69.79962,25.59995" e="-18.91599,-32.30667" el="22376" in="-" t="639326575493432516" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" in="v3" t="639326566474306995" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -1554,7 +1552,7 @@
   <start k="gem" n="Gaerlan's Library Portal Sending Gem" e="-35.59568,-33.02043" t="639300425958709648" />
   <start k="gem" n="Frozen Valley Everlasting Portal Gem" e="83.7757,-4.2732" t="639300426152381614" />
   <start k="gem" n="Enlightened Facility Hub Portal Gem" e="-100.7248,8.69494" el="35330" o="1" in="v2" t="639302222189174554" />
-  <start k="gem" n="Abandoned Mines Portal Sending Gem" e="64.8,13.64801" t="639325896363335956" />
+  <start k="gem" n="Abandoned Mines Portal Sending Gem" e="58.72417,-100.84625" el="457" in="-" t="639326593818617408" />
   <start k="gem" n="Camp Ruggan" e="-54.65157,73.57059" t="639302046755876122" />
   <start k="spell" n="Viridian Rise Recall" e="-43.28208,41.53042" t="639300426896829154" />
   <start k="gem" n="Eldrytch Web Stronghold Portal Gem" e="45.16667,-101.49167" el="184" t="639300427089441100" />
@@ -3831,6 +3829,23 @@
   <point n="Rynthid Cow" ty="NPC" c="-62.19,-65.3" auto="1" />
   <point n="Rynthid Cow" ty="NPC" c="-62.44,-65.65" auto="1" />
   <point n="Rynthid Cow" ty="NPC" c="-62.01,-65.84" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-21.57,6.29" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-21.13,6.77" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.82,7.27" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.53,6.87" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.23,6.72" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-19.89,6.87" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.38,6.37" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-19.83,6.28" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.13,6.07" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-19.61,6.6" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.04,7.36" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.28,7.63" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.25,8.36" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.64,7.94" auto="1" />
+  <point n="Sand Cow" ty="NPC" c="-20.94,8.11" auto="1" />
+  <point n="Snowman" ty="Vendor" c="-68.63,25.34" auto="1" />
+  <point n="Cow" ty="NPC" c="44.32,32.06" auto="1" />
   <boundary k="tier11+" pts="-33.10378,93.44498;-33.09833,93.33494;-33.10546,93.2752;-33.09536,92.97287;-33.10355,92.90133;-33.10332,92.83536;-33.07158,92.78073;-33.05315,92.7615;-33.0528,92.74958;-33.09754,92.67893;-33.10269,92.63671;-33.09517,92.28528;-33.10245,92.172;-33.09765,92.07896;-33.1051,91.99235;-33.10088,91.91155;-33.10669,91.85976;-33.10126,91.74711;-33.10723,91.7143;-33.09651,91.51711;-33.10314,91.48469;-33.09558,91.34978;-33.0992,91.0183;-33.08009,90.91866;-33.08165,90.87918;-33.07261,90.82575;-33.09112,90.80898;-33.15379,90.77341;-33.1086,90.74757;-33.02792,90.75559;-33.00643,90.75;-32.9778,90.71414;-32.94751,90.7036;-32.90978,90.71049;-32.86421,90.72732;-32.84978,90.74032;-32.84491,90.77659;-32.83165,90.79712;-32.79427,90.81587;-32.70252,90.89749;-32.56773,90.88179;-32.53173,90.90477;-32.49235,90.91492;-32.4544,90.93406;-32.3789,90.90593;-32.29504,90.89509;-32.01299,90.89515;-31.80893,90.90232;-31.78591,90.89714;-31.55767,90.90541;-31.53023,90.89923;-31.29083,90.9027;-31.26192,90.89619;-31.12735,90.90107;-31.10421,90.89586;-30.94905,90.90148;-30.86412,90.89193;-30.75118,90.89603|-33.10145,96.44811;-33.10378,93.44498" t="639300585855428779" />
   <random k="Stabilized Island Portal@-15.69305,95.80537" />
   <random k="Test Portal: A Red Rat Lair@42.09917,33.62209" />
@@ -3896,22 +3911,22 @@
   <char key="ACGodot-Adventurer">
     <start k="spell" n="Portal Recall" e="43.51711,36.08328" t="639303971622243875" />
   </char>
-  <char key="InfiniteLeaftide-Melka Summoner">
-    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
-    <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
-    <start k="cmd" n="/hr" e="-102.15833,-8.82507" el="29696" in="-" t="639323317485744924" />
-    <start k="spell" n="Portal Recall" e="7.24779,4.9515" t="639325926989877519" />
-    <start k="gem" n="Portal Recall Gem" e="7.24779,4.9515" t="639325926989877550" />
-    <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
-    <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
-    <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
-    <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
-  </char>
   <char key="InfiniteLeaftide-Melkoran">
     <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
     <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
     <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
     <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
+  </char>
+  <char key="InfiniteLeaftide-Melka Summoner">
+    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
+    <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
+    <start k="cmd" n="/hr" e="-102.15833,-8.82507" el="29696" in="-" t="639323317485744924" />
+    <start k="spell" n="Portal Recall" e="42.07959,33.6" t="639326598213048598" />
+    <start k="gem" n="Portal Recall Gem" e="42.07959,33.6" in="-" t="639326598213048620" />
+    <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
+    <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
+    <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
+    <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
   </char>
 </MQT_Travel>
