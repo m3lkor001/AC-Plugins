@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639326680082840775" updated="639326680082840778" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639326728488745439" updated="639326728488745442" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -39,13 +39,13 @@
   <L lb="019F" default="Unknown" seen="639320050714576079" updated="639320050714576082" />
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639296899879507557" updated="639296899956678414" />
   <L lb="01C2" default="Wailing Cells" seen="639301440349846035" updated="639301440349846035" />
-  <L lb="01C9" default="Unknown" name="Subway" seen="639326667124053378" updated="639326667124053411" />
+  <L lb="01C9" default="Unknown" name="Subway" seen="639326723685166208" updated="639326723685166245" />
   <L lb="01CB" default="Penguin Cave Hatchery" seen="639314541406602376" updated="639314541406602377" />
   <L lb="01D4" default="Unknown" seen="639313312647763777" updated="639313312647763779" />
   <L lb="01D9" default="Unknown" seen="639303643962941178" updated="639303643962943224" />
   <L lb="01DB" default="Unknown" name="Moss Chamber" seen="639309719202828646" updated="639309719202828647" />
   <L lb="01E9" default="Unknown" seen="639324762898014224" updated="639324762898014227" />
-  <L lb="01EA" default="Unknown" name="Old Talisman Dungeon" seen="639320449174771892" updated="639320449332441917" />
+  <L lb="01EA" default="Unknown" name="Old Talisman Dungeon" seen="639326729018626214" updated="639326729018626216" />
   <L lb="01EB" default="Lola's Den" seen="639314537241171531" updated="639314537241171532" />
   <L lb="01EC" default="Unknown" seen="639324739401423946" updated="639324739401423946" />
   <L lb="01EF" default="Unknown" name="Arwic Mines" seen="639296893122452357" updated="639296900029709226" />
@@ -97,7 +97,7 @@
   <L lb="2BF5" default="Unknown" name="Aerlinthe Blight Lord Lair" seen="639321562994677826" updated="639321562994677827" />
   <L lb="3150" default="Unknown" name="Temple of Harvests" seen="639320071728496387" updated="639320071728496389" />
   <L lb="3A11" default="Unknown" seen="639314927493620876" updated="639314927493620877" />
-  <L lb="482D" default="Graveyard" seen="639323484313904985" updated="639323484313904988" />
+  <L lb="482D" default="Graveyard" seen="639326726425199607" updated="639326726425199609" />
   <L lb="49F0" default="Unknown" seen="639304568102138717" updated="639304568102139471" />
   <L lb="526D" default="Unknown" seen="639315608468402382" updated="639315608468402384" />
   <L lb="526E" default="Unknown" seen="639315608118466755" updated="639315608118466757" />
@@ -168,6 +168,7 @@
   <L lb="00B6" v="2" default="Unknown" seen="639321777154679070" updated="639321777154679070" />
   <L lb="00CA" v="2" default="Unknown" seen="639313911856783924" updated="639313911856786011" />
   <L lb="0106" v="2" default="Seedy Motel" seen="639308007750146020" updated="639308007750146023" />
+  <L lb="0110" v="2" default="Unknown" seen="639326724735542770" updated="639326724735542773" />
   <L lb="013B" v="2" default="Unknown" name="Forgotten Past" seen="639320448832715511" updated="639320449979011464" />
   <L lb="0194" v="2" default="Unknown" seen="639301921914097200" updated="639301921914097200" />
   <L lb="01CD" v="2" default="The Trough" seen="639308082267460927" updated="639308082267462995" />
@@ -188,8 +189,8 @@
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
   <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639326680337773239" updated="639326680337773243" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
-  <L lb="596A" v="4" default="Unknown" name="Korway" seen="639326287159741270" updated="639326287159741273" />
+  <L lb="596A" v="4" default="Unknown" name="Korway" seen="639326728624666944" updated="639326728624666946" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
-  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639326670481702544" updated="639326670481703450" />
+  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639326730816388969" updated="639326730816389750" />
 </Locations>
