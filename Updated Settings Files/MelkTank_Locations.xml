@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639327028277886788" updated="639327028277886791" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639327167120126288" updated="639327167120126290" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -45,6 +45,7 @@
   <L lb="01D4" default="Unknown" seen="639313312647763777" updated="639313312647763779" />
   <L lb="01D9" default="Unknown" seen="639303643962941178" updated="639303643962943224" />
   <L lb="01DB" default="Unknown" name="Moss Chamber" seen="639309719202828646" updated="639309719202828647" />
+  <L lb="01DD" default="Unknown" name="Rats Nest" seen="639327162673974336" updated="639327163088499290" />
   <L lb="01E9" default="Unknown" seen="639324762898014224" updated="639324762898014227" />
   <L lb="01EA" default="Unknown" name="Old Talisman Dungeon" seen="639326729018626214" updated="639326729018626216" />
   <L lb="01EB" default="Lola's Den" seen="639314537241171531" updated="639314537241171532" />
@@ -129,6 +130,7 @@
   <L lb="5766" default="Nanjou Shou-jen Academy" seen="639290820085363529" updated="639290820085363529" />
   <L lb="5768" default="Sclavus Santa's House" seen="639326296041188467" updated="639326296041188503" />
   <L lb="5770" default="Frozen Refuge" seen="639315639554994214" updated="639315639554994217" />
+  <L lb="5772" default="Unknown" seen="639327150640015418" updated="639327150640015419" />
   <L lb="5943" default="Unknown" seen="639315604665213827" updated="639315604665213829" />
   <L lb="596A" default="Fowl Basement" name="Vaulted Dungeons Hub" seen="639301726132794917" updated="639301726132794917" />
   <L lb="5D47" default="Inner Sanctum" seen="639324508390457724" updated="639324508390457727" />
@@ -144,7 +146,7 @@
   <L lb="6444" default="Unknown" seen="639321637129965667" updated="639321637129965670" />
   <L lb="6448" default="Unknown" name="Mount Ingot" seen="639320454055817282" updated="639320454055817284" />
   <L lb="6548" default="Unknown" seen="639326058317477409" updated="639326058317477447" />
-  <L lb="7400" default="Unknown" name="Mellas Court Appartments" seen="639327109312201492" updated="639327109312202296" />
+  <L lb="7400" default="Unknown" name="Mellas Court Appartments" seen="639327113972035001" updated="639327113972035864" />
   <L lb="77E7" default="Frozen Tomb" seen="639301931610916671" updated="639301931610916671" />
   <L lb="7D64" default="Unknown" seen="639304540475239382" updated="639304540475240154" />
   <L lb="7E02" default="The Shadows" seen="639321652098528144" updated="639321652098528147" />
@@ -160,6 +162,7 @@
   <L lb="A9B4" default="Unknown" seen="639312780999015422" updated="639312780999018375" />
   <L lb="ACB5" default="Unknown" seen="639325223570697593" updated="639325223570698591" />
   <L lb="B6E8" default="Unknown" name="Aerlinthe Blight Node" seen="639315423313311577" updated="639315423962889574" />
+  <L lb="C5A6" default="Unknown" seen="639327145808891440" updated="639327145808891984" />
   <L lb="CD41" default="End of the Story" seen="639321611566806578" updated="639321611566806583" />
   <L lb="CFA0" default="Unknown" seen="639319147235449298" updated="639319147235450386" />
   <L lb="F25B" default="Unknown" name="T11 Tou Tou" seen="639319968910138536" updated="639319968910140998" />
@@ -186,14 +189,14 @@
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639325580800937901" updated="639325580800937902" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639327006944652954" updated="639327006944652956" />
   <L lb="00CE" v="3" default="Unknown" seen="639325939996770623" updated="639325939996770626" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639327009152866204" updated="639327009152868342" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639327155200565422" updated="639327155200565427" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639325580992373663" updated="639325580992373664" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
-  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639326680337773239" updated="639326680337773243" />
+  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639327152866109944" updated="639327152866109947" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
-  <L lb="596A" v="4" default="Unknown" name="Korway" seen="639326728624666944" updated="639326728624666946" />
+  <L lb="596A" v="4" default="Unknown" name="Korway" seen="639327116213121865" updated="639327116213121866" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
   <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639326944726664514" updated="639326944726665179" />
