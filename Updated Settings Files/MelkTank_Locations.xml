@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639326728488745439" updated="639326728488745442" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639327005391198715" updated="639327005391198717" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -77,6 +77,7 @@
   <L lb="02D0" default="The Floating City" seen="639313082996012782" updated="639313082996012783" />
   <L lb="02D1" default="The Floating City" seen="639313081965362341" updated="639313081965362342" />
   <L lb="02D7" default="Unknown" seen="639313045114476157" updated="639313045114476159" />
+  <L lb="02DD" default="Penguin Den" seen="639326957875197666" updated="639326957875197668" />
   <L lb="02E1" default="Golem Sanctum" seen="639313085327067259" updated="639313085327067259" />
   <L lb="02E2" default="Unknown" seen="639309405730520069" updated="639309405730520072" />
   <L lb="02E5" default="Unknown" seen="639323039196551394" updated="639323039196551396" />
@@ -137,6 +138,8 @@
   <L lb="6144" default="Unknown" seen="639324768370772832" updated="639324768370772835" />
   <L lb="6344" default="Unknown" name="Halls of Knorr" seen="639321635437024709" updated="639321635437024712" />
   <L lb="6345" default="Unknown" seen="639321572429064812" updated="639321572429064813" />
+  <L lb="6349" default="Unknown" seen="639327020438985952" updated="639327020438986703" />
+  <L lb="634A" default="Unknown" name="Lair of the Homunculus" seen="639327012813820168" updated="639327013108697467" />
   <L lb="6444" default="Unknown" seen="639321637129965667" updated="639321637129965670" />
   <L lb="6448" default="Unknown" name="Mount Ingot" seen="639320454055817282" updated="639320454055817284" />
   <L lb="6548" default="Unknown" seen="639326058317477409" updated="639326058317477447" />
@@ -180,9 +183,9 @@
   <L lb="5756" v="2" default="Unknown" name="Prestige Palace" seen="639326280768731649" updated="639326280768734240" />
   <L lb="5B46" v="2" default="Unknown" seen="639301925355151706" updated="639301925355151706" />
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639325580800937901" updated="639325580800937902" />
-  <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639321390250570822" updated="639321390250570824" />
+  <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639327006944652954" updated="639327006944652956" />
   <L lb="00CE" v="3" default="Unknown" seen="639325939996770623" updated="639325939996770626" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639326680405636861" updated="639326680405636869" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639327009152866204" updated="639327009152868342" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639325580992373663" updated="639325580992373664" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
@@ -192,5 +195,5 @@
   <L lb="596A" v="4" default="Unknown" name="Korway" seen="639326728624666944" updated="639326728624666946" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
-  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639326730816388969" updated="639326730816389750" />
+  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639326944726664514" updated="639326944726665179" />
 </Locations>
