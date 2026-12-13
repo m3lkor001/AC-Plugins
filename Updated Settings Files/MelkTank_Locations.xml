@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639327005391198715" updated="639327005391198717" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639327028277886788" updated="639327028277886791" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -17,6 +17,7 @@
   <L lb="0080" default="Rossu Morta Chapterhouse" seen="639324524067554475" updated="639324524067554497" />
   <L lb="0086" default="Strange Swamp Temple" seen="639326090156781859" updated="639326090156781859" />
   <L lb="0087" default="Ikzisik Tika Ri Zikma" seen="639321677457279123" updated="639321677457279125" />
+  <L lb="008A" default="Dark Monolith Caverns" seen="639327023129483980" updated="639327023129483986" />
   <L lb="009C" default="Kor-Gursha" name="Bur" seen="639300132952527799" updated="639300133451773089" />
   <L lb="00AF" default="Statue" name="Colosseum" seen="639307848403280979" updated="639307848403280980" />
   <L lb="00B8" default="Stronghold" seen="639316575391793313" updated="639316575391793313" />
@@ -143,7 +144,7 @@
   <L lb="6444" default="Unknown" seen="639321637129965667" updated="639321637129965670" />
   <L lb="6448" default="Unknown" name="Mount Ingot" seen="639320454055817282" updated="639320454055817284" />
   <L lb="6548" default="Unknown" seen="639326058317477409" updated="639326058317477447" />
-  <L lb="7400" default="Unknown" name="Mellas Court Appartments" seen="639326639826828469" updated="639326639826829247" />
+  <L lb="7400" default="Unknown" name="Mellas Court Appartments" seen="639327109312201492" updated="639327109312202296" />
   <L lb="77E7" default="Frozen Tomb" seen="639301931610916671" updated="639301931610916671" />
   <L lb="7D64" default="Unknown" seen="639304540475239382" updated="639304540475240154" />
   <L lb="7E02" default="The Shadows" seen="639321652098528144" updated="639321652098528147" />
