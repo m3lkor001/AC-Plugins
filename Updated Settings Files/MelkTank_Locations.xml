@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639327708243579884" updated="639327708243579919" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639327716848321718" updated="639327716848321719" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -217,5 +217,5 @@
   <L lb="596A" v="4" default="Unknown" name="Korway" seen="639327116213121865" updated="639327116213121866" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
-  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639326944726664514" updated="639326944726665179" />
+  <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639327716571021935" updated="639327716571023350" />
 </Locations>

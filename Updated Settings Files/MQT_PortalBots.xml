@@ -1,5 +1,5 @@
 <MQT_PortalBots>
-  <bot n="Korway" a="-97.02583,-101.625" al="7" z="-6.06" c="00070107" t="639327801043855598">
+  <bot n="Korway" a="-96.60293,-101.62098" al="7" z="0.01" c="00070155" t="639328009082084314">
     <dest w="pk" d="Old Talisman Dungeon for PK Flagging" t="639302015046005798" />
     <dest w="swamp" d="East Direlands Swamp" e="-39.74812,-54.06763" el="-1" g="1" t="639302015046385803" />
     <dest w="land" d="Land Bridge Villas" pn="Land Bridge Villas Portal" e="-87.2,3.4" el="-1" t="639305165123319063" />
@@ -9,8 +9,8 @@
     <dest w="vod" d="Vod Encampment" e="-33,-63.5" el="-1" g="1" t="639302015047625818" />
     <dest w="tl" d="Tou-Tou Beach Encampment" t="639302015047855821" />
     <dest w="paradox" d="Paradox Olthoi Base Camp" t="639302015048135824" />
-    <dest w="bur" d="Servitor of Bur" t="639302015048415828" />
-    <dest w="ryn" d="Rynthid Platforms Base" t="639302015048655831" />
+    <dest w="bur" d="Servitor of Bur" pn="Bur Servitor Portal" e="67.4,30.5" el="-1" t="639328010331150789" />
+    <dest w="ryn" d="Rynthid Platforms Base" pn="Rynthid Platforms Portal" e="-62.6,-65.5" el="-1" t="639328004532785886" />
     <dest w="bandit" d="Elemental Caverns" e="-82.6,-47.5" el="-1" g="1" t="639302015048895834" />
     <dest w="sojourn" d="Precarious Sojourn" pn="Precarious Sojourn Portal" e="-38.12482,-60.30013" el="-1" t="639313388416826203" />
     <dest w="lady" d="Relic town on Aerlinthe Island" t="639302015049385840" />
@@ -22,12 +22,12 @@
     <dest w="quidring" d="Western Power Forge" e="-21.9,-43.8" el="-1" g="1" t="639302015050885858" />
     <dest w="quidteeth" d="Venemous Nidus" t="639302015051135861" />
     <dest w="elysa" d="Asuger Temple" pn="Asuger Temple Portal" e="44.95197,30.42758" el="-1" t="639313388416824132" />
-    <dest w="nexus" d="Nexus" pn="Nexus Portal" e="-40.16042,-79.13833" el="-1" t="639305165123321376" />
+    <dest w="nexus" d="Nexus" pn="Nexus Portal" e="-40.2,-79.1" el="-1" t="639328004532777078" />
     <dest w="haven" d="Frost Haven" e="-68.6,25.4" el="-1" g="1" t="639302015051775869" />
-    <dest w="lr1" d="Eaves of Tiofor Settlement for Lost Relics" t="639302015051995872" />
-    <dest w="lr2" d="Ring of Crystals Estates for Lost Relics" t="639302015052365876" />
-    <dest w="lr3" d="Ishilai Inlet Villas for Lost Relics" t="639302015052705881" />
-    <dest w="lr4" d="Ice's Edge Cottages for Lost Relics" t="639302015053045885" />
+    <dest w="lr1" d="Eaves of Tiofor Settlement for Lost Relics" pn="Eaves of Tiofor Settlement Portal" e="32.4,18.4" el="-1" t="639328004532782336" />
+    <dest w="lr2" d="Ring of Crystals Estates for Lost Relics" pn="Ring of Crystals Estates Portal" e="-47.9,51" el="-1" t="639328004532778953" />
+    <dest w="lr3" d="Ishilai Inlet Villas for Lost Relics" pn="Ishilai Inlet Villas Portal" e="-84.7,51.4" el="-1" t="639328004532781086" />
+    <dest w="lr4" d="Ice's Edge Cottages for Lost Relics" pn="Ice's Edge Cottages Portal" e="63.9,-16.7" el="-1" t="639328004532787120" />
     <dest w="lr5" d="Wilomine Villas for Lost Relics" t="639302015053375889" />
     <dest w="lr6" d="Djinaya Wind Cottages for Lost Relics" t="639302015053725893" />
     <dest w="lr7" d="Yanshi Namoon North for Lost Relics" t="639302015054115898" />
