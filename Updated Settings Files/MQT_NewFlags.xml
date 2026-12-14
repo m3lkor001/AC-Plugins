@@ -1670,4 +1670,12 @@
     <Flag name="ChestQuestLockedLowSet24" firstSeen="2026-12-12T01:01:00.8557351-08:00" />
     <Flag name="IncandescentZefirKillTask" firstSeen="2026-12-12T01:01:00.8557500-08:00" />
     <Flag name="MoltenGolemKillTask" firstSeen="2026-12-12T01:01:00.8557575-08:00" />
+    <Flag name="chestchoriziteSet25Chest8" firstSeen="2026-12-13T19:22:07.7864866-08:00" />
+    <Flag name="ChestQuestLockedExtremeSet25" firstSeen="2026-12-13T19:22:07.7864887-08:00" />
+    <Flag name="ChestQuestLockedHighSet25" firstSeen="2026-12-13T19:22:07.7864894-08:00" />
+    <Flag name="ChestQuestLockedLowSet25" firstSeen="2026-12-13T19:22:07.7864904-08:00" />
+    <Flag name="ChestQuestLockedMidSet25" firstSeen="2026-12-13T19:22:07.7864910-08:00" />
+    <Flag name="ChestQuestUnlockedHighSet25" firstSeen="2026-12-13T19:22:07.7864918-08:00" />
+    <Flag name="ChestQuestUnlockedLowSet25" firstSeen="2026-12-13T19:22:07.7864927-08:00" />
+    <Flag name="ChestQuestUnlockedMidSet25" firstSeen="2026-12-13T19:22:07.7864934-08:00" />
 </MQT_NewFlags>
