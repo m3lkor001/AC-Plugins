@@ -70,7 +70,7 @@
   <portal n="Oolutanga's Refuge" a="-97.08451,-101.6167" al="7" e="2.2,95.4" min="10" c="0007015F" in="-" t="639327996437034570" />
   <portal n="Sawato Portal" a="-96.70983,-101.36693" al="7" e="-29.1,58.8" c="00070184" in="-" t="639327840737799812" />
   <portal n="Freehold Portal" a="-96.68353,-101.33931" al="7" e="-73,91.9" c="00070187" in="-" t="639323320448016565" />
-  <portal n="Portal to Kryst" a="-96.59985,-101.33949" al="7" e="-74.59208,84.20291" c="00070185" in="-" t="639328025010075597" />
+  <portal n="Portal to Kryst" a="-96.59985,-101.33949" al="7" e="-74.6,84.1" c="00070185" in="-" t="639328526742078543" />
   <portal n="Destroyed Portal to Greenspire" a="-33.57626,72.4091" e="43.1,-66.8" in="-" t="639300449058179123" />
   <portal n="Tusker Abode" a="-100.55136,8.81795" al="35330" e="-3.2,94.9" min="20" c="8A020123" in="-" t="639321831499587928" />
   <portal n="Tusker Cavern" a="-100.55833,8.78333" al="35330" e="1,96.8" min="15" c="8A02011F" in="-" t="639319443948006567" />
@@ -522,7 +522,7 @@
   <portal n="Portal to Silyun" a="95.62873,-56.20943" e="87.2,-70.9" in="-" t="639314793767386498" />
   <portal n="Lair of the Ancient Queen" a="13.19941,0.81995" e="-43.25,-23.975" el="24906" in="-" t="639327772185857768" />
   <portal n="Sanctum Residential Halls Portal" a="13.39378,0.58271" in="-" t="639306622481022530" />
-  <portal n="Effigy Foundry Portal" a="13.7799,0.56848" c="80900138" t="639306622481023623" />
+  <portal n="Effigy Foundry Portal" a="13.7799,0.56848" c="80900138" in="-" t="639306622481023623" />
   <portal n="Zaikhal Meeting Hall Portal" a="13.37377,0.69408" c="8090015D" in="-" t="639306622481023906" />
   <portal n="Portal to Town Network" a="13.59847,0.60643" in="-" t="639306622481024224" />
   <portal n="Illsin Veranda" a="-21.275,-34.75" al="21605" c="54650100" t="639306622662672469" />
@@ -769,7 +769,7 @@
   <portal n="Destroyed Qalaba'r Portal" a="14.65833,-0.75959" t="639309702134578194" />
   <portal n="Four Towers Entrance" a="12.44384,2.32659" e="12.1,2.3" in="-" t="639309702801101891" />
   <portal n="Exit" a="12.1211,2.33865" e="12.3,2" in="-" t="639309702924267114" />
-  <portal n="Impious Temple Portal" a="12.19212,2.41101" c="828E0100" t="639309702772027049" />
+  <portal n="Impious Temple Portal" a="12.19212,2.41101" min="20" c="828E0100" t="639328533300211219" />
   <portal n="Surface" a="85.08431,-100.36268" al="746" c="02EA017D" in="-" t="639309939011533570" />
   <portal n="Ishaq's Cellar" a="-66.11924,-86.56913" e="85.09393,-100.34652" el="746" min="80" t="639309939027444573" />
   <portal n="Surface" a="-16.44111,-35.01621" al="21355" c="536B0158" in="-" t="639309929600601495" />
@@ -1673,6 +1673,10 @@
   <portal n="Aimaru Plains Cottages Portal" a="-31.29754,72.56291" e="-28.2,75" t="639328155142577199" />
   <portal n="Chi Zou Cottages Portal" a="-31.26715,72.5682" e="-29.3,69.9" t="639328155150441727" />
   <portal n="Shou-Zin Portal" a="-31.33459,72.60498" e="-36.7,68.4" in="-" t="639328155156876758" />
+  <portal n="House Portal" a="28.67888,39.83187" c="B1A30152" t="639328523122704968" />
+  <portal n="Zabool Tower Base" a="21.7137,19.44421" t="639328525667819909" />
+  <portal n="South Zabool" a="19.72534,17.84286" t="639328525671884948" />
+  <portal n="Crypt of Crimson Night" a="12.38333,8.2" min="70" c="898E0100" t="639328534618947024" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" in="v3" t="639327440862001627" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -4144,8 +4148,8 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
     <start k="cmd" n="/hr" e="-102.15833,-8.82507" el="29696" in="-" t="639327734895229700" />
-    <start k="spell" n="Portal Recall" e="-33.5375,72.80334" t="639328167496125509" />
-    <start k="gem" n="Portal Recall Gem" e="-33.5375,72.80334" in="-" t="639328167496125526" />
+    <start k="spell" n="Portal Recall" e="13.48203,0.72026" t="639328526981626963" />
+    <start k="gem" n="Portal Recall Gem" e="13.48203,0.72026" t="639328526981626984" />
     <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
     <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />

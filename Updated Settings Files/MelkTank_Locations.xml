@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639327879410133664" updated="639327879410133667" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639328238373115465" updated="639328238373115508" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -181,6 +181,7 @@
   <L lb="A9B4" default="Unknown" seen="639312780999015422" updated="639312780999018375" />
   <L lb="AC7A" default="Unknown" seen="639327482773852927" updated="639327482773852930" />
   <L lb="ACB5" default="Unknown" seen="639325223570697593" updated="639325223570698591" />
+  <L lb="AEB7" default="Unknown" seen="639328244197160113" updated="639328244197163153" />
   <L lb="B6E8" default="Unknown" name="Aerlinthe Blight Node" seen="639315423313311577" updated="639315423962889574" />
   <L lb="C5A6" default="Unknown" seen="639327145808891440" updated="639327145808891984" />
   <L lb="CD41" default="End of the Story" seen="639321611566806578" updated="639321611566806583" />
