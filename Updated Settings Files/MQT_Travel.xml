@@ -253,7 +253,7 @@
   <portal n="Effigy Foundry Portal" a="-54.42025,73.19648" c="DA3B013B" in="-" t="639302047021037844" />
   <portal n="Portal to Town Network" a="-54.52996,73.20669" t="639302047033137923" />
   <portal n="Portal to Prof. Ruggan" a="61.78482,-100.98282" al="461" e="-54.7,73.5" c="01CD0145" si="v2" t="639302047329379876" />
-  <portal n="Portal to Town Network" a="-30.27805,94.76458" in="tier12" t="639302048058364796" />
+  <portal n="Portal to Town Network" a="-30.27805,94.76458" in="tier13" t="639302048058364796" />
   <portal n="Gromnie Dominion" a="-100.37649,8.68046" al="35330" min="25" c="8A020114" si="v2" t="639302101692361609" />
   <portal n="Mid Direlands Portal" a="-100.68478,8.61769" al="35330" e="-37.1,-66" min="18" c="8A0201B6" si="v2" t="639302102626185965" />
   <portal n="Portal to Arwic" a="-100.5585,8.65839" al="35330" e="33.2,56.5" c="8A0201B9" si="v2" t="639302102633266001" />
@@ -414,7 +414,7 @@
   <portal n="Under-Cove Crypt" a="-21.58068,-4.09694" c="7A640102" t="639303760327499286" />
   <portal n="Underground Passage" a="-20.9998,-0.79663" min="20" c="7E650101" in="-" t="639327990940678706" />
   <portal n="Sea Temple Catacombs" a="-20.20015,-4.4012" min="1" max="999" c="79660101" t="639325526436329031" />
-  <portal n="Test Portal: A Red Rat Lair" a="42.09917,33.62209" e="42.60601,33.489" ex="42.57204,33.61132@-1;43.51711,36.08328@-1" t="639328179747064588" />
+  <portal n="Test Portal: A Red Rat Lair" a="42.09917,33.62209" e="42,33.3" ex="42.57204,33.61132@-1;43.51711,36.08328@-1;42,33.3@-1" t="639328975745253642" />
   <portal n="Surface" a="69.09637,-100.60772" al="470" c="01D601B0" t="639303805351446162" />
   <portal n="Surface" a="69.24798,-100.55178" al="470" c="01D601B9" t="639303805351447090" />
   <portal n="House Portal" a="71.44167,-99.46667" al="985" c="03D9011F" t="639303805351447818" />
@@ -1075,7 +1075,7 @@
   <portal n="The Bone Zone" a="84.96995,44.37218" min="5" t="639315697907913432" />
   <portal n="Ancient Masonry" a="88.09373,47.60373" min="100" t="639315696951072964" />
   <portal n="Coral Tunnels" a="84.10073,46.88172" min="40" c="BAE80106" in="-" t="639315695941108652" />
-  <portal n="Northwest Direlands Portal" a="84.10833,47.2" e="5.53333,-87.50833" min="35" t="639322456543561125" />
+  <portal n="Northwest Direlands Portal" a="84.10833,47.2" e="5.4,-87.5" min="35" t="639328963657265509" />
   <portal n="Aerlinthe Reservoir Portal" a="85.5292,43.3995" min="40" c="B5EA0102" in="-" t="639315710051889613" />
   <portal n="Coral Tunnels" a="84.2009,46.01932" min="40" c="B8E80103" t="639315716529838565" />
   <portal n="North Tumerok Vanguard Outpost" a="-7.50205,-0.00132" e="27.21667,-100.1" el="677" min="12" t="639315732692720895" />
@@ -1686,6 +1686,20 @@
   <portal n="test1015" a="45.01927,37.5" e="42,33.5" t="639328943903061545" />
   <portal n="test1345" a="42.045,33.44" t="639328945332860469" />
   <portal n="test1327" a="42.045,33.56" t="639328945334091852" />
+  <portal n="T13 Colosseum" a="-30.50822,94.9514" in="tier13" t="639328976481491917" />
+  <portal n="T13 Colosseum" a="-30.50822,94.9514" si="tier11+" t="639328976500415144" />
+  <portal n="test7413" a="42.03499,33.44" t="639328978207267742" />
+  <portal n="test8444" a="42.03499,33.465" t="639328978207514673" />
+  <portal n="test22927" a="42.03499,33.49" t="639328978207860613" />
+  <portal n="test1013" a="42.03499,33.515" t="639328978208166476" />
+  <portal n="test24037" a="42.03499,33.54" t="639328978208517307" />
+  <portal n="test24003" a="42.03561,33.565" t="639328978208905311" />
+  <portal n="test24038" a="42.03499,33.59" t="639328978209158551" />
+  <portal n="Tou Tou Tier 14" a="-29.12258,91.64889" e="-30.3,94.7" c="F25B010A" si="tier11+" t="639328981287167768" />
+  <portal n="test1345" a="42.02599,33.55" t="639328980613538897" />
+  <portal n="test428" a="42.02599,33.45" t="639328979925925928" />
+  <portal n="test24038" a="42.02201,33.515" t="639328978863662022" />
+  <portal n="test24037" a="42.02201,33.485" t="639328978863410514" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" in="v3" t="639327440862001627" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -1714,7 +1728,7 @@
   <start k="gem" n="Camp Ruggan" e="-54.65157,73.57059" t="639302046755876122" />
   <start k="spell" n="Viridian Rise Recall" e="-43.28208,41.53042" t="639300426896829154" />
   <start k="gem" n="Eldrytch Web Stronghold Portal Gem" e="45.16667,-101.49167" el="184" t="639300427089441100" />
-  <start k="gem" n="Town Network Sending Gem" e="-96.68333,-101.65833" el="7" in="-" t="639327688224053890" />
+  <start k="gem" n="Town Network Sending Gem" e="-96.68333,-101.65833" in="-" t="639328978494370309" />
   <start k="spell" n="Return to the Keep" e="-87.54354,-67.04733" t="639308062199236005" />
   <start k="spell" n="Ulgrim's Recall" e="-59.69742,-87.99996" t="639301985353585595" />
   <start k="spell" n="Gear Knight Invasion Area Camp Recall" e="-12.29014,-74.94372" in="-" t="639302275415726105" />
@@ -4150,6 +4164,10 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
     <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
   </char>
+  <char key="ACGodot-Adventurer">
+    <start k="spell" n="Portal Recall" e="42,33.3" t="639328975745260617" />
+    <start k="gem" n="Portal Recall Gem" e="42,33.3" t="639328975745260639" />
+  </char>
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
@@ -4160,9 +4178,5 @@
     <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
-  </char>
-  <char key="ACGodot-Adventurer">
-    <start k="spell" n="Portal Recall" e="42,33.5" t="639328943903068925" />
-    <start k="gem" n="Portal Recall Gem" e="42,33.5" t="639328943903068958" />
   </char>
 </MQT_Travel>
