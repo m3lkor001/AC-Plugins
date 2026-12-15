@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "dfe4f32c3785d5a1",
-   "label": "ACGodot b468",
+   "stamp": "042f5de90a033c0c",
+   "label": "ACGodot b472",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "dec1f2f66a90",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7efaa13d50af",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "b5ebb205beb1",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "dfad0981b1a8",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "455a39d06e87",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "4d6df0a2a5d1",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "92d0898f06ee",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "072d95fe4f3d",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -76,17 +76,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "ba313ebc415ebefb",
-   "label": "ACGodot b468",
+   "stamp": "0ecef50079658441",
+   "label": "ACGodot b472",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "dec1f2f66a90",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7efaa13d50af",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "b5ebb205beb1",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "dfad0981b1a8",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "455a39d06e87",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "4d6df0a2a5d1",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "92d0898f06ee",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "072d95fe4f3d",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -175,7 +175,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "2b1f1d509ef5",
+    "src/BuildInfo.cs": "f86f7fa976f9",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -370,7 +370,7 @@
     "src/UI/Places.cs.uid": "b8e79d60f08b",
     "src/UI/PluginBar.cs": "b6ce50d7fa90",
     "src/UI/PluginBar.cs.uid": "9daa5a283df1",
-    "src/UI/PortalSpace.cs": "a7f0c6e13aac",
+    "src/UI/PortalSpace.cs": "cb2957f26333",
     "src/UI/PortalSpace.cs.uid": "3fa66ae3470e",
     "src/UI/RetailHud.cs": "752a3b831c40",
     "src/UI/RetailHud.cs.uid": "8ced22aa0e69",
@@ -884,8 +884,8 @@
   "remote-linux": {
    "path": "Linux/MelkTankRemote.zip",
    "top": "MelkTankRemote",
-   "stamp": "626b079616c638f9",
-   "label": "MelkTank Remote 2.30 (Dec 12)",
+   "stamp": "3d914659ea2e6e7a",
+   "label": "MelkTank Remote 2.30 (Dec 14)",
    "files": {
     "LootEditor/loot_editor.py": "4eafc4fa2253",
     "LootEditor/loot_spec.json": "ce7e7f035b9f",
@@ -894,7 +894,7 @@
     "MelkTankLogin.dll": "188255ff1388",
     "MelkTankRemote.apk": "f557dec6b088",
     "README.md": "3d1b65d72d5c",
-    "launcher.py": "5c727bd58d96",
+    "launcher.py": "7e786d598fbc",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -928,12 +928,12 @@
   "remote-win-acgodot": {
    "path": "Windows/MelkTankRemote_Windows_ACGodot-2.30.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "b6c6502daf06d513",
-   "label": "MelkTank Remote 2.30 (Dec 12)",
+   "stamp": "05f228d1d44f5dbb",
+   "label": "MelkTank Remote 2.30 (Dec 14)",
    "files": {
     "MelkTankRemote.apk": "f557dec6b088",
     "README.txt": "d45643a2ae73",
-    "launcher.py": "5c727bd58d96",
+    "launcher.py": "7e786d598fbc",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -964,19 +964,19 @@
     "setup.ps1": "ea71cee39cc5",
     "setupcheck.py": "8195625b10a9",
     "updater.py": "823d57478749",
-    "winplat.py": "2d2a3840eb17"
+    "winplat.py": "caaba85d2c42"
    }
   },
   "remote-win-retail": {
    "path": "Windows/MelkTankRemote_Windows-2.30.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "5186410180ae1df6",
-   "label": "MelkTank Remote 2.30 (Dec 12)",
+   "stamp": "5432bd0f9a2ad44c",
+   "label": "MelkTank Remote 2.30 (Dec 14)",
    "files": {
     "MelkTankLogin.dll": "188255ff1388",
     "MelkTankRemote.apk": "f557dec6b088",
     "README.txt": "0d46ffac84d4",
-    "launcher.py": "5c727bd58d96",
+    "launcher.py": "7e786d598fbc",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -1009,7 +1009,7 @@
     "setupcheck.py": "8195625b10a9",
     "showdecal.exe": "267eac58ee1c",
     "updater.py": "823d57478749",
-    "winplat.py": "2d2a3840eb17"
+    "winplat.py": "caaba85d2c42"
    }
   }
  },
@@ -1865,7 +1865,7 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "01f86e67aa15"
+   "sha": "7abae04e7af0"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
