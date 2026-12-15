@@ -29,7 +29,7 @@
   <L lb="00D4" default="Bur Catacombs" seen="639327522960928181" updated="639327522960928182" />
   <L lb="00D8" default="Unknown" seen="639327457452891165" updated="639327457452891168" />
   <L lb="00DA" default="Unknown" seen="639327528917900335" updated="639327528917900338" />
-  <L lb="00E5" default="Temple of the Three" seen="639327539505543483" updated="639327539505543486" />
+  <L lb="00E5" default="Temple of the Three" seen="639329007369414558" updated="639329007369417144" />
   <L lb="00E7" default="Gardens of Menilesh" seen="639327460844293693" updated="639327460844293696" />
   <L lb="00EF" default="Temple Entrance" seen="639314660698515286" updated="639314660698515319" />
   <L lb="010A" default="Unknown" name="Black Dominion" seen="639309723818613306" updated="639309723818613307" />
@@ -48,7 +48,7 @@
   <L lb="019F" default="Unknown" seen="639320050714576079" updated="639320050714576082" />
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639296899879507557" updated="639296899956678414" />
   <L lb="01C2" default="Wailing Cells" seen="639301440349846035" updated="639301440349846035" />
-  <L lb="01C9" default="Unknown" name="Subway" seen="639327862415923018" updated="639327862415923021" />
+  <L lb="01C9" default="Unknown" name="Subway" seen="639329001877188271" updated="639329001877189622" />
   <L lb="01CB" default="Penguin Cave Hatchery" seen="639314541406602376" updated="639314541406602377" />
   <L lb="01D4" default="Unknown" seen="639313312647763777" updated="639313312647763779" />
   <L lb="01D9" default="Unknown" seen="639328708309050565" updated="639328708309053939" />
@@ -209,13 +209,13 @@
   <L lb="5B46" v="2" default="Unknown" seen="639301925355151706" updated="639301925355151706" />
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639327466894247679" updated="639327466894247682" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639327006944652954" updated="639327006944652956" />
-  <L lb="00CE" v="3" default="Unknown" seen="639328992924246148" updated="639328992924247599" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639328388811271225" updated="639328388811273258" />
+  <L lb="00CE" v="3" default="Unknown" seen="639329011899020627" updated="639329011899022603" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639329013302838591" updated="639329013302840619" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639327467210426564" updated="639327467210426568" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
-  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639328993016736137" updated="639328993016736172" />
+  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639329012294743720" updated="639329012294743724" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
   <L lb="596A" v="4" default="Unknown" name="Korway" seen="639328690638825086" updated="639328690638825088" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />

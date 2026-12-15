@@ -55,7 +55,7 @@
   <portal n="Wai Jhou Portal" a="58.73116,-100.63482" al="457" e="-62.1,-51.5" c="01C901F2" in="-" t="639328148944739488" />
   <portal n="Mid Direlands Portal" a="58.75739,-100.66518" al="457" e="-37.1,-66" min="18" c="01C901F1" in="-" t="639318139733199126" />
   <portal n="Vissidal Island" a="58.73539,-100.66518" al="457" e="78.9,58.5" min="130" c="01C901F2" in="-" t="639325895989900566" />
-  <portal n="Dark Isle" a="58.71422,-100.66518" al="457" e="84.70127,58.20863" min="150" c="01C901F2" in="-" t="639328150507252010" />
+  <portal n="Dark Isle" a="58.71422,-100.66518" al="457" e="84.6,58.1" min="150" c="01C901F2" in="-" t="639329286383174399" />
   <portal n="Withered" a="58.71154,-100.63482" al="457" e="-87.3,-79.6" c="01C901F2" in="-" t="639300443505184275" />
   <portal n="Sho Roadside" a="64.92083,13.6" e="-27.9,68.3" c="90D00116" t="639300444094710100" />
   <portal n="Hilltop" a="64.77917,13.5" e="32.7,34.6" c="90D00114" in="-" t="639300444101530167" />
@@ -908,7 +908,7 @@
   <portal n="The Floating City" a="61.96667,-100.25417" al="717" c="02CD0280" in="-" t="639313372833001995" />
   <portal n="Golem Sanctum Portal" a="61.70137,-99.89969" al="717" e="76.96667,-99.05833" el="737" c="02CD0181" in="-" t="639313373322662654" />
   <portal n="Direlands Southeast Shore" a="77.00833,-99.05833" al="737" c="02E1028D" t="639313373307001443" />
-  <portal n="The Floating City" a="76.925,-99.05833" al="737" c="02E10295" in="-" t="639313373307001760" />
+  <portal n="The Floating City" a="76.925,-99.05833" al="737" c="02E10295" in="-" t="639329295211805595" />
   <portal n="Tiny Hive Portal" a="47.01328,-81.92917" t="639313641384643354" />
   <portal n="Secret Putiputi Place" a="46.25171,-82.05427" t="639313641245630824" />
   <portal n="Tiny Hive Portal" a="44.23729,-81.87305" t="639313640879614832" />
@@ -1703,10 +1703,55 @@
   <portal n="Tou Tou Tier 14" a="-29.12258,91.64889" e="-30.3,94.7" c="F25B010A" in="tier13" t="639329240390327017" />
   <portal n="Abandoned Mine" a="34.90386,54.50509" t="639329264178955089" />
   <portal n="The Floating City" a="29.89202,54.97588" t="639329272087301729" />
-  <portal n="Chamber of Idols" a="-17.23333,-30.58333" al="22890" min="100" c="596A010C" t="639329281003356729" />
-  <portal n="Wailing Cells" a="-17.23333,-30.75" al="22890" min="50" c="596A0100" t="639329281007279365" />
-  <portal n="Tusgian Barracks" a="-17.15,-30.66667" al="22890" min="100" c="596A0104" in="v3" t="639329281014913586" />
-  <portal n="Tumerok Tunnels" a="-17.26764,-30.63236" al="22890" c="596A010B" t="639329281016517975" />
+  <portal n="House Portal" a="76.24167,-99.46667" al="991" c="03DF011F" t="639329282806577878" />
+  <portal n="House Portal" a="81.84167,-99.46667" al="998" c="03E6011F" t="639329282804738733" />
+  <portal n="House Portal" a="77.04167,-99.46667" al="992" c="03E0011F" t="639329282804507425" />
+  <portal n="House Portal" a="77.84167,-99.46667" al="993" c="03E1011F" t="639329282804316834" />
+  <portal n="Surface" a="82.8397,-100.89225" al="487" c="01E7011E" t="639329282803978138" />
+  <portal n="Surface" a="78.97272,-100.52623" al="483" c="01E30332" t="639329282802113505" />
+  <portal n="North Glenden Prison" a="79.49624,-100.80662" al="483" c="01E30105" t="639329282802111123" />
+  <portal n="Surface" a="76.28993,-101.11956" al="479" c="01DF0107" t="639329282793564205" />
+  <portal n="House Portal" a="81.04167,-99.46667" al="997" c="03E5011F" t="639329282793400620" />
+  <portal n="Surface" a="77.12428,-101.01447" al="480" c="01E00114" t="639329282791480473" />
+  <portal n="House Portal" a="80.24167,-99.46667" al="996" c="03E4011F" t="639329282786043002" />
+  <portal n="Surface" a="80.92028,-100.78024" al="485" c="01E50216" t="639329282783504116" />
+  <portal n="Surface" a="80.99476,-100.77861" al="485" c="01E50214" t="639329282783503877" />
+  <portal n="Surface" a="80.92191,-100.85473" al="485" c="01E50205" t="639329282783503630" />
+  <portal n="Surface" a="80.99639,-100.8531" al="485" c="01E50203" t="639329282783503240" />
+  <portal n="House Portal" a="79.44167,-99.46667" al="995" c="03E3011F" t="639329282780696899" />
+  <portal n="House Portal" a="78.64167,-99.46667" al="994" c="03E2011F" t="639329282780427736" />
+  <portal n="Surface" a="78.02723,-100.64931" al="481" c="01E1027A" t="639329282779742353" />
+  <portal n="Surface" a="77.66195,-100.64768" al="481" c="01E1021F" t="639329282779742087" />
+  <portal n="Surface Portal" a="79.45923,-99.80833" al="739" c="02E301A3" t="639329282766643637" />
+  <portal n="Judging Station" a="79.37964,-99.80902" al="739" c="02E301A6" t="639329282766644480" />
+  <portal n="Surface" a="80.42274,-100.9393" al="484" c="01E40206" t="639329282773386833" />
+  <portal n="North Glenden Prison" a="80.3797,-100.88691" al="484" c="01E40157" t="639329282773387112" />
+  <portal n="North Glenden Prison" a="80.3666,-100.93333" al="484" c="01E4010D" t="639329282773387319" />
+  <portal n="Surface Portal" a="78.81942,-100.81663" al="482" c="01E2012E" t="639329282808200447" />
+  <portal n="Surface Portal" a="78.61154,-100.86604" al="482" c="01E20228" t="639329282808200722" />
+  <portal n="Surface" a="81.52375,-101.15" al="486" c="01E60107" t="639329282811266700" />
+  <portal n="Surface" a="81.28822,-100.5422" al="486" c="01E60255" t="639329282811266976" />
+  <portal n="House Portal" a="82.64167,-99.46667" al="999" c="03E7011F" t="639329282811769731" />
+  <portal n="Surface Portal" a="82.80833,-98.225" al="743" c="02E70282" t="639329282813772930" />
+  <portal n="Surface Portal" a="79.875,-100.14167" al="741" c="02E501C1" t="639329282818128996" />
+  <portal n="Surface Portal" a="80,-99.975" al="741" c="02E5029B" t="639329282818129466" />
+  <portal n="Surface Portal" a="79.91667,-99.225" al="741" c="02E50374" t="639329282818129714" />
+  <portal n="Surface Portal" a="80.13333,-100.05833" al="742" c="02E6025A" t="639329282820142367" />
+  <portal n="Surface Portal" a="81.55,-100.05833" al="742" c="02E602B0" t="639329282820142725" />
+  <portal n="Exit" a="82.06326,-101.0618" al="230" c="00E60429" t="639329282823019881" />
+  <portal n="Surface Portal" a="77.20103,-100.10732" al="736" c="02E0046A" t="639329282831043792" />
+  <portal n="Direlands North Landbridge Portal" a="77.00833,-99.05833" al="737" c="02E1028D" t="639329282834645151" />
+  <portal n="Direlands South Landbridge Portal" a="77.34134,-99.9071" al="737" c="02E10327" t="639329282834645605" />
+  <portal n="Surface Portal" a="76.36667,-98.30833" al="735" c="02DF0139" t="639329282839099243" />
+  <portal n="Surface Portal" a="76.03333,-98.30833" al="735" c="02DF0143" t="639329282839099532" />
+  <portal n="Surface Portal" a="76.241,-98.18538" al="735" c="02DF0157" t="639329282839099782" />
+  <portal n="Surface Portal" a="76.25003,-98.25332" al="735" c="02DF01A0" t="639329282839100053" />
+  <portal n="Surface Portal" a="76.2,-100.26667" al="735" c="02DF025D" t="639329282839100319" />
+  <portal n="Surface Portal" a="76.23026,-100.34418" al="735" c="02DF0374" t="639329282839100561" />
+  <portal n="House Portal" a="75.44167,-99.46667" al="990" c="03DE011F" t="639329283165177305" />
+  <portal n="Destroyed Baishi Portal" a="75.525,-100.92907" al="478" c="01DE011B" t="639329283165916282" />
+  <portal n="Surface" a="75.32308,-101.02545" al="478" c="01DE01A5" t="639329283165916720" />
+  <portal n="Surface" a="75.40306,-100.98209" al="478" c="01DE01B2" t="639329283165916964" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" in="v3" t="639327440862001627" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -4165,20 +4210,20 @@
     <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
     <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
   </char>
-  <char key="ACGodot-Adventurer">
-    <start k="spell" n="Portal Recall" e="42,33.3" t="639328975745260617" />
-    <start k="gem" n="Portal Recall Gem" e="42,33.3" t="639328975745260639" />
-  </char>
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
     <start k="cmd" n="/hr" e="-102.15833,-8.82507" el="29696" in="-" t="639327734895229700" />
-    <start k="spell" n="Portal Recall" e="13.48203,0.72026" t="639328526981626963" />
-    <start k="gem" n="Portal Recall Gem" e="13.48203,0.72026" t="639328526981626984" />
+    <start k="spell" n="Portal Recall" e="79.86471,-101.39754" el="229" t="639329290029065725" />
+    <start k="gem" n="Portal Recall Gem" e="79.86471,-101.39754" el="229" in="v3" t="639329290029065743" />
     <start k="cmd" n="/ls" e="-29.03717,91.65908" t="639314070088277605" />
     <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
+  </char>
+  <char key="ACGodot-Adventurer">
+    <start k="spell" n="Portal Recall" e="42,33.3" t="639328975745260617" />
+    <start k="gem" n="Portal Recall Gem" e="42,33.3" t="639328975745260639" />
   </char>
   <char key="InfiniteLeaftide-Melkoran">
     <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
