@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639328238373115465" updated="639328238373115508" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639328650364317109" updated="639328650364317151" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -217,7 +217,7 @@
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
   <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639327152866109944" updated="639327152866109947" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
-  <L lb="596A" v="4" default="Unknown" name="Korway" seen="639327116213121865" updated="639327116213121866" />
+  <L lb="596A" v="4" default="Unknown" name="Korway" seen="639328652362923085" updated="639328652362923086" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
   <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639327716571021935" updated="639327716571023350" />
