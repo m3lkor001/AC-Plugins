@@ -1700,7 +1700,13 @@
   <portal n="test428" a="42.02599,33.45" t="639328979925925928" />
   <portal n="test24038" a="42.02201,33.515" t="639328978863662022" />
   <portal n="test24037" a="42.02201,33.485" t="639328978863410514" />
-  <portal n="Tou Tou Tier 14" a="-29.12258,91.64889" e="-30.3,94.7" c="F25B010A" t="639329240390327017" />
+  <portal n="Tou Tou Tier 14" a="-29.12258,91.64889" e="-30.3,94.7" c="F25B010A" in="tier13" t="639329240390327017" />
+  <portal n="Abandoned Mine" a="34.90386,54.50509" t="639329264178955089" />
+  <portal n="The Floating City" a="29.89202,54.97588" t="639329272087301729" />
+  <portal n="Chamber of Idols" a="-17.23333,-30.58333" al="22890" min="100" c="596A010C" t="639329281003356729" />
+  <portal n="Wailing Cells" a="-17.23333,-30.75" al="22890" min="50" c="596A0100" t="639329281007279365" />
+  <portal n="Tusgian Barracks" a="-17.15,-30.66667" al="22890" min="100" c="596A0104" in="v3" t="639329281014913586" />
+  <portal n="Tumerok Tunnels" a="-17.26764,-30.63236" al="22890" c="596A010B" t="639329281016517975" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" in="v3" t="639327440862001627" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -1729,7 +1735,7 @@
   <start k="gem" n="Camp Ruggan" e="-54.65157,73.57059" t="639302046755876122" />
   <start k="spell" n="Viridian Rise Recall" e="-43.28208,41.53042" t="639300426896829154" />
   <start k="gem" n="Eldrytch Web Stronghold Portal Gem" e="45.16667,-101.49167" el="184" t="639300427089441100" />
-  <start k="gem" n="Town Network Sending Gem" e="-96.68333,-101.65833" in="-" t="639328978494370309" />
+  <start k="gem" n="Town Network Sending Gem" e="-96.68333,-101.65833" el="7" in="-" t="639329277084453844" />
   <start k="spell" n="Return to the Keep" e="-87.54354,-67.04733" t="639308062199236005" />
   <start k="spell" n="Ulgrim's Recall" e="-59.69742,-87.99996" t="639301985353585595" />
   <start k="spell" n="Gear Knight Invasion Area Camp Recall" e="-12.29014,-74.94372" in="-" t="639302275415726105" />
@@ -4159,13 +4165,6 @@
     <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
     <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
   </char>
-  <char key="InfiniteLeaftide-Melkoran">
-    <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
-    <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
-    <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
-    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
-    <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
-  </char>
   <char key="ACGodot-Adventurer">
     <start k="spell" n="Portal Recall" e="42,33.3" t="639328975745260617" />
     <start k="gem" n="Portal Recall Gem" e="42,33.3" t="639328975745260639" />
@@ -4180,5 +4179,12 @@
     <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
+  </char>
+  <char key="InfiniteLeaftide-Melkoran">
+    <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
+    <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
+    <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
+    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
+    <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
   </char>
 </MQT_Travel>
