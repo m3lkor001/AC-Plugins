@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639328989089008788" updated="639328989089008820" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639329229672689609" updated="639329229672689611" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -48,7 +48,7 @@
   <L lb="019F" default="Unknown" seen="639320050714576079" updated="639320050714576082" />
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639296899879507557" updated="639296899956678414" />
   <L lb="01C2" default="Wailing Cells" seen="639301440349846035" updated="639301440349846035" />
-  <L lb="01C9" default="Unknown" name="Subway" seen="639329001877188271" updated="639329001877189622" />
+  <L lb="01C9" default="Unknown" name="Subway" seen="639329223922250257" updated="639329223922250296" />
   <L lb="01CB" default="Penguin Cave Hatchery" seen="639314541406602376" updated="639314541406602377" />
   <L lb="01D4" default="Unknown" seen="639313312647763777" updated="639313312647763779" />
   <L lb="01D9" default="Unknown" seen="639328708309050565" updated="639328708309053939" />
@@ -210,16 +210,16 @@
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639327466894247679" updated="639327466894247682" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639327006944652954" updated="639327006944652956" />
   <L lb="00CE" v="3" default="Unknown" seen="639329011899020627" updated="639329011899022603" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639329020293543430" updated="639329020293545590" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639329224037021010" updated="639329224037023695" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639327467210426564" updated="639327467210426568" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
   <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639329012294743720" updated="639329012294743724" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
-  <L lb="596A" v="4" default="Unknown" name="Korway" seen="639328690638825086" updated="639328690638825088" />
+  <L lb="596A" v="4" default="Unknown" name="Korway" seen="639329224791344681" updated="639329224791346767" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
   <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639328687506420030" updated="639328687506420723" />
-  <L lb="F25B" v="13" default="Unknown" seen="639329030010668139" updated="639329030010668833" />
+  <L lb="F25B" v="13" default="Unknown" seen="639329228880194822" updated="639329228880196794" />
 </Locations>
