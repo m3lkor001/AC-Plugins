@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "042f5de90a033c0c",
-   "label": "ACGodot b472",
+   "stamp": "ab9ade58a6379628",
+   "label": "ACGodot b476",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7efaa13d50af",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "483477da6a6e",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "dfad0981b1a8",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "2acc97fcec18",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "92d0898f06ee",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "072d95fe4f3d",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "2af6c49385e7",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "0abe14e32c9e",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -76,17 +76,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "0ecef50079658441",
-   "label": "ACGodot b472",
+   "stamp": "7d724b5600b05d60",
+   "label": "ACGodot b476",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7efaa13d50af",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "483477da6a6e",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "dfad0981b1a8",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "2acc97fcec18",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "92d0898f06ee",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "072d95fe4f3d",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "2af6c49385e7",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "0abe14e32c9e",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -128,7 +128,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "d2848cf7e76b",
+    "plugins/MelksTank/MelksTank.dll": "7d8e5f50ec98",
     "plugins/lib/ACGodot.DecalShim.dll": "0c30e4b1c6dc",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "82566e309e21",
@@ -175,7 +175,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "f86f7fa976f9",
+    "src/BuildInfo.cs": "c340a960aee6",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -312,7 +312,7 @@
     "src/UI/CharSelect.cs.uid": "fb498a9e5133",
     "src/UI/CharacterSelect.cs": "1a1ca21cf0b9",
     "src/UI/CharacterSelect.cs.uid": "eda783e44479",
-    "src/UI/ChatColors.cs": "6ab994f846d2",
+    "src/UI/ChatColors.cs": "2f63919297cf",
     "src/UI/ChatColors.cs.uid": "4d71b9fd3870",
     "src/UI/ChatWindow.cs": "b3e9ad6db888",
     "src/UI/ChatWindow.cs.uid": "46df24037749",
@@ -344,7 +344,7 @@
     "src/UI/Modern/ModernHud.CharInfo.cs.uid": "7d162169f476",
     "src/UI/Modern/ModernHud.Drawers.cs": "98cb0670e7df",
     "src/UI/Modern/ModernHud.Drawers.cs.uid": "12375b7a850e",
-    "src/UI/Modern/ModernHud.Pages.cs": "a9461e6c4aee",
+    "src/UI/Modern/ModernHud.Pages.cs": "6565f24fef1f",
     "src/UI/Modern/ModernHud.Pages.cs.uid": "1fe002b8a687",
     "src/UI/Modern/ModernHud.Tools.cs": "0d8bd45be41a",
     "src/UI/Modern/ModernHud.Tools.cs.uid": "aeb5efec4392",
@@ -863,21 +863,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "a9496cbc61a787d8",
-   "label": "MelkTank b849",
+   "stamp": "7829762c9d09b2d4",
+   "label": "MelkTank b851",
    "files": {
-    "MelksTank.dll": "d2848cf7e76b",
+    "MelksTank.dll": "7d8e5f50ec98",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "7c483825bc2990ed",
-   "label": "MelkTank b849",
+   "stamp": "1f95d30abd193dda",
+   "label": "MelkTank b851",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "81c6fd4be002",
+    "MelkTankCore.dll": "8d1669ebee88",
     "README.md": "802e794c3db5"
    }
   },
@@ -1858,14 +1858,14 @@
    "plugin": "melksqb",
    "dest": "MQT_Travel.xml",
    "mode": "merge",
-   "sha": "688da850c191"
+   "sha": "140c2126db9e"
   },
   "MelkTank_Locations.xml": {
    "path": "Updated Settings Files/MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "7abae04e7af0"
+   "sha": "dd3bbc54f452"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
