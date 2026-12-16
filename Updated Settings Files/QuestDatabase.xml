@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <QuestDatabase>
-    <Quest name="Dynamic-Quest" link="https://www.leaftidewiki.com/Dynamic_Stamps" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="1167" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Hand Parchment to an NPC" needsReview="false">
+    <Quest server="Leaftide" name="Dynamic-Quest" link="https://www.leaftidewiki.com/Dynamic_Stamps" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="1167" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Hand Parchment to an NPC" needsReview="false">
         <Flag>Dynamic_1_0eHSd9aS</Flag>
         <Flag>Dynamic_1_0eHSd9aS_d</Flag>
         <Flag>Dynamic_1_0jBwR</Flag>
@@ -60875,7 +60875,7 @@ L|1||Completing Kill Task⸩ ⸨Royal Guard tells you, "Well done! That should h
         <Flag>BansheeKillTaskThree</Flag>
         <Flag>BansheeKillTaskTwo</Flag>
     </Quest>
-    <Quest name="T11+ Shadow KT" link="" startTown="T11+ Tou Tou" questGiver="Watch Sergeant Brandel" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Gloom Shadow, Gloom King" turnInText="That's the way. Every one you cut down buys this outpost another night." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Shadow KT" link="" startTown="T11+ Tou Tou" questGiver="Watch Sergeant Brandel" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Gloom Shadow, Gloom King" turnInText="That's the way. Every one you cut down buys this outpost another night." needsReview="false">
         <Flag>KillTaskTouTouShadowKind</Flag>
         <Flag>KillTaskTouTouShadowKindCompleted</Flag>
         <Wiki>I|Level|Any
@@ -60906,7 +60906,7 @@ H2|QB Stamps
 L|1|•|⟦KillTaskTouTouShadowKind⟧
 L|1|•|⟦KillTaskTouTouShadowKindCompleted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Green Interior KT" link="" startTown="T11+ Tou Tou" questGiver="Watch Scout Maren" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Banderling Overlord, Banderling Marauder, Ursuin Ravager, Ironclaw, Sporeling, The Blighted" turnInText="The interior's quieter tonight. That's your doing." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Green Interior KT" link="" startTown="T11+ Tou Tou" questGiver="Watch Scout Maren" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Banderling Overlord, Banderling Marauder, Ursuin Ravager, Ironclaw, Sporeling, The Blighted" turnInText="The interior's quieter tonight. That's your doing." needsReview="false">
         <Flag>KillTaskTouTouGreenInterior</Flag>
         <Flag>KillTaskTouTouGreenInteriorCompleted</Flag>
         <Wiki>I|Level|Any
@@ -60937,7 +60937,7 @@ H2|QB Stamps
 L|1|•|⟦KillTaskTouTouGreenInterior⟧
 L|1|•|⟦KillTaskTouTouGreenInteriorCompleted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Reef KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Fisher Nan Su" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Silken Brood, Web Weaver, Reedstalker, Dreadfin, Sleechmaw, Mirekin, Finneas the Foul, Shallows Moarsman" turnInText="Ha! Maybe there's a fisher in you yet. The shallows are safer for it." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Reef KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Fisher Nan Su" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Silken Brood, Web Weaver, Reedstalker, Dreadfin, Sleechmaw, Mirekin, Finneas the Foul, Shallows Moarsman" turnInText="Ha! Maybe there's a fisher in you yet. The shallows are safer for it." needsReview="false">
         <Flag>KillTaskTouTouReef</Flag>
         <Flag>KillTaskTouTouReefCompleted</Flag>
         <Wiki>I|Level|Any
@@ -60968,7 +60968,7 @@ H2|QB Stamps
 L|1|•|⟦KillTaskTouTouReef⟧
 L|1|•|⟦KillTaskTouTouReefCompleted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Wardens KT" link="" startTown="" questGiver="Watch Mason Derwyn" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Emberguard, Infernal Sovereign, Tidepool Golem, Old Breakwater, Blackstone Tyrant, Obsidian Sentinel" turnInText="Good, clean work. Cart the rubble to the pile - one day it'll be walls again." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Wardens KT" link="" startTown="" questGiver="Watch Mason Derwyn" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Emberguard, Infernal Sovereign, Tidepool Golem, Old Breakwater, Blackstone Tyrant, Obsidian Sentinel" turnInText="Good, clean work. Cart the rubble to the pile - one day it'll be walls again." needsReview="false">
         <Flag>KillTaskTouTouWardens</Flag>
         <Flag>KillTaskTouTouWardensCompleted</Flag>
         <Wiki>I|Level|Any
@@ -60998,7 +60998,7 @@ H2|QB Stamps
 L|1|•|⟦KillTaskTouTouWardens⟧
 L|1|•|⟦KillTaskTouTouWardensCompleted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Risen Dead KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Gravekeeper Oda Rin" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Gravebound, Eternal Commander" turnInText="You've given some of them back their rest. I'll remember it, even if they can't." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Risen Dead KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Gravekeeper Oda Rin" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Gravebound, Eternal Commander" turnInText="You've given some of them back their rest. I'll remember it, even if they can't." needsReview="false">
         <Flag>KillTaskTouTouRisenDead</Flag>
         <Flag>KillTaskTouTouRisenDeadCompleted</Flag>
         <Wiki>I|Level|Any
@@ -61029,7 +61029,7 @@ H2|QB Stamps
 L|1|•|⟦KillTaskTouTouRisenDead⟧
 L|1|•|⟦KillTaskTouTouRisenDeadCompleted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Drowned Crew KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Sergeant Aya Ki" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Cursed Plunderer, Forsaken Master, Dread Miner, Deathless King" turnInText="Twenty fewer dead men walking. The beaches breathe easier tonight." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Drowned Crew KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Sergeant Aya Ki" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Cursed Plunderer, Forsaken Master, Dread Miner, Deathless King" turnInText="Twenty fewer dead men walking. The beaches breathe easier tonight." needsReview="false">
         <Flag>KillTaskTouTouDrownedCrew</Flag>
         <Flag>KillTaskTouTouDrownedCrewCompleted</Flag>
         <Wiki>I|Level|Any
@@ -61060,7 +61060,7 @@ H2|QB Stamps
 L|1|•|⟦KillTaskTouTouDrownedCrew⟧
 L|1|•|⟦KillTaskTouTouDrownedCrewCompleted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Chitticks KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Warden Hama" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Broodguard x15, Hiveborn x1, Hiveborn x15" turnInText="Swarm thinned and the Hiveborn cracked open on the glass. The flows are almost quiet - I had forgotten what that sounds like." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Chitticks KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Warden Hama" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="Broodguard x15, Hiveborn x1, Hiveborn x15" turnInText="Swarm thinned and the Hiveborn cracked open on the glass. The flows are almost quiet - I had forgotten what that sounds like." needsReview="false">
         <Flag>KillTaskTouTouChitticks</Flag>
         <Flag>KillTaskTouTouSwarmCompleted</Flag>
         <Wiki>I|Level|Any
@@ -61091,11 +61091,11 @@ H2|QB Stamps
 L|1|•|⟦KillTaskTouTouChitticks⟧
 L|1|•|⟦KillTaskTouTouSwarmCompleted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Champions KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Huntmaster Roan" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="1" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="The Drowned King" needsReview="false">
+    <Quest server="Leaftide" name="T11+ Champions KT" link="" startTown="T11+ Tou-Tou" questGiver="Watch Huntmaster Roan" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="1" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" ktMobs="The Drowned King" needsReview="false">
         <Flag>KillTaskTouTouChampions</Flag>
         <Flag>KillTaskTouTouChampionsCompleted</Flag>
     </Quest>
-    <Quest name="T11+ Overseers KT" link="" startTown="T11+ Tou-Tou" questGiver="Quartermaster Vasco" repeatable="true" repeatNote="" cooldownHours="100" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="T11+ Overseers KT" link="" startTown="T11+ Tou-Tou" questGiver="Quartermaster Vasco" repeatable="true" repeatNote="" cooldownHours="100" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>KillTaskTouTouOverseers</Flag>
         <Flag>KillTaskTouTouSkitters</Flag>
     </Quest>
@@ -62330,7 +62330,7 @@ L|1|•|Level 40+: «Crafting Forges (Low)»
 L|1|•|Level 70+: «Crafting Forges (Mid)»
 L|1|•|Level 100+ «Crafting Forges (High)»</Wiki>
     </Quest>
-    <Quest name="Infinite Leaftide Trick or Treat" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="Infinite Leaftide Trick or Treat" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>DardanteTrickOrTreat</Flag>
         <Flag>LeikothaCryptTrickOrTreat</Flag>
         <Flag>ShoushiTrickOrTreat</Flag>
@@ -62916,7 +62916,7 @@ P|Antius Blackmoor tells you, "Do you see these ridges here? Along the neck? It 
 P|Antius Blackmoor tells you, "I thank you for your assistance in this matter. You have done a great service to your Queen."
 P|You've earned 2,078,354 experience.</Wiki>
     </Quest>
-    <Quest name="Luminance Augmentation" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="3" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="true" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="Luminance Augmentation" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="3" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="true" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>LoyalToKahiri</Flag>
         <Flag>LoyalToLiamOfGelid</Flag>
         <Flag>LoyalToShadeOfLadyAdja</Flag>
@@ -63164,7 +63164,7 @@ L|1||Al-Shashqa tells you, "You've done it! I saw the discharge from here! That 
 L|1||You've earned 15,000,000 experience.
 L|1||Al-Shashqa gives you 2 Adventurer's Tokens.</Wiki>
     </Quest>
-    <Quest name="T11+ Xao Fen Plating" link="" startTown="T11+ Island" questGiver="Xao Fen" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill shreth for 3 plates" collectItems="Cinderhide Plate x3" turnInText="Three plates of cinderhide - laid right, they overlap like the Tide never learned to. Wear what the island grows." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Xao Fen Plating" link="" startTown="T11+ Island" questGiver="Xao Fen" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill shreth for 3 plates" collectItems="Cinderhide Plate x3" turnInText="Three plates of cinderhide - laid right, they overlap like the Tide never learned to. Wear what the island grows." needsReview="false">
         <Flag>TouTouXaoFenPlatingCompleted</Flag>
         <Flag>TouTouXaoFenPlatingStarted</Flag>
         <Wiki>I|Level|Any
@@ -63194,7 +63194,7 @@ H2|QB Stamps
 L|1|•|⟦TouTouXaoFenPlatingCompleted⟧
 L|1|•|⟦TouTouXaoFenPlatingStarted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Lo Dai Ou Pearls" link="" startTown="T11+ Island" questGiver="Lo Dai Ou" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill reedsharks to collect 3 hearts" collectItems="Black Pearl x3" turnInText="Black as the Tide and twice as honest. In a good setting, even a wrong thing can be made to shine." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Lo Dai Ou Pearls" link="" startTown="T11+ Island" questGiver="Lo Dai Ou" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill reedsharks to collect 3 hearts" collectItems="Black Pearl x3" turnInText="Black as the Tide and twice as honest. In a good setting, even a wrong thing can be made to shine." needsReview="false">
         <Flag>TouTouLoDaiOuPearlsCompleted</Flag>
         <Flag>TouTouLoDaiOuPearlsStarted</Flag>
         <Wiki>I|Level|Any
@@ -63224,7 +63224,7 @@ H2|QB Stamps
 L|1|•|⟦TouTouLoDaiOuPearlsCompleted⟧
 L|1|•|⟦TouTouLoDaiOuPearlsStarted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Rou Beh Heartwood" link="" startTown="T11+ Island" questGiver="Rou Beh" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill ursuins to collect 2 Heartwood" collectItems="Grove Heartwood x2" turnInText="Feel that grain. A stave, an oiled string - and the Tide learns to fear arrows again." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Rou Beh Heartwood" link="" startTown="T11+ Island" questGiver="Rou Beh" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill ursuins to collect 2 Heartwood" collectItems="Grove Heartwood x2" turnInText="Feel that grain. A stave, an oiled string - and the Tide learns to fear arrows again." needsReview="false">
         <Flag>TouTouRouBehHeartwoodCompleted</Flag>
         <Flag>TouTouRouBehHeartwoodStarted</Flag>
         <Wiki>I|Level|Any
@@ -63254,7 +63254,7 @@ H2|QB Stamps
 L|1|•|⟦TouTouRouBehHeartwoodCompleted⟧
 L|1|•|⟦TouTouRouBehHeartwoodStarted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Bai Nu Ru Steel" link="" startTown="T11+ Island" questGiver="Bai Nu Ru" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" collectItems="Shadow-Forged Fragment x4" turnInText="Wrong-worked steel can be worked right again. A hilt takes shape already - my forge remembers, even if my hands are smoke." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Bai Nu Ru Steel" link="" startTown="T11+ Island" questGiver="Bai Nu Ru" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" collectItems="Shadow-Forged Fragment x4" turnInText="Wrong-worked steel can be worked right again. A hilt takes shape already - my forge remembers, even if my hands are smoke." needsReview="false">
         <Flag>TouTouBaiNuRuSteelCompleted</Flag>
         <Flag>TouTouBaiNuRuSteelStarted</Flag>
         <Wiki>I|Level|Any
@@ -63284,7 +63284,7 @@ H2|QB Stamps
 L|1|•|⟦TouTouBaiNuRuSteelCompleted⟧
 L|1|•|⟦TouTouBaiNuRuSteelStarted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Rili Sou Remedy" link="" startTown="T11+ Island" questGiver="Rili Sou" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill for 3 icho, kill 3 fungus for 3 spores." collectItems="Moarsman Ichor x3,  Marsh-Root x3" turnInText="Root to draw, ichor to bind. The remedy will not cure the Tide - but it will keep a walker like you on your feet inside it." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Rili Sou Remedy" link="" startTown="T11+ Island" questGiver="Rili Sou" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill for 3 icho, kill 3 fungus for 3 spores." collectItems="Moarsman Ichor x3,  Marsh-Root x3" turnInText="Root to draw, ichor to bind. The remedy will not cure the Tide - but it will keep a walker like you on your feet inside it." needsReview="false">
         <Flag>TouTouRiliSouRemedyCompleted</Flag>
         <Flag>TouTouRiliSouRemedyStarted</Flag>
         <Wiki>I|Level|Any
@@ -63314,7 +63314,7 @@ H2|QB Stamps
 L|1|•|⟦TouTouRiliSouRemedyCompleted⟧
 L|1|•|⟦TouTouRiliSouRemedyStarted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Mi Chi Cask" link="" startTown="T11+ Island" questGiver="Mi Chi" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill the drowned to collect 1 Water-Stained Cask" collectItems="Water-Stained Cask x1" turnInText="Ha! Still sloshes. Tonight the dead drink better - and the living get their share too." needsReview="false">
+    <Quest server="Leaftide" name="T11+ Mi Chi Cask" link="" startTown="T11+ Island" questGiver="Mi Chi" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="Kill the drowned to collect 1 Water-Stained Cask" collectItems="Water-Stained Cask x1" turnInText="Ha! Still sloshes. Tonight the dead drink better - and the living get their share too." needsReview="false">
         <Flag>TouTouMiChiCaskCompleted</Flag>
         <Flag>TouTouMiChiCaskStarted</Flag>
         <Wiki>I|Level|Any
@@ -64720,19 +64720,19 @@ TH|Dungeon	Coordinates	Wiki Map	ACmaps
 TR|«Enlightened Facility Hub»	N/A	--	--
 TE</Wiki>
     </Quest>
-    <Quest name="T11+ Bleeding Lines" link="" startTown="T11+ Tou-Tou" questGiver="" repeatable="false" repeatNote="" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="T11+ Bleeding Lines" link="" startTown="T11+ Tou-Tou" questGiver="" repeatable="false" repeatNote="" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>TouTouBleedingLinesCompleted</Flag>
         <Flag>TouTouBleedingLinesRock1</Flag>
         <Flag>TouTouBleedingLinesRock2</Flag>
         <Flag>TouTouBleedingLinesStarted</Flag>
     </Quest>
-    <Quest name="T11+ Landfall" link="" startTown="T11+ Tou-Tou" questGiver="" repeatable="false" repeatNote="" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="T11+ Landfall" link="" startTown="T11+ Tou-Tou" questGiver="" repeatable="false" repeatNote="" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>TouTouLandfallCompleted</Flag>
         <Flag>TouTouLandfallGate</Flag>
         <Flag>TouTouLandfallLantern</Flag>
         <Flag>TouTouLandfallStone</Flag>
     </Quest>
-    <Quest name="T11+ 3 Captains" link="" startTown="T11+ Tou-Tou" questGiver="Quartermaster Vasco" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" collectItems="Deathless King's Compass x1,Eternal Commander's Dice x1,Forsaken Master's Flask x1" turnInText="Flask, compass, and dice. Rest easy, you miserable old dogs - the sea can have what is left. You have done this crew a kindness, walker." needsReview="false">
+    <Quest server="Leaftide" name="T11+ 3 Captains" link="" startTown="T11+ Tou-Tou" questGiver="Quartermaster Vasco" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" collectItems="Deathless King's Compass x1,Eternal Commander's Dice x1,Forsaken Master's Flask x1" turnInText="Flask, compass, and dice. Rest easy, you miserable old dogs - the sea can have what is left. You have done this crew a kindness, walker." needsReview="false">
         <Flag>TouTouThreeCaptainsCompleted</Flag>
         <Flag>TouTouThreeCaptainsStarted</Flag>
         <Wiki>I|Level|Any
@@ -64762,7 +64762,7 @@ H2|QB Stamps
 L|1|•|⟦TouTouThreeCaptainsCompleted⟧
 L|1|•|⟦TouTouThreeCaptainsStarted⟧</Wiki>
     </Quest>
-    <Quest name="T11+ Embers" link="" startTown="T11+ Tou-Tou" questGiver="" repeatable="false" repeatNote="" possibleQb="8" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="T11+ Embers" link="" startTown="T11+ Tou-Tou" questGiver="" repeatable="false" repeatNote="" possibleQb="8" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>TouTouEmbersCompleted</Flag>
         <Flag>TouTouEmbersLantern1</Flag>
         <Flag>TouTouEmbersLantern2</Flag>
@@ -64772,7 +64772,7 @@ L|1|•|⟦TouTouThreeCaptainsStarted⟧</Wiki>
         <Flag>TouTouEmbersLanterns</Flag>
         <Flag>TouTouEmbersStarted</Flag>
     </Quest>
-    <Quest name="T11+ Silent Village" link="" startTown="T11+ Tou-Tou" questGiver="" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="T11+ Silent Village" link="" startTown="T11+ Tou-Tou" questGiver="" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>TouTouSilentVillageCompleted</Flag>
         <Flag>TouTouSilentVillageStarted</Flag>
     </Quest>
@@ -67013,7 +67013,7 @@ L|1||Befuddled Becky⸩ ⸨Befuddled Becky tells you, "I hope you brought some w
 
 L|1||Billy's Gravestone⸩ ⸨As you touch the gravestone it explodes into pieces, summoning the once pathetic assassin "Billy".⸩</Wiki>
     </Quest>
-    <Quest name="Infinite casting stone" link="https://Leaftidewiki.com/Infinite_casting_stone" startTown="Igmo's Retreat" questGiver="" repeatable="true" repeatNote="20hr" possibleQb="7" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="5.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="Infinite casting stone" link="https://Leaftidewiki.com/Infinite_casting_stone" startTown="Igmo's Retreat" questGiver="" repeatable="true" repeatNote="20hr" possibleQb="7" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="5.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>InfiniteCastingStoneStart</Flag>
         <Flag>AluvianBark</Flag>
         <Flag>TropicalHyssop</Flag>
@@ -67528,7 +67528,7 @@ RI|«Legendary Key» (25 use keys) (x8)
 RI|«Reinforced Mythical Key»
 RE</Wiki>
     </Quest>
-    <Quest name="Marty's Marketplace Tour" link="https://Leaftidewiki.com/Marty's_Marketplace_Tour" startTown="Marketplace" questGiver="Marty the Helper" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="1.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="Marty's Marketplace Tour" link="https://Leaftidewiki.com/Marty's_Marketplace_Tour" startTown="Marketplace" questGiver="Marty the Helper" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="1.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>HappyHelperton</Flag>
         <Flag>TutorialMP</Flag>
         <Wiki page="Marty's Marketplace Tour">I|Level|1
@@ -70487,7 +70487,7 @@ L|2|•|⟦AnekshayGemofLesserKnowledgeCollectedInAMonth⟧
 
 L|1|•|Stack Size: 10</Wiki>
     </Quest>
-    <Quest name="A'nekshay Luminance Certificate" link="https://www.leaftidewiki.com/A'nekshay_Luminance_Certificate" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box)" needsReview="false">
+    <Quest server="Leaftide" name="A'nekshay Luminance Certificate" link="https://www.leaftidewiki.com/A'nekshay_Luminance_Certificate" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box)" needsReview="false">
         <Flag>AnekshayLuminanceCertificateTimer_Monthly</Flag>
         <Wiki page="A'nekshay Luminance Certificate">I|Type|Exchange item
 I|QB|2 stamps
@@ -74624,7 +74624,7 @@ P|we will be visiting a lot of towns we already visited but talking with differe
 
 P|«The Runaround for free QB» Work In Progress</Wiki>
     </Quest>
-    <Quest name="Custom Dungeons on Infinite Leaftide" link="https://www.leaftidewiki.com/Custom_Dungeons_on_Infinite_Leaftide" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="18" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box) - 18 of its 21 stamps weren't in a quest" needsReview="false">
+    <Quest server="Leaftide" name="Custom Dungeons on Infinite Leaftide" link="https://www.leaftidewiki.com/Custom_Dungeons_on_Infinite_Leaftide" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="18" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box) - 18 of its 21 stamps weren't in a quest" needsReview="false">
         <Flag>BirdFlu</Flag>
         <Flag>EggDeliveryService</Flag>
         <Flag>BugFlu</Flag>
@@ -74867,7 +74867,7 @@ L|1|•|Spawn of 4 Tusgians (2 of each species tusker + lugian)
 L|1|•|~ 2.8 Ancient Yalaini Trinkets / hour
 L|1|•|Combat is most effective with dual wield melee to utilize two different elements (one per hand). (TIP: ensure Repeat Attacks is selected or you won't strike with your off hand, also configure VT to use Low Attack with «Dirty Fighting» specced (this will decrease the Tusgian's Magic Defense and improve the chance to land imperils from jewelry)</Wiki>
     </Quest>
-    <Quest name="Custom Open World QB on Infinite Leaftide" link="https://www.leaftidewiki.com/Custom_Open_World_QB_on_Infinite_Leaftide" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="81" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box) - 76 of its 203 stamps weren't in a quest" needsReview="false">
+    <Quest server="Leaftide" name="Custom Open World QB on Infinite Leaftide" link="https://www.leaftidewiki.com/Custom_Open_World_QB_on_Infinite_Leaftide" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="81" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box) - 76 of its 203 stamps weren't in a quest" needsReview="false">
         <Flag>AncientEmpyreanTrinketWrit</Flag>
         <Flag>AncientFalatacotTrinketWrit</Flag>
         <Flag>AntiquatedCompassWrit</Flag>
@@ -75274,7 +75274,7 @@ TR|«Sunstone Gauntlets»	⟦SunstoneGauntletsGiven⟧	«Sunstone Gauntlets»
 TR|«Black Boulder»	⟦BlackBoulderGiven⟧	«Black Fire Atlan Stone»
 TE</Wiki>
     </Quest>
-    <Quest name="Custom Quality of Life Updates on Infinite Leaftide" link="https://www.leaftidewiki.com/Custom_Quality_of_Life_Updates_on_Infinite_Leaftide" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box)" needsReview="false">
+    <Quest server="Leaftide" name="Custom Quality of Life Updates on Infinite Leaftide" link="https://www.leaftidewiki.com/Custom_Quality_of_Life_Updates_on_Infinite_Leaftide" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="2" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box)" needsReview="false">
         <Wiki page="Custom Quality of Life Updates on Infinite Leaftide">I|Type|List / guide
 I|QB|2 stamps
 H2|Buffbots
@@ -75508,7 +75508,7 @@ L|1|32.|Recent rare spawns adjusted slightly, have QB items added to them on top
 L|1|33.|Luminance cost for Enlighten past 150 has been adjusted to 1 Billion per Enlighten level down from 2 Billion per Enlighten level.
 L|1|34.|New NPC Thalor in marketplace. He's a very crafty individual that can transmit a useful gift to you for the right price.</Wiki>
     </Quest>
-    <Quest name="Custom Quests/Areas on Infinite Leaftide" link="https://www.leaftidewiki.com/Custom_Quests%2FAreas_on_Infinite_Leaftide" startTown="" questGiver="" repeatable="true" repeatNote="Daily" possibleQb="74" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box) - 74 of its 153 stamps weren't in a quest" needsReview="false">
+    <Quest server="Leaftide" name="Custom Quests/Areas on Infinite Leaftide" link="https://www.leaftidewiki.com/Custom_Quests%2FAreas_on_Infinite_Leaftide" startTown="" questGiver="" repeatable="true" repeatNote="Daily" possibleQb="74" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="from the wiki (no quest summary box) - 74 of its 153 stamps weren't in a quest" needsReview="false">
         <Flag>MargesMemento</Flag>
         <Flag>MargesFavoriteRock</Flag>
         <Flag>MargesStirringRod</Flag>
@@ -85801,5 +85801,110 @@ H2|See Also
 L|1|•|«Category:Weapon Tinkering»
 L|1|•|«Category:Tinkering Guides»
 L|1|•|«Tinkering Items»</Wiki>
+    </Quest>
+    <Quest name="The Unbidden Door (Holtburg)" link="https://wiki.acdreamweave.com/index.php/Unbidden_Doors" startTown="Holtburg" questGiver="Edda Coleward" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="10" recLevel="15" timeMinutes="0.0" notes="Level 10-15 starter arc: Boss-drop turn-in (Grulsk the Doorwright). Pays 1 Driftwarden's Mark + combat XP + 2 trade notes. Given and turned in to Edda Coleward." needsReview="false" server="DreamWeave">
+        <Wiki page="Unbidden_Doors">Edda Coleward, the Holtburg Driftwarden, gives it and takes the turn-in. A Shard of First Light beside the Holtburg door gives a free suite of buffs before you go in. Boss: Grulsk the Doorwright. Reward: 1 Driftwarden's Mark (spent at the Driftwarden Provisioner for the Driftwarden Set, about 12 Marks), combat XP worth 100% of a level up to level 25, and 2 trade notes. Repeatable every 20 hours.</Wiki>
+    </Quest>
+    <Quest name="The Unbidden Door (Shoushi)" link="https://wiki.acdreamweave.com/index.php/Unbidden_Doors" startTown="Shoushi" questGiver="Ando Shiraiwa" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="10" recLevel="15" timeMinutes="0.0" notes="Level 10-15 starter arc: Kill task + boss turn-in (Kaede the Kinbinder). Pays 1 Driftwarden's Mark + combat XP + 2 trade notes. Given and turned in to Ando Shiraiwa." needsReview="false" server="DreamWeave">
+        <Wiki page="Unbidden_Doors">Ando Shiraiwa, the Shoushi Driftwarden, gives it and takes the turn-in. A Shard of First Light beside the Shoushi door gives a free suite of buffs before you go in. Boss: Kaede the Kinbinder. Reward: 1 Driftwarden's Mark (spent at the Driftwarden Provisioner for the Driftwarden Set, about 12 Marks), combat XP worth 100% of a level up to level 25, and 2 trade notes. Repeatable every 20 hours.</Wiki>
+    </Quest>
+    <Quest name="The Unbidden Door (Yaraq)" link="https://wiki.acdreamweave.com/index.php/Unbidden_Doors" startTown="Yaraq" questGiver="Nadir ibn Hakam" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="10" recLevel="15" timeMinutes="0.0" notes="Level 10-15 starter arc: Boss-drop turn-in (The Gilded Shell). Pays 1 Driftwarden's Mark + combat XP + 2 trade notes. Given and turned in to Nadir ibn Hakam." needsReview="false" server="DreamWeave">
+        <Wiki page="Unbidden_Doors">Nadir ibn Hakam, the Yaraq Driftwarden, gives it and takes the turn-in. A Shard of First Light beside the Yaraq door gives a free suite of buffs before you go in. Boss: The Gilded Shell. Reward: 1 Driftwarden's Mark (spent at the Driftwarden Provisioner for the Driftwarden Set, about 12 Marks), combat XP worth 100% of a level up to level 25, and 2 trade notes. Repeatable every 20 hours.</Wiki>
+    </Quest>
+    <Quest name="The Unbidden Door (Sanamar)" link="https://wiki.acdreamweave.com/index.php/Unbidden_Doors" startTown="Sanamar" questGiver="Ottavia Renzi" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="10" recLevel="15" timeMinutes="0.0" notes="Level 10-15 starter arc: Kill task + boss turn-in (Ghorrun the Twice-Made). Pays 1 Driftwarden's Mark + combat XP + 2 trade notes. Given and turned in to Ottavia Renzi." needsReview="false" server="DreamWeave">
+        <Wiki page="Unbidden_Doors">Ottavia Renzi, the Sanamar Driftwarden, gives it and takes the turn-in. A Shard of First Light beside the Sanamar door gives a free suite of buffs before you go in. Boss: Ghorrun the Twice-Made. Reward: 1 Driftwarden's Mark (spent at the Driftwarden Provisioner for the Driftwarden Set, about 12 Marks), combat XP worth 100% of a level up to level 25, and 2 trade notes. Repeatable every 20 hours.</Wiki>
+    </Quest>
+    <Quest name="Egg collection" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (The Unanswered Rookery)" questGiver="Aun Tehaura the Drumspeaker" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="20" recLevel="20" timeMinutes="0.0" notes="Bring 5 gold-shelled Siraluun eggs (dropped by the flock, guaranteed from Whetu the Unanswered). 20,000 XP + level-scaled award + 5 trade notes." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Bring 5 gold-shelled Siraluun eggs (dropped by the flock, guaranteed from Whetu the Unanswered). 20,000 XP + level-scaled award + 5 trade notes. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="The Iron Sill - top hall (Heavy)" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (The Iron Sill)" questGiver="Coriel the Anchor-Clerk" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="80" recLevel="80" timeMinutes="0.0" notes="Kill 250 in the Heavy hall. A level's worth of XP + 5 trade notes." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Kill 250 in the Heavy hall. A level's worth of XP + 5 trade notes. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="The Iron Sill - middle hall (Medium)" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (The Iron Sill)" questGiver="Coriel the Anchor-Clerk" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="80" recLevel="80" timeMinutes="0.0" notes="Kill 500 in the Medium hall. A level's worth of XP + 5 trade notes." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Kill 500 in the Medium hall. A level's worth of XP + 5 trade notes. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="The Iron Sill - bottom hall (Light)" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (The Iron Sill)" questGiver="Coriel the Anchor-Clerk" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="80" recLevel="80" timeMinutes="0.0" notes="Kill 1,000 in the Light hall. A level's worth of XP + 5 trade notes." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Kill 1,000 in the Light hall. A level's worth of XP + 5 trade notes. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="The Iron Sill - sanctum" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (The Iron Sill)" questGiver="Coriel the Anchor-Clerk" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="80" recLevel="80" timeMinutes="0.0" notes="Put down The Anchor-Gorged. A level's worth of XP + 5 trade notes." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Put down The Anchor-Gorged. A level's worth of XP + 5 trade notes. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="Busy Door cull" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (Busy Door)" questGiver="Gatewright Tomiya Sen" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="30" recLevel="30" timeMinutes="0.0" notes="Kill 20 of the herd (level 30-35). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Sigil of the Six." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Kill 20 of the herd (level 30-35). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Sigil of the Six. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="Rusting Door ledger" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (Rusting Door)" questGiver="Line-Greaser Tobbin Mott" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="38" recLevel="38" timeMinutes="0.0" notes="Force all 4 Rust-Seized Valves, any order (level 38-42). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Bulwark Signet." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Force all 4 Rust-Seized Valves, any order (level 38-42). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Bulwark Signet. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="Held Door recovery job" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (Held Door)" questGiver="Relief-Bearer Ysanne Loret" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="46" recLevel="46" timeMinutes="0.0" notes="Boss hunt, two bosses in sequence (level 46+). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Warder's Band." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Boss hunt, two bosses in sequence (level 46+). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Warder's Band. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="Breathing Door job" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (Breathing Door)" questGiver="Vent-Warden Callum Dreese" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="52" recLevel="52" timeMinutes="0.0" notes="Descent + wave-triggered boss hunt (level 52+). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Ring of the Line." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Descent + wave-triggered boss hunt (level 52+). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Ring of the Line. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="Warren census" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (Miscounted Door)" questGiver="Census-Warden Hakim al-Sabri" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="62" recLevel="62" timeMinutes="0.0" notes="Kill 25 Lattice-Bent trash, settle the Tally Stone, then kill The Miscount (level 62+). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Collar of Seven Arts." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Kill 25 Lattice-Bent trash, settle the Tally Stone, then kill The Miscount (level 62+). Level-scaled XP + 5 trade notes; first clearing also pays a Meridian Collar of Seven Arts. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="Capstone descent" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network (First Pin)" questGiver="Pinwright Ashina Yoi" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="70" recLevel="70" timeMinutes="0.0" notes="One continuous descent, no partial turn-in, ending in The Anchorheld and The Unpinned (level 70+). Level-scaled XP + 5 trade notes; Meridian Keystone once; a Meridian Commendation (Class Ability Point) on a character's first-ever completion." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">One continuous descent, no partial turn-in, ending in The Anchorheld and The Unpinned (level 70+). Level-scaled XP + 5 trade notes; Meridian Keystone once; a Meridian Commendation (Class Ability Point) on a character's first-ever completion. Repeatable every 20 hours. The Drift Network is reached with /dn.</Wiki>
+    </Quest>
+    <Quest name="Assay Row: Read the banding" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network - Assay Row (Peculiar Stone)" questGiver="Grainwright Alys Fenn" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0.0" notes="Bring 10 Raw Drift Crystal (guaranteed drops from Diamond Spall). Reward: a Prismatic Drift Stone (once)." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Bring 10 Raw Drift Crystal (guaranteed drops from Diamond Spall). Reward: a Prismatic Drift Stone (once). Part of the Assay Row arc on the west wall of the Drift Network south wing; once per character.</Wiki>
+    </Quest>
+    <Quest name="Assay Row: Fill the phial" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network - Assay Row (Banded Adit)" questGiver="Platewright Odell Marsh" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="30" recLevel="30" timeMinutes="0.0" notes="Kill 20 Lampstone Golem yourself with the Lampstone Phial in your pack. Reward: a Tiger Eye Hammer (once)." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Kill 20 Lampstone Golem yourself with the Lampstone Phial in your pack. Reward: a Tiger Eye Hammer (once). Part of the Assay Row arc on the west wall of the Drift Network south wing; once per character.</Wiki>
+    </Quest>
+    <Quest name="Assay Row: Pick the tourmaline" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network - Assay Row (Open Cut)" questGiver="Edgewright Kenji Ashida" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="40" recLevel="40" timeMinutes="0.0" notes="Needs Prismatic taught. Pick the seams with the Assay Pick, bring 10 Raw Tourmaline. Reward: a Tourmaline Hammer (once)." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Needs Prismatic taught. Pick the seams with the Assay Pick, bring 10 Raw Tourmaline. Reward: a Tourmaline Hammer (once). Part of the Assay Row arc on the west wall of the Drift Network south wing; once per character.</Wiki>
+    </Quest>
+    <Quest name="Assay Row: Wake the seam" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network - Assay Row (Grain Quarry)" questGiver="Ulgrath the Grain-Reader" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="60" recLevel="60" timeMinutes="0.0" notes="Needs Tourmaline taught. Pick a seam, kill the Serpentine Colossus it wakes, bring its Heartstone. Reward: a Serpentine Hammer (once)." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Needs Tourmaline taught. Pick a seam, kill the Serpentine Colossus it wakes, bring its Heartstone. Reward: a Serpentine Hammer (once). Part of the Assay Row arc on the west wall of the Drift Network south wing; once per character.</Wiki>
+    </Quest>
+    <Quest name="Assay Row: Break the spire's guard" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network - Assay Row (Geode Field)" questGiver="Slotwright Yusra Tannim" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="70" recLevel="70" timeMinutes="0.0" notes="Needs Serpentine taught. Clear the spire's three waves and the Amethyst Archon, bring the Raw Amethyst Geode. Reward: an Amethyst Hammer (once)." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Needs Serpentine taught. Clear the spire's three waves and the Amethyst Archon, bring the Raw Amethyst Geode. Reward: an Amethyst Hammer (once). Part of the Assay Row arc on the west wall of the Drift Network south wing; once per character.</Wiki>
+    </Quest>
+    <Quest name="Assay Row: Cut the glass" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network - Assay Row (Glass Shaft)" questGiver="Glasswright Rin Kuroda" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="90" recLevel="90" timeMinutes="0.0" notes="Needs Amethyst taught. Pick the seams across the molten floor, bring 10 Raw Obsidian Glass. Reward: an Obsidian Hammer (once)." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Needs Amethyst taught. Pick the seams across the molten floor, bring 10 Raw Obsidian Glass. Reward: an Obsidian Hammer (once). Part of the Assay Row arc on the west wall of the Drift Network south wing; once per character.</Wiki>
+    </Quest>
+    <Quest name="Assay Row: Close the ledger" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network - Assay Row (Firecut)" questGiver="Assay-Warden Vittorio Sarra" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="100" recLevel="100" timeMinutes="0.0" notes="Kill the Bloomfire Exarch and the Clarity Suzerain (credit shared with your fellowship). Reward: one Meridian Commendation (Class Ability Point), once ever." needsReview="false" server="DreamWeave">
+        <Wiki page="Quests">Kill the Bloomfire Exarch and the Clarity Suzerain (credit shared with your fellowship). Reward: one Meridian Commendation (Class Ability Point), once ever. Part of the Assay Row arc on the west wall of the Drift Network south wing; once per character.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: There Were Nine" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Toneawa the Runner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Start here." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Start here. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: The Roster of the Dead" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Camauri the Barkeep" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. A long collection you can start at any time." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). A long collection you can start at any time. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: Emptied Twice" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Riketura the Quartermaster" repeatable="true" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine. Repeatable." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Repeatable. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: What the Island Will Still Give" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Timitea the Bowyer" repeatable="true" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine. Repeatable." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Repeatable. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: Nothing Comes Back Up" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Nyrenauri the Healer" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: It Sits Lower Than It Did" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Mutuona the Windreave" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: The Near Ground" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Temenua the Elder" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: The Back Door" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Toneawa the Runner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens partway through The Near Ground." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens partway through The Near Ground. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: Ten Days of Rope" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Riketura the Quartermaster" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after The Back Door." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after The Back Door. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: He Used Her Name" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Karenua the Mourner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after Ten Days of Rope." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after Ten Days of Rope. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: It Does Not Stop" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Rangaua the Elder Shaman" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after He Used Her Name." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after He Used Her Name. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Bluespire: The First Drum" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Temenua the Elder" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after It Does Not Stop." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after It Does Not Stop. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    </Quest>
+    <Quest name="Marae Lassel hunter camps" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (western hamlet 43.5N 85.4W; Northern and Plateau camps by portal)" questGiver="Hea hunters (Southern Hamlet, Northern Hunters Camp, Plateau Hunters Camp)" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="180" recLevel="180" timeMinutes="0.0" notes="Each hunter gives one hunt every 20 hours (hunts suit about level 180 / 225 / 275). Kills before you take the hunt do not count. Give one up with /tell &lt;hunter&gt;, abandon (still starts the 20-hour wait)." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">Three hunter camps: Southern Hamlet hall (about level 180), Northern Hunters Camp (225), Plateau Hunters Camp (275), joined by portals beside the Greenspire Portal in Bluespire. Use a hunter to be given a hunt; each hunter hands out one hunt every 20 hours for one species of its kind, picked at random.</Wiki>
     </Quest>
 </QuestDatabase>

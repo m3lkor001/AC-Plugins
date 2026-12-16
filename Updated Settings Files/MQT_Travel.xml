@@ -414,7 +414,7 @@
   <portal n="Under-Cove Crypt" a="-21.58068,-4.09694" c="7A640102" t="639303760327499286" />
   <portal n="Underground Passage" a="-20.9998,-0.79663" min="20" c="7E650101" in="-" t="639327990940678706" />
   <portal n="Sea Temple Catacombs" a="-20.20015,-4.4012" min="1" max="999" c="79660101" t="639325526436329031" />
-  <portal n="Test Portal: A Red Rat Lair" a="42.09917,33.62209" e="42,33.3" ex="42.57204,33.61132@-1;43.51711,36.08328@-1;42,33.3@-1" t="639328975745253642" />
+  <portal n="Test Portal: A Red Rat Lair" a="42.09917,33.62209" e="42.45,33.6" ex="42.57204,33.61132@-1;43.51711,36.08328@-1;42,33.3@-1" t="639329897148048968" />
   <portal n="Surface" a="69.09637,-100.60772" al="470" c="01D601B0" t="639303805351446162" />
   <portal n="Surface" a="69.24798,-100.55178" al="470" c="01D601B9" t="639303805351447090" />
   <portal n="House Portal" a="71.44167,-99.46667" al="985" c="03D9011F" t="639303805351447818" />
@@ -493,8 +493,8 @@
   <portal n="Surface" a="-7.75833,-100.85833" al="374" c="0176010D" t="639303892153971521" />
   <portal n="Access to Crystal Mines" a="46.79411,30.49242" e="70.50072,-8.10008" in="-" t="639313315393452901" />
   <portal n="Central Courtyard" a="-100.51667,5.54167" t="639304330615580958" />
-  <portal n="Destroyed Portal to Tou-Tou" a="33.83897,56.41862" t="639304745246305119" />
-  <portal n="Destroyed Al-Jalima Portal" a="33.60107,57.17583" t="639304745380490642" />
+  <portal n="Destroyed Portal to Tou-Tou" a="33.83897,56.41862" e="-30.4,94.6" t="639330205186729947" />
+  <portal n="Destroyed Al-Jalima Portal" a="33.60107,57.17583" e="7.1,4.9" t="639330205279305807" />
   <portal n="Destroyed Portal to Sanamar" a="90.28073,-43.20394" e="72,-60.9" t="639314962616680864" />
   <portal n="Portal to Town Network" a="90.36164,-43.18529" in="-" t="639304850736151854" />
   <portal n="Sho Roadside" a="-83.52202,47.13008" e="-27.9,68.3" t="639321817730665393" />
@@ -1795,6 +1795,81 @@
   <portal n="Maedew Portal" a="2.2032,50.33145" t="639329757097171135" />
   <portal n="Destroyed Portal to Bluespire" a="1.20026,53.99834" t="639329757095696998" />
   <portal n="Destroyed Portal to Holtburg" a="1.68654,49.93799" t="639329757089544294" />
+  <portal n="House Portal" a="-94.15833,-100.14167" al="522" c="020A014E" t="639329908461935163" />
+  <portal n="Surface" a="-93.24672,-101.65775" al="11" c="000B016D" t="639329908466191416" />
+  <portal n="Surface" a="-93.87084,-100.67102" al="11" c="000B031F" t="639329908466191718" />
+  <portal n="House Portal" a="-77.35833,-99.46667" al="799" c="031F011F" t="639329909054091744" />
+  <portal n="House Portal" a="-77.35833,-100.26667" al="543" c="021F011F" t="639329909054745530" />
+  <portal n="House Portal" a="-76.55833,-100.26667" al="544" c="0220011F" t="639329909055122824" />
+  <portal n="House Portal" a="-76.55833,-99.46667" al="800" c="0320011F" t="639329909055779050" />
+  <portal n="House Portal" a="-78.15833,-100.26667" al="542" c="021E011F" t="639329909055936144" />
+  <portal n="House Portal" a="-75.75833,-100.26667" al="545" c="0221011F" t="639329909056094784" />
+  <portal n="House Portal" a="-78.15833,-99.46667" al="798" c="031E011F" t="639329909056238919" />
+  <portal n="House Portal" a="-78.95833,-100.14167" al="541" c="021D014E" t="639329909056392311" />
+  <portal n="House Portal" a="-75.75833,-99.46667" al="801" c="0321011F" t="639329909057028353" />
+  <portal n="House Portal" a="-78.95833,-99.46667" al="797" c="031D011F" t="639329909057110669" />
+  <portal n="House Portal" a="-79.75833,-100.14167" al="540" c="021C014E" t="639329909057845670" />
+  <portal n="Karlun's Hall Exit" a="-76.14167,-101.86667" al="33" c="0021013E" t="639329909058986482" />
+  <portal n="House Portal" a="-74.95833,-100.26667" al="546" c="0222011F" t="639329909059501986" />
+  <portal n="House Portal" a="-80.55833,-100.14167" al="539" c="021B014E" t="639329909059691809" />
+  <portal n="Surface" a="-78.21667,-101.49167" al="31" c="001F0284" t="639329909060696255" />
+  <portal n="Surface" a="-77.35833,-101.14583" al="31" c="001F0100" t="639329909060696545" />
+  <portal n="House Portal" a="-74.95833,-99.46667" al="802" c="0322011F" t="639329909061259371" />
+  <portal n="House Portal" a="-79.75833,-99.46667" al="796" c="031C011F" t="639329909061410544" />
+  <portal n="House Portal" a="-74.15833,-100.26667" al="547" c="0223011F" t="639329909061540492" />
+  <portal n="Exit Platinum Legion Keep" a="-81.16586,-101.8668" al="26" c="001A02EA" t="639329909068605422" />
+  <portal n="Exit Platinum Legion Keep" a="-81.51569,-101.0754" al="26" c="001A018A" t="639329909068605786" />
+  <portal n="Exit Ruschk Icehold" a="-78.76667,-101.28333" al="29" c="001D011D" t="639329909073376366" />
+  <portal n="Exit Ruschk Icehold" a="-80.70833,-101.89167" al="29" c="001D014E" t="639329909073376632" />
+  <portal n="Exit Silver Legion Keep" a="-80.3625,-101.61667" al="27" c="001B016F" t="639329909078319576" />
+  <portal n="Exit Silver Legion Keep" a="-81.76667,-100.35833" al="27" c="001B0266" t="639329909078319912" />
+  <portal n="Exit Viamontian Royal Prison" a="-77.95,-101.95" al="30" c="001E0299" t="639329909085413912" />
+  <portal n="House Portal" a="-73.35833,-100.26667" al="548" c="0224011F" t="639329909086295926" />
+  <portal n="House Portal" a="-74.15833,-99.46667" al="803" c="0323011F" t="639329909086884681" />
+  <portal n="Surface Portal" a="-80.51667,-100.81667" al="283" c="011B0145" t="639329909089367348" />
+  <portal n="Surface Portal" a="-80.39167,-101.025" al="283" c="011B01B8" t="639329909089367654" />
+  <portal n="House Portal" a="-80.55833,-99.46667" al="795" c="031B011F" t="639329909090389911" />
+  <portal n="House Portal" a="-73.35833,-99.46667" al="804" c="0324011F" t="639329909090608151" />
+  <portal n="House Portal" a="-81.35833,-99.46667" al="794" c="031A011F" t="639329909090795075" />
+  <portal n="House Portal" a="-81.35833,-100.14167" al="538" c="021A014E" t="639329909091013148" />
+  <portal n="Surface" a="-76.35,-101.7" al="32" c="002002CD" t="639329909095848644" />
+  <portal n="Surface" a="-78.225,-99.75" al="32" c="00200101" t="639329909095848953" />
+  <portal n="Exit Lugian Ice Tunnels" a="-79.83333,-101.91667" al="28" c="001C010A" t="639329909097445597" />
+  <portal n="Exit Lugian Ice Tunnels" a="-80.99792,-101.04375" al="28" c="001C025C" t="639329909097445877" />
+  <portal n="Surface" a="-76.875,-101.90833" al="34" c="00220101" t="639329909103270743" />
+  <portal n="Surface" a="-74.75,-100.99167" al="34" c="002202F6" t="639329909103271078" />
+  <portal n="Surface Portal" a="-81.22764,-100.69105" al="282" c="011A02FC" t="639329909109799070" />
+  <portal n="Surface Portal" a="-82.60158,-100.90267" al="282" c="011A0404" t="639329909109799378" />
+  <portal n="Portal to Fort Tethana" a="-63.55377,-101.44682" al="48" c="00300186" t="639329909317982876" />
+  <portal n="Central Courtyard" a="-98.91667,10.34167" al="35844" e="-98.975,10.25833" el="35844" c="8C040273" t="639329919812501374" />
+  <portal n="Outer Courtyard" a="-99,10.425" al="35844" e="-99.3375,10.54583" el="35844" c="8C040331" t="639329926124145516" />
+  <portal n="Exit to Yaraq" a="-99.37298,10.711" al="35844" e="-21.5,-1.8" c="8C040169" t="639329926119966968" />
+  <portal n="Unbidden Door of Yaraq" a="-21.34792,-1.86999" min="5" t="639329930614274418" />
+  <portal n="Surface" a="-30.2797,-101.13797" al="346" e="-21.4,-1.9" c="015A01A6" t="639329933509371114" />
+  <portal n="Surface" a="-30.06497,-100.77481" al="346" e="-21.4,-1.9" c="015A010F" t="639329937051136621" />
+  <portal n="Tusker Tunnels" a="-100.56671,8.76261" al="35330" min="70" c="8A02011F" t="639329939985614233" />
+  <portal n="Tusker Holding" a="-100.56671,8.80406" al="35330" min="60" c="8A02011F" t="639329939994034762" />
+  <portal n="Olthoi Warrior Nest" a="-100.49594,8.66671" al="35330" min="70" c="8A020112" t="639329940017690237" />
+  <portal n="Lair of the Eviscerators" a="-100.5374,8.66671" al="35330" min="50" c="8A020112" t="639329940024316908" />
+  <portal n="Tusker Lacuna" a="-100.49594,8.73329" al="35330" min="100" c="8A020119" t="639329940039511558" />
+  <portal n="Tusker Honeycombs" a="-100.5374,8.73329" al="35330" min="80" c="8A020119" t="639329940046217330" />
+  <portal n="Hive Warrior Mound" a="-100.49594,8.56663" al="35330" min="200" c="8A020103" t="639329940068845165" />
+  <portal n="Tusker Armory" a="-100.5374,8.83337" al="35330" min="50" c="8A020122" t="639329940084789140" />
+  <portal n="Tusker Pits" a="-100.49594,8.83337" al="35330" min="45" c="8A020122" t="639329940091571331" />
+  <portal n="Tusker Den" a="-100.46662,8.76261" al="35330" min="200" c="8A02011D" t="639329940113573696" />
+  <portal n="Hive Eviscerator Burrow" a="-100.46662,8.59594" al="35330" min="200" c="8A020109" t="639329940126821762" />
+  <portal n="Mutilator Tunnels" a="-100.46662,8.63739" al="35330" min="80" c="8A020109" t="639329940134393743" />
+  <portal n="Folthid Cellar Portal" a="-8.6125,52.82793" min="10" c="C1740105" t="639329942921737502" />
+  <portal n="Surface Portal" a="-55.08336,-100.95179" al="315" e="-8.8,52.8" c="013B0328" t="639329946673151687" />
+  <portal n="Surface Portal" a="-55.13805,-100.94242" al="315" e="-8.8,52.8" c="013B025A" t="639329943510151890" />
+  <portal n="Ayan Baqur Portal" a="-96.64167,-101.93316" al="7" e="-60.5,-88" c="0007010B" t="639330201590002042" />
+  <portal n="Wai Jhou Portal" a="-96.64167,-101.3394" al="7" e="-62.1,-51.5" c="00070186" t="639330201703564704" />
+  <portal n="Candeth Keep Portal" a="-97.08485,-101.65833" al="7" e="-87.5,-67" c="0007014F" t="639330201748993986" />
+  <portal n="Crater Portal" a="-97.01656,-101.69311" al="7" c="00070100" t="639330201831224282" />
+  <portal n="Asheron's Castle" a="-97.05966,-101.65831" al="7" e="21.2,69.1" c="00070104" t="639330201846380858" />
+  <portal n="Drift Network" a="93.43542,-100.96086" al="501" c="01F50226" t="639330206819698086" />
+  <portal n="Portal to Town Network" a="93.41458,-100.96086" al="501" c="01F50226" t="639330206827276309" />
+  <portal n="Abandoned Mine" a="93.425,-100.92247" al="501" c="01F50226" t="639330206834829252" />
   <start k="gem" n="Tou Tou Endgame Portal Gem v12" e="-30.41333,94.68579" t="639300277850115401" />
   <start k="gem" n="Vaulted Dungeons Recall Gem" e="-17.23333,-30.66667" el="22890" o="1" in="v3" t="639327440862001627" />
   <start k="spell" n="Bur Recall" e="22.55833,-101.28333" el="156" t="639300420948807759" />
@@ -4268,16 +4343,24 @@
     <start k="cmd" n="/ls" e="-21.50785,-1.78432" t="639306343480133363" />
     <start k="spell" n="Portal Recall" e="43.7,25" t="639306905026493476" />
   </char>
+  <char key="ACGodot-Adventurer">
+    <start k="spell" n="Portal Recall" e="42.45,33.6" t="639329897148056576" />
+    <start k="gem" n="Portal Recall Gem" e="42.45,33.6" t="639329897148056650" />
+  </char>
+  <char key="DreamWeave-Adventurer">
+    <start k="cmd" n="/ls" e="-21.52472,-1.79626" t="639329930777117033" />
+    <start k="spell" n="Portal Recall" e="-8.7943,52.85036" t="639329946354749495" />
+    <start k="gem" n="Portal Recall Gem" e="-8.7943,52.85036" t="639329946354749514" />
+  </char>
+  <char key="DreamWeave-Melka Summoner">
+    <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639330206818810405" />
+  </char>
   <char key="InfiniteLeaftide-Melkoran">
     <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
     <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
     <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
     <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
-  </char>
-  <char key="ACGodot-Adventurer">
-    <start k="spell" n="Portal Recall" e="42,33.3" t="639328975745260617" />
-    <start k="gem" n="Portal Recall Gem" e="42,33.3" t="639328975745260639" />
   </char>
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
