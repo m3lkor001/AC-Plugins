@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639329278874981963" updated="639329278874981994" />
+  <L lb="0001" default="Remote Empyrean Vault" seen="639329456673745825" updated="639329456673745829" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639329465805183750" updated="639329465805183754" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000C" default="Unknown" seen="639324737022465827" updated="639324737022465828" />
@@ -42,7 +43,13 @@
   <L lb="0146" default="Unknown" seen="639316622451433523" updated="639316622451433525" />
   <L lb="0148" default="Unknown" seen="639321536219824555" updated="639321536219824556" />
   <L lb="0149" default="Unknown" seen="639321548034088276" updated="639321548034088277" />
-  <L lb="016C" default="The Marketplace of Dereth" seen="639327539710113263" updated="639327539710113268" />
+  <L lb="0153" default="Unknown" seen="639329438787978534" updated="639329438787978535" />
+  <L lb="0155" default="Musansayn's Vaults" seen="639329433754244019" updated="639329433754244021" />
+  <L lb="0159" default="Abandoned Shops" seen="639329431021469191" updated="639329431021469192" />
+  <L lb="0164" default="Lost Distillery" seen="639329431978898002" updated="639329431978898002" />
+  <L lb="0166" default="Deserted Ruin" seen="639329427708331471" updated="639329427708331474" />
+  <L lb="0168" default="Water Temple" seen="639329435299096093" updated="639329435299096094" />
+  <L lb="016C" default="The Marketplace of Dereth" seen="639329462357077009" updated="639329462357077011" />
   <L lb="017A" default="Unknown" seen="639314607491086893" updated="639314607491087715" />
   <L lb="0188" default="Unknown" name="Mines of Despair" seen="639296891758547133" updated="639296900107610091" />
   <L lb="019F" default="Unknown" seen="639320050714576079" updated="639320050714576082" />
@@ -54,6 +61,7 @@
   <L lb="01D9" default="Unknown" seen="639328708309050565" updated="639328708309053939" />
   <L lb="01DB" default="Unknown" name="Moss Chamber" seen="639309719202828646" updated="639309719202828647" />
   <L lb="01DD" default="Unknown" name="Rats Nest" seen="639327162673974336" updated="639327163088499290" />
+  <L lb="01E5" default="Unknown" seen="639329441221037364" updated="639329441221037365" />
   <L lb="01E9" default="Unknown" seen="639327433597071794" updated="639327433597071833" />
   <L lb="01EA" default="Unknown" name="Old Talisman Dungeon" seen="639329274374919242" updated="639329274374919245" />
   <L lb="01EB" default="Lola's Den" seen="639314537241171531" updated="639314537241171532" />
@@ -148,6 +156,7 @@
   <L lb="5772" default="Unknown" seen="639327150640015418" updated="639327150640015419" />
   <L lb="5943" default="Unknown" seen="639315604665213827" updated="639315604665213829" />
   <L lb="596A" default="Fowl Basement" name="Vaulted Dungeons Hub" seen="639301726132794917" updated="639301726132794917" />
+  <L lb="5A48" default="Unknown" seen="639329453004549914" updated="639329453004550600" />
   <L lb="5D47" default="Inner Sanctum" seen="639324508390457724" updated="639324508390457727" />
   <L lb="5E43" default="Unknown" name="Tusker Arena" seen="639313994623472757" updated="639313994623472762" />
   <L lb="5E45" default="Unknown" seen="639324767465787776" updated="639324767465787779" />
@@ -172,7 +181,7 @@
   <L lb="7E04" default="Unknown" seen="639321596952095369" updated="639321596952095372" />
   <L lb="7F03" default="Unknown" seen="639311455800598507" updated="639311455800601191" />
   <L lb="8602" default="Unknown" name="Tutorial Dungeon" seen="639304183279426063" updated="639304183279428101" />
-  <L lb="8A02" default="Facility Hub" seen="639327518448009752" updated="639327518448009752" />
+  <L lb="8A02" default="Facility Hub" seen="639329456397808547" updated="639329456397808549" />
   <L lb="8A04" default="Disco Inferno" seen="639301952790523466" updated="639301952790523466" />
   <L lb="8C04" default="Outer Courtyard" seen="639304585282502133" updated="639304585282502815" />
   <L lb="8E4F" default="Unknown" seen="639321563410895077" updated="639321563410895079" />
