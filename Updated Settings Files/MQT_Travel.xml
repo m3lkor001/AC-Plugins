@@ -253,7 +253,7 @@
   <portal n="Effigy Foundry Portal" a="-54.42025,73.19648" c="DA3B013B" in="-" t="639302047021037844" />
   <portal n="Portal to Town Network" a="-54.52996,73.20669" t="639302047033137923" />
   <portal n="Portal to Prof. Ruggan" a="61.78482,-100.98282" al="461" e="-54.7,73.5" c="01CD0145" si="v2" t="639302047329379876" />
-  <portal n="Portal to Town Network" a="-30.27805,94.76458" in="tier13" t="639302048058364796" />
+  <portal n="Portal to Town Network" a="-30.27805,94.76458" in="tier12" t="639302048058364796" />
   <portal n="Gromnie Dominion" a="-100.37649,8.68046" al="35330" min="25" c="8A020114" si="v2" t="639302101692361609" />
   <portal n="Mid Direlands Portal" a="-100.68478,8.61769" al="35330" e="-37.1,-66" min="18" c="8A0201B6" si="v2" t="639302102626185965" />
   <portal n="Portal to Arwic" a="-100.5585,8.65839" al="35330" e="33.2,56.5" c="8A0201B9" si="v2" t="639302102633266001" />
@@ -4275,6 +4275,10 @@
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
     <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
   </char>
+  <char key="ACGodot-Adventurer">
+    <start k="spell" n="Portal Recall" e="42,33.3" t="639328975745260617" />
+    <start k="gem" n="Portal Recall Gem" e="42,33.3" t="639328975745260639" />
+  </char>
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
@@ -4285,9 +4289,5 @@
     <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
-  </char>
-  <char key="ACGodot-Adventurer">
-    <start k="spell" n="Portal Recall" e="42,33.3" t="639328975745260617" />
-    <start k="gem" n="Portal Recall Gem" e="42,33.3" t="639328975745260639" />
   </char>
 </MQT_Travel>
