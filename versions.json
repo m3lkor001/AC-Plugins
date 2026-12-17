@@ -4,7 +4,7 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "256f0737c61afd6b",
+   "stamp": "c3811d8661b9c208",
    "label": "ACGodot b551",
    "files": {
     ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "2ffe46360e43",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "9c2896769baf",
+    "data/ilt_levels.json": "461396204846",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -81,7 +81,7 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "88a513a3dfb95ae9",
+   "stamp": "915fe3bdb50bba6e",
    "label": "ACGodot b551",
    "files": {
     ".gitignore": "a3385c320223",
@@ -117,7 +117,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "9c2896769baf",
+    "data/ilt_levels.json": "461396204846",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -1879,7 +1879,7 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "15da72fa2b88"
+   "sha": "93a0aa085339"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
