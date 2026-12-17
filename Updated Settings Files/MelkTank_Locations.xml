@@ -28,7 +28,7 @@
   <L lb="009C" default="Kor-Gursha" name="Bur" seen="639327522544129663" updated="639327522544129664" />
   <L lb="00AF" default="Statue" name="Colosseum" seen="639327412633831848" updated="639327412633831850" />
   <L lb="00B8" default="Stronghold" seen="639316575391793313" updated="639316575391793313" />
-  <L lb="00CE" default="Unknown" seen="639330295798057997" updated="639330295798058001" />
+  <L lb="00CE" default="Unknown" seen="639330845189973379" updated="639330845189973415" />
   <L lb="00CF" default="The Dark Spiral" seen="639320043108078751" updated="639320043108078754" />
   <L lb="00D4" default="Bur Catacombs" seen="639327522960928181" updated="639327522960928182" />
   <L lb="00D8" default="Unknown" seen="639327457452891165" updated="639327457452891168" />
@@ -230,17 +230,17 @@
   <L lb="5B46" v="2" default="Unknown" seen="639301925355151706" updated="639301925355151706" />
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639329264938283477" updated="639329264938285672" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639327006944652954" updated="639327006944652956" />
-  <L lb="00CE" v="3" default="Unknown" seen="639330272065236788" updated="639330272065236791" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639330475956071877" updated="639330475956073986" />
+  <L lb="00CE" v="3" default="Unknown" seen="639330848546404856" updated="639330848546406911" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639330969172213563" updated="639330969172215586" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639329266239760223" updated="639329266239760230" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
-  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639330295841312223" updated="639330295841312225" />
+  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639330848643519125" updated="639330848643519128" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
   <L lb="596A" v="4" default="Unknown" name="Korway" seen="639329279010171409" updated="639329279010171411" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
   <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639328687506420030" updated="639328687506420723" />
-  <L lb="F25B" v="13" default="Unknown" seen="639330648497915263" updated="639330648497916095" />
+  <L lb="F25B" v="13" default="Unknown" seen="639330899748295478" updated="639330899748295480" />
 </Locations>
