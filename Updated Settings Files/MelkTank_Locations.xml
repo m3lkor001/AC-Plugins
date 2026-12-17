@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
   <L lb="0001" default="Remote Empyrean Vault" seen="639329456673745825" updated="639329456673745829" />
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639329973676240441" updated="639329973676243079" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639330493093931664" updated="639330493093931667" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000B" default="Unknown" seen="639329620676316339" updated="639329620676317102" />
@@ -28,7 +28,7 @@
   <L lb="009C" default="Kor-Gursha" name="Bur" seen="639327522544129663" updated="639327522544129664" />
   <L lb="00AF" default="Statue" name="Colosseum" seen="639327412633831848" updated="639327412633831850" />
   <L lb="00B8" default="Stronghold" seen="639316575391793313" updated="639316575391793313" />
-  <L lb="00CE" default="Unknown" seen="639330256271979399" updated="639330256271979440" />
+  <L lb="00CE" default="Unknown" seen="639330295798057997" updated="639330295798058001" />
   <L lb="00CF" default="The Dark Spiral" seen="639320043108078751" updated="639320043108078754" />
   <L lb="00D4" default="Bur Catacombs" seen="639327522960928181" updated="639327522960928182" />
   <L lb="00D8" default="Unknown" seen="639327457452891165" updated="639327457452891168" />
@@ -50,13 +50,14 @@
   <L lb="0153" default="Unknown" seen="639329438787978534" updated="639329438787978535" />
   <L lb="0155" default="Musansayn's Vaults" seen="639329433754244019" updated="639329433754244021" />
   <L lb="0159" default="Abandoned Shops" seen="639329431021469191" updated="639329431021469192" />
-  <L lb="015A" default="Unknown" seen="639329645718740335" updated="639329645718740339" />
+  <L lb="015A" default="Unknown" seen="639330482061433569" updated="639330482061433572" />
   <L lb="0164" default="Lost Distillery" seen="639329431978898002" updated="639329431978898002" />
   <L lb="0166" default="Deserted Ruin" seen="639329427708331471" updated="639329427708331474" />
   <L lb="0168" default="Water Temple" seen="639329435299096093" updated="639329435299096094" />
   <L lb="016C" default="The Marketplace of Dereth" seen="639329462357077009" updated="639329462357077011" />
   <L lb="017A" default="Unknown" seen="639314607491086893" updated="639314607491087715" />
   <L lb="0188" default="Unknown" name="Mines of Despair" seen="639296891758547133" updated="639296900107610091" />
+  <L lb="018B" default="Unknown" seen="639330494762521830" updated="639330494762521832" />
   <L lb="019F" default="Unknown" seen="639320050714576079" updated="639320050714576082" />
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639296899879507557" updated="639296899956678414" />
   <L lb="01C2" default="Wailing Cells" seen="639301440349846035" updated="639301440349846035" />
@@ -66,6 +67,7 @@
   <L lb="01D9" default="Unknown" seen="639330190237637225" updated="639330190237639902" />
   <L lb="01DB" default="Unknown" name="Moss Chamber" seen="639309719202828646" updated="639309719202828647" />
   <L lb="01DD" default="Unknown" name="Rats Nest" seen="639327162673974336" updated="639327163088499290" />
+  <L lb="01E0" default="Unknown" seen="639330485039337561" updated="639330485039337563" />
   <L lb="01E3" default="Unknown" seen="639329947276791301" updated="639329947276791304" />
   <L lb="01E5" default="Unknown" seen="639329962647882262" updated="639329962647882265" />
   <L lb="01E9" default="Unknown" seen="639327433597071794" updated="639327433597071833" />
@@ -96,6 +98,7 @@
   <L lb="02AD" default="Unknown" seen="639315671213591145" updated="639315671213591146" />
   <L lb="02B4" default="Unknown" name="A Mosswart Hideout" seen="639309717104440563" updated="639309717104440564" />
   <L lb="02BB" default="Unknown" seen="639321819428255223" updated="639321819428255267" />
+  <L lb="02C1" default="Unknown" seen="639330488032437802" updated="639330488032437804" />
   <L lb="02CB" default="The Floating City" seen="639313078482704987" updated="639313078482704989" />
   <L lb="02CC" default="The Floating City" seen="639313082457025796" updated="639313082457025797" />
   <L lb="02CD" default="The Floating City" seen="639313084804950850" updated="639313084804950851" />
@@ -107,6 +110,7 @@
   <L lb="02E1" default="Golem Sanctum" seen="639313085327067259" updated="639313085327067259" />
   <L lb="02E2" default="Unknown" seen="639309405730520069" updated="639309405730520072" />
   <L lb="02E5" default="Unknown" seen="639323039196551394" updated="639323039196551396" />
+  <L lb="02E6" default="Unknown" seen="639330501010693689" updated="639330501010693691" />
   <L lb="02E7" default="Unknown" seen="639315780208950389" updated="639315780208950390" />
   <L lb="02E8" default="Unknown" name="Lugian Quarry" seen="639319151342633665" updated="639319151545143460" />
   <L lb="02E9" default="Unknown" name="Lugian Mines" seen="639319135862120881" updated="639319152008610441" />
@@ -164,6 +168,7 @@
   <L lb="5943" default="Unknown" seen="639315604665213827" updated="639315604665213829" />
   <L lb="596A" default="Fowl Basement" name="Vaulted Dungeons Hub" seen="639301726132794917" updated="639301726132794917" />
   <L lb="5A48" default="Unknown" seen="639329453004549914" updated="639329453004550600" />
+  <L lb="5C47" default="Unknown" seen="639330479465302139" updated="639330479465302177" />
   <L lb="5D47" default="Inner Sanctum" seen="639324508390457724" updated="639324508390457727" />
   <L lb="5E43" default="Unknown" name="Tusker Arena" seen="639313994623472757" updated="639313994623472762" />
   <L lb="5E45" default="Unknown" seen="639324767465787776" updated="639324767465787779" />
@@ -188,7 +193,7 @@
   <L lb="7E04" default="Unknown" seen="639321596952095369" updated="639321596952095372" />
   <L lb="7F03" default="Unknown" seen="639311455800598507" updated="639311455800601191" />
   <L lb="8602" default="Unknown" name="Tutorial Dungeon" seen="639304183279426063" updated="639304183279428101" />
-  <L lb="8A02" default="Facility Hub" seen="639329962126448516" updated="639329962126448518" />
+  <L lb="8A02" default="Facility Hub" seen="639330504675656410" updated="639330504675656413" />
   <L lb="8A04" default="Disco Inferno" seen="639301952790523466" updated="639301952790523466" />
   <L lb="8C04" default="Outer Courtyard" seen="639329638327330446" updated="639329638327330449" />
   <L lb="8E4F" default="Unknown" seen="639321563410895077" updated="639321563410895079" />
@@ -202,7 +207,7 @@
   <L lb="C5A6" default="Unknown" seen="639327145808891440" updated="639327145808891984" />
   <L lb="CD41" default="End of the Story" seen="639321611566806578" updated="639321611566806583" />
   <L lb="CFA0" default="Unknown" seen="639319147235449298" updated="639319147235450386" />
-  <L lb="F25B" default="Unknown" name="T11 Tou Tou" seen="639330256165337188" updated="639330256165337189" />
+  <L lb="F25B" default="Unknown" name="T11 Tou Tou" seen="639330265080579622" updated="639330265080579623" />
   <L lb="F418" default="Unknown" seen="639321640591454755" updated="639321640591454758" />
   <L lb="F65D" default="Unknown" seen="639314972222702754" updated="639314972222703395" />
   <L lb="F731" default="Unknown" name="Freebooter Isle" seen="639316575453552137" updated="639316575453552138" />
@@ -221,21 +226,21 @@
   <L lb="02FA" v="2" default="Unknown" name="7500 QB Lounge" seen="639301753393378896" updated="639301753881350541" />
   <L lb="03A3" v="2" default="Unknown" name="Hidden Infiltrator Keep" seen="639320450049565951" updated="639320450113709945" />
   <L lb="5748" v="2" default="Unknown" seen="639301924104769204" updated="639301924104769204" />
-  <L lb="5756" v="2" default="Unknown" name="Prestige Palace" seen="639328198782750791" updated="639328198782751654" />
+  <L lb="5756" v="2" default="Unknown" name="Prestige Palace" seen="639330437022463000" updated="639330437022463001" />
   <L lb="5B46" v="2" default="Unknown" seen="639301925355151706" updated="639301925355151706" />
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639329264938283477" updated="639329264938285672" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639327006944652954" updated="639327006944652956" />
-  <L lb="00CE" v="3" default="Unknown" seen="639330260275338345" updated="639330260275338348" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639330262520930460" updated="639330262520930463" />
+  <L lb="00CE" v="3" default="Unknown" seen="639330272065236788" updated="639330272065236791" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639330475956071877" updated="639330475956073986" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639329266239760223" updated="639329266239760230" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
-  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639330262452097963" updated="639330262452097966" />
+  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639330295841312223" updated="639330295841312225" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
   <L lb="596A" v="4" default="Unknown" name="Korway" seen="639329279010171409" updated="639329279010171411" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
   <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639328687506420030" updated="639328687506420723" />
-  <L lb="F25B" v="13" default="Unknown" seen="639330250363606322" updated="639330250363606326" />
+  <L lb="F25B" v="13" default="Unknown" seen="639330463237290448" updated="639330463237291138" />
 </Locations>
