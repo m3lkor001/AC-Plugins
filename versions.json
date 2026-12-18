@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "607316b1610fafef",
-   "label": "ACGodot b604",
+   "stamp": "e839613b5d6d1e5c",
+   "label": "ACGodot b605",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "0cf59041cebb",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "06a0b99f6d7b",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "a28d4010e327",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "92b3532f7a21",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "791f3e47225f",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "b0a188b749aa",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "88a4c0989a47",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "1a34262d732c",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -82,17 +82,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "4d4de1d8da3bbdfa",
-   "label": "ACGodot b604",
+   "stamp": "e286b01760e1f2f8",
+   "label": "ACGodot b605",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "0cf59041cebb",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "06a0b99f6d7b",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "a28d4010e327",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "92b3532f7a21",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "791f3e47225f",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "b0a188b749aa",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "88a4c0989a47",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "1a34262d732c",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -134,7 +134,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "2a61377f311e",
+    "plugins/MelksTank/MelksTank.dll": "a978e45840a6",
     "plugins/lib/ACGodot.DecalShim.dll": "2fd641b10420",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "82566e309e21",
@@ -189,7 +189,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "c39c686e2bc2",
+    "src/BuildInfo.cs": "ae6d169b0161",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -882,21 +882,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "be87daac4623e4a1",
-   "label": "MelkTank b874",
+   "stamp": "e21e0af48f815c54",
+   "label": "MelkTank b875",
    "files": {
-    "MelksTank.dll": "2a61377f311e",
+    "MelksTank.dll": "a978e45840a6",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "c0b8cce77d8c16ed",
-   "label": "MelkTank b874",
+   "stamp": "4c24884a8cc5c52d",
+   "label": "MelkTank b875",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "30c4292b837d",
+    "MelkTankCore.dll": "a036d378fa7e",
     "README.md": "802e794c3db5"
    }
   },
@@ -1884,7 +1884,7 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "7bbab3be8ea5"
+   "sha": "b2ba130518ab"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
@@ -2070,6 +2070,19 @@
     "The chat's input box now reaches the Send button at any chat width.",
     "The combat bar's outline no longer shows when the bar is turned away (Animate the combat bar).",
     "MelkTank pages in the game's panels: a slimmer scroll bar."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "builds": {
+    "MelkTank": 875
+   },
+   "title": "Wait for the corpse after a kill",
+   "added": [
+    "MelkTank: Basic > Looting - 'After a kill, wait for the corpse before moving on' with a wait in ms (1500 to start with). With Looting on, nav (a route, hunting, approaching) holds that long after the last monster dies so the corpse can be looted; fighting on is never held up, and the wait ends once the corpse is being looted. /mt set LootWaitOn, LootWaitMs."
+   ],
+   "fixed": [
+    "Single kills on a route no longer leave the corpse behind with the loot still on it."
    ]
   }
  ]
