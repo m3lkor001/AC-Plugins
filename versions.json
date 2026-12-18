@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "e839613b5d6d1e5c",
-   "label": "ACGodot b605",
+   "stamp": "13b941c9cdf690c0",
+   "label": "ACGodot b607",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "06a0b99f6d7b",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "795d5f1ada48",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "92b3532f7a21",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "ccfdb079eed1",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "88a4c0989a47",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "1a34262d732c",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "f0fc1147bac1",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "6636dc994930",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -82,17 +82,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "e286b01760e1f2f8",
-   "label": "ACGodot b605",
+   "stamp": "2630c7afdc8fda82",
+   "label": "ACGodot b607",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "06a0b99f6d7b",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "795d5f1ada48",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "92b3532f7a21",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "ccfdb079eed1",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "88a4c0989a47",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "1a34262d732c",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "f0fc1147bac1",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "6636dc994930",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -189,7 +189,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "ae6d169b0161",
+    "src/BuildInfo.cs": "a970cb2164db",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -335,7 +335,7 @@
     "src/UI/ConfirmWindow.cs.uid": "d9ea3adfdf23",
     "src/UI/ControlBar.cs": "8347807ba4fc",
     "src/UI/ControlBar.cs.uid": "7de1c7fe959c",
-    "src/UI/CtrlDrag.cs": "2c8ab036229a",
+    "src/UI/CtrlDrag.cs": "916bcaf8830f",
     "src/UI/DragPic.cs": "0c505e310633",
     "src/UI/ExaminePanel.cs": "8650ca40298b",
     "src/UI/ExaminePanel.cs.uid": "83de514a09a1",
@@ -903,7 +903,7 @@
   "remote-linux": {
    "path": "Linux/MelkTankRemote.zip",
    "top": "MelkTankRemote",
-   "stamp": "4220c8d27f85041b",
+   "stamp": "6cde5a33f4ee1328",
    "label": "MelkTank Remote 2.30 (Dec 17)",
    "files": {
     "LootEditor/loot_editor.py": "4eafc4fa2253",
@@ -913,7 +913,7 @@
     "MelkTankLogin.dll": "188255ff1388",
     "MelkTankRemote.apk": "f557dec6b088",
     "README.md": "3d1b65d72d5c",
-    "launcher.py": "b02929e3148d",
+    "launcher.py": "d153557801f0",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -947,12 +947,12 @@
   "remote-win-acgodot": {
    "path": "Windows/MelkTankRemote_Windows_ACGodot-2.30.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "aa6084f037561b5f",
+   "stamp": "143cbc5b7a32a8d5",
    "label": "MelkTank Remote 2.30 (Dec 17)",
    "files": {
     "MelkTankRemote.apk": "f557dec6b088",
     "README.txt": "d45643a2ae73",
-    "launcher.py": "b02929e3148d",
+    "launcher.py": "d153557801f0",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -989,13 +989,13 @@
   "remote-win-retail": {
    "path": "Windows/MelkTankRemote_Windows-2.30.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "3ede6601a92c57eb",
+   "stamp": "e3364c84c2de1176",
    "label": "MelkTank Remote 2.30 (Dec 17)",
    "files": {
     "MelkTankLogin.dll": "188255ff1388",
     "MelkTankRemote.apk": "f557dec6b088",
     "README.txt": "0d46ffac84d4",
-    "launcher.py": "b02929e3148d",
+    "launcher.py": "d153557801f0",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -2083,6 +2083,19 @@
    ],
    "fixed": [
     "Single kills on a route no longer leave the corpse behind with the loot still on it."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "builds": {
+    "ACGodot": 606
+   },
+   "title": "Ctrl + drag fix, build shown in the launcher",
+   "added": [
+    "Launcher: the installed build (ACGodot's, or MelkTank's if ACGodot isn't installed) at the bottom of the main page."
+   ],
+   "fixed": [
+    "Ctrl + drag no longer carries off the HUD piece behind a plugin's window (MelkTank's loot window, say) - the window moves by its own drag; closing a window mid-drag stops the drag cleanly."
    ]
   }
  ]
