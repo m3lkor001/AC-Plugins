@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "c69d041c599feb39",
-   "label": "ACGodot b592",
+   "stamp": "607316b1610fafef",
+   "label": "ACGodot b604",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "383c39f0bbd9",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "0cf59041cebb",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "311448d2f590",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "a28d4010e327",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "5d021e7533d2",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "759aa428a878",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "791f3e47225f",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "b0a188b749aa",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -74,7 +74,7 @@
     "shaders/sky_mix_clamp.gdshader.uid": "2a2305827d60",
     "shaders/terrain.gdshader": "e1d729703f91",
     "shaders/terrain.gdshader.uid": "7d982d439185",
-    "shaders/ui_static.gdshader": "2f940fe94272",
+    "shaders/ui_static.gdshader": "f92ae1dd541a",
     "vendor/OpenAC/LICENSE": "67e17a78910a",
     "vendor/OpenAC/NOTICE.md": "8b34c1f3e836"
    }
@@ -82,17 +82,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "032e35ede115e72e",
-   "label": "ACGodot b592",
+   "stamp": "4d4de1d8da3bbdfa",
+   "label": "ACGodot b604",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "383c39f0bbd9",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "0cf59041cebb",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "311448d2f590",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "a28d4010e327",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "5d021e7533d2",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "759aa428a878",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "791f3e47225f",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "b0a188b749aa",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -165,7 +165,7 @@
     "shaders/sky_mix_clamp.gdshader.uid": "2a2305827d60",
     "shaders/terrain.gdshader": "e1d729703f91",
     "shaders/terrain.gdshader.uid": "7d982d439185",
-    "shaders/ui_static.gdshader": "2f940fe94272",
+    "shaders/ui_static.gdshader": "f92ae1dd541a",
     "src/Ac2/Ac2Body.cs": "730932d038d9",
     "src/Ac2/Ac2Body.cs.uid": "53e7d672e4fd",
     "src/Ac2/Ac2Cache.cs": "6029ee9cd5ce",
@@ -189,7 +189,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "a5fe3683a983",
+    "src/BuildInfo.cs": "c39c686e2bc2",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -288,7 +288,7 @@
     "src/Plugins/BuiltIn.cs.uid": "3fe7e7716652",
     "src/Plugins/BuiltIns.cs": "c44d91d09d26",
     "src/Plugins/BuiltIns.cs.uid": "5ce399099b88",
-    "src/Plugins/HudPages.cs": "b51d8efc7165",
+    "src/Plugins/HudPages.cs": "e0d0972b5cf1",
     "src/Plugins/HudPages.cs.uid": "f32865225e31",
     "src/Plugins/HudView.cs": "9c30caac538f",
     "src/Plugins/HudView.cs.uid": "6fb26c3fdd5f",
@@ -312,7 +312,7 @@
     "src/Terrain/TerrainStreamer.cs.uid": "bbcd17da750d",
     "src/Terrain/TerrainTextures.cs": "412a7e5298a8",
     "src/Terrain/TerrainTextures.cs.uid": "d0c47f7ba05f",
-    "src/TestBridge.cs": "f44c9e265575",
+    "src/TestBridge.cs": "5b746e3bcfb4",
     "src/TestBridge.cs.uid": "46a5a7eae9b0",
     "src/TestModelSheet.cs": "a7cd4f2bc44a",
     "src/TestTrace.cs": "5a5825ff0f7d",
@@ -329,7 +329,7 @@
     "src/UI/CharacterSelect.cs.uid": "eda783e44479",
     "src/UI/ChatColors.cs": "2f63919297cf",
     "src/UI/ChatColors.cs.uid": "4d71b9fd3870",
-    "src/UI/ChatWindow.cs": "a148a8547780",
+    "src/UI/ChatWindow.cs": "abc35863ae38",
     "src/UI/ChatWindow.cs.uid": "46df24037749",
     "src/UI/ConfirmWindow.cs": "57bcd2b30e3b",
     "src/UI/ConfirmWindow.cs.uid": "d9ea3adfdf23",
@@ -367,13 +367,13 @@
     "src/UI/Modern/ModernHud.Tools.cs.uid": "aeb5efec4392",
     "src/UI/Modern/ModernHud.Views.cs": "4365e02fbb90",
     "src/UI/Modern/ModernHud.Views.cs.uid": "3dd85be74a40",
-    "src/UI/Modern/ModernHud.cs": "c420a84fe25f",
+    "src/UI/Modern/ModernHud.cs": "8e462dce01a6",
     "src/UI/Modern/ModernHud.cs.uid": "eef528ea0af2",
     "src/UI/Modern/ModernSkin.cs": "197800f72786",
     "src/UI/Modern/ModernSkin.cs.uid": "f60d4da1a166",
     "src/UI/Modern/ModernTheme.cs": "8bc7503e5a94",
     "src/UI/Modern/ModernTheme.cs.uid": "a7fe7f67558e",
-    "src/UI/Modern/StaticUi.cs": "96d7a9b34c52",
+    "src/UI/Modern/StaticUi.cs": "a70030bc4085",
     "src/UI/Modern/Widgets.cs": "ba5296de1052",
     "src/UI/Modern/Widgets.cs.uid": "ee83ecf4ab0f",
     "src/UI/NameTags.cs": "3d099d985b66",
@@ -382,7 +382,7 @@
     "src/UI/NavArrow.cs.uid": "487a43347a65",
     "src/UI/OptionsTextures.cs": "b5ae631744f1",
     "src/UI/OptionsVivid.cs": "a86bd8bcc98b",
-    "src/UI/OptionsWindow.cs": "a51a2a1cdd55",
+    "src/UI/OptionsWindow.cs": "72ace34c179d",
     "src/UI/OptionsWindow.cs.uid": "4ba83ca17bf2",
     "src/UI/Places.cs": "0fcfb0b4a51c",
     "src/UI/Places.cs.uid": "b8e79d60f08b",
@@ -903,7 +903,7 @@
   "remote-linux": {
    "path": "Linux/MelkTankRemote.zip",
    "top": "MelkTankRemote",
-   "stamp": "37f3d35452b7ca97",
+   "stamp": "4220c8d27f85041b",
    "label": "MelkTank Remote 2.30 (Dec 17)",
    "files": {
     "LootEditor/loot_editor.py": "4eafc4fa2253",
@@ -913,7 +913,7 @@
     "MelkTankLogin.dll": "188255ff1388",
     "MelkTankRemote.apk": "f557dec6b088",
     "README.md": "3d1b65d72d5c",
-    "launcher.py": "65423ca3a67f",
+    "launcher.py": "b02929e3148d",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -947,12 +947,12 @@
   "remote-win-acgodot": {
    "path": "Windows/MelkTankRemote_Windows_ACGodot-2.30.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "0e81c1fc3b0e445a",
+   "stamp": "aa6084f037561b5f",
    "label": "MelkTank Remote 2.30 (Dec 17)",
    "files": {
     "MelkTankRemote.apk": "f557dec6b088",
     "README.txt": "d45643a2ae73",
-    "launcher.py": "65423ca3a67f",
+    "launcher.py": "b02929e3148d",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -989,13 +989,13 @@
   "remote-win-retail": {
    "path": "Windows/MelkTankRemote_Windows-2.30.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "90165942286fd884",
+   "stamp": "3ede6601a92c57eb",
    "label": "MelkTank Remote 2.30 (Dec 17)",
    "files": {
     "MelkTankLogin.dll": "188255ff1388",
     "MelkTankRemote.apk": "f557dec6b088",
     "README.txt": "0d46ffac84d4",
-    "launcher.py": "65423ca3a67f",
+    "launcher.py": "b02929e3148d",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -1884,7 +1884,7 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "af4e05df9971"
+   "sha": "7bbab3be8ea5"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
@@ -2052,6 +2052,24 @@
    "fixed": [
     "Rebuff with /rebuff: with 10,000+ QB it could still cast one by one when the saved QB was old or never read - it now asks /qb first and waits for the answer.",
     "Meta setmotion (forward, turn, strafe, walk) no longer depends on the default movement keys, so it works with remapped keys."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "builds": {
+    "ACGodot": 603
+   },
+   "title": "Panel effects, spell bar freeze, chat bar",
+   "added": [
+    "Static panel effects: flickering torchlight on the stone textures, heat in the iron's rivets (in the effect colour), a glint passing along the oak's brass studs, and an 'Effect frequency' slider for all of them (smoke lightning, obsidian veins too).",
+    "Smoke panel: the chat's box stays straight (no billowing cut into its top); a few wisps drift over its top instead, thin enough to read through.",
+    "Launcher: the What's new button is on the main page under the title; its window opens above Settings and scrolls."
+   ],
+   "fixed": [
+    "The game could freeze when scrolling a long spell tab (each scroll step remade the whole bar several times in a frame).",
+    "The chat's input box now reaches the Send button at any chat width.",
+    "The combat bar's outline no longer shows when the bar is turned away (Animate the combat bar).",
+    "MelkTank pages in the game's panels: a slimmer scroll bar."
    ]
   }
  ]
