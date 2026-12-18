@@ -2,7 +2,7 @@
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
   <L lb="0001" default="Remote Empyrean Vault" seen="639329456673745825" updated="639329456673745829" />
   <L lb="0002" default="Viamontian Garrison" seen="639331632532288889" updated="639331632532288893" />
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639331631984973093" updated="639331631984973096" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639331643951876508" updated="639331643951876510" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000B" default="Unknown" seen="639329620676316339" updated="639329620676317102" />
@@ -62,7 +62,7 @@
   <L lb="019F" default="Unknown" seen="639320050714576079" updated="639320050714576082" />
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639296899879507557" updated="639296899956678414" />
   <L lb="01C2" default="Wailing Cells" seen="639301440349846035" updated="639301440349846035" />
-  <L lb="01C9" default="Unknown" name="Subway" seen="639329976941143188" updated="639329976941143225" />
+  <L lb="01C9" default="Unknown" name="Subway" seen="639331643602045431" updated="639331643602045436" />
   <L lb="01CB" default="Penguin Cave Hatchery" seen="639314541406602376" updated="639314541406602377" />
   <L lb="01D4" default="Unknown" seen="639313312647763777" updated="639313312647763779" />
   <L lb="01D9" default="Unknown" seen="639330190237637225" updated="639330190237639902" />
@@ -73,7 +73,7 @@
   <L lb="01E5" default="Unknown" seen="639329962647882262" updated="639329962647882265" />
   <L lb="01E9" default="Unknown" seen="639327433597071794" updated="639327433597071833" />
   <L lb="01EA" default="Unknown" name="Old Talisman Dungeon" seen="639329274374919242" updated="639329274374919245" />
-  <L lb="01EB" default="Lola's Den" seen="639314537241171531" updated="639314537241171532" />
+  <L lb="01EB" default="Lola's Den" seen="639331634611970041" updated="639331634611970043" />
   <L lb="01EC" default="Unknown" seen="639324739401423946" updated="639324739401423946" />
   <L lb="01EF" default="Unknown" name="Arwic Mines" seen="639296893122452357" updated="639296900029709226" />
   <L lb="01F5" default="Unknown" seen="639329926023542589" updated="639329926023545831" />
@@ -199,7 +199,7 @@
   <L lb="8A04" default="Disco Inferno" seen="639301952790523466" updated="639301952790523466" />
   <L lb="8C04" default="Outer Courtyard" seen="639329638327330446" updated="639329638327330449" />
   <L lb="8E4F" default="Unknown" seen="639321563410895077" updated="639321563410895079" />
-  <L lb="90D0" default="Unknown" name="Crater" seen="639326305975268502" updated="639326305975268503" />
+  <L lb="90D0" default="Unknown" name="Crater" seen="639331643796402233" updated="639331643796402235" />
   <L lb="934B" default="Bookcase" seen="639296876936360390" updated="639296876936360390" />
   <L lb="A9B4" default="Unknown" seen="639312780999015422" updated="639312780999018375" />
   <L lb="AC7A" default="Unknown" seen="639327482773852927" updated="639327482773852930" />
