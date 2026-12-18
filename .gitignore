@@ -23,6 +23,8 @@
 # kept on the PC, not in the repo
 _to_delete/
 Unused/
+# a clone of gvbz/ACUI (its own git repo): reference only, never published
+ACUI/
 # leftovers from copying big files over in pieces
 *.zip.[0-9][0-9][0-9]
 *.joining
