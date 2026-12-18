@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "9be6152af45cc243",
-   "label": "ACGodot b610",
+   "stamp": "3bd70835632a23e0",
+   "label": "ACGodot b620",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "2daeaca3eddc",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "3940a20045ca",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "413ca86b0f21",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "7db4b461df68",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "97b68bf6f004",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "406c9422b20b",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "8c2246b93aab",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "c5898dc354f7",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "44f18fe4c8b3",
+    "data/ilt_levels.json": "c308789809d7",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -64,6 +64,8 @@
     "shaders/portal_space_screen.gdshader": "688a6924528c",
     "shaders/portal_tunnel.gdshader": "f7dcca4e9bdc",
     "shaders/portal_vortex.gdshader": "570a680b72f0",
+    "shaders/sky_ac2.gdshader": "134c67ea8ff6",
+    "shaders/sky_ac2_add.gdshader": "674917927d75",
     "shaders/sky_add.gdshader": "6e94185938b8",
     "shaders/sky_add.gdshader.uid": "8e5bdc102337",
     "shaders/sky_add_clamp.gdshader": "50ca3bf66fc1",
@@ -82,17 +84,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "bafa614688c768ca",
-   "label": "ACGodot b610",
+   "stamp": "5067bd483e1fc0c6",
+   "label": "ACGodot b620",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "2daeaca3eddc",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "3940a20045ca",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "413ca86b0f21",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "7db4b461df68",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "97b68bf6f004",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "406c9422b20b",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "8c2246b93aab",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "c5898dc354f7",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -118,7 +120,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "44f18fe4c8b3",
+    "data/ilt_levels.json": "c308789809d7",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -134,7 +136,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "a978e45840a6",
+    "plugins/MelksTank/MelksTank.dll": "7902207170cf",
     "plugins/lib/ACGodot.DecalShim.dll": "2fd641b10420",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "82566e309e21",
@@ -155,6 +157,8 @@
     "shaders/portal_space_screen.gdshader": "688a6924528c",
     "shaders/portal_tunnel.gdshader": "f7dcca4e9bdc",
     "shaders/portal_vortex.gdshader": "570a680b72f0",
+    "shaders/sky_ac2.gdshader": "134c67ea8ff6",
+    "shaders/sky_ac2_add.gdshader": "674917927d75",
     "shaders/sky_add.gdshader": "6e94185938b8",
     "shaders/sky_add.gdshader.uid": "8e5bdc102337",
     "shaders/sky_add_clamp.gdshader": "50ca3bf66fc1",
@@ -174,7 +178,7 @@
     "src/Ac2/Ac2Creatures.cs.uid": "eac588ed2a96",
     "src/Ac2/Ac2Dat.cs": "5f158856139f",
     "src/Ac2/Ac2Dat.cs.uid": "89ee3f5c723a",
-    "src/Ac2/Ac2Models.cs": "d97ec8afd911",
+    "src/Ac2/Ac2Models.cs": "cb7ebf0fb4e1",
     "src/Ac2/Ac2Models.cs.uid": "327dbcdc2a99",
     "src/Ac2/Ac2Normals.cs": "a4a4f0156edc",
     "src/Ac2/Ac2Props.cs": "aa45f3173faa",
@@ -189,7 +193,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "49df93021c19",
+    "src/BuildInfo.cs": "bf546599dd7b",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -251,7 +255,7 @@
     "src/Net/AcClient.cs.uid": "a22c0d035397",
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
-    "src/Net/NetGame.cs": "23d56d8a9aeb",
+    "src/Net/NetGame.cs": "eac50c4aae8c",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "037aa04bf3bd",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -301,7 +305,8 @@
     "src/Plugins/PluginWatch.cs.uid": "ad4792be25b5",
     "src/SafeConfig.cs": "eeb0a6c435d5",
     "src/SafeConfig.cs.uid": "b83f5f846db4",
-    "src/Sky/SkyController.cs": "bcd77a458a6d",
+    "src/Sky/Ac2Sky.cs": "1bf25599478f",
+    "src/Sky/SkyController.cs": "0f90e5c8cdaf",
     "src/Sky/SkyController.cs.uid": "8ad6a108e75c",
     "src/Terrain/FarTerrain.cs": "19b994d07b32",
     "src/Terrain/FarTerrain.cs.uid": "3c9ec9ec9e9f",
@@ -313,7 +318,7 @@
     "src/Terrain/TerrainStreamer.cs.uid": "bbcd17da750d",
     "src/Terrain/TerrainTextures.cs": "412a7e5298a8",
     "src/Terrain/TerrainTextures.cs.uid": "d0c47f7ba05f",
-    "src/TestBridge.cs": "5b746e3bcfb4",
+    "src/TestBridge.cs": "e5fd4188f80c",
     "src/TestBridge.cs.uid": "46a5a7eae9b0",
     "src/TestModelSheet.cs": "a7cd4f2bc44a",
     "src/TestTrace.cs": "5a5825ff0f7d",
@@ -383,7 +388,7 @@
     "src/UI/NavArrow.cs.uid": "487a43347a65",
     "src/UI/OptionsTextures.cs": "b5ae631744f1",
     "src/UI/OptionsVivid.cs": "a86bd8bcc98b",
-    "src/UI/OptionsWindow.cs": "21f8daa770af",
+    "src/UI/OptionsWindow.cs": "183f7f335854",
     "src/UI/OptionsWindow.cs.uid": "4ba83ca17bf2",
     "src/UI/Places.cs": "0fcfb0b4a51c",
     "src/UI/Places.cs.uid": "b8e79d60f08b",
@@ -422,7 +427,7 @@
     "src/UI/UiExport.cs.uid": "fa65e1069a5b",
     "src/UI/VendorWindow.cs": "333fbcbd62cc",
     "src/UI/VendorWindow.cs.uid": "502e9bdaa846",
-    "src/UI/Video.cs": "82529fe441cf",
+    "src/UI/Video.cs": "bd67711f85a2",
     "src/UI/Video.cs.uid": "c953ed1bfaaf",
     "src/UI/VideoPresets.cs": "f9abcf3fd7b8",
     "src/WarningLog.cs": "fc04fd079c4f",
@@ -883,21 +888,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "e21e0af48f815c54",
-   "label": "MelkTank b875",
+   "stamp": "5ab065db66592bca",
+   "label": "MelkTank b877",
    "files": {
-    "MelksTank.dll": "a978e45840a6",
+    "MelksTank.dll": "7902207170cf",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "4c24884a8cc5c52d",
-   "label": "MelkTank b875",
+   "stamp": "da145532c6546ab9",
+   "label": "MelkTank b877",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "a036d378fa7e",
+    "MelkTankCore.dll": "c14b88cf2f4a",
     "README.md": "802e794c3db5"
    }
   },
@@ -1878,14 +1883,14 @@
    "plugin": "melksqb",
    "dest": "MQT_Travel.xml",
    "mode": "merge",
-   "sha": "2529009c094e"
+   "sha": "0cd64e5b7ed6"
   },
   "MelkTank_Locations.xml": {
    "path": "Updated Settings Files/MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "b2ba130518ab"
+   "sha": "bbdd8b9a5a2c"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
@@ -2113,6 +2118,22 @@
    ],
    "fixed": [
     "/saveui and /loadui now keep the windows that were shut when you saved - the inventory's size and position, the other side panels and the pop-ups."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "builds": {
+    "ACGodot": 619,
+    "MelkTank": 877
+   },
+   "title": "AC2 sky and weather, fellowship and monster health fixes",
+   "added": [
+    "AC2 sky (Options > AC2 > Sky > AC2 Sky): AC2's own sky - its dome, stars, sun, moon and clouds for the time of day, with its fog colour.",
+    "AC2 weather (Options > AC2 > Sky > AC2 Weather): AC2's storms - rain that leans with the wind, with the fog closing in - in place of the rain, snow and mist sheets. No rain indoors, and 'Disable Most Weather Effects' still turns it off."
+   ],
+   "fixed": [
+    "MelkTank on ACGodot: 'Fellows' kills too' never looted a fellow's kills - it knew you were in a fellowship but not who was in it. It now takes the fellows, leader, open and locked from the game's own fellowship record.",
+    "MelkTank on ACGodot: monsters' health and max health from an appraisal weren't read (used by max-health learning, Healer, DoT timer, Dex and the weapon comparison) - they come from the game's own appraisal now."
    ]
   }
  ]
