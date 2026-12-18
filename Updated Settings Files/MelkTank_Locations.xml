@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
   <L lb="0001" default="Remote Empyrean Vault" seen="639329456673745825" updated="639329456673745829" />
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639330493093931664" updated="639330493093931667" />
+  <L lb="0002" default="Viamontian Garrison" seen="639331632532288889" updated="639331632532288893" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639331631984973093" updated="639331631984973096" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000B" default="Unknown" seen="639329620676316339" updated="639329620676317102" />
@@ -37,7 +38,7 @@
   <L lb="00E7" default="Gardens of Menilesh" seen="639327460844293693" updated="639327460844293696" />
   <L lb="00EF" default="Temple Entrance" seen="639314660698515286" updated="639314660698515319" />
   <L lb="010A" default="Unknown" name="Black Dominion" seen="639309723818613306" updated="639309723818613307" />
-  <L lb="010D" default="2500 QB Room" name="2500 QB Lounge" seen="639329250566070984" updated="639329250566071020" />
+  <L lb="010D" default="2500 QB Room" name="2500 QB Lounge" seen="639331625899366949" updated="639331625899366988" />
   <L lb="0110" default="Nexus" seen="639321368323269589" updated="639321368323269595" />
   <L lb="0111" default="Unknown" name="AC Storage" seen="639324761639807193" updated="639324761639807195" />
   <L lb="011C" default="Mountain Fortress" seen="639327555533841542" updated="639327555533842461" />
@@ -105,6 +106,7 @@
   <L lb="02CF" default="The Floating City" seen="639313084348603883" updated="639313084348603884" />
   <L lb="02D0" default="The Floating City" seen="639313082996012782" updated="639313082996012783" />
   <L lb="02D1" default="The Floating City" seen="639313081965362341" updated="639313081965362342" />
+  <L lb="02D5" default="Waterfall Cave" seen="639331630527195866" updated="639331630527195869" />
   <L lb="02D7" default="Unknown" seen="639313045114476157" updated="639313045114476159" />
   <L lb="02DD" default="Penguin Den" seen="639326957875197666" updated="639326957875197668" />
   <L lb="02E1" default="Golem Sanctum" seen="639313085327067259" updated="639313085327067259" />
@@ -193,7 +195,7 @@
   <L lb="7E04" default="Unknown" seen="639321596952095369" updated="639321596952095372" />
   <L lb="7F03" default="Unknown" seen="639331419437404674" updated="639331419437407573" />
   <L lb="8602" default="Unknown" name="Tutorial Dungeon" seen="639304183279426063" updated="639304183279428101" />
-  <L lb="8A02" default="Facility Hub" seen="639330504675656410" updated="639330504675656413" />
+  <L lb="8A02" default="Facility Hub" seen="639331629200484440" updated="639331629200484443" />
   <L lb="8A04" default="Disco Inferno" seen="639301952790523466" updated="639301952790523466" />
   <L lb="8C04" default="Outer Courtyard" seen="639329638327330446" updated="639329638327330449" />
   <L lb="8E4F" default="Unknown" seen="639321563410895077" updated="639321563410895079" />
@@ -228,12 +230,12 @@
   <L lb="5748" v="2" default="Unknown" seen="639301924104769204" updated="639301924104769204" />
   <L lb="5756" v="2" default="Unknown" name="Prestige Palace" seen="639330437022463000" updated="639330437022463001" />
   <L lb="5B46" v="2" default="Unknown" seen="639301925355151706" updated="639301925355151706" />
-  <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639329264938283477" updated="639329264938285672" />
+  <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639331626021334654" updated="639331626021334656" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639327006944652954" updated="639327006944652956" />
   <L lb="00CE" v="3" default="Unknown" seen="639331426674494464" updated="639331426674494465" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639331618658657801" updated="639331618658658924" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639331628379382184" updated="639331628379383404" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
-  <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639329266239760223" updated="639329266239760230" />
+  <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639331626190244985" updated="639331626190244987" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
   <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639331426801607793" updated="639331426801607796" />
