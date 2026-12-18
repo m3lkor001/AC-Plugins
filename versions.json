@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "60d54b36297a5abe",
-   "label": "ACGodot b589",
+   "stamp": "c69d041c599feb39",
+   "label": "ACGodot b592",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "8f70a407e999",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "383c39f0bbd9",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "b9345ace8b0c",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "311448d2f590",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "ca7963786b95",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "d9d49c0d9744",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "5d021e7533d2",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "759aa428a878",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "6971e7628d5d",
+    "data/ilt_levels.json": "2cc4d972a3d4",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -82,17 +82,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "8b5474ac529b083b",
-   "label": "ACGodot b589",
+   "stamp": "032e35ede115e72e",
+   "label": "ACGodot b592",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "8f70a407e999",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "383c39f0bbd9",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "b9345ace8b0c",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "311448d2f590",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "ca7963786b95",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "d9d49c0d9744",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "5d021e7533d2",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "759aa428a878",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -118,7 +118,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "6971e7628d5d",
+    "data/ilt_levels.json": "2cc4d972a3d4",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -134,7 +134,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "c3cc56b5f866",
+    "plugins/MelksTank/MelksTank.dll": "2a61377f311e",
     "plugins/lib/ACGodot.DecalShim.dll": "2fd641b10420",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "82566e309e21",
@@ -189,7 +189,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "4567d0644e97",
+    "src/BuildInfo.cs": "a5fe3683a983",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -288,7 +288,7 @@
     "src/Plugins/BuiltIn.cs.uid": "3fe7e7716652",
     "src/Plugins/BuiltIns.cs": "c44d91d09d26",
     "src/Plugins/BuiltIns.cs.uid": "5ce399099b88",
-    "src/Plugins/HudPages.cs": "3b462660fe2a",
+    "src/Plugins/HudPages.cs": "b51d8efc7165",
     "src/Plugins/HudPages.cs.uid": "f32865225e31",
     "src/Plugins/HudView.cs": "9c30caac538f",
     "src/Plugins/HudView.cs.uid": "6fb26c3fdd5f",
@@ -363,7 +363,7 @@
     "src/UI/Modern/ModernHud.OrbChain.cs": "826b530aea43",
     "src/UI/Modern/ModernHud.Pages.cs": "0c7ff31939eb",
     "src/UI/Modern/ModernHud.Pages.cs.uid": "1fe002b8a687",
-    "src/UI/Modern/ModernHud.Tools.cs": "5a74ba53b76d",
+    "src/UI/Modern/ModernHud.Tools.cs": "d06827c9cd91",
     "src/UI/Modern/ModernHud.Tools.cs.uid": "aeb5efec4392",
     "src/UI/Modern/ModernHud.Views.cs": "4365e02fbb90",
     "src/UI/Modern/ModernHud.Views.cs.uid": "3dd85be74a40",
@@ -882,21 +882,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "b838fab3ab871da8",
-   "label": "MelkTank b872",
+   "stamp": "be87daac4623e4a1",
+   "label": "MelkTank b874",
    "files": {
-    "MelksTank.dll": "c3cc56b5f866",
+    "MelksTank.dll": "2a61377f311e",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "cafea8953ebb15e2",
-   "label": "MelkTank b872",
+   "stamp": "c0b8cce77d8c16ed",
+   "label": "MelkTank b874",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "22bb6707391d",
+    "MelkTankCore.dll": "30c4292b837d",
     "README.md": "802e794c3db5"
    }
   },
@@ -1884,7 +1884,7 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "acd0c1f03993"
+   "sha": "af4e05df9971"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
@@ -2036,6 +2036,22 @@
     "Lifestones: the client now walks right up to one before using it (the server needs you within 2 m, and checks again after the animation).",
     "The cast bar can be made shorter, and the chat can't be made narrower than its tab buttons.",
     "A client could run out of graphics memory after a few minutes with the smoke panel on (its edge was remade every frame)."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "builds": {
+    "ACGodot": 591,
+    "MelkTank": 874
+   },
+   "title": "Rebuff fix, scroll bars, old-name search",
+   "added": [
+    "Tools search: old VTank, UtilityBelt and MagTools names (vsense, vtank, ub, magtools, autovendor, navigation ...) list the page that covers them under 'Where it is now', with a button to open it.",
+    "MelkTank pages in the game's panels show a scroll bar when they're longer than the panel."
+   ],
+   "fixed": [
+    "Rebuff with /rebuff: with 10,000+ QB it could still cast one by one when the saved QB was old or never read - it now asks /qb first and waits for the answer.",
+    "Meta setmotion (forward, turn, strafe, walk) no longer depends on the default movement keys, so it works with remapped keys."
    ]
   }
  ]
