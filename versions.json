@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "f0053bf0c2043cc7",
-   "label": "ACGodot b741",
+   "stamp": "294a210b8851d601",
+   "label": "ACGodot b744",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "a772d1a365de",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7b301a87956f",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "cd8f2d42092c",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "909b7d990ec0",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "1a343d98a1a5",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "d37edf3e26dd",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "9b77a3dac806",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "8a94a11b0343",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -84,17 +84,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "d520f59f48d6a971",
-   "label": "ACGodot b741",
+   "stamp": "22664a323a1ee059",
+   "label": "ACGodot b744",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "a772d1a365de",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7b301a87956f",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "cd8f2d42092c",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "909b7d990ec0",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "1a343d98a1a5",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "d37edf3e26dd",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "9b77a3dac806",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "8a94a11b0343",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -195,7 +195,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "2eaf8431a8cd",
+    "src/BuildInfo.cs": "4fb0660dd157",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -216,7 +216,7 @@
     "src/Creatures/CameraFeel.cs": "c5ed35c672ed",
     "src/Creatures/CreatureAssets.cs": "93059c51d867",
     "src/Creatures/CreatureAssets.cs.uid": "75ef6ac8c645",
-    "src/Creatures/Player.cs": "137d1d6c73fb",
+    "src/Creatures/Player.cs": "6e49de883245",
     "src/Creatures/Player.cs.uid": "d9996ce1b8d7",
     "src/Creatures/SpawnData.cs": "ce126a56e9ff",
     "src/Creatures/SpawnData.cs.uid": "6ce637b15833",
@@ -315,7 +315,7 @@
     "src/Sky/SkyController.cs.uid": "8ad6a108e75c",
     "src/Terrain/FarTerrain.cs": "19b994d07b32",
     "src/Terrain/FarTerrain.cs.uid": "3c9ec9ec9e9f",
-    "src/Terrain/Grass.cs": "b3fb11ef3649",
+    "src/Terrain/Grass.cs": "8cfc7ea64122",
     "src/Terrain/Grass.cs.uid": "74699bb9b756",
     "src/Terrain/LandblockMeshes.cs": "748e1134f919",
     "src/Terrain/LandblockMeshes.cs.uid": "9112693d8e81",
@@ -915,17 +915,17 @@
   "remote-linux": {
    "path": "Linux/MelkTankRemote.zip",
    "top": "MelkTankRemote",
-   "stamp": "f2e064af4b62e61e",
-   "label": "MelkTank Remote 2.32 (Dec 18)",
+   "stamp": "89567b1ef6790bcc",
+   "label": "MelkTank Remote 2.33 (Dec 18)",
    "files": {
     "LootEditor/loot_editor.py": "4eafc4fa2253",
     "LootEditor/loot_spec.json": "ce7e7f035b9f",
     "LootEditor/lootmodel.py": "0b8dc924444a",
     "LootEditor/mtcore.py": "307e2444f334",
     "MelkTankLogin.dll": "188255ff1388",
-    "MelkTankRemote.apk": "ea53fabcfb44",
+    "MelkTankRemote.apk": "597def98f055",
     "README.md": "3d1b65d72d5c",
-    "launcher.py": "af6c4078ca3b",
+    "launcher.py": "0745fa0d4e22",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -945,7 +945,7 @@
     "loot_spec.json": "ce7e7f035b9f",
     "lootmodel.py": "0b8dc924444a",
     "metatypes.json": "997d41589c14",
-    "mtcore.py": "615cdefc5e79",
+    "mtcore.py": "bd723533645f",
     "mtlaunch.exe": "3fce45fb8c97",
     "navmeta.py": "6661fc95cf66",
     "service.py": "fbd8f9c262e6",
@@ -957,14 +957,14 @@
    }
   },
   "remote-win-acgodot": {
-   "path": "Windows/MelkTankRemote_Windows_ACGodot-2.32.zip",
+   "path": "Windows/MelkTankRemote_Windows_ACGodot-2.33.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "4db71061af04bb34",
-   "label": "MelkTank Remote 2.32 (Dec 18)",
+   "stamp": "ca501b66a5a2b96c",
+   "label": "MelkTank Remote 2.33 (Dec 18)",
    "files": {
-    "MelkTankRemote.apk": "ea53fabcfb44",
+    "MelkTankRemote.apk": "597def98f055",
     "README.txt": "d45643a2ae73",
-    "launcher.py": "af6c4078ca3b",
+    "launcher.py": "0745fa0d4e22",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -985,7 +985,7 @@
     "loot_spec.json": "ce7e7f035b9f",
     "lootmodel.py": "0b8dc924444a",
     "metatypes.json": "997d41589c14",
-    "mtcore.py": "615cdefc5e79",
+    "mtcore.py": "bd723533645f",
     "navmeta.py": "6661fc95cf66",
     "restart_service.bat": "f36b513ad2af",
     "run_service.pyw": "7b95b926475f",
@@ -999,15 +999,15 @@
    }
   },
   "remote-win-retail": {
-   "path": "Windows/MelkTankRemote_Windows-2.32.zip",
+   "path": "Windows/MelkTankRemote_Windows-2.33.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "900ff981cec85e21",
-   "label": "MelkTank Remote 2.32 (Dec 18)",
+   "stamp": "a3eb8b982f355567",
+   "label": "MelkTank Remote 2.33 (Dec 18)",
    "files": {
     "MelkTankLogin.dll": "188255ff1388",
-    "MelkTankRemote.apk": "ea53fabcfb44",
+    "MelkTankRemote.apk": "597def98f055",
     "README.txt": "0d46ffac84d4",
-    "launcher.py": "af6c4078ca3b",
+    "launcher.py": "0745fa0d4e22",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -1028,7 +1028,7 @@
     "loot_spec.json": "ce7e7f035b9f",
     "lootmodel.py": "0b8dc924444a",
     "metatypes.json": "997d41589c14",
-    "mtcore.py": "615cdefc5e79",
+    "mtcore.py": "bd723533645f",
     "mtlaunch.exe": "3fce45fb8c97",
     "navmeta.py": "6661fc95cf66",
     "restart_service.bat": "f36b513ad2af",
@@ -2222,6 +2222,20 @@
     "The game could sit on the Godot logo for a long time after AC2's files were installed: AC2's two big data files (about 1.5 GB each) had their indexes read on the main thread, which a slow disk or an antivirus scan stretched to minutes. They are read in the background now and the game starts at once; AC2's things appear when that's done. The log says how long each took ('[ac2] portal.dat opened (index read) in N ms').",
     "AC2 sky: the teal glow at the horizon showed wavy, pixelated rows along its edge (its picture has only 16 levels of opacity, with dither between them, stretched over the whole sky). It's a smooth fade now, worked out from the true height of each point of the sky.",
     "AC2 Umbraen: the body is drawn at its natural size beside other people (it came out about one and a half times too big), and your hands are drawn at your sides."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "builds": {
+    "ACGodot": 744,
+    "MelkTank": 881
+   },
+   "title": "Launcher: start without AC2's files; weapons in AC2 Umbraen hands",
+   "added": [
+    "Launcher: Settings > AC2 > 'Start ACGodot without AC2's files'. For a game that won't start, or starts very slowly, with AC2's files installed: it starts as if they weren't there (the game's own AC2 options stay as they are and do nothing). Untick it to have them back."
+   ],
+   "fixed": [
+    "AC2 Umbraen: a held weapon is turned against the AC2 hand from how the two hands stand at ease, worked out once when the body is made, instead of from the pose of whichever stance it was picked up in (a wand, staff and bow each came out differently wrong, so no one set of Grip sliders suited them). The Grip sliders (Options > AC2) should be left at 0 and nudged from there."
    ]
   }
  ]
