@@ -1520,7 +1520,7 @@
   <portal n="Heartland" a="-61.81338,-65.64271" e="22.5,37.1" t="639326345565656519" />
   <portal n="The Orphanage" a="-96.64166,-93.9245" e="-44.68333,-20.775" el="25928" min="90" in="-" t="639326346312618057" />
   <portal n="Mountain Shortcut" a="34.88519,56.00658" e="40.9,55.9" in="-" t="639326352203727823" />
-  <portal n="Arwic Meeting Hall Portal" a="33.57375,55.78255" c="C5A90101" t="639326358223815771" />
+  <portal n="Arwic Meeting Hall Portal" a="33.57375,55.78255" c="C5A90101" in="-" t="639326358223815771" />
   <portal n="The Orphanage" a="-97.05966,-93.7235" min="90" t="639326390371857574" />
   <portal n="Singularity Caul" a="-64.8598,-65.51353" e="-98,-94.7" in="-" t="639326389143865104" />
   <portal n="Destroyed Sawato Portal" a="-65.31633,-65.25168" e="-29.1,58.8" t="639326389089262226" />
