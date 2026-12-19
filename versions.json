@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "d8846e29702bef56",
-   "label": "ACGodot b765",
+   "stamp": "b4f28769099a5330",
+   "label": "ACGodot b767",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "44d98a4d45e5",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "19f537b995a0",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "8e96a462d3b5",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "015e699a50c9",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "90179e5908cd",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "ef337da6ca4b",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "d72440b0b27b",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "5aed5bc4102a",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -84,17 +84,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "ca4813bc63a5238b",
-   "label": "ACGodot b765",
+   "stamp": "60386ff877ebd55a",
+   "label": "ACGodot b767",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "44d98a4d45e5",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "19f537b995a0",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "8e96a462d3b5",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "015e699a50c9",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "90179e5908cd",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "ef337da6ca4b",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "d72440b0b27b",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "5aed5bc4102a",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -136,7 +136,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "b122c2bd6565",
+    "plugins/MelksTank/MelksTank.dll": "397623e5eccf",
     "plugins/lib/ACGodot.DecalShim.dll": "2fd641b10420",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "82566e309e21",
@@ -195,7 +195,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "84321a4c80fe",
+    "src/BuildInfo.cs": "429eb49c62a4",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -228,9 +228,9 @@
     "src/Effects/Ac2FxWorld.cs": "59172ba9d9d9",
     "src/Effects/Lamps.cs": "661c1ca78680",
     "src/Effects/Lamps.cs.uid": "ce1c4cb79c41",
-    "src/Effects/ParticleWorld.cs": "803bf86d1946",
+    "src/Effects/ParticleWorld.cs": "52806f170033",
     "src/Effects/ParticleWorld.cs.uid": "f4bf2e178224",
-    "src/Effects/PortalVortex.cs": "788eb6e2234a",
+    "src/Effects/PortalVortex.cs": "b2f48b21e8fb",
     "src/FlyCamera.cs": "5b59d473c097",
     "src/FlyCamera.cs.uid": "85b90c19e05f",
     "src/FrameWatch.cs": "5cc9c3bdb313",
@@ -895,21 +895,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "d8dc31c5d80b8435",
-   "label": "MelkTank b881",
+   "stamp": "cfc7e86838981c12",
+   "label": "MelkTank b883",
    "files": {
-    "MelksTank.dll": "b122c2bd6565",
+    "MelksTank.dll": "397623e5eccf",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "5357bde21492383d",
-   "label": "MelkTank b881",
+   "stamp": "084f6c427b66aef2",
+   "label": "MelkTank b883",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "fecb64c22aee",
+    "MelkTankCore.dll": "898256f58189",
     "README.md": "802e794c3db5"
    }
   },
@@ -1890,14 +1890,14 @@
    "plugin": "melksqb",
    "dest": "MQT_Travel.xml",
    "mode": "merge",
-   "sha": "624cad13b06b"
+   "sha": "ef9a8194927f"
   },
   "MelkTank_Locations.xml": {
    "path": "Updated Settings Files/MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "30da47f1d934"
+   "sha": "33676fee620b"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
@@ -2306,6 +2306,19 @@
     "If the last start never got going (the game ran 20 seconds or more without drawing 30 frames, and was shut - stuck on the Godot logo), the next start leaves AC2's models off, saves that, and says so in the chat. Options > AC2 > 'Use Asheron's Call 2's models' turns them back on; a start that hangs again turns them off again."
    ],
    "fixed": []
+  },
+  {
+   "date": "2026-12-19",
+   "builds": {
+    "ACGodot": 767,
+    "MelkTank": 883
+   },
+   "title": "Gateways drawn as AC2's swirl, Loot QB stamps skips stamps you have",
+   "added": [],
+   "fixed": [
+    "Gateways players cast are drawn as AC2's portal swirl (purple with gold) like the portals of the world, not AC1's white swirl. They follow Options > AC2 > 'Portals as AC2's swirl'.",
+    "MelkTank: 'Loot QB stamps' no longer loots items for QB stamps you already have. A repeatable quest's stamps go back on MelksQB's wanted list when its timer runs out, and the looter took them again; now only a stamp that isn't in your have-list counts, checked for each stamp an item can give (one item name, such as the Gromnie teeth, can match several)."
+   ]
   }
  ]
 }
