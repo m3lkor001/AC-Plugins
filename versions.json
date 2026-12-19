@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "28d47c1e01cec6ed",
-   "label": "ACGodot b712",
+   "stamp": "2ff7854730cc3fc6",
+   "label": "ACGodot b721",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "349501f3a63b",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "49aec667c4a9",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "df1f68af7c3c",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "84504b3e0698",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "48d8d16d7d43",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "b7032ad10197",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "a4f2887137a9",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "32b35f8a01bc",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -64,8 +64,8 @@
     "shaders/portal_space_screen.gdshader": "688a6924528c",
     "shaders/portal_tunnel.gdshader": "f7dcca4e9bdc",
     "shaders/portal_vortex.gdshader": "2133bc829ec8",
-    "shaders/sky_ac2.gdshader": "134c67ea8ff6",
-    "shaders/sky_ac2_add.gdshader": "e6f8f772e283",
+    "shaders/sky_ac2.gdshader": "037d9b8a10f7",
+    "shaders/sky_ac2_add.gdshader": "795c6dda5714",
     "shaders/sky_add.gdshader": "6e94185938b8",
     "shaders/sky_add.gdshader.uid": "8e5bdc102337",
     "shaders/sky_add_clamp.gdshader": "50ca3bf66fc1",
@@ -84,17 +84,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "0cc346bd925bd94c",
-   "label": "ACGodot b712",
+   "stamp": "62cac5025219c1b5",
+   "label": "ACGodot b721",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "349501f3a63b",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "49aec667c4a9",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "df1f68af7c3c",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "84504b3e0698",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "48d8d16d7d43",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "b7032ad10197",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "a4f2887137a9",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "32b35f8a01bc",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -157,8 +157,8 @@
     "shaders/portal_space_screen.gdshader": "688a6924528c",
     "shaders/portal_tunnel.gdshader": "f7dcca4e9bdc",
     "shaders/portal_vortex.gdshader": "2133bc829ec8",
-    "shaders/sky_ac2.gdshader": "134c67ea8ff6",
-    "shaders/sky_ac2_add.gdshader": "e6f8f772e283",
+    "shaders/sky_ac2.gdshader": "037d9b8a10f7",
+    "shaders/sky_ac2_add.gdshader": "795c6dda5714",
     "shaders/sky_add.gdshader": "6e94185938b8",
     "shaders/sky_add.gdshader.uid": "8e5bdc102337",
     "shaders/sky_add_clamp.gdshader": "50ca3bf66fc1",
@@ -195,7 +195,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "e0b55892f22e",
+    "src/BuildInfo.cs": "c30911d45e14",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -310,7 +310,7 @@
     "src/Plugins/PluginWatch.cs.uid": "ad4792be25b5",
     "src/SafeConfig.cs": "eeb0a6c435d5",
     "src/SafeConfig.cs.uid": "b83f5f846db4",
-    "src/Sky/Ac2Sky.cs": "9ec0882ed1b7",
+    "src/Sky/Ac2Sky.cs": "40eb413f2ead",
     "src/Sky/SkyController.cs": "c10b39313f61",
     "src/Sky/SkyController.cs.uid": "8ad6a108e75c",
     "src/Terrain/FarTerrain.cs": "19b994d07b32",
@@ -379,7 +379,7 @@
     "src/UI/Modern/ModernHud.Tools.cs.uid": "aeb5efec4392",
     "src/UI/Modern/ModernHud.Views.cs": "4365e02fbb90",
     "src/UI/Modern/ModernHud.Views.cs.uid": "3dd85be74a40",
-    "src/UI/Modern/ModernHud.cs": "8e462dce01a6",
+    "src/UI/Modern/ModernHud.cs": "7bfd35f4a66e",
     "src/UI/Modern/ModernHud.cs.uid": "eef528ea0af2",
     "src/UI/Modern/ModernSkin.cs": "197800f72786",
     "src/UI/Modern/ModernSkin.cs.uid": "f60d4da1a166",
@@ -433,7 +433,7 @@
     "src/UI/UiExport.cs.uid": "fa65e1069a5b",
     "src/UI/VendorWindow.cs": "333fbcbd62cc",
     "src/UI/VendorWindow.cs.uid": "502e9bdaa846",
-    "src/UI/Video.cs": "a76b501278b4",
+    "src/UI/Video.cs": "ce96c4b53df9",
     "src/UI/Video.cs.uid": "c953ed1bfaaf",
     "src/UI/VideoPresets.cs": "f9abcf3fd7b8",
     "src/WarningLog.cs": "fc04fd079c4f",
@@ -915,17 +915,17 @@
   "remote-linux": {
    "path": "Linux/MelkTankRemote.zip",
    "top": "MelkTankRemote",
-   "stamp": "b090ab03fe1197d4",
-   "label": "MelkTank Remote 2.31 (Dec 18)",
+   "stamp": "f2e064af4b62e61e",
+   "label": "MelkTank Remote 2.32 (Dec 18)",
    "files": {
     "LootEditor/loot_editor.py": "4eafc4fa2253",
     "LootEditor/loot_spec.json": "ce7e7f035b9f",
     "LootEditor/lootmodel.py": "0b8dc924444a",
     "LootEditor/mtcore.py": "307e2444f334",
     "MelkTankLogin.dll": "188255ff1388",
-    "MelkTankRemote.apk": "1d50232c9a46",
+    "MelkTankRemote.apk": "ea53fabcfb44",
     "README.md": "3d1b65d72d5c",
-    "launcher.py": "c54383190bcd",
+    "launcher.py": "af6c4078ca3b",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -957,14 +957,14 @@
    }
   },
   "remote-win-acgodot": {
-   "path": "Windows/MelkTankRemote_Windows_ACGodot-2.31.zip",
+   "path": "Windows/MelkTankRemote_Windows_ACGodot-2.32.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "728a58f296a1f71e",
-   "label": "MelkTank Remote 2.31 (Dec 18)",
+   "stamp": "4db71061af04bb34",
+   "label": "MelkTank Remote 2.32 (Dec 18)",
    "files": {
-    "MelkTankRemote.apk": "1d50232c9a46",
+    "MelkTankRemote.apk": "ea53fabcfb44",
     "README.txt": "d45643a2ae73",
-    "launcher.py": "c54383190bcd",
+    "launcher.py": "af6c4078ca3b",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -999,15 +999,15 @@
    }
   },
   "remote-win-retail": {
-   "path": "Windows/MelkTankRemote_Windows-2.31.zip",
+   "path": "Windows/MelkTankRemote_Windows-2.32.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "eac73e8ec7468a7f",
-   "label": "MelkTank Remote 2.31 (Dec 18)",
+   "stamp": "900ff981cec85e21",
+   "label": "MelkTank Remote 2.32 (Dec 18)",
    "files": {
     "MelkTankLogin.dll": "188255ff1388",
-    "MelkTankRemote.apk": "1d50232c9a46",
+    "MelkTankRemote.apk": "ea53fabcfb44",
     "README.txt": "0d46ffac84d4",
-    "launcher.py": "c54383190bcd",
+    "launcher.py": "af6c4078ca3b",
     "launcher/ACGodot.ico": "cda300f025f7",
     "launcher/ART-NOTICE.txt": "7ef1b134a940",
     "launcher/arrow-down.png": "fbb28e50977c",
@@ -1903,7 +1903,7 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "718a7df2f09c"
+   "sha": "a65ae9e7024e"
   },
   "MelkTank_Monsters.xml": {
    "path": "Updated Settings Files/MelkTank_Monsters.xml",
@@ -2190,6 +2190,21 @@
     "A full pack now shows the server's 'Unable to put ... into container' message alone, without 'The server wouldn't do that' after it.",
     "A MelkTank window could not be folded while its page was scrolled: clicks on a plugin window's title bar now always reach it.",
     "AC2 sky: the ring is softer."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "builds": {
+    "ACGodot": 720,
+    "MelkTank": 881
+   },
+   "title": "Combat-mode freeze fix, sky smoothing, launcher remembers its size",
+   "added": [
+    "Launcher: it opens where and how big you left it, and the Settings panel keeps the size you drag it to."
+   ],
+   "fixed": [
+    "The game could freeze, and be lost, when entering magic combat mode (the log shows 'spell bar fill' over and over, then a frame several seconds long): remaking the spell bar changed its height, which remade it again every frame. It is now remade only when its width changes.",
+    "AC2 sky: the clouds, horizon glow, ring, moon and sun are drawn smoothly instead of as blocks, the edge of the cloud layer fades out instead of ending in a hard line, the red ring's speckle is softened, and a dark sky no longer shows wavy bands (debanding)."
    ]
   }
  ]
