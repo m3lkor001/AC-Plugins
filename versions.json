@@ -2335,7 +2335,7 @@
     "Anything with a timer on it - a Colosseum ticket stub, for one - now shows 'Time left' (and the time it goes at) in its details."
    ],
    "fixed": [
-    "The Colosseum's arena doors ('Arena 7' to 'Arena 18') are now used from 1.5 m, running right up to the door, instead of from 3 m away.",
+    "The Colosseum's arena doors ('Arena 1' up to 'Arena 18', any 'Arena' and a number) are now used from 1.5 m, running right up to the door, instead of from 3 m away.",
     "The use log now says how far you were from a thing, its box and the server's use radius when asking the server to use it, to help track down doors and portals the server refuses.",
     "MelkTank: buff timers carry over a hot reload, so it doesn't rebuff everything each time."
    ]
