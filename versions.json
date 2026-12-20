@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "497ebda15b031653",
-   "label": "ACGodot b807",
+   "stamp": "0f7873f8ee8a8b30",
+   "label": "ACGodot b808",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "80f7b7bf3f91",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7c91b7c0efc4",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "35f5d4ec82b9",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "ca6c6ca02e24",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "2189d92f1e2c",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "836f7e92417d",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "546e0301c3c3",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "225bd5c0f44e",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -84,17 +84,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "ad47a6f29ff6f170",
-   "label": "ACGodot b807",
+   "stamp": "13765d2895049bd6",
+   "label": "ACGodot b808",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "80f7b7bf3f91",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7c91b7c0efc4",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "35f5d4ec82b9",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "ca6c6ca02e24",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "2189d92f1e2c",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "836f7e92417d",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "546e0301c3c3",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "225bd5c0f44e",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -195,7 +195,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "06a2367b6342",
+    "src/BuildInfo.cs": "8f3a35c51b28",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -241,7 +241,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "f3a64441ce53",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "ddac6f12a459",
+    "src/Main.cs": "d59d875c2483",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -259,7 +259,7 @@
     "src/Net/AcClient.cs.uid": "a22c0d035397",
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
-    "src/Net/NetGame.cs": "59122eb85836",
+    "src/Net/NetGame.cs": "df7d3972f438",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "037aa04bf3bd",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -1897,14 +1897,14 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "99051b87461f"
+   "sha": "4b30ddd5bab3"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Settings/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "29939d876c3f"
+   "sha": "f7c38011840b"
   },
   "MelkTank_Monsters.xml": {
    "path": "Updated Settings Files/MelkTank_Monsters.xml",
@@ -2318,6 +2318,26 @@
    "fixed": [
     "Gateways players cast are drawn as AC2's portal swirl (purple with gold) like the portals of the world, not AC1's white swirl. They follow Options > AC2 > 'Portals as AC2's swirl'.",
     "MelkTank: 'Loot QB stamps' no longer loots items for QB stamps you already have. A repeatable quest's stamps go back on MelksQB's wanted list when its timer runs out, and the looter took them again; now only a stamp that isn't in your have-list counts, checked for each stamp an item can give (one item name, such as the Gromnie teeth, can match several)."
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "builds": {
+    "ACGodot": 808,
+    "MelkTank": 915
+   },
+   "title": "Patrol a dungeon, item timers, Colosseum arena doors from 1.5 m",
+   "added": [
+    "MelkTank: a new Nav mode, 'Patrol a dungeon'. It reads the dungeon's rooms from the game's own files and walks them door to door, going down every side branch longer than the length you set (loops and ways on are always walked), fighting what it meets (combat held until close, like Hunt, if you tick it) and starting another lap when it has been everywhere. Settings: dungeon (or whichever you're in), minimum branch length, run to monsters up to N m (0 = only fight what comes near), combat holds, rest below %, give-up time, line up on doorways, and what to do after a lap.",
+    "MelkTank Patrol: 'Open shut doors' and 'Pick locked doors'. A door it won't or can't get through (off, an unpickable lock, 4 failed picks, no lockpicks, a door that won't open) leaves the way past it out of the patrol; it comes back on the next lap, or when a lockpick turns up in your pack.",
+    "MelkTank Patrol: it lines up on each doorway (a point in front, straight through, a point beyond) so it doesn't catch the edge of a cave room's slope, and goes back to the middle of the room to line up again when it gets stuck.",
+    "Map: the patrol path as a purple line in the dungeon's map (dimmer where it has been, grey where it's left out, a brighter line for the way it's going now), with dots for the doors it knows - green it can go through, blue locked, red it won't or can't. The level dropdown shows each floor's part. Nav > Patrol: 'Show the patrol path on the map'.",
+    "Anything with a timer on it - a Colosseum ticket stub, for one - now shows 'Time left' (and the time it goes at) in its details."
+   ],
+   "fixed": [
+    "The Colosseum's arena doors ('Arena 7' to 'Arena 18') are now used from 1.5 m, running right up to the door, instead of from 3 m away.",
+    "The use log now says how far you were from a thing, its box and the server's use radius when asking the server to use it, to help track down doors and portals the server refuses.",
+    "MelkTank: buff timers carry over a hot reload, so it doesn't rebuff everything each time."
    ]
   }
  ]
