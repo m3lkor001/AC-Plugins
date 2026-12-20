@@ -29,4 +29,9 @@
     <Step kind="Command" ns="0" ew="0" z="0" text="/mtank navset PetNoSummonInFight on" wait="100" />
     <Step kind="Command" ns="0" ew="0" z="0" text="/mtank navset PetOnlyInCombat off" wait="100" />
   </Preset>
+  <Preset name="Mob Pack Dream" mode="0" arrive="2.5">
+    <Step kind="Toggle" ns="0" ew="0" z="0" text="combat on" wait="1000" />
+    <Step kind="Wait" ns="0" ew="0" z="0" text="" wait="1000" />
+    <Step kind="Toggle" ns="0" ew="0" z="0" text="combat off" wait="1000" />
+  </Preset>
 </NavPresets>
