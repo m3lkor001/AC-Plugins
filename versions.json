@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "88318522c8f9ab29",
-   "label": "ACGodot b823",
+   "stamp": "aa4945400b489624",
+   "label": "ACGodot b826",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "1b09d763d68f",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "4d5c52a25ecf",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "dfa86f392e64",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "5de7d17be849",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "bc5bef414cb8",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "6263a9930a04",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "b1d23d786fff",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "b73f79100fe3",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "90532fabf081",
+    "data/ilt_levels.json": "e10908044aff",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -84,17 +84,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "f1f85b37a8884909",
-   "label": "ACGodot b823",
+   "stamp": "f9d616f0c9c4db6a",
+   "label": "ACGodot b826",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "1b09d763d68f",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "4d5c52a25ecf",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "dfa86f392e64",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "5de7d17be849",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "bc5bef414cb8",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "6263a9930a04",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "b1d23d786fff",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "b73f79100fe3",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -120,7 +120,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "90532fabf081",
+    "data/ilt_levels.json": "e10908044aff",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -195,7 +195,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "efe4cd1847a0",
+    "src/BuildInfo.cs": "954e90f497af",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -241,7 +241,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "f3a64441ce53",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "e56f391eafc8",
+    "src/Main.cs": "d78edd4ba0bd",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -259,7 +259,7 @@
     "src/Net/AcClient.cs.uid": "a22c0d035397",
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
-    "src/Net/NetGame.cs": "f196df5bc6a7",
+    "src/Net/NetGame.cs": "9c8545cd4c98",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "037aa04bf3bd",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -310,7 +310,7 @@
     "src/Plugins/PluginWatch.cs.uid": "ad4792be25b5",
     "src/SafeConfig.cs": "eeb0a6c435d5",
     "src/SafeConfig.cs.uid": "b83f5f846db4",
-    "src/Sky/Ac2Sky.cs": "567672ade8ca",
+    "src/Sky/Ac2Sky.cs": "a3738e18af51",
     "src/Sky/SkyController.cs": "c10b39313f61",
     "src/Sky/SkyController.cs.uid": "8ad6a108e75c",
     "src/StartupTrail.cs": "c2b9c876f0d5",
@@ -1876,7 +1876,7 @@
    "plugin": "melksqb",
    "dest": "MQT_NewFlags.xml",
    "mode": "merge",
-   "sha": "dc5f6d97b164"
+   "sha": "18b64c03b6ec"
   },
   "MQT_PortalBots.xml": {
    "path": "Updated Settings Files/MQT_PortalBots.xml",
@@ -1897,14 +1897,14 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "c42bd59136d0"
+   "sha": "ff3c7f6837d4"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Settings/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "5d72591cdacb"
+   "sha": "c03a8d101f5a"
   },
   "MelkTank_Monsters.xml": {
    "path": "Updated Settings Files/MelkTank_Monsters.xml",
@@ -2363,6 +2363,30 @@
     "MelkTank: a second flashing arrow no longer shows during a MelksQB travel route.",
     "MelkTank Pets: no more repeated 'no Encapsulated Spirit' messages while a pet essence is recharging.",
     "An item whose ID panel stayed empty now writes why to the warnings log instead of nothing."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "builds": {
+    "ACGodot": 826,
+    "MelkTank": 953,
+    "MelksQB": 64
+   },
+   "title": "Colosseum doors, level VII scrolls, Spell Options, vitae, running in circles",
+   "added": [
+    "Vitae now shows on the character sheet, read from the server's own penalty.",
+    "Spell Options: when the spell for a level isn't known, or you lack its components, the panel says so in yellow and works out the chance from your best other spell of the school (so level VI and VII show once you can cast them).",
+    "MelkTank: the '/quests' stamp answer ('Received: ...') is shown on the DreamWeave tab and kept out of the Main chat.",
+    "MelkTank Buffs: dying clears the Creature Mastery timer unless you have the Enduring Enchantment augmentation."
+   ],
+   "fixed": [
+    "The Colosseum's arena doors ('Arena 7' to 'Arena 18'): the server marks them 'ignore collisions' and the game treated them as solid, so the run up to one stopped 1.9 m short and the server never took the use. You now walk right up to them and through.",
+    "Running in circles round a corpse (or any run-up to use something): a sky error thrown every frame cut the rest of the frame short, so the run up never ended. The sky no longer breaks when a Dereth day comes round again, and its errors can't cut the frame short.",
+    "Monsters that stand still at their doors (the Doorheld guards in the Drift dungeons) were coloured like NPCs and left alone; they're monsters again and auto-targeted.",
+    "MelkTank: level VII scrolls (and any unidentified 'Scroll of ...') weren't picked up by 'loot spells I don't know' - the spell is now worked out from the scroll's name, and 'only ones I can learn' counts your buffed skill.",
+    "MelkTank Combat: a monster that resists a spell is no longer treated as blocked and given up on.",
+    "MelkTank: clicking the DreamWeave tab froze or crashed the game when an ability's text held a '%'.",
+    "Tou-Tou and other places: stacked duplicate NPCs - the game now asks the server which of the same-named NPCs standing together is real."
    ]
   }
  ]

@@ -1692,4 +1692,9 @@
     <Flag name="IronSillMediumKills" firstSeen="2026-12-20T20:35:06.6007066-08:00" />
     <Flag name="IronSillLightKills" firstSeen="2026-12-20T20:35:06.6290319-08:00" />
     <Flag name="IronSillBossKills" firstSeen="2026-12-20T20:35:06.6690363-08:00" />
+    <Flag name="HeldDoorAccepted" firstSeen="2026-12-21T05:24:46.1371108-08:00" />
+    <Flag name="HeldDoorSealed" firstSeen="2026-12-21T05:24:47.1334208-08:00" />
+    <Flag name="HeldDoorReward" firstSeen="2026-12-21T05:36:30.1797326-08:00" />
+    <Flag name="HeldDoorComplete" firstSeen="2026-12-21T05:36:30.2154552-08:00" />
+    <Flag name="AssayRowUlgrathAccepted" firstSeen="2026-12-21T05:37:16.1477872-08:00" />
 </MQT_NewFlags>
