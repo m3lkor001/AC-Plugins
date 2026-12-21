@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "eb8c0a494bc12cb8",
-   "label": "ACGodot b820",
+   "stamp": "88318522c8f9ab29",
+   "label": "ACGodot b823",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "b0151186aa20",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "1b09d763d68f",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "133c42cabf36",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "dfa86f392e64",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "766f28f44e46",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "28cac6cdd424",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "bc5bef414cb8",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "6263a9930a04",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "e1fdd3568e67",
+    "data/ilt_levels.json": "90532fabf081",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -84,17 +84,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "e639c9ffc46f8565",
-   "label": "ACGodot b820",
+   "stamp": "f1f85b37a8884909",
+   "label": "ACGodot b823",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "b0151186aa20",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "1b09d763d68f",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "133c42cabf36",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "dfa86f392e64",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "766f28f44e46",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "28cac6cdd424",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "bc5bef414cb8",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "6263a9930a04",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -120,7 +120,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "e1fdd3568e67",
+    "data/ilt_levels.json": "90532fabf081",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -136,7 +136,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "cd5626931150",
+    "plugins/MelksTank/MelksTank.dll": "219d4fba58a5",
     "plugins/lib/ACGodot.DecalShim.dll": "49824e545421",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "82566e309e21",
@@ -195,7 +195,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "b77c3df59ad5",
+    "src/BuildInfo.cs": "efe4cd1847a0",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -241,7 +241,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "f3a64441ce53",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "c09c989dd4b4",
+    "src/Main.cs": "e56f391eafc8",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -259,7 +259,7 @@
     "src/Net/AcClient.cs.uid": "a22c0d035397",
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
-    "src/Net/NetGame.cs": "df7d3972f438",
+    "src/Net/NetGame.cs": "f196df5bc6a7",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "037aa04bf3bd",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -880,12 +880,12 @@
   "melksqb-retail": {
    "path": "MelksQB-Retail.zip",
    "top": "MelksQB",
-   "stamp": "68b4ce518f431520",
+   "stamp": "25dcee79d6f67ca5",
    "label": "MelksQB b64",
    "files": {
     "MelksQuestTracker.dll": "da9c77802c3f",
     "MelksQuestTrackerCore.dll": "c9f7ab10badd",
-    "QuestDatabase.xml": "22e26b512389",
+    "QuestDatabase.xml": "a8265677073b",
     "README.md": "c669bebae7b0",
     "Travel/locations.xml": "1220cbf562b1",
     "Travel/sea.bin": "62b393247c31",
@@ -895,21 +895,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "04972b18922f7667",
-   "label": "MelkTank b944",
+   "stamp": "b58cb6ba9ef55147",
+   "label": "MelkTank b953",
    "files": {
-    "MelksTank.dll": "cd5626931150",
+    "MelksTank.dll": "219d4fba58a5",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "0f424380549ab1c2",
-   "label": "MelkTank b944",
+   "stamp": "d05f971c401676f4",
+   "label": "MelkTank b953",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "c52eea730d5b",
+    "MelkTankCore.dll": "174121df0d98",
     "README.md": "802e794c3db5"
    }
   },
@@ -1876,7 +1876,7 @@
    "plugin": "melksqb",
    "dest": "MQT_NewFlags.xml",
    "mode": "merge",
-   "sha": "693227cd765d"
+   "sha": "dc5f6d97b164"
   },
   "MQT_PortalBots.xml": {
    "path": "Updated Settings Files/MQT_PortalBots.xml",
@@ -1890,21 +1890,21 @@
    "plugin": "melksqb",
    "dest": "MQT_Travel.xml",
    "mode": "merge",
-   "sha": "152655a35da5"
+   "sha": "19df5688360c"
   },
   "MelkTank_Locations.xml": {
    "path": "Updated Settings Files/MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "a3648176fa66"
+   "sha": "c42bd59136d0"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Settings/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "19505e5673d1"
+   "sha": "5d72591cdacb"
   },
   "MelkTank_Monsters.xml": {
    "path": "Updated Settings Files/MelkTank_Monsters.xml",

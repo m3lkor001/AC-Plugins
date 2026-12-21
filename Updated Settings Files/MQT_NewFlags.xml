@@ -1679,4 +1679,17 @@
     <Flag name="ChestQuestUnlockedLowSet25" firstSeen="2026-12-13T19:22:07.7864927-08:00" />
     <Flag name="ChestQuestUnlockedMidSet25" firstSeen="2026-12-13T19:22:07.7864934-08:00" />
     <Flag name="ChestQuestLockedExtremeSet26" firstSeen="2026-12-20T17:22:36.3051209-08:00" />
+    <Flag name="RustingDoorAccepted" firstSeen="2026-12-20T18:54:56.0286598-08:00" />
+    <Flag name="RustingDoorValveA" firstSeen="2026-12-20T18:57:12.9111038-08:00" />
+    <Flag name="RustingDoorValveB" firstSeen="2026-12-20T19:01:04.4867484-08:00" />
+    <Flag name="RustingDoorValveC" firstSeen="2026-12-20T19:03:56.7872950-08:00" />
+    <Flag name="RustingDoorValveD" firstSeen="2026-12-20T19:05:52.1207675-08:00" />
+    <Flag name="RustingDoorComplete" firstSeen="2026-12-20T19:06:58.6216620-08:00" />
+    <Flag name="RustingDoorReward" firstSeen="2026-12-20T19:06:59.6913779-08:00" />
+    <Flag name="AssayRowKenjiAccepted" firstSeen="2026-12-20T19:07:59.0439223-08:00" />
+    <Flag name="AssayRowTourmalineTaught" firstSeen="2026-12-20T19:51:27.3548670-08:00" />
+    <Flag name="IronSillHeavyKills" firstSeen="2026-12-20T20:35:06.5634488-08:00" />
+    <Flag name="IronSillMediumKills" firstSeen="2026-12-20T20:35:06.6007066-08:00" />
+    <Flag name="IronSillLightKills" firstSeen="2026-12-20T20:35:06.6290319-08:00" />
+    <Flag name="IronSillBossKills" firstSeen="2026-12-20T20:35:06.6690363-08:00" />
 </MQT_NewFlags>
