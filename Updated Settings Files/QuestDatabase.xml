@@ -59075,7 +59075,8 @@ I|Quest Chain|Mask Maker
 I|1|Virindi Masks
 I|2|«Heritage Regalia Masks»
 H2|Overview
-P|Collect broken masks from Virindi, and bring them to «Diyas al-Yat», «Leopold», or «Vincadi» to be repaired.
+P|Collect broken masks from Virindi, and bring them to «Diyas al-Yat» (13.8N, 0.1E in Zaikhal), «Leopold» (59.2S 88.3W in Ayan Baqur), 
+or «Vincadi» (12.6S 46.7E in Old Yanshi) to be repaired.
 
 P|This quest leads into the «Heritage Regalia Masks» quest.
 
@@ -85868,43 +85869,754 @@ L|1|•|«Tinkering Items»</Wiki>
     <Quest name="Assay Row: Close the ledger" link="https://wiki.acdreamweave.com/index.php/Quests" startTown="Drift Network - Assay Row (Firecut)" questGiver="Assay-Warden Vittorio Sarra" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="100" recLevel="100" timeMinutes="0.0" notes="Kill the Bloomfire Exarch and the Clarity Suzerain (credit shared with your fellowship). Reward: one Meridian Commendation (Class Ability Point), once ever." needsReview="false" server="DreamWeave">
         <Wiki page="Quests">Kill the Bloomfire Exarch and the Clarity Suzerain (credit shared with your fellowship). Reward: one Meridian Commendation (Class Ability Point), once ever. Part of the Assay Row arc on the west wall of the Drift Network south wing; once per character.</Wiki>
     </Quest>
-    <Quest name="Bluespire: There Were Nine" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Toneawa the Runner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Start here." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Start here. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Marae Lassel: Overview and quest chain" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Toneawa the Runner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="150" recLevel="185" timeMinutes="0.0" notes="Guide to the whole island: 12 story quests (7 of them in one chain), 6 Ladder depths, daily hunts, maps. Start here." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|150 to reach the island, quests 185-195, Ladder about 250-330
+I|Type|Solo (Ladder depth 6 needs a fellowship)
+I|Starts With|«Hea Toneawa the Runner» at 39.4N, 75.3W
+I|Requires|Level 150 for the island portal
+H2|Overview
+P|Marae Lassel is the island behind the Drift Network. It has one 12-quest story in Bluespire (about level 185-195), six trial dungeons called the Bluespire Ladder (about level 250-330), and three kinds of daily or repeatable quests (hunter camps, treasure maps, Tepano's crest). This is the guide by Atros on the DreamWeave site, compiled here quest by quest. Each Bluespire quest has its own entry in the tracker.
+H2|How many linked quests do you need?
+P|Twelve quests are in the story, but only seven are linked in a straight line. The rest hang off quest 1 or stand alone.
+L|1|•|**To open the Ladder: 7 quests in a row.** «Bluespire: There Were Nine¦There Were Nine» → «Bluespire: The Near Ground¦The Near Ground» → «Bluespire: The Back Door¦The Back Door» → «Bluespire: Ten Days of Rope¦Ten Days of Rope» → «Bluespire: He Used Her Name¦He Used Her Name» → «Bluespire: It Does Not Stop¦It Does Not Stop» → «Bluespire: The First Drum¦The First Drum».
+L|1|•|**Side quests off quest 1 (4):** «Bluespire: Emptied Twice¦Emptied Twice», «Bluespire: What the Island Will Still Give¦What the Island Will Still Give», «Bluespire: Nothing Comes Back Up¦Nothing Comes Back Up» and «Bluespire: It Sits Lower Than It Did¦It Sits Lower Than It Did». None of them is needed for the chain. Quests 3 and 4 are repeatable trades, quest 5 is the Laboratory dungeon and quest 6 is the six sky-marks.
+L|1|•|**Standalone (1):** «Bluespire: The Roster of the Dead¦The Roster of the Dead» has no requirement. Its three stones come from quests 5, 7 and 10, so you only finish it if you also do quest 5.
+L|1|•|**All twelve = 12 quests;** with the Ladder that makes 18 steps (12 quests + 6 depths, each depth needs the one before). The Ladder itself is a second chain: Depth 1 needs quest 12, then every depth needs the one before it.
+L|1|•|Two of the seven chain quests send you into a dungeon (quest 7, Papileona's shrine, and quest 10, the Dark Lair) and quest 7 has four parts with a return to an NPC between each.
+H2|What unlocks what
+TH|Quest	Needs	Opens
+TR|1. There Were Nine	Nothing	3, 4, 5, 6, 7
+TR|2. The Roster of the Dead	Nothing	(stones from 5, 7 and 10)
+TR|3. Emptied Twice	1	nothing (repeatable)
+TR|4. What the Island Will Still Give	1	nothing (repeatable)
+TR|5. Nothing Comes Back Up	1	gives the Stone of Wharenga
+TR|6. It Sits Lower Than It Did	1	nothing
+TR|7. The Near Ground	1	8 (and gives the Stone of Turaenga)
+TR|8. The Back Door	7	9, and the Greenspire Portal
+TR|9. Ten Days of Rope	8	10
+TR|10. He Used Her Name	9	11 (and gives the Stone of Nukurenga)
+TR|11. It Does Not Stop	10	12
+TR|12. The First Drum	11	Ladder depth 1
+TE
+H2|Getting to Marae Lassel
+P|You reach the island through the Drift Network and arrive at Bluespire's north crossing, 39.4N, 75.3W. The island portal needs level 150.
+L|1|1.|In the Marketplace of Dereth, use the **Drift Network** portal next to the Town Network portal, or type /dn. Stand still while /dn casts.
+L|1|2.|In the Drift Network hall, use the portal named **Drift Marae Lassel**.
+L|1|3.|You land on the north crossing in Bluespire. «Hea Toneawa the Runner», who gives the first quest, stands right there.
+L|1|4.|Bind at the Bluespire lifestone, 39.2N, 75.3W, a short walk south of the crossing.
+P|You cannot tie to or recall to Marae Lassel portals. To come back, walk through the Drift Network again or recall to a lifestone on the island. To leave, use **The Marketplace of Dereth** portal just north of the crossing, 39.6N, 75.3W, or your recall gems.
+H3|Lifestones
+TH|Place	Coordinates
+TR|Bluespire	39.2N, 75.3W
+TR|Southern Hamlet (western hamlet)	43.4N, 85.4W
+TR|Plateau Hunters' Camp	45.1N, 75.1W
+TR|Northern Hunters' Camp	53.4N, 79.9W
+TR|Greenspire	43.0N, 67.2W
+TE
+H3|Travel portals
+TH|Portal	Where it stands	Where it goes	Needs
+TR|Southern Hamlet Hunters (rec. level 180)	39.7N, 75.4W, north edge of Bluespire	Southern Hamlet, 43.4N, 85.4W	Nothing
+TR|Northern Hunters' Camp (rec. level 225)	39.7N, 75.4W, same spot	Northern camp, 53.5N, 79.8W	Nothing
+TR|Plateau Hunters' Camp (rec. level 275)	39.7N, 75.4W, same spot	Plateau camp, 45.1N, 75.1W	Nothing
+TR|Greenspire Portal (Bluespire)	39.2N, 75.4W, west side of the plaza	Greenspire, 43.1N, 67.2W	Quest 8, The Back Door
+TE
+P|The three hunter-camp portals also stand at each camp, so you can hop between camps.
+H3|Who is in Bluespire
+P|Bluespire is the only Hea town you can walk around safely; Greenspire, Redspire, Timaru and Ahurenga are held by the Aun (until later). Every quest in this guide starts in Bluespire.
+TH|Who	Role	Where	Coordinates
+TR|Hea Toneawa the Runner	Quests 1 and 8	North crossing, outdoors	39.4N, 75.3W
+TR|Hea Temenua the Elder	Quests 7 and 12	Plaza, outdoors	39.3N, 75.4W
+TR|Hea Kanokeh the Drum-Keeper	Quests 5, 7, 12	Watch Tower, ground floor	39.3N, 75.3W
+TR|Hea Mutuona the Windreave	Quest 6	Watch Tower roof	39.3N, 75.3W
+TR|Hea Nyrenauri the Healer	Quest 5	North House cellar	39.4N, 75.2W
+TR|Hea Riketura the Quartermaster	Quests 3 and 9	Storehouse, east hall	39.4N, 75.5W
+TR|Hea Timitea the Bowyer	Quests 4 and 9	South Works	39.0N, 75.4W
+TR|Hea Nyrinua the Armorer	Quest 9	West Works	39.1N, 75.5W
+TR|Hea Camauri the Barkeep	Quest 2	East Tavern, behind the bar	39.1N, 75.0W
+TR|Hea Karenua the Mourner	Quest 10	South gate	38.9N, 75.3W
+TR|Hea Rangaua the Elder Shaman	Quest 11	Great Hall	39.1N, 75.2W
+TE
+P|Shops: Hea Kiriona the Shopkeep (Storehouse), Hea Paretea the Apothecary (North House cellar, potions and healing kits), Hea Rewitea the Fletcher (South Works), Hea Onatua the Armory Clerk (West Works), Hea Taukiri the Tapster (East Tavern) and Hea Rautana the Component-Keeper (Great Hall).
+H3|Currencies
+L|1|•|**Marae Lassel Doubloons** come from treasure maps and dig sites. Spend them with Tegao Wavecounter and Ilo Farhollow in the Southern Hamlet.
+L|1|•|**Toa Sigils** come from clearing Bluespire Ladder depths. Coren Ashtide in the Southern Hamlet sells the eight Bluespire weapons for them.
+L|1|•|Everything else uses ordinary pyreals.
+H2|Planning tips
+L|1|•|**Do quest 1 first.** It unlocks almost everything. Talk to «Hea Camauri the Barkeep» early as well, because quest 2 only collects the three stones that turn up in quests 5, 7 and 10.
+L|1|•|**Quests 5, 6 and 7 can be done in any order,** but quest 7 must be finished before part 3 (quest 8 onward) opens. The sixth sky-mark in quest 6 and the Menhir Drummer in quest 7 are at the same ring, so make one trip north for both.
+L|1|•|**Start saving trophies from quest 1.** Quest 9 wants 15 war-cord bundles, 15 arrowhead billets and 10 cured shield hides, about 150 Aun kills for the cord, 300 for the billets and 60 animal kills for the hides. The Aun you kill for quest 3 drop the same kind of kit.
+L|1|•|**Pack space.** If your pack is full, a quest giver will not hand over a reward. Keep room for at least one item (five for the Quartermaster's trades).
+L|1|•|**Talk to the quest giver again** to check progress. Most of them tell you what is still missing.
+L|1|•|**Kills before you accept do not count** (quests 1, 7, 11 and the hunts). Accept first, then kill.
+L|1|•|**Underground there are no map coordinates.** Dungeon steps use landmarks, directions and distances in metres from where you arrive.
+H2|Lost track of your progress?
+P|Speak to «Hea Toneawa the Runner». If she gives you the following dialogue, your next quest is «Bluespire: The Back Door¦The Back Door»:
+L|1|•|⸨The east road runs out past the far blocks to Greenspire. There is a waystation on it, and a saddle between two hills, and a rise west of the spire.⸩
+L|1|•|⸨Leave a runner's mark at each of the four. Do not go into the camps.⸩
+H2|Quick reference
+L|1|•|**Quest 1:** you need both the 12 kills and all four road cairns.
+L|1|•|**Quest 2:** only three hold-stones exist (quests 5, 7 and 10). Camauri pays once, when the third is on the shelf.
+L|1|•|**Quests 3, 4 and 9:** every trade is 10 of one item. Cord and billets for the war order must come as 15 at once.
+L|1|•|**Quest 5:** pull both sluice levers. The drop into the seam chamber is one-way, and the only exit is the portal next to the Accretion.
+L|1|•|**Quest 6:** go around the inlet on the west side to reach the menhir ring. Finish by talking to Mutuona.
+L|1|•|**Quest 7:** go back to Temenua after the shrine and to Kanokeh after the Drummer. Accept Kanokeh's charge before you kill the Drummer.
+L|1|•|**Quest 8:** unlocks the Greenspire Portal in the plaza.
+L|1|•|**Quest 10:** double-click Aun Manaua. He is not an enemy.
+L|1|•|**Quest 11:** kill at least 31 Aun on the headland after accepting.
+L|1|•|**Quest 12:** the East Drum drops from the Drumspeaker's second form. Give it to Kanokeh, not Temenua.
+L|1|•|**Ladder:** clear the depths in order. Depth 3 needs all three hasps. Depth 4 needs both wardens in the same visit. Depth 6 needs a group.
+H2|Things in the guide that don't quite agree
+P|These are small mismatches inside the source guide. Check the in-game dialogue when one matters to you.
+L|1|•|The quick reference calls quest 8 "The Black Door"; the quest itself is titled "The Back Door".
+L|1|•|Quest 6 step 3 says the Plateau Hunters' Camp portal has a "minimum level requirement: 275", but the portal table says only "Rec Lvl 275" and "Needs: Nothing". Quests 6 and 7 also say you can walk to the menhir ring around the inlet instead, so 275 looks like a recommendation, not a lock.
+L|1|•|The Menhir Ring is at 46.3N, 76.0W in quest 6 and 46.4N, 75.9W in quest 7. It is the same ring; stand inside the stones.
+L|1|•|Quest 3 lists trophies as Aun Cord, Aun Weapon-Fittings and Aun Drum-Hide; quest 9 asks for War-Cord Bundles and Arrowhead Billets. It isn't stated whether these are the same items. Keep a stock of both.
+L|1|•|The Southern Hamlet hall is at 43.5N, 85.4W and Tepano is at 43.4N, 85.4W (lifestone also 43.4N, 85.4W), so they are all within a few steps. A stray line at the end of quest 12 mentions a meeting hall "northwest, by the waterfall" at 48.94N, 72.33W, which sits close to the Depth 4 waterfall door (48.8N, 72.5W) rather than the hamlet. Treat the hall's position as unconfirmed.
+H2|Source
+P|Drift Marae Lassel - Quest Walkthrough, by Atros, Dec 20, 2026 (DreamWeave). Level ranges and numbers are as that guide gives them.</Wiki>
     </Quest>
-    <Quest name="Bluespire: The Roster of the Dead" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Camauri the Barkeep" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. A long collection you can start at any time." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). A long collection you can start at any time. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: There Were Nine" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Toneawa the Runner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 1 of 12. Start here. 12 Aun Runners/Hunters and four road cairns; opens quests 3-7." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Toneawa the Runner»
+I|Requires|Nothing. This is the first quest.
+I|Reward|one Full Bag of Tourmaline Salvage (Hea)
+H2|Overview
+P|Quest 1 of 12. It unlocks almost everything in Bluespire (quests 3-7), so do it first. Every Bluespire quest reward is a Full Bag of Tourmaline Salvage (Hea) unless the step says otherwise.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Toneawa the Runner» at the north crossing, 39.4N, 75.3W, and accept. Kills made before you accept do not count.
+L|1|2.|Stand at all **four road cairns**, one where each road leaves town:
+TH|Cairn	Coordinates
+TR|Bluespire Road Cairn (Crossing), a few steps west of Toneawa	39.5N, 75.3W
+TR|Bluespire Road Cairn (West Road), 68 yd SW	39.2N, 75.6W
+TR|Bluespire Road Cairn (Northwest Road), 98 yd N	39.7N, 75.6W
+TR|Bluespire Road Cairn (North Road), 98 yd E	39.8N, 75.1W
+TE
+L|1|3.|Kill **12 Aun Runners or Aun Hunters** on the roads around Bluespire. There are 3 static spawn points between 40.3N, 74.8W and 40.1N, 76.0W.
+L|1|4.|Return to Toneawa. You need both halves: the 12 kills and all four cairns.
+P|Toneawa then sends you to Riketura in the Storehouse. Finishing this quest opens quests 3, 4, 5, 6 and 7.
+H2|Rewards
+R|Quest 1
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: Emptied Twice" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Riketura the Quartermaster" repeatable="true" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine. Repeatable." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Repeatable. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: The Roster of the Dead" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Camauri the Barkeep" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 2 of 12. No requirement. Needs the Stones of Wharenga, Turaenga and Nukurenga (quests 5, 7, 10); paid once." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Camauri the Barkeep»
+I|Requires|Nothing. Start it whenever you like.
+I|Reward|one Full Bag of Tourmaline Salvage (Hea) once three stones are on his shelf
+H2|Overview
+P|A collection quest you can start at any time. It needs three stones that you find during quests 5, 7 and 10, so you finish it last. The stones already on the shelf are decorations; your progress is in what Camauri says, not what you see.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Camauri the Barkeep», behind the bar (left-hand side) in the East Tavern, southwest of the drop point, 39.1N, 75.0W. He shows you the shelf behind the bar with nine places on it. There is no Yes/No prompt; the talk itself starts the quest.
+L|1|2.|Pick up the hold-stones as you play. Only three can be found right now:
+TH|Stone	Where	Quest
+TR|Stone of Wharenga	Dropped by the Siberite Accretion	«Bluespire: Nothing Comes Back Up¦5. Nothing Comes Back Up»
+TR|Stone of Turaenga	In Aun Papileona's Reliquary in the shrine	«Bluespire: The Near Ground¦7. The Near Ground»
+TR|Stone of Nukurenga	On the floor of the deepest hall of the Dark Lair	«Bluespire: He Used Her Name¦10. He Used Her Name»
+TE
+L|1|3.|Give each stone to Camauri. He tells you which one it belonged to.
+L|1|4.|When the third stone is on the shelf, talk to him again. He pays once.
+H2|Rewards
+R|Quest 2
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: What the Island Will Still Give" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Timitea the Bowyer" repeatable="true" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine. Repeatable." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Repeatable. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: Emptied Twice" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Riketura the Quartermaster" repeatable="true" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 3 of 12. Repeatable trade: 10 of one Aun trophy (cord, fittings or drum-hide) for a bag." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Riketura the Quartermaster»
+I|Requires|Quest 1 («Bluespire: There Were Nine¦There Were Nine»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea) for every 10 items. Repeat as often as you like.
+H2|Overview
+P|A repeatable trade. Does not lead to any further quests. As long as you have trophy items to turn in, you can keep receiving a Full Bag of Tourmaline Salvage (Hea).
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Riketura the Quartermaster», first floor of the Storehouse, in the east hall through the door on the right-hand side, 39.4N, 75.5W. Kill Aun anywhere around Bluespire and loot their kit:
+TH|Item	Drops from
+TR|10 Aun Cord	Aun Runner, Aun Hunter
+TR|10 Aun Weapon-Fittings	Aun Nualuan, Aun Itealuan, Aun Warrior
+TR|10 Aun Drum-Hide	Aun Windreave, Aun Shaman, Aun Elder Shaman, Aun Drumspeaker; always from the named Drumspeakers of Greenspire, Redspire, Ahurenga and the Hive Line
+TE
+L|1|2.|Bring **10 of one kind** of trophy item to Riketura. Either hand her one item, or talk to her with 10 or more in your pack. Talking to her needs room for five items in your main pack.
+L|1|3.|She takes the 10 and pays one bag. Mixed stacks do not count: 5 cord and 5 fittings is not a trade.
+L|1|•|{TIP} Riketura does not buy hunting material, and Timitea (quest 4) does not buy Aun kit. Each one tells you who does.
+L|1|•|If Riketura says "Nothing to order yet. The east road has not been walked...", she is talking about quest 9, which opens after quest 8.
+H2|Rewards
+R|Every 10 of one trophy item
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: Nothing Comes Back Up" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Nyrenauri the Healer" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: What the Island Will Still Give" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Timitea the Bowyer" repeatable="true" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 4 of 12. Repeatable trade: 10 of one animal part (sinew, hide, horn) for a bag." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Timitea the Bowyer»
+I|Requires|Quest 1 («Bluespire: There Were Nine¦There Were Nine»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea) for every 10 items. Repeat as often as you like.
+H2|Overview
+P|A repeatable trade, the same way as Riketura's, but for animal parts.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Timitea the Bowyer» in the southern tent of the South Works, 39.0N, 75.4W. Hunt the island's animals and loot:
+TH|Item	Drops from
+TR|Drumtaken Sinew	Drumtaken Littoral and Strand Siraluun, Drumtaken and Nukurenga Carenzi Sentry
+TR|Drumtaken Hide	Drumtaken and Nukurenga Carenzi Trampler and Sentry, Drumtaken Sable Gromnie
+TR|Sable Gromnie Horn	Drumtaken Sable Gromnie
+TE
+L|1|2.|Bring **10 of one kind** to Timitea, the same way as Riketura.
+L|1|3.|She pays one bag every time. Her comments get darker the more you sell, but the pay never drops.
+L|1|•|{TIP} Timitea does not buy Aun kit and Riketura does not buy hunting material.
+H2|Rewards
+R|Every 10 of one item
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: It Sits Lower Than It Did" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Mutuona the Windreave" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: Nothing Comes Back Up" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Nyrenauri the Healer" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 5 of 12. Dungeon: the Laboratory under the Watch Tower; pull both sluice levers, kill the Siberite Accretion (195) for the Stone of Wharenga." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Nyrenauri the Healer»
+I|Requires|Quest 1 («Bluespire: There Were Nine¦There Were Nine»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea), plus the Stone of Wharenga for quest 2
+H2|Overview
+P|The Laboratory under the Watch Tower. Boss: Siberite Accretion, level 195. Quests 5, 6 and 7 can be done in any order.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Nyrenauri the Healer», in the cellar of the North House (left-hand room), 39.4N, 75.2W, and select **Yes** when prompted to go under the Watch Tower and look.
+L|1|2.|Go to «Hea Kanokeh the Drum-Keeper» on the ground floor of the Watch Tower, 39.3N, 75.3W. He unseals the stair. Talk to him **before** you go down: an Accretion kill from before this talk does not count.
+L|1|3.|Use **The Sealed Stair** portal right beside Kanokeh. It refuses you until he has unsealed it.
+L|1|4.|You arrive on the upper floor of the Laboratory. The upper floor has two wings. Each wing ends in a **Sluice Lever**, and you must pull **both**. Pulling one lever twice does not count as two.
+L|2|•|**West lever:** about 50 m from the stair, ahead and to the left (northwest). The **Keeper of the Sluice** guards it. Kill it and loot the **Key of the Laboratory Strongbox**. The **Laboratory Strongbox** is back toward the center: head south, and in the first room on your right it sits next to the bed. Use the key to open it.
+L|2|•|**East lever:** about 50 m from the stair, ahead and to the right (northeast).
+L|1|5.|With both levers pulled, the **Sluice Gate** opens. It is about north of the stair, one level down.
+L|1|6.|Go through the gate. Beyond it is a 6 m drop into the seam chamber. {WARN} You cannot climb back up.
+L|1|7.|Kill the **Siberite Accretion** at the bottom. It drops the **Stone of Wharenga** and the seam sample. It comes back after about 5-6 minutes if you need another try.
+L|1|8.|Leave by the **Surface** portal next to the Accretion. It is the only way out and puts you back in Bluespire at 39.3N, 75.3W.
+L|1|9.|Return to Nyrenauri for your reward. She sends you to Mutuona on the Watch Tower roof.
+L|1|10.|Give the Stone of Wharenga to «Hea Camauri the Barkeep» (quest 2).
+H2|Dungeons &amp; Maps
+TH|Dungeon	Boss
+TR|Laboratory under the Watch Tower	Siberite Accretion (195)
+TE
+H2|Rewards
+R|Quest 5
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RI|Stone of Wharenga (for quest 2)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: The Near Ground" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Temenua the Elder" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after There Were Nine." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after There Were Nine. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: It Sits Lower Than It Did" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Mutuona the Windreave" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 6 of 12. Touch six sky-marks, the last at the Menhir Ring on the plateau. Finish by talking to Mutuona." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Mutuona the Windreave»
+I|Requires|Quest 1 («Bluespire: There Were Nine¦There Were Nine»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea)
+H2|Overview
+P|Six sky-marks (surveyor's discs) scattered around the island. The sixth is at the Menhir Ring on the plateau, the same ring as in quest 7, so plan one trip north for both.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Mutuona the Windreave» on the roof of the Watch Tower, 39.3N, 75.3W. She names six sky-marks (her "discs") and asks you to touch each one. You do not get an accept prompt, and nothing appears in your quest list until you touch the first mark.
+L|1|2.|Use all six **Mutuona's Sky-Mark** discs. Each one tells you, "You examine the surveyor's disc on the headland."
+TH|No.	Mark name	Where	Coordinates
+TR|1	Mutuona's Sky-Mark	On the road out of town, not on the roof	39.6N, 75.4W
+TR|2	Mutuona's Sky-Mark (West Ridge)	High ground west of town	39.5N, 75.7W
+TR|3	Mutuona's Sky-Mark (Southwest Headland)	Past the Aun scout camp	38.7N, 75.9W
+TR|4	Mutuona's Sky-Mark (East Treeline)	On the road toward Greenspire in the East Treeline behind the town	39.7N, 74.7W
+TR|5	Mutuona's Sky-Mark (North Bluff)	Above the north crossing	40.0N, 75.0W
+TR|6	Mutuona's Sky-Mark (Menhir Ring)	Up on the plateau, a long walk north	46.3N, 76.0W
+TE
+L|1|3.|**Getting to the Menhir Ring:** go to the Plateau Hunters' Camp portal at 39.8N, 75.4W (the guide says minimum level 275; the portal table only recommends it), or walk around the inlet on the west side, then north.
+L|1|4.|Return to Mutuona. The quest finishes when she reads the full set back to you, **not** when you touch the sixth mark. She sends you to Temenua.
+H2|Rewards
+R|Quest 6
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: The Back Door" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Toneawa the Runner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens partway through The Near Ground." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens partway through The Near Ground. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: The Near Ground" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Temenua the Elder" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 7 of 12. Four parts with a return between each: shrine, Ahurenga ruin, menhir ring, Temenua. Opens quest 8." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Temenua the Elder»
+I|Requires|Quest 1 («Bluespire: There Were Nine¦There Were Nine»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea), plus the Stone of Turaenga for quest 2. Opens part 3 (quest 8).
+H2|Overview
+P|This quest has four parts, and you must go back to an NPC between them. If you skip a return, the next part will not start. Read the whole list first. Bosses: Aun Priest of Raeta (level 195) and Menhir Drummer (level 210). Quest 7 must be finished before the Greenspire chain (quest 8) opens.
+H2|Walkthrough &amp; Notes
+H3|Part A - the shrine
+L|1|1.|Talk to «Hea Temenua the Elder» in the plaza, 39.3N, 75.4W and accept yes to "Take Temenua's charge and go to the shrine?". Kills from before this do not count.
+L|1|2.|Go one block west of town to the portal **Aun Papileona's Shrine to Raeta**, 38.9N, 76.3W, and go down.
+L|1|3.|Inside, head south about 55 yd to the top of the ramps and kill the **Aun Ritual-Keeper**. He drops the key to the west ramp door.
+L|1|4.|Continue down the ramp and turn right. Use the key to unlock the **Sanctum Ramp Door** on the west side and go down into the sanctum.
+L|1|5.|Kill the **Aun Priest of Raeta** on the sanctum floor and loot the **Key of Papileona's Reliquary**.
+L|1|6.|Use the Key of Papileona's Reliquary to unlock **Aun Papileona's Reliquary** (the chest on a pedestal).
+L|1|7.|Take the **Stone of Turaenga** from Aun Papileona's Reliquary.
+L|1|8.|Leave by the east side. The **Barred Ramp Door** there has a bar-lift at its foot. Using the lift keeps the door open, which saves the descent if you die. The **Surface portal** just past it puts you back on the ridge at 38.8N, 76.3W.
+L|1|9.|**Return to Temenua.** This return is what records the shrine as taken. The next part checks for it, not for the Priest's kill.
+H3|Part B - the broken portal
+L|1|10.|Use **The Ahurenga Ruin**, one block northwest of town, 40.0N, 76.1W. It only reacts after part A. Before that it says "Broken stone and a dead frame" and does nothing.
+H3|Part C - the menhir ring
+L|1|11.|Talk to «Hea Kanokeh the Drum-Keeper» on the Watch Tower ground floor, 39.3N, 75.3W, and say yes (if it pops up). He will not talk about the ring until you have used the ruin.
+L|1|12.|Go to the **menhir ring** on the plateau, 46.4N, 75.9W. Use the same route as the sixth sky-mark in quest 6: around the inlet on the west side, then north.
+L|1|13.|Kill the **Menhir Drummer** inside the ring of stones. {WARN} Accept Kanokeh's charge first. A Drummer killed before that does not count, and the next one can take 15-30 minutes to appear. Bring nothing back.
+L|1|14.|**Return to Kanokeh.** He records the ring as silent.
+H3|Part D - the answer
+L|1|15.|Return to Temenua for your reward. She sends you to Toneawa and the east road, which starts part 3 (quest 8).
+L|1|16.|Give the Stone of Turaenga to «Hea Camauri the Barkeep» (quest 2).
+L|1|•|{WARN} If Temenua does not name Toneawa, you most likely skipped the return to Kanokeh in step 14.
+H2|Dungeons &amp; Maps
+TH|Dungeon	Coordinates	Boss
+TR|Aun Papileona's Shrine to Raeta	38.9N, 76.3W	Aun Priest of Raeta (195)
+TR|Menhir Ring (outdoors)	46.4N, 75.9W	Menhir Drummer (210)
+TE
+H2|Rewards
+R|Quest 7
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RI|Stone of Turaenga (for quest 2)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: Ten Days of Rope" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Riketura the Quartermaster" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after The Back Door." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after The Back Door. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: The Back Door" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Toneawa the Runner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 8 of 12. Scout the east road: use four Runner's Marks near Greenspire without entering the camps. Unlocks the Greenspire Portal." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Toneawa the Runner»
+I|Requires|Quest 7 («Bluespire: The Near Ground¦The Near Ground»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea). Unlocks the Greenspire Portal in Bluespire.
+H2|Overview
+P|Part 3 is a straight line: each quest opens the next. It starts when Temenua names Toneawa at the end of quest 7. Finishing quest 12 opens the Bluespire Ladder.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Toneawa the Runner». She asks you to walk the east road to Greenspire, about 2 km. The road leaves town past the east treeline.
+L|1|2.|Use all four **Runner's Mark** stones. You are scouting, not fighting, so **stay out of the Aun camps**.
+TH|Marks	Where	Coordinates
+TR|Runner's Mark (Spire Base)	At the foot of the spire	43.1N, 66.8W
+TR|Runner's Mark (Saddle)	Between two hills	43.0N, 67.2W
+TR|Runner's Mark (Waystation)	The only ground-level building in the Greenspire block (small tower)	43.1N, 67.1W
+TR|Runner's Mark (Headland Rise)	The rise west of the spire	43.2N, 67.6W
+TE
+L|1|3.|Return to Toneawa. She sends you to Riketura.
+P|From now on, the **Greenspire Portal (Bluespire)** on the west side of the plaza, 39.2N, 75.4W, takes you straight to Greenspire, 43.1N, 67.2W. Use it for quests 10, 11 and 12.
+H2|Rewards
+R|Quest 8
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RK|Unlocks|
+RI|Greenspire Portal (Bluespire)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: He Used Her Name" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Karenua the Mourner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after Ten Days of Rope." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after Ten Days of Rope. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: Ten Days of Rope" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Riketura the Quartermaster" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 9 of 12. War order: 15 war-cord bundles, 15 arrowhead billets (15 at a time), 10 cured shield hides. Start collecting early." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Riketura the Quartermaster»
+I|Requires|Quest 8 («Bluespire: The Back Door¦The Back Door»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea) at the end, plus one Full Bag of Amethyst Salvage (Hea) for each delivery
+H2|Overview
+P|A war order in three parts: 15 war-cord bundles, 15 arrowhead billets and 10 cured shield hides. All three NPCs are within 100 m of each other. Expect about 150 Aun kills for the cord, 300 for the billets and 60 animal kills for the hides, so start saving them as early as quest 1.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Riketura the Quartermaster», Storehouse east hall, 39.4N, 75.5W. She lays out a war order with three parts. Deliver them in any order:
+TH|Deliver	Talk to	Where	Drops from
+TR|15 War-Cord Bundles	Riketura	Storehouse, 39.4N, 75.5W	Aun Runner, Hunter, Nualuan, Itealuan and Warrior; Drumtaken Littoral, Marsh and Strand Siraluun; Rauhea the Longwing
+TR|15 Arrowhead Billets	Hea Timitea the Bowyer	South Works, 39.0N, 75.4W (tent)	Aun Runner, Hunter, Nualuan, Itealuan and Warrior
+TR|10 Cured Shield Hides	Hea Nyrinua the Armorer	West Works, 39.1N, 75.5W (tent)	Drumtaken and Nukurenga Carenzi Trampler, Sentry and Stalker; Drumtaken Sable Gromnie; Drumtaken Marae Ursuin
+TE
+L|1|2.|**Bring the cord and billets 15 at a time.** Until their order is filled, Riketura and Timitea only accept all 15 in one lot. Nyrinua takes her 10 hides in one lot.
+L|1|3.|Each delivery pays a Full Bag of Amethyst Salvage (Hea). After an order is filled, extra lots of 10 still trade for a bag.
+L|1|4.|When all three parts are filled, return to Riketura. She sends you to **Karenua** at the south gate.
+H2|Rewards
+R|Each delivery
+RK|Items|
+RI|Full Bag of Amethyst Salvage (Hea)
+RE
+R|On finishing
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: It Does Not Stop" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Rangaua the Elder Shaman" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after He Used Her Name." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after He Used Her Name. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: He Used Her Name" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Karenua the Mourner" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 10 of 12. Dungeon: the Dark Lair west of Greenspire. Kill Ruatapu (195), double-click Aun Manaua (not an enemy), take the Stone of Nukurenga." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Karenua the Mourner»
+I|Requires|Quest 9 («Bluespire: Ten Days of Rope¦Ten Days of Rope»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea), plus the Stone of Nukurenga for quest 2
+H2|Overview
+P|The Dark Lair (Nukurenga, the Deep Hold). Boss: Ruatapu the Stair-Keeper, level 195. Karenua's brother went east with the Aun war-band eleven years ago and she wants to know if it is him. She does **not** want him killed.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Karenua the Mourner» at the south gate, 38.9N, 75.3W, and say yes to "Go down into the hold west of Greenspire and find out for Karenua?".
+L|1|2.|Take the Greenspire Portal from the plaza. Walk west out of Greenspire, a little north of west, about 430 yd, to the portal **Nukurenga, the Deep Hold**, 43.7N, 68.4W. Anyone can enter.
+L|1|3.|Inside, fight southeast along the approach, about 130 yd, and kill **Ruatapu the Stair-Keeper**. He drops the key to the only door down.
+L|1|4.|Unlock the **Nukurenga Ramp Door**, a few steps from where Ruatapu stands, and go down to the deepest hall.
+L|1|5.|Find **Aun Manaua**. He stands among a war-band that attacks you, but he does not. {WARN} He cannot be attacked. **Double-click him to talk.**
+L|1|6.|Pick up the **Stone of Nukurenga** from the floor around Manaua. If it is gone, wait a minute.
+L|1|7.|Leave by the **Surface** portal about 13 m southwest of Manaua. It puts you outside at 43.8N, 68.5W.
+L|1|8.|Return to Karenua. She sends you to Rangaua in the Great Hall.
+L|1|9.|Give the Stone of Nukurenga to «Hea Camauri the Barkeep» (quest 2). This is the third stone, so he pays.
+H2|Dungeons &amp; Maps
+TH|Dungeon	Coordinates	Boss
+TR|Dark Lair (Nukurenga, the Deep Hold)	43.7N, 68.4W	Ruatapu the Stair-Keeper (195)
+TE
+H2|Rewards
+R|Quest 10
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RI|Stone of Nukurenga (for quest 2)
+RE</Wiki>
     </Quest>
-    <Quest name="Bluespire: The First Drum" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Temenua the Elder" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195, played in roughly this order. Opens after It Does Not Stop." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">One of Bluespire's twelve quests (level 185 to 195, in roughly the listed order). Opens after It Does Not Stop. Marae Lassel is reached by the Drift Marae Lassel portal in the Drift Network hall (arrives at 39.4N 75.3W); finishing the Bluespire quests opens the first depth of the Bluespire ladder.</Wiki>
+    <Quest name="Bluespire: It Does Not Stop" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Rangaua the Elder Shaman" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 11 of 12. Kill 31 Aun on the Greenspire headland after accepting (a full headland holds 32-38)." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Rangaua the Elder Shaman»
+I|Requires|Quest 10 («Bluespire: He Used Her Name¦He Used Her Name»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea)
+H2|Overview
+P|Clear the Greenspire headland. A full headland holds about 32-38 Aun, and they come back in waves while you fight.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Rangaua the Elder Shaman» in the Great Hall, 39.1N, 75.2W, and say yes to "Clear the Greenspire headland for Rangaua?". Kills from before this do not count.
+L|1|2.|Take the Greenspire Portal and go to the **Greenspire headland**. The Aun camps run from 43.0N, 66.8W to 43.1N, 67.1W.
+L|1|3.|Kill **31 Aun** on the headland. They come back in waves while you fight; a full headland holds about 32-38 of them.
+L|1|4.|Return to Rangaua. Fewer than 31 kills and he sends you back. With 31 or more he tells you about the drum on top of the spire and sends you to Temenua.
+H2|Rewards
+R|Quest 11
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RE</Wiki>
     </Quest>
-    <Quest name="Marae Lassel hunter camps" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (western hamlet 43.5N 85.4W; Northern and Plateau camps by portal)" questGiver="Hea hunters (Southern Hamlet, Northern Hunters Camp, Plateau Hunters Camp)" repeatable="true" repeatNote="20hr" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="180" recLevel="180" timeMinutes="0.0" notes="Each hunter gives one hunt every 20 hours (hunts suit about level 180 / 225 / 275). Kills before you take the hunt do not count. Give one up with /tell &lt;hunter&gt;, abandon (still starts the 20-hour wait)." needsReview="false" server="DreamWeave">
-        <Wiki page="Marae_Lassel">Three hunter camps: Southern Hamlet hall (about level 180), Northern Hunters Camp (225), Plateau Hunters Camp (275), joined by portals beside the Greenspire Portal in Bluespire. Use a hunter to be given a hunt; each hunter hands out one hunt every 20 hours for one species of its kind, picked at random.</Wiki>
+    <Quest name="Bluespire: The First Drum" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Bluespire (Marae Lassel, 39.2N 75.3W)" questGiver="Hea Temenua the Elder" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="185" recLevel="190" timeMinutes="0.0" notes="Marae Lassel, level 185-195. Quest 12 of 12. Climb Greenspire, kill the two-form Drumspeaker (210), take The East Drum to Kanokeh. Opens the Ladder." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|185
+I|Rec. Level|190
+I|Type|Solo
+I|Starts With|«Hea Temenua the Elder»
+I|Requires|Quest 11 («Bluespire: It Does Not Stop¦It Does Not Stop»)
+I|Reward|one Full Bag of Tourmaline Salvage (Hea). Opens the Bluespire Ladder.
+H2|Overview
+P|The climb of Greenspire. Boss: Drumspeaker of Greenspire, level 210, in two forms. You hand the quest in to Kanokeh, not to Temenua.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to «Hea Temenua the Elder» in the plaza, 39.3N, 75.4W, and say yes to "Go up Greenspire and take the first drum?".
+L|1|2.|Take the Greenspire Portal and walk to the base of the spire, 42.9N, 66.9W.
+L|1|3.|Climb the ramps on the outside of the spire. Three platforms hang off the climb, on the west, north and east sides, each held by an **Aun Platform Watcher** and a few Aun. You can climb past them, but clearing them first means you fight the boss alone instead of with company.
+L|1|4.|Enter the **crown** at the top. It is a small room with one narrow doorway.
+L|1|5.|Fight the **Drumspeaker of Greenspire**. In her first form she drums and casts; she leaves no corpse. When she is hurt badly enough she changes into **Drumspeaker of Greenspire (Wounded)**, who fights with spear and shield. When she stops drumming, the Aun below stop coming back.
+L|1|6.|Loot **The East Drum** from the second form. A Hea war party appears on the headland below, once, to help you out.
+L|1|7.|Carry The East Drum to «Hea Kanokeh the Drum-Keeper» on the Watch Tower ground floor, 39.3N, 75.3W. He hangs it on his rack and pays you.
+P|Kanokeh then points you to two places: Ilo the trader in the Southern Hamlet, and the hunters' hall in the same hamlet. Both are covered under the repeatable entries. You can now enter the first depth of the Bluespire Ladder.
+H2|Dungeons &amp; Maps
+TH|Dungeon	Coordinates	Boss
+TR|Greenspire spire (outdoors + crown)	42.9N, 66.9W (base)	Drumspeaker of Greenspire (210), two forms
+TE
+H2|Rewards
+R|Quest 12
+RK|Items|
+RI|Full Bag of Tourmaline Salvage (Hea)
+RK|Unlocks|
+RI|«Bluespire Ladder: Depth 1 - First Rung¦The Bluespire Ladder, depth 1»
+RE</Wiki>
+    </Quest>
+    <Quest name="Bluespire Ladder: Overview" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (Bluespire Ladder)" questGiver="The Stair-Watchers" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="250" recLevel="330" timeMinutes="0.0" notes="Six trial dungeons, level about 250-330, cleared in order. Needs quest 12 (The First Drum). Each clear pays Toa Sigils." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|250-330 (guide range)
+I|Type|Solo, depth 3 private, depth 6 a fellowship
+I|Requires|Quest 12, The First Drum
+I|Reward|Toa Sigils, spent with Coren Ashtide in the Southern Hamlet on the eight Bluespire weapons
+H2|Overview
+P|The Ladder is six trial dungeons for about level 250-330. You must clear them in order, and the first opens only after quest 12, «Bluespire: The First Drum¦The First Drum». Each clear pays **Toa Sigils**, which Coren Ashtide in the Southern Hamlet trades for the eight Bluespire weapons.
+H2|How the Ladder works
+L|1|•|Each depth has a **Stair-Watcher** at its entrance. Talk to the watcher first: they tell you whether the stone will let you in and what is waiting below.
+L|1|•|**Depth 1 needs quest 12.** Every other depth needs the one before it cleared.
+L|1|•|**A depth counts as cleared** when you finish its goal: a hand-in for depths 1 and 2, a boss kill for depths 3-6. The keeper or watcher then names the next entrance.
+L|1|•|**You can clear a depth again 14 days later.** Once a depth is cleared, the next one stays open for good.
+L|1|•|**Depth 3 is private.** Each fellowship gets its own copy.
+L|1|•|**Depth 6 is built for a group.** The watcher says outright not to go alone.
+L|1|•|There are no map coordinates underground. Directions are given from the spot where you arrive.
+L|1|•|Starting from Bluespire, the trails run clockwise around the plateau.
+H2|The Ladder at a glance
+TH|Depth	Entrance	Coordinates	Watcher	Goal	Boss (level)
+TR|«Bluespire Ladder: Depth 1 - First Rung¦1»	First Rung Trial Stone	42.0N, 79.1W	Hea Tarawai	Bring 12 Granite Hea Trial Mark to Hea Marutea	None
+TR|«Bluespire Ladder: Depth 2 - The Sunken Assembly¦2»	Sunken Assembly Gate, just north of Redspire	42.0N, 82.7W	Hea Moanaru	Bring all 5 Spirit-Stones to Hea Waiora	Stone wardens
+TR|«Bluespire Ladder: Depth 3 - Anaunu¦3»	Anaunu Descent	40.6N, 86.6W	Hea Kopuhau	Throw 3 hasps, kill the Stonewarden	The Stonewarden of Anaunu (350)
+TR|«Bluespire Ladder: Depth 4 - The Reaching Door¦4»	The Reaching Door (waterfall)	48.8N, 72.5W	Hea Rerekai	Kill 2 wardens, then the Queen	The Hollow Queen (325)
+TR|«Bluespire Ladder: Depth 5 - The Counting Floor¦5»	The Counting Floor, SW corner of Plateau	43.2N, 82.5W	Hea Pounamu	Break the Count, kill what it releases	The Standing Count, then The Unkept (330)
+TR|«Bluespire Ladder: Depth 6 - The Sounding Deep¦6»	The Sounding Deep, Plateau East fork dam	48.4N, 76.4W	Hea Waitaha	Survive 10 waves at the drum	Aun Raketimu the Deepspeaker (345)
+TE
+H2|Notes
+L|1|•|The boss levels (350, 325, 330, 345) are above the 250-330 range the guide gives for the Ladder. Treat 250 as the lowest you should try depth 1 at, and the later depths as built for characters well into the 300s.
+L|1|•|Several Ladder bosses reflect or resist damage (depth 3 reflects part of your hits, depth 5 shields itself on a cycle). Bring protection and healing.</Wiki>
+    </Quest>
+    <Quest name="Bluespire Ladder: Depth 1 - First Rung" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (Bluespire Ladder)" questGiver="Hea Tarawai the Stair-Watcher" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="250" recLevel="330" timeMinutes="0.0" notes="Bluespire Ladder depth 1 of 6. Bring 12 Granite Hea Trial Marks (15% drop, about 80 kills) to Hea Marutea." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|250-330 (guide range)
+I|Type|Solo
+I|Starts With|«Hea Tarawai the Stair-Watcher»
+I|Starts At|First Rung Trial Stone, 42.0N, 79.1W
+I|Requires|Quest 12, The First Drum. The stone "opens only for those who have heard the First Drum."
+I|Goal|12 Granite Hea Trial Mark
+I|Reward|Toa Sigils
+H2|Overview
+L|1|1.|Enter the **First Rung Trial Stone** portal. You arrive on the lowest floor, right next to «Hea Marutea the Trial-Keeper».
+L|1|2.|Work up through the halls above. Every creature here can drop a **Granite Hea Trial Mark** (15% chance each): Virindi Executors and Keepers, Drumtaken Granite and Verdigris Golems, Olthoi Hive Guardians and Mutilators, and Aun Hivebound Hurlers. Plan on about 80 kills.
+L|1|3.|Bring **12 marks** back to Marutea and talk to her. She takes them and the first rung is cleared.
+L|1|4.|Leave by the **First Rung Trial Stone** next to Marutea. It puts you back at the entrance.
+P|Marutea sends you on to the Sunken Assembly Gate (depth 2).
+H2|Rewards
+R|Depth 1
+RK|Currency|
+RI|Toa Sigils
+RE</Wiki>
+    </Quest>
+    <Quest name="Bluespire Ladder: Depth 2 - The Sunken Assembly" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (Bluespire Ladder)" questGiver="Hea Moanaru the Stair-Watcher" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="250" recLevel="330" timeMinutes="0.0" notes="Bluespire Ladder depth 2 of 6. Collect all five Spirit-Stones from the prison ring and hand them to Hea Waiora together." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|250-330 (guide range)
+I|Type|Solo
+I|Starts With|«Hea Moanaru the Stair-Watcher»
+I|Starts At|Sunken Assembly Gate, just north of Redspire, 42.0N, 82.7W
+I|Requires|Depth 1 cleared
+I|Goal|All five Spirit-Stones
+I|Reward|Toa Sigils
+H2|Overview
+L|1|1.|Use the gate. You arrive on an upper gallery next to «Hea Waiora the Stone-Keeper» and the **Assembly Return Gate**, which is your exit.
+L|1|2.|Go down to the **ring of old prison cells** below. Each Spirit-Stone sits on the ring itself and is guarded by a stone warden. Nothing you need lies below the ring.
+TH|Stone	Where on the ring
+TR|Southbay Spirit-Stone	South end of the west side
+TR|Hollow Spirit-Stone	In a cell on the west side, where the old bunks still stand
+TR|Farbay Spirit-Stone	South end of the east side, farthest from the stair
+TR|Northbay Spirit-Stone	North end of the east side, closest to the upper galleries
+TR|Warband Spirit-Stone	The last bay on the east side, next to Northbay. An Elder keeps it.
+TE
+L|1|3.|Expect Wavebound Zefir and Wavebound Gromnie along the ring.
+L|1|4.|{WARN} **Do not hand the stones to Waiora one at a time;** she gives them back. Carry all five and talk to her. If one is missing she tells you which, and where it is.
+L|1|5.|With all five in your pack she takes them and clears the rung. The Assembly Return Gate is beside her.
+H2|Rewards
+R|Depth 2
+RK|Currency|
+RI|Toa Sigils
+RE</Wiki>
+    </Quest>
+    <Quest name="Bluespire Ladder: Depth 3 - Anaunu" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (Bluespire Ladder)" questGiver="Hea Kopuhau the Stair-Watcher" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="250" recLevel="330" timeMinutes="0.0" notes="Bluespire Ladder depth 3 of 6. Throw three hasps, open the Threestone Seal, kill The Stonewarden of Anaunu (350) in the East Hold. Private copy." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|250-330 (guide range)
+I|Type|Solo
+I|Starts With|«Hea Kopuhau the Stair-Watcher»
+I|Starts At|Anaunu Descent, 40.6N, 86.6W
+I|Requires|Depth 2 cleared
+I|Goal|Kill The Stonewarden of Anaunu (level 350)
+I|Reward|Toa Sigils
+I|Private|Yes, each fellowship gets its own copy
+H2|Overview
+P|Private: your fellowship gets its own copy of this dungeon. Anaunu is three holds cut off one foundation. You start on the **Landing**, open a sealed door with three hasps, and then pick the right hold.
+L|1|1.|Use the descent. You arrive on the Landing next to «Hea Rautira the Stonekeeper».
+L|1|2.|**Hasp 1:** on the Landing floor, about 14 yd southeast of Rautira.
+L|1|3.|Take the **Hollowed Stair**, about 20 yd east of Rautira, up to the gallery.
+L|1|4.|**Hasp 2:** on the gallery, about 27 yd south of the top of the stair.
+L|1|5.|**Hasp 3:** on the gallery, about 40 yd east of the top of the stair.
+L|1|6.|Use the **Lower Stair**, right next to where you came up, to drop back down to the Landing.
+L|1|7.|With all three hasps thrown, **The Threestone Seal** on the east side of the Landing opens. Each hasp makes a sound far off in the dark when it goes over.
+L|1|8.|Behind the seal are three stairs: **Hinge Stair, West Hold**, **Hinge Stair, East Hold**, and **The Stair Home** (the exit to the surface).
+L|1|9.|Take **Hinge Stair, East Hold**. The Stonewarden stands about 30 m ahead at the far end of the East Hold.
+L|1|10.|Kill **The Stonewarden of Anaunu** (level 350). Clearing happens on the kill.
+H3|Stonewarden tactics
+L|1|•|It has a 35% chance on each hit to deal 35 extra lightning damage, and it reflects part of the damage you do back at you. Melee fighters need lightning protection and steady healing.
+P|The Anaunu Backstair in the holds takes you back to the Landing. Leave by The Stair Home, or talk to Rautira, who sends you to the Reaching Door.
+H2|Rewards
+R|Depth 3
+RK|Currency|
+RI|Toa Sigils
+RE</Wiki>
+    </Quest>
+    <Quest name="Bluespire Ladder: Depth 4 - The Reaching Door" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (Bluespire Ladder)" questGiver="Hea Rerekai the Stair-Watcher" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="250" recLevel="330" timeMinutes="0.0" notes="Bluespire Ladder depth 4 of 6. Kill both wardens (Tohu, Rakau) in one visit, then The Hollow Queen (325). Bring acid protection." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|250-330 (guide range)
+I|Type|Solo
+I|Starts With|«Hea Rerekai the Stair-Watcher»
+I|Starts At|The Reaching Door (waterfall), 48.8N, 72.5W
+I|Requires|Depth 3 cleared
+I|Goal|Kill The Hollow Queen (level 325)
+I|Reward|Toa Sigils
+H2|Overview
+P|Watcher's warning: "Whatever stands still is struck. Keep moving." Two wardens each bar a stair. You must kill both to reach the Queen. {WARN} The warden kills reset every time you enter or leave, so do the whole depth in one visit.
+L|1|1.|Use the door. You arrive in the **yards**.
+L|1|2.|Kill **Tohu the Ground-Warden** (level 315), about 25 yd northeast of where you arrive. He raises a 1,500-point shield for 20 seconds when he appears, so wait it out or burst through it.
+L|1|3.|Take **The Grounds Stair**, about 55 yd northeast of your arrival point. It does not open while Tohu is alive. **Aun Ika-Toa the Height-Taker** (level 315) stands beside it. Each of her hits makes her attack faster, up to six times, so kill her quickly or move away.
+L|1|4.|You arrive in the **grounds**. Walk about 80 m south to **The Warren Stair**.
+L|1|5.|Kill **Rakau the Warren-Warden** (level 315), about 20 yd west of the Warren Stair. He has a 30% chance to deal 25 extra piercing damage per hit.
+L|1|6.|Take The Warren Stair down into the **warren**. It does not open while Rakau is alive. It is full of Ascendant Olthoi, Virindi, Golems and Siraluun.
+L|1|7.|Go about 100 m south-southeast, one level down, to **The Hollow Queen** (level 325).
+L|1|8.|Kill the Queen. Clearing happens on the kill. The **Exit** portal is in her room.
+H3|Hollow Queen tactics
+L|1|•|She has a 40% chance on each hit to deal 45 extra acid damage. Bring acid protection.
+L|1|•|She raises a 3,000-point shield for 25 seconds when she appears, and again when her health falls below 40%. Save your strongest attacks for after the shield drops.
+L|1|•|**Below 25% of your health she hits 60% harder.** Keep your health topped up; do not let it sit low.
+P|If you die, the wardens come back after about 3 minutes and the Queen after about 5.
+H2|Rewards
+R|Depth 4
+RK|Currency|
+RI|Toa Sigils
+RE</Wiki>
+    </Quest>
+    <Quest name="Bluespire Ladder: Depth 5 - The Counting Floor" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (Bluespire Ladder)" questGiver="Hea Pounamu the Stair-Watcher" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="250" recLevel="330" timeMinutes="0.0" notes="Bluespire Ladder depth 5 of 6. Break The Standing Count's 40-second shield cycle, then kill what it releases, The Unkept (330)." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|250-330 (guide range)
+I|Type|Solo
+I|Starts With|«Hea Pounamu the Stair-Watcher»
+I|Starts At|The Counting Floor, SW corner of Plateau (in Redspire), 43.2N, 82.5W
+I|Requires|Depth 4 cleared
+I|Goal|Kill The Unkept (level 330)
+I|Reward|Toa Sigils
+H2|Overview
+P|Watcher's warning: "Its keeper cannot be struck while it counts. Learn the count before you spend yourself."
+L|1|1.|Use the entrance. You arrive on the east side of four rings of cut stone. A **Surface** exit is right beside you.
+L|1|2.|Fight inward through the rings. Each ring has its own creatures.
+L|1|3.|In the middle, about 80 yd west of your arrival point, stands **The Standing Count** (level 330).
+L|1|4.|**The Count shields itself on a 40-second cycle.** The shield is worth a fifth of its health. It also reflects part of the damage you do. Watch the cycle; hit it hard right after a shield breaks or runs out, and ease off while a fresh one is up.
+L|1|5.|When the Count dies, **The Unkept** (level 330) appears. Kill it to clear the rung.
+L|1|6.|A second **Surface** exit is about 40 yd south of the centre.
+H3|The Unkept tactics
+L|1|•|Each of its hits makes it attack faster, up to eight times. Do not trade hits for long.
+L|1|•|It has a 25% chance to imperil you, so you take 20% more damage for 15 seconds.
+L|1|•|**Below 20% of your health it hits 40% harder.** Heal early.
+H2|Rewards
+R|Depth 5
+RK|Currency|
+RI|Toa Sigils
+RE</Wiki>
+    </Quest>
+    <Quest name="Bluespire Ladder: Depth 6 - The Sounding Deep" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (Bluespire Ladder)" questGiver="Hea Waitaha the Stair-Watcher" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="true" aceRequired="false" hasOptionalQb="false" minLevel="250" recLevel="330" timeMinutes="0.0" notes="Bluespire Ladder depth 6 of 6. Group dungeon: survive 10 waves at the drum, kill Aun Raketimu the Deepspeaker (345) in wave 10." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|250-330 (guide range)
+I|Type|Fellowship
+I|Starts With|«Hea Waitaha the Stair-Watcher»
+I|Starts At|The Sounding Deep, a hole in the hillside, Plateau East fork dam, 48.4N, 76.4W
+I|Requires|Depth 5 cleared
+I|Goal|Kill Aun Raketimu the Deepspeaker (level 345)
+I|Reward|Toa Sigils
+H2|Overview
+P|Watcher's warning: "The Sounding Deep was not made to be survived alone. Bring others, or do not go." The watcher stands outside at the mouth.
+L|1|1.|Bring a fellowship. Use the entrance.
+L|1|2.|**The Sounding Drum** stands about 23 yd northeast of where you arrive. Get everyone ready before anyone touches it.
+L|1|3.|Use the drum. It calls **10 waves** of Sunken Aun, one after another:
+TH|Wave	What comes
+TR|1	8 Sunken Aun Runners
+TR|2	5 Runners, 3 Spears
+TR|3	4 Spears, 3 Warriors, 1 Drumhand
+TR|4	3 Spears, 4 Warriors, 1 Drumhand
+TR|5	5 Warriors, 3 Drumhands
+TR|6	2 Runners, 2 Spears, 2 Warriors, 2 Drumhands
+TR|7	3 Spears, 3 Warriors, 2 Drumhands
+TR|8	4 Warriors, 4 Drumhands
+TR|9	8 Drumhands
+TR|10	Aun Raketimu the Deepspeaker and Aun Taiaha the Drumbreaker, both level 345
+TE
+L|1|4.|Waves get heavier: Runners first, then Spears and Warriors, then Drumhands. {TIP} Kill Drumhands first whenever they appear.
+L|1|5.|In wave 10, kill **Aun Raketimu the Deepspeaker**. When he dies, the drum below Bluespire stops, and the Ladder is complete.
+L|1|6.|Leave by **The Way Up**, about 50 yd northeast of your arrival point. It puts you back outside the entrance.
+H2|Rewards
+R|Depth 6
+RK|Currency|
+RI|Toa Sigils
+RE</Wiki>
+    </Quest>
+    <Quest name="Marae Lassel hunter camps" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (western hamlet 43.5N 85.4W; Northern and Plateau camps by portal)" questGiver="Hea hunters (Southern Hamlet, Northern Hunters Camp, Plateau Hunters Camp)" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="180" recLevel="180" timeMinutes="0.0" notes="Daily kill tasks, one species per hunter. Each hunter gives one hunt every 20 hours (about level 180 / 225 / 275). Kills before you accept do not count. Give up with /tell &lt;hunter&gt;, abandon (still starts the 20-hour wait)." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Level|None, but camps suit 180 / 225 / 275
+I|Type|Solo
+I|Starts With|Any Hea hunter
+I|Repeat|20 Hours, per hunter
+I|Requires|Nothing (none of this needs the Bluespire quests)
+H2|Overview
+P|Three camps of Hea hunters hand out daily kill tasks. Each hunter specialises in one kind of creature. All hunters are named "Hea &lt;name&gt; the &lt;creature&gt; Hunter". The travel portals at the north edge of Bluespire, 39.7N, 75.4W, take you to each camp. You can start any of this the day you arrive, as long as you can survive the creatures.
+H2|Walkthrough &amp; Notes
+TH|Camp	Rec. level	Coordinates	Hunters
+TR|Southern Hamlet, in the hall	180	43.5N, 85.4W	Wairena (Aun), Tarekeh (Carenzi), Korenuad (Golem), Teruana (Gromnie), Mereana (Olthoi), Tuhiraki (Siberite), Raukawe (Siraluun), Talurea (Ursuin), Aroheka (Zefir)
+TR|Northern Hunters' Camp	225	53.5N, 79.8W	Tamaneru (Aun), Marenua (Carenzi), Hineroa (Golem), Pukerua (Gromnie), Ngarekau (Mattekar), Hakerea (Olthoi), Zanuah (Siberite), Kahureka (Siraluun), Narekua (Ursuin), Orewhiti (Zefir)
+TR|Plateau Hunters' Camp	275	45.1N, 75.1W	Kurelan (Carenzi), Koruani (Golem), Weneria (Gromnie), Varenkeh (Olthoi), Taraneki (Siraluun), Tamarau (Ursuin), Ruatane (Virindi), Rukenua (Zefir)
+TE
+L|1|1.|Talk to a hunter. They pick one species at random from their kind and tell you how many to kill, usually 50 (20 for some tougher creatures).
+L|1|2.|Kill them anywhere on the island. {WARN} Kills made before you accept do not count.
+L|1|3.|Talk to the hunter again to see your count, or to claim the reward when you are done.
+L|1|4.|Each hunter gives one hunt every **20 hours**. Every hunter has their own timer, so you can run several hunts at once.
+L|1|5.|To give up a hunt: ⸨/tell Hea Wairena the Aun Hunter, abandon⸩ (use your hunter's full name). Giving up still starts the 20-hour wait.
+L|1|•|{TIP} The Southern Hamlet hall is the lowest level (about 180) and the Plateau camp the highest (about 275). Hop between camps with the portals at the camps themselves.</Wiki>
+    </Quest>
+    <Quest name="Marae Lassel treasure maps" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Marae Lassel (anywhere)" questGiver="Any creature on the island (drops a Treasure Map)" repeatable="true" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0.0" notes="Treasure Maps drop from any creature on the island and earn Marae Lassel Doubloons. 3 uses to dig. /rrtm moves a site to you once per map." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Type|Solo or group
+I|Starts With|A Treasure Map from any creature on the island
+I|Requires|Nothing (none of this needs the Bluespire quests)
+I|Reward|Marae Lassel Doubloons
+H2|Overview
+P|Any creature on the island can drop a **Treasure Map**. Maps are how you earn **Marae Lassel Doubloons**, which you spend with Tegao Wavecounter and Ilo Farhollow in the Southern Hamlet.
+H2|Walkthrough &amp; Notes
+L|1|1.|Use the map. It shows you the direction of a buried site.
+L|1|2.|Walk to the site, stand on it and use the map again to dig. It takes three uses on the spot.
+L|1|3.|Digging can start a fight. Creatures that come out of a dig show as white dots on your radar.
+L|1|4.|Maps stay within your level band.
+L|1|5.|{TIP} **Site too far away?** Type ⸨/rrtm⸩ to move the site to where you stand. It works once per map, within 1,000 m, outdoors only, and once an hour.
+H3|Aun Relaria the Unburied
+P|**Aun Relaria the Unburied** (level 240) sleeps under the sand and can be woken by digging. She drops the **Relic of the Unburied**, which you use to claim one class ability point. It works once per character. She also gives the **Tally of the Unburied**, which gains a mark for every treasure map you finish; at 100 marks it gives you a reward.
+H3|Siraluun plumes for Tepano's crest
+P|The plumes for «Marae Lassel: Tepano's crest» come from "kept" Siraluun, which only appear at the end of a treasure map. Keep digging until you have all eight.
+H3|Where to spend Doubloons
+TH|Trader	Sells	Pays with
+TR|Tegao Wavecounter	Everyday goods	Marae Lassel Doubloons
+TR|Ilo Farhollow, in the hall	Ward-stones, upgrade stones, an eternal charge and kit, and an Epic Defender stone (120 Doubloons)	Marae Lassel Doubloons
+TR|Coren Ashtide, by the lifestone	The eight Bluespire weapons	Toa Sigils (from the Ladder)
+TE
+P|None of them buy anything from you.</Wiki>
+    </Quest>
+    <Quest name="Marae Lassel: Tepano's crest" link="https://wiki.acdreamweave.com/index.php/Marae_Lassel" startTown="Southern Hamlet, outside the hall, 43.4N, 85.4W" questGiver="Tepano Featherbound" repeatable="false" repeatNote="" possibleQb="0" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0" recLevel="0" timeMinutes="0.0" notes="Bring one plume from each of the eight Siraluun kinds. Pick Strength, Coordination or Focus by tell. Once per character." needsReview="false" server="DreamWeave">
+        <Wiki page="Marae_Lassel">I|Type|Solo
+I|Starts With|«Tepano Featherbound»
+I|Starts At|Outside the hall in the Southern Hamlet, 43.4N, 85.4W
+I|Requires|Nothing
+I|Reward|One Siraluun crest of your choice (once per character)
+H2|Overview
+P|A collection quest. You need one plume from each of the eight Siraluun kinds, which only drop from "kept" Siraluun at the end of a treasure map.
+H2|Walkthrough &amp; Notes
+L|1|1.|Talk to Tepano. He wants **one plume from each of the eight Siraluun kinds**: Badlands, Kithless, Littoral, Marsh, Strand, Tidal, Timber and Untamed.
+L|1|2.|The plumes come from "kept" Siraluun, which **only appear at the end of a treasure map**. Keep digging until you have all eight. See «Marae Lassel treasure maps».
+L|1|3.|Choose your crest with a tell, one word only:
+TH|Tell	Crest
+TR|/tell Tepano Featherbound, Strength	Siraluun Crest of the Set Shoulder
+TR|/tell Tepano Featherbound, Coordination	Siraluun Crest of the Sure Hand
+TR|/tell Tepano Featherbound, Focus	Siraluun Crest of the Still Mind
+TE
+L|1|4.|Hand Tepano any one plume. He takes all eight at once and gives you the crest. He takes nothing until all eight are in your pack.
+H2|Rewards
+R|Tepano's crest
+RK|Items|
+RI|Siraluun Crest of the Set Shoulder, Sure Hand or Still Mind (your choice)
+RE</Wiki>
+    </Quest>
+    <Quest name="Unbidden Doors" link="" startTown="" questGiver="" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="6" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+        <Flag>yaraqunbiddendoor</Flag>
+        <Flag>holtburgunbiddendoor</Flag>
+        <Flag>shoushiunbiddendoor</Flag>
+        <Flag>shoushidrifttrophy</Flag>
+        <Flag>sanamarunbiddendoor</Flag>
+        <Flag>sanamardrifttrophy</Flag>
+        <Wiki>I|Level|Any
+I|Type|Solo
+I|Repeat|20 Hours
+I|QB|6
+H2|Overview
+P|
+
+H2|Walkthrough &amp; Notes
+L|1|1.|
+
+H2|Dungeons &amp; Maps
+P|
+
+H2|Rewards
+R|
+RE
+
+H2|Dialog
+P|
+
+H2|QB Stamps
+L|1|•|⟦yaraqunbiddendoor⟧
+L|1|•|⟦holtburgunbiddendoor⟧
+L|1|•|⟦shoushiunbiddendoor⟧
+L|1|•|⟦shoushidrifttrophy⟧
+L|1|•|⟦sanamarunbiddendoor⟧
+L|1|•|⟦sanamardrifttrophy⟧</Wiki>
     </Quest>
 </QuestDatabase>

@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "0f7873f8ee8a8b30",
-   "label": "ACGodot b808",
+   "stamp": "eb8c0a494bc12cb8",
+   "label": "ACGodot b820",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7c91b7c0efc4",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "b0151186aa20",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "ca6c6ca02e24",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "133c42cabf36",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "546e0301c3c3",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "225bd5c0f44e",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "766f28f44e46",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "28cac6cdd424",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "4ecd1b68a91d",
+    "data/ilt_levels.json": "e1fdd3568e67",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -44,7 +44,7 @@
     "fonts/.gdignore": "adc83b19e793",
     "fonts/NotoSans-Regular.ttf": "debc503ee0f2",
     "fonts/OFL.txt": "af866b5e7451",
-    "plugins/lib/ACGodot.DecalShim.dll": "42de357bccd6",
+    "plugins/lib/ACGodot.DecalShim.dll": "49824e545421",
     "plugins/plugins.json": "ea83b9bc2ec0",
     "project.godot": "43cc93b7ea4d",
     "scenes/Main.tscn": "f2133865b8be",
@@ -84,17 +84,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "13765d2895049bd6",
-   "label": "ACGodot b808",
+   "stamp": "e639c9ffc46f8565",
+   "label": "ACGodot b820",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7c91b7c0efc4",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "b0151186aa20",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "ca6c6ca02e24",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "133c42cabf36",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "546e0301c3c3",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "225bd5c0f44e",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "766f28f44e46",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "28cac6cdd424",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -120,7 +120,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "4ecd1b68a91d",
+    "data/ilt_levels.json": "e1fdd3568e67",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/locations.xml": "1220cbf562b1",
@@ -131,13 +131,13 @@
     "fonts/NotoSans-Regular.ttf": "debc503ee0f2",
     "fonts/OFL.txt": "af866b5e7451",
     "plugins/.gdignore": "adc83b19e793",
-    "plugins/MelksQB/MelksQB.dll": "199ebb117cf0",
-    "plugins/MelksQB/QuestDatabase.xml": "22e26b512389",
+    "plugins/MelksQB/MelksQB.dll": "4102202d61cb",
+    "plugins/MelksQB/QuestDatabase.xml": "a8265677073b",
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "43d6172a5e07",
-    "plugins/lib/ACGodot.DecalShim.dll": "42de357bccd6",
+    "plugins/MelksTank/MelksTank.dll": "cd5626931150",
+    "plugins/lib/ACGodot.DecalShim.dll": "49824e545421",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "82566e309e21",
     "scenes/Main.tscn": "f2133865b8be",
@@ -195,7 +195,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "0728b9a5139a",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "8f3a35c51b28",
+    "src/BuildInfo.cs": "b77c3df59ad5",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -211,7 +211,7 @@
     "src/Combat/LevelTable.cs.uid": "b44c7fcae02e",
     "src/Combat/Rules.cs": "80b46a84782b",
     "src/Combat/Rules.cs.uid": "d9e94f8652a5",
-    "src/Combat/Windows.cs": "dae300e1ab11",
+    "src/Combat/Windows.cs": "af091337b5ae",
     "src/Combat/Windows.cs.uid": "38dee2173648",
     "src/Creatures/CameraFeel.cs": "c5ed35c672ed",
     "src/Creatures/CreatureAssets.cs": "62b8171b696d",
@@ -241,7 +241,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "f3a64441ce53",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "d59d875c2483",
+    "src/Main.cs": "c09c989dd4b4",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -343,22 +343,22 @@
     "src/UI/ChatColors.cs.uid": "4d71b9fd3870",
     "src/UI/ChatWindow.cs": "abc35863ae38",
     "src/UI/ChatWindow.cs.uid": "46df24037749",
-    "src/UI/ConfirmWindow.cs": "57bcd2b30e3b",
+    "src/UI/ConfirmWindow.cs": "65156af9737f",
     "src/UI/ConfirmWindow.cs.uid": "d9ea3adfdf23",
     "src/UI/ControlBar.cs": "8347807ba4fc",
     "src/UI/ControlBar.cs.uid": "7de1c7fe959c",
     "src/UI/CtrlDrag.cs": "916bcaf8830f",
     "src/UI/DragPic.cs": "0c505e310633",
-    "src/UI/ExamineDump.cs": "b007cf94c91c",
-    "src/UI/ExaminePanel.cs": "445a505ddf42",
+    "src/UI/ExamineDump.cs": "c9c5f51e9d59",
+    "src/UI/ExaminePanel.cs": "d438aac7b5f5",
     "src/UI/ExaminePanel.cs.uid": "83de514a09a1",
     "src/UI/FpsCounter.cs": "d9c4b5f4764f",
     "src/UI/FpsCounter.cs.uid": "57cded02d369",
     "src/UI/HouseWindow.cs": "3e33bd5cae77",
     "src/UI/HouseWindow.cs.uid": "78d4c1c460f1",
-    "src/UI/ImGuiLayer.cs": "2e2a72eae22f",
+    "src/UI/ImGuiLayer.cs": "90296371a118",
     "src/UI/ImGuiLayer.cs.uid": "b8b21d9f8bc4",
-    "src/UI/ItemCard.cs": "fa5f4d6feb05",
+    "src/UI/ItemCard.cs": "d0e6fbcfc7e0",
     "src/UI/KeyboardWindow.cs": "764b9a78040e",
     "src/UI/KeyboardWindow.cs.uid": "15d03ecbb224",
     "src/UI/Modern/CutPanel.cs": "4c457e5d67ec",
@@ -374,7 +374,7 @@
     "src/UI/Modern/ModernHud.Drawers.cs": "74eeb3dae500",
     "src/UI/Modern/ModernHud.Drawers.cs.uid": "12375b7a850e",
     "src/UI/Modern/ModernHud.OrbChain.cs": "826b530aea43",
-    "src/UI/Modern/ModernHud.Pages.cs": "a6203d97410b",
+    "src/UI/Modern/ModernHud.Pages.cs": "2dfa91805385",
     "src/UI/Modern/ModernHud.Pages.cs.uid": "1fe002b8a687",
     "src/UI/Modern/ModernHud.Tools.cs": "408bfedc6fb2",
     "src/UI/Modern/ModernHud.Tools.cs.uid": "aeb5efec4392",
@@ -387,7 +387,7 @@
     "src/UI/Modern/ModernTheme.cs": "8bc7503e5a94",
     "src/UI/Modern/ModernTheme.cs.uid": "a7fe7f67558e",
     "src/UI/Modern/StaticUi.cs": "a70030bc4085",
-    "src/UI/Modern/Widgets.cs": "ba5296de1052",
+    "src/UI/Modern/Widgets.cs": "e31edb998b7a",
     "src/UI/Modern/Widgets.cs.uid": "ee83ecf4ab0f",
     "src/UI/NameTags.cs": "7ea4ce6138d8",
     "src/UI/NameTags.cs.uid": "37732c872acc",
@@ -432,7 +432,7 @@
     "src/UI/TradeWindow.cs.uid": "266590061270",
     "src/UI/UiExport.cs": "64d2a78698b7",
     "src/UI/UiExport.cs.uid": "fa65e1069a5b",
-    "src/UI/VendorWindow.cs": "333fbcbd62cc",
+    "src/UI/VendorWindow.cs": "9e68b5b242b7",
     "src/UI/VendorWindow.cs.uid": "502e9bdaa846",
     "src/UI/Video.cs": "4ff10c85e05b",
     "src/UI/Video.cs.uid": "c953ed1bfaaf",
@@ -866,11 +866,11 @@
   "melksqb-acgodot": {
    "path": "MelksQB-ACGodot.zip",
    "top": "MelksQB",
-   "stamp": "2b58ed1ac08cca97",
-   "label": "MelksQB b62",
+   "stamp": "a5fbcb36b4a3ebb5",
+   "label": "MelksQB b64",
    "files": {
-    "MelksQB.dll": "199ebb117cf0",
-    "QuestDatabase.xml": "22e26b512389",
+    "MelksQB.dll": "4102202d61cb",
+    "QuestDatabase.xml": "a8265677073b",
     "README.md": "8984f8b594f1",
     "Travel/locations.xml": "1220cbf562b1",
     "Travel/sea.bin": "62b393247c31",
@@ -880,11 +880,11 @@
   "melksqb-retail": {
    "path": "MelksQB-Retail.zip",
    "top": "MelksQB",
-   "stamp": "2c81c9a447ba306d",
-   "label": "MelksQB b62",
+   "stamp": "68b4ce518f431520",
+   "label": "MelksQB b64",
    "files": {
     "MelksQuestTracker.dll": "da9c77802c3f",
-    "MelksQuestTrackerCore.dll": "b50644857096",
+    "MelksQuestTrackerCore.dll": "c9f7ab10badd",
     "QuestDatabase.xml": "22e26b512389",
     "README.md": "c669bebae7b0",
     "Travel/locations.xml": "1220cbf562b1",
@@ -895,21 +895,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "0eba18527d0a0e40",
-   "label": "MelkTank b915",
+   "stamp": "04972b18922f7667",
+   "label": "MelkTank b944",
    "files": {
-    "MelksTank.dll": "43d6172a5e07",
+    "MelksTank.dll": "cd5626931150",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "556d49fc5b13c2ef",
-   "label": "MelkTank b915",
+   "stamp": "0f424380549ab1c2",
+   "label": "MelkTank b944",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "e1a107872b69",
+    "MelkTankCore.dll": "c52eea730d5b",
     "README.md": "802e794c3db5"
    }
   },
@@ -1876,7 +1876,7 @@
    "plugin": "melksqb",
    "dest": "MQT_NewFlags.xml",
    "mode": "merge",
-   "sha": "f8c84a3b2832"
+   "sha": "693227cd765d"
   },
   "MQT_PortalBots.xml": {
    "path": "Updated Settings Files/MQT_PortalBots.xml",
@@ -1890,21 +1890,21 @@
    "plugin": "melksqb",
    "dest": "MQT_Travel.xml",
    "mode": "merge",
-   "sha": "c8f86ba02f4a"
+   "sha": "152655a35da5"
   },
   "MelkTank_Locations.xml": {
    "path": "Updated Settings Files/MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Settings/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "4b30ddd5bab3"
+   "sha": "a3648176fa66"
   },
   "MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Settings/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "f7c38011840b"
+   "sha": "19505e5673d1"
   },
   "MelkTank_Monsters.xml": {
    "path": "Updated Settings Files/MelkTank_Monsters.xml",
@@ -1946,14 +1946,14 @@
    "plugin": "melksqb",
    "dest": "Travel/MelksQB Travel.mtnav",
    "mode": "whole",
-   "sha": "3c070ee1b9ed"
+   "sha": "d9536b29e06f"
   },
   "QuestDatabase.xml": {
    "path": "Updated Settings Files/QuestDatabase.xml",
    "plugin": "melksqb",
    "dest": "QuestDatabase.xml",
    "mode": "merge",
-   "sha": "22e26b512389"
+   "sha": "a8265677073b"
   },
   "locations.xml": {
    "path": "Updated Settings Files/locations.xml",
@@ -2338,6 +2338,31 @@
     "The Colosseum's arena doors ('Arena 1' up to 'Arena 18', any 'Arena' and a number) are now used from 1.5 m, running right up to the door, instead of from 3 m away.",
     "The use log now says how far you were from a thing, its box and the server's use radius when asking the server to use it, to help track down doors and portals the server refuses.",
     "MelkTank: buff timers carry over a hot reload, so it doesn't rebuff everything each time."
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "builds": {
+    "ACGodot": 820,
+    "MelkTank": 944,
+    "MelksQB": 64
+   },
+   "title": "Mana siphon, richer hover tips, patrol down pits, Marae Lassel quests",
+   "added": [
+    "MelkTank: 'Mana siphon' (Items > top up gear mana). It loots unflagged gear holding more than a set amount of mana (1000 to start with) and drains it into an empty mana stone, keeps your stones full, and tops up worn gear from a charged stone when it falls below the percentage you set.",
+    "MelkTank Patrol: 'Jump down pits when there's nothing left to walk on this level' (Nav > Patrol options, with a depth limit). For dungeons that start you on a ledge: once every room on the level has been seen it walks to the edge of a pit and does a small jump down, into an area that has rooms of its own to walk (not a closed pit-trap pocket). It only goes down.",
+    "MelkTank: a monster row can have a 'level' condition (for example 'low level: streak only').",
+    "MelkTank Mule: it isn't summoned in vendor areas (the Marketplace 016C and 01F5, Town Network 0007, Drift Network - a list you can add to or take from), and a 'Keep it out even with no pet summoned' option.",
+    "Hover tips: the mana stored in a mana stone, the mana on worn and equipped items, the uses left on lockpicks, healing kits and pets, and a pet's requirements in green when met and red when not. A cloak's set shows as its weave (for example 'Weave of Mana Conversion I'). The game's second hover tip is now only shown when Display 3D Tooltips is on.",
+    "Item ID panel: the raw-data section now also lists what the dump has that the panel didn't show (names and ids for spells, the client's own working-out of tier, protections and notes).",
+    "MelkTank Travel: a 'Not here' button when a portal step isn't there any more, and it is noticed automatically too - the step is marked unusable and the route goes another way.",
+    "A /where chat command: your cell, position in the landblock and height.",
+    "MelksQB (DreamWeave): the Marae Lassel guide is in the quest list - all 12 Bluespire quests with full walkthroughs and which ones chain, the six Bluespire Ladder depths, hunter camps, treasure maps and Tepano's crest."
+   ],
+   "fixed": [
+    "MelkTank: a second flashing arrow no longer shows during a MelksQB travel route.",
+    "MelkTank Pets: no more repeated 'no Encapsulated Spirit' messages while a pet essence is recharging.",
+    "An item whose ID panel stayed empty now writes why to the warnings log instead of nothing."
    ]
   }
  ]
