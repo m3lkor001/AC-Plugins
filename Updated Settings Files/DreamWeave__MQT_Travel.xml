@@ -31,7 +31,7 @@
   <portal n="Mosswart Camp" a="-100.64167,8.74167" al="35330" e="-27.5,70.5" min="10" c="8A0201CE" t="639330220385974042" />
   <portal n="Mite Maze" a="-100.68333,8.61667" al="35330" e="41,56.9" min="30" c="8A0201B6" t="639330220393521135" />
   <portal n="Banderling Camp" a="-100.51673,8.6164" al="35330" e="43.6,24.9" min="35" c="8A0201A4" t="639330220400301980" />
-  <portal n="Colier" a="-100.51663,8.78329" al="35330" e="57,37.6" min="15" c="8A0201D1" t="639333957310811050" />
+  <portal n="Colier" a="-100.51663,8.78329" al="35330" e="57.13797,37.65623" min="15" c="8A0201D1" in="-" t="639335372149375595" />
   <portal n="Folthid Estate" a="-100.68333,8.78333" al="35330" e="-8.8,53.5" min="10" c="8A0201E3" t="639330220416407224" />
   <portal n="Halls of Helm" a="-100.55833,8.825" al="35330" e="18.6,1.7" min="15" c="8A0201E6" t="639333202209739248" />
   <portal n="Haunted Mansion" a="-100.64163,8.57496" al="35330" e="5.9,43.6" min="30" c="8A0201A1" t="639334006657694708" />
@@ -208,10 +208,8 @@
   <portal n="North Gemm" a="17.25708,15.9675" e="16.2,14.6" t="639333017597622440" />
   <portal n="Surface" a="67.60833,-101.06667" al="468" e="17.7,15.9" c="01D40100" t="639333017719083418" />
   <portal n="Surface" a="67.44167,-100.9" al="468" e="17.7,15.9" c="01D40123" t="639333017733926382" />
-  <portal n="Proving Grounds (Speed)" a="93.69583,-100.74583" al="501" min="50" c="01F5015C" t="639333070233075142" />
-  <portal n="Proving Grounds (Attack)" a="93.71667,-100.74583" al="501" c="01F5015C" t="639333070240811383" />
-  <portal n="Proving Grounds (Wave)" a="93.71667,-100.6375" al="501" c="01F50173" t="639333070247453031" />
-  <portal n="Proving Grounds (Defense)" a="93.69583,-100.6375" al="501" c="01F50173" t="639333070255959997" />
+  <portal n="Sea Temple Catacombs" a="71.45303,-100.98142" al="473" min="1" max="20" c="01D90114" t="639335184697266066" />
+  <portal n="Surface" a="71.43976,-101.16338" al="473" e="-21.2,-2" c="01D90100" t="639335184694663185" />
   <portal n="Central Courtyard" a="-98.91667,10.34167" al="35844" e="-98.975,10.25833" el="35844" c="8C040273" t="639333285282002384" />
   <portal n="Outer Courtyard" a="-99,10.425" al="35844" e="-99.3375,10.54583" el="35844" c="8C040331" t="639333287747455227" />
   <portal n="Exit to Yaraq" a="-99.37298,10.711" al="35844" e="-21.5,-1.8" c="8C040169" t="639333287743882228" />
@@ -302,8 +300,20 @@
   <portal n="House Portal" a="-91.82095,12.62611" c="8F0C0152" t="639335114524270963" />
   <portal n="Portal to Town Network" a="-92.05885,12.64204" t="639335114547012442" />
   <portal n="The Marketplace of Dereth" a="-92.05885,12.67458" t="639335114554685257" />
-  <portal n="The Marketplace of Dereth" a="-96.76659,-101.59113" al="7" c="00070165" t="639335116483915282" />
+  <portal n="Proving Grounds (Speed)" a="93.69583,-100.74583" al="501" min="50" c="01F5015C" si="v1" t="639335178852856560" />
   <portal n="Thread Exit" a="21.93491,-99.42519" al="923" c="039B0174" t="639335153427432874" />
+  <portal n="Thread Exit" a="21.75717,-99.17526" al="923" c="039B015E" t="639335168206720374" />
+  <portal n="Proving Grounds (Attack)" a="93.71667,-100.74583" al="501" c="01F5015C" si="v1" t="639335178859583119" />
+  <portal n="Proving Grounds (Wave)" a="93.71667,-100.6375" al="501" c="01F50173" si="v1" t="639335178868055982" />
+  <portal n="Proving Grounds (Defense)" a="93.69583,-100.6375" al="501" c="01F50173" si="v1" t="639335178874780777" />
+  <portal n="Gateway" a="93.84775,-100.97846" al="501" c="01F501BE" si="v1" t="639335214668821010" />
+  <portal n="Surface" a="17.84167,-101.61667" al="150" e="97.3,-48" c="00960323" t="639335214923762186" />
+  <portal n="Surface" a="17.925,-101.575" al="150" e="97.3,-48" c="00960326" t="639335214926808067" />
+  <portal n="Surface" a="17.88333,-101.65833" al="150" e="97.3,-48" c="00960100" t="639335218329806312" />
+  <portal n="Portal to Town Network" a="95.71491,-56.80525" t="639335226570199257" />
+  <portal n="Destroyed Uziz Portal" a="-60.57335,-88.09413" e="-24.8,28.3" t="639335227418029266" />
+  <portal n="Colossus Foundry Portal" a="-59.99139,-87.92048" c="11340149" t="639335227488353790" />
+  <portal n="Portal to Town Network" a="-59.7936,-87.90936" t="639335227539221352" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
@@ -318,6 +328,7 @@
   <gone k="Underway@-1.9649,-101.02538" t="639335099337818730" />
   <gone k="Karlun's Hall Exit@-76.14167,-101.86667" t="639335099337819099" />
   <gone k="Surface@21.93491,-99.42519" t="639335153429313964" />
+  <gone k="Surface@21.75717,-99.17526" t="639335168208647336" />
   <point n="Emissary of Asheron" ty="NPC" c="69.58,17.56" auto="1" />
   <point n="Yi Yo-Jin" ty="NPC" c="69.53,17.61" auto="1" />
   <point n="Loom" ty="NPC" c="69.53,17.64" auto="1" />
@@ -354,6 +365,26 @@
   <point n="Dunjungai's Vault" ty="Vendor" c="-91.95,12.66" auto="1" />
   <point n="Darshma's Vault" ty="Vendor" c="-91.97,12.65" auto="1" />
   <point n="Lifestone Tours Inc's Vault" ty="Vendor" c="-91.98,12.67" auto="1" />
+  <point n="Scrivener of Void Magic" ty="Vendor" c="-21.47,-1.33" auto="1" />
+  <point n="Apprentice Scrivener of Item and War Magic" ty="Vendor" c="-21.49,-1.33" auto="1" />
+  <point n="Apprentice Scrivener of Life Magic" ty="Vendor" c="-21.46,-1.3" auto="1" />
+  <point n="Apprentice Scrivener of Creature Magic" ty="Vendor" c="-21.5,-1.34" auto="1" />
+  <point n="Fishing Hole" ty="NPC" c="-21.88,-2.34" auto="1" />
+  <point n="Tackle Master" ty="NPC" c="-22.02,-2.17" auto="1" />
+  <point n="Town Crier" ty="NPC" c="-21,-1.8" auto="1" />
+  <point n="Raymond" ty="NPC" c="95.7,-56.55" auto="1" />
+  <point n="Ivory Crafter" ty="NPC" c="-60.01,-88.07" auto="1" />
+  <point n="Leather Crafter" ty="NPC" c="-60.13,-87.99" auto="1" />
+  <point n="Watcher of the Dead" ty="NPC" c="-60.09,-88.1" auto="1" />
+  <point n="Grand Master Scrivener of War Magic" ty="Vendor" c="-59.93,-88.19" auto="1" />
+  <point n="Grand Master Scrivener of Creature Magic" ty="Vendor" c="-59.91,-88.18" auto="1" />
+  <point n="Emissary of Asheron" ty="NPC" c="-59.97,-87.98" auto="1" />
+  <point n="Scribe Muhiza bint Murqidh " ty="Vendor" c="-60.02,-87.77" auto="1" />
+  <point n="Grand Master Scrivener of Item Magic" ty="Vendor" c="-59.92,-88.21" auto="1" />
+  <point n="Grand Master Scrivener of Void Magic" ty="Vendor" c="-59.9,-88.22" auto="1" />
+  <point n="Grand Master Scrivener of Life Magic" ty="Vendor" c="-59.87,-88.23" auto="1" />
+  <point n="Agent of the Arcanum" ty="NPC" c="-59.78,-87.79" auto="1" />
+  <point n="Ennio di Cinghalle" ty="NPC" c="-59.56,-87.69" auto="1" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
   <char key="DreamWeave-Melka Summoner">
@@ -367,7 +398,7 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="-30.41333,94.68579" in="-" t="639335120469382840" />
+    <start k="spell" n="Portal Recall" e="17.88333,-101.65833" el="150" in="-" t="639335219942529163" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="-21.51417,-1.81708" t="639333503025032194" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />

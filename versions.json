@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "d86ed5c0b7de6281",
-   "label": "ACGodot b856",
+   "stamp": "7339831185fe8475",
+   "label": "ACGodot b859",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "6db65c9fe606",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "69b422a7c83e",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "e0f29939839a",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "164856e61305",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "0af7db9f6054",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "58483f280af2",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "ed400185e555",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "1d993f8d7dcf",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "5cbfca168b64",
+    "data/ilt_levels.json": "f87cc9dfeb03",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "5c85c1ec46f40181",
-   "label": "ACGodot b856",
+   "stamp": "4e549c7520ae19cd",
+   "label": "ACGodot b859",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "6db65c9fe606",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "69b422a7c83e",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "e0f29939839a",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "164856e61305",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "0af7db9f6054",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "58483f280af2",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "ed400185e555",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "1d993f8d7dcf",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "5cbfca168b64",
+    "data/ilt_levels.json": "f87cc9dfeb03",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -133,13 +133,13 @@
     "fonts/NotoSans-Regular.ttf": "debc503ee0f2",
     "fonts/OFL.txt": "af866b5e7451",
     "plugins/.gdignore": "adc83b19e793",
-    "plugins/MelksQB/MelksQB.dll": "6a599d52f010",
+    "plugins/MelksQB/MelksQB.dll": "c141e34be022",
     "plugins/MelksQB/QuestDatabase.xml": "a8265677073b",
     "plugins/MelksQB/Travel/ace_portals.xml": "ffda5dbb746e",
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "7d95d71946d9",
+    "plugins/MelksTank/MelksTank.dll": "cb23e4e0364c",
     "plugins/lib/ACGodot.DecalShim.dll": "049ce5994374",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -198,11 +198,11 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "ed0888256341",
+    "src/BuildInfo.cs": "ffd69b5f252b",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
-    "src/Combat/Character.cs": "79b234ae7cab",
+    "src/Combat/Character.cs": "a8090775426c",
     "src/Combat/Character.cs.uid": "dc0b0492ca8b",
     "src/Combat/CombatHud.cs": "5194e4e7a0fa",
     "src/Combat/CombatHud.cs.uid": "d51d63ac059c",
@@ -219,7 +219,7 @@
     "src/Creatures/CameraFeel.cs": "c5ed35c672ed",
     "src/Creatures/CreatureAssets.cs": "d2ea8d3aa9c7",
     "src/Creatures/CreatureAssets.cs.uid": "75ef6ac8c645",
-    "src/Creatures/Player.cs": "7198d4bbe7f0",
+    "src/Creatures/Player.cs": "0e312f0ef371",
     "src/Creatures/Player.cs.uid": "d9996ce1b8d7",
     "src/Creatures/SpawnData.cs": "54f67483d764",
     "src/Creatures/SpawnData.cs.uid": "6ce637b15833",
@@ -245,7 +245,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "13c47a6361aa",
+    "src/Main.cs": "56aa662ae987",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -296,7 +296,7 @@
     "src/Physics/LandblockCollision.cs.uid": "c0286540a64d",
     "src/Physics/RecordingDats.cs": "b15fe97f8f0f",
     "src/Physics/RecordingDats.cs.uid": "038db16542ff",
-    "src/Physics/WorldPhysics.cs": "3a4f0449c4d8",
+    "src/Physics/WorldPhysics.cs": "3de96dd71c09",
     "src/Physics/WorldPhysics.cs.uid": "65d9d984c1ca",
     "src/Plugins/BuiltIn.cs": "981eca014cb8",
     "src/Plugins/BuiltIn.cs.uid": "3fe7e7716652",
@@ -308,7 +308,7 @@
     "src/Plugins/HudView.cs.uid": "6fb26c3fdd5f",
     "src/Plugins/PhonePlugin.cs": "648540f688dc",
     "src/Plugins/PhonePlugin.cs.uid": "1c77c67ea0c3",
-    "src/Plugins/PluginHost.cs": "8ecfaf3df93f",
+    "src/Plugins/PluginHost.cs": "ed78a240f18b",
     "src/Plugins/PluginHost.cs.uid": "82cba221e2d6",
     "src/Plugins/PluginWatch.cs": "64df643154ec",
     "src/Plugins/PluginWatch.cs.uid": "ad4792be25b5",
@@ -352,7 +352,7 @@
     "src/UI/ConfirmWindow.cs.uid": "d9ea3adfdf23",
     "src/UI/ControlBar.cs": "8347807ba4fc",
     "src/UI/ControlBar.cs.uid": "7de1c7fe959c",
-    "src/UI/CtrlDrag.cs": "916bcaf8830f",
+    "src/UI/CtrlDrag.cs": "9f2a0b25f43e",
     "src/UI/DragPic.cs": "0c505e310633",
     "src/UI/ExamineDump.cs": "c9c5f51e9d59",
     "src/UI/ExaminePanel.cs": "c6ad3ea8deae",
@@ -437,7 +437,7 @@
     "src/UI/TradeWindow.cs.uid": "266590061270",
     "src/UI/UiExport.cs": "c054a93ffa14",
     "src/UI/UiExport.cs.uid": "fa65e1069a5b",
-    "src/UI/VendorWindow.cs": "b2a756aed54f",
+    "src/UI/VendorWindow.cs": "ca099097a976",
     "src/UI/VendorWindow.cs.uid": "502e9bdaa846",
     "src/UI/Video.cs": "4ff10c85e05b",
     "src/UI/Video.cs.uid": "c953ed1bfaaf",
@@ -872,10 +872,10 @@
   "melksqb-acgodot": {
    "path": "MelksQB-ACGodot.zip",
    "top": "MelksQB",
-   "stamp": "dc21e2dbccc17ef3",
-   "label": "MelksQB b76",
+   "stamp": "582a3c6a62d4cc71",
+   "label": "MelksQB b77",
    "files": {
-    "MelksQB.dll": "6a599d52f010",
+    "MelksQB.dll": "c141e34be022",
     "QuestDatabase.xml": "a8265677073b",
     "README.md": "8984f8b594f1",
     "Travel/ace_portals.xml": "ffda5dbb746e",
@@ -887,11 +887,11 @@
   "melksqb-retail": {
    "path": "MelksQB-Retail.zip",
    "top": "MelksQB",
-   "stamp": "b76a4a5d7db57bd4",
-   "label": "MelksQB b76",
+   "stamp": "cbd1f0b442cdcf66",
+   "label": "MelksQB b77",
    "files": {
     "MelksQuestTracker.dll": "da9c77802c3f",
-    "MelksQuestTrackerCore.dll": "513fd64c5bd9",
+    "MelksQuestTrackerCore.dll": "85dafb7d11c1",
     "QuestDatabase.xml": "a8265677073b",
     "README.md": "c669bebae7b0",
     "Travel/ace_portals.xml": "ffda5dbb746e",
@@ -903,33 +903,33 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "b8856da8b9527d2f",
-   "label": "MelkTank b998",
+   "stamp": "50c79901aec64a32",
+   "label": "MelkTank b1004",
    "files": {
-    "MelksTank.dll": "7d95d71946d9",
+    "MelksTank.dll": "cb23e4e0364c",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "6fdcf34ed84b6664",
-   "label": "MelkTank b998",
+   "stamp": "d9adf2c6448b3bba",
+   "label": "MelkTank b1004",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "c1ee21fda48c",
+    "MelkTankCore.dll": "bbfd4b793839",
     "README.md": "802e794c3db5"
    }
   },
   "remote-linux": {
    "path": "Linux/MelkTankRemote.zip",
    "top": "MelkTankRemote",
-   "stamp": "2a2fc705877d28ed",
-   "label": "MelkTank Remote 2.33 (Dec 21)",
+   "stamp": "82db1dc97649f356",
+   "label": "MelkTank Remote 2.33 (Dec 22)",
    "files": {
     "LootEditor/loot_editor.py": "4eafc4fa2253",
-    "LootEditor/loot_spec.json": "ce7e7f035b9f",
-    "LootEditor/lootmodel.py": "0b8dc924444a",
+    "LootEditor/loot_spec.json": "9a0e43040b6b",
+    "LootEditor/lootmodel.py": "f958b3fd3b0a",
     "LootEditor/mtcore.py": "307e2444f334",
     "MelkTankLogin.dll": "188255ff1388",
     "MelkTankRemote.apk": "597def98f055",
@@ -951,8 +951,8 @@
     "launcher/node-account.png": "1b0b77d1c80f",
     "launcher/node-char.png": "dab14870b710",
     "launcher/node-server.png": "c8b943f20907",
-    "loot_spec.json": "ce7e7f035b9f",
-    "lootmodel.py": "0b8dc924444a",
+    "loot_spec.json": "9a0e43040b6b",
+    "lootmodel.py": "f958b3fd3b0a",
     "metatypes.json": "997d41589c14",
     "mtcore.py": "bd723533645f",
     "mtlaunch.exe": "3fce45fb8c97",
@@ -968,8 +968,8 @@
   "remote-win-acgodot": {
    "path": "Windows/MelkTankRemote_Windows_ACGodot-2.33.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "cbc4aa71b4fad302",
-   "label": "MelkTank Remote 2.33 (Dec 21)",
+   "stamp": "ad2934dbe86d31a3",
+   "label": "MelkTank Remote 2.33 (Dec 22)",
    "files": {
     "MelkTankRemote.apk": "597def98f055",
     "README.txt": "d45643a2ae73",
@@ -991,8 +991,8 @@
     "launcher/node-char.png": "dab14870b710",
     "launcher/node-server.png": "c8b943f20907",
     "loot_editor.py": "4eafc4fa2253",
-    "loot_spec.json": "ce7e7f035b9f",
-    "lootmodel.py": "0b8dc924444a",
+    "loot_spec.json": "9a0e43040b6b",
+    "lootmodel.py": "f958b3fd3b0a",
     "metatypes.json": "997d41589c14",
     "mtcore.py": "bd723533645f",
     "navmeta.py": "6661fc95cf66",
@@ -1010,8 +1010,8 @@
   "remote-win-retail": {
    "path": "Windows/MelkTankRemote_Windows-2.33.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "d38a90e1a934edce",
-   "label": "MelkTank Remote 2.33 (Dec 21)",
+   "stamp": "5fb80286f798fc5f",
+   "label": "MelkTank Remote 2.33 (Dec 22)",
    "files": {
     "MelkTankLogin.dll": "188255ff1388",
     "MelkTankRemote.apk": "597def98f055",
@@ -1034,8 +1034,8 @@
     "launcher/node-char.png": "dab14870b710",
     "launcher/node-server.png": "c8b943f20907",
     "loot_editor.py": "4eafc4fa2253",
-    "loot_spec.json": "ce7e7f035b9f",
-    "lootmodel.py": "0b8dc924444a",
+    "loot_spec.json": "9a0e43040b6b",
+    "lootmodel.py": "f958b3fd3b0a",
     "metatypes.json": "997d41589c14",
     "mtcore.py": "bd723533645f",
     "mtlaunch.exe": "3fce45fb8c97",
@@ -1884,21 +1884,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "b1df35563119"
+   "sha": "538cde5ac346"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "4c610b440cdf"
+   "sha": "e659b2c2b091"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "7e903afdb702"
+   "sha": "6427b28f0b7d"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1919,14 +1919,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "a0924e06d169"
+   "sha": "1342814a2547"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "9f3420b53aca"
+   "sha": "57f38c3ad5b8"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -1961,7 +1961,7 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_SpellWords.txt",
    "mode": "merge",
-   "sha": "b223bf219ea6"
+   "sha": "eacb7d73232d"
   },
   "MelksQB Travel (shown).mtnav": {
    "path": "Updated Settings Files/MelksQB Travel (shown).mtnav",
@@ -1975,7 +1975,7 @@
    "plugin": "melksqb",
    "dest": "Travel/MelksQB Travel.mtnav",
    "mode": "whole",
-   "sha": "88fc4d4eba5c"
+   "sha": "cae60d841da6"
   },
   "QuestDatabase.xml": {
    "path": "Updated Settings Files/QuestDatabase.xml",
@@ -2449,9 +2449,9 @@
   {
    "date": "2026-12-21",
    "builds": {
-    "ACGodot": 856,
-    "MelkTank": 998,
-    "MelksQB": 76
+    "ACGodot": 859,
+    "MelkTank": 1004,
+    "MelksQB": 77
    },
    "title": "Every server its own data, the Drift Network map, the stock world's portals",
    "added": [
@@ -2460,7 +2460,11 @@
     "MelksQB: '/ga gone <name>' hides a stock place or portal that isn't on this server and '/ga back <name>' brings it back; a portal found standing where the stock world has a different one replaces it on that server only.",
     "The map names a dungeon from MelkTank's Locations list when you've named it, else from the stock portal that leads into it.",
     "MelkTank DreamWeave > Classes: 'Buy the planned ranks here' - with a class trainer's window open it buys the ranks you've picked that the trainer sells, one at a time, lowest tier and rank first, and answers Yes to each \"Learn ...?\" (in the retail client the Yes is yours to click). Learned ranks show as bright pips, planned ones blue; 'Clear the plan' takes the planned ones back.",
-    "MelkTank Support (DreamWeave): 'Their mules too' - the mules of the fellowship and of the player you follow are healed as well, after the people themselves. (Other players' ordinary pets can't be healed: the server turns the spell down.)"
+    "MelkTank Support (DreamWeave): 'Their mules too' - the mules of the fellowship and of the player you follow are healed as well, after the people themselves. (Other players' ordinary pets can't be healed: the server turns the spell down.)",
+    "Vendor window: Ctrl + click on one of your things puts every one you carry of that name on the sell row (healing kits, lockpicks, a pile of the same trophy); Ctrl + click again takes them off.",
+    "MelkTank Patrol: Levels. The dungeon's levels are listed in the patrol's options (Top / Middle / Bottom ...): untick one to leave it out, or pick a quest flag so it's left out once that kill task is done - the count is read from the server every 5 minutes and counted on from the kill lines in between. A left-out level is still walked through to reach the others. 'Fill in for this dungeon' sets The Iron Sill's four tallies; '/mt patrol levels' lists them in chat. Saved with each patrol.",
+    "MelkTank (ACGodot): 'Step to where the monster can be seen' (Combat, on by default). When everything in range is behind a pillar or other obstacle, the character steps to the nearest spot it can walk to that has a clear line - sideways first, then the monster's own row or column - and casts from there. At most three tries per monster in 30 seconds, never more than the set distance (8 m) from where it began, never while a heal is due.",
+    "Loot editor (the in-game Loot tab and the standalone Loot Editor): a 'Not In Use' requirement, in the Item group - the rule doesn't match what you're wearing or wielding, the weapons on your Weapons list, or the essences on your pet list. For a Sell rule that should leave the pets you use alone."
    ],
    "fixed": [
     "DreamWeave: the Drift Network (the Town Network's landblock in realm 1) and the Town Network were drawn as one map with both sets of portals. The map now knows which realm you're in, shows them as two maps and names each. The markers that had been put on the wrong map are cleared once and come back on the right one as you pass them.",
@@ -2469,8 +2473,9 @@
     "The game told plugins the host name for the first seconds after connecting, which made a second set of folders for the same server; it now remembers the server's own name.",
     "A fourth pass over the code review's small findings: 68 applied (caches, dead code out, per-frame work skipped when nothing shows, the Linux game-files folder looked for in more places).",
     "DreamWeave: the combat mule had no health bar over it. The server marks it as a player (with no owner), so it got a player's name tag; it now gets a pet's tag and, with plates on, its health bar. A /mule the server refused as too soon after another vault command is tried again.",
-    "Item card: a wield requirement on a base skill (\"Base Void Magic 355\") was checked against the buffed skill, so it showed as met when it wasn't. It's checked against the skill with no spells on you, and shows red when you're short.",
-    "MelkTank DreamWeave > Classes didn't read every ability from the server (the Enhanced skills, such as Enhanced Void Magic, were left out), so its points didn't add up. It reads the plain /abilities list by name now, and each \"You learn ...\" line as it comes."
+    "MelkTank DreamWeave > Classes didn't read every ability from the server (the Enhanced skills, such as Enhanced Void Magic, were left out), so its points didn't add up. It reads the plain /abilities list by name now, and each \"You learn ...\" line as it comes.",
+    "Item card: a wield requirement on a base skill (\"Base Void Magic 355\") was checked against the buffed skill. It's held to the base as the server has it now - no spells, but with what the server adds itself, such as DreamWeave's Enhanced class skills (learnt from \"Your base ... skill is now N\" and from the class abilities MelkTank reads) - and shows red only when you're really short. The skill's tooltip shows the same base.",
+    "MelkTank healed at full health on every visit to DreamWeave's marketplace: a character there has the very server id MelkTank keeps for \"you\" (the first character made on a server), with 99,999 health, and its health was read as your own maximum. That character now gets an id of its own everywhere (health, metas, the fellowship leader)."
    ]
   }
  ]
