@@ -20,7 +20,7 @@
     <dest w="big" d="Sins of Dereth" t="639302015050395852" />
     <dest w="invest" d="Covetous Fiun Mine" e="-96.60656,-101.62873" el="7" g="1" t="639302015050645855" />
     <dest w="quidring" d="Western Power Forge" e="-21.9,-43.8" el="-1" g="1" t="639302015050885858" />
-    <dest w="quidteeth" d="Venemous Nidus" t="639302015051135861" />
+    <dest w="quidteeth" d="Venemous Nidus" e="-14.15833,-35.175" el="21358" g="1" t="639302015051135861" />
     <dest w="elysa" d="Asuger Temple" pn="Asuger Temple Portal" e="44.95197,30.42758" el="-1" t="639313388416824132" />
     <dest w="nexus" d="Nexus" pn="Nexus Portal" e="-40.2,-79.1" el="-1" t="639328004532777078" />
     <dest w="haven" d="Frost Haven" e="-68.6,25.4" el="-1" g="1" t="639302015051775869" />

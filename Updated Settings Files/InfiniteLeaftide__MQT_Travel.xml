@@ -1952,6 +1952,21 @@
   <start k="spell" n="Call of the Mhoire Forge" e="-65.37667,-43.98833" el="18477" in="-" t="639321905256708948" />
   <start k="spell" n="Recall the Sanctuary" e="-82.54708,93.40374" in="-" t="639321928586765485" />
   <avoid k="Humming Crystal Portal@-64.52442,81.86784" />
+  <gone k="Colier@-100.51663,8.78329" t="639335097643018794" />
+  <gone k="Halls of Helm@-100.55833,8.825" t="639335097643023885" />
+  <gone k="Portal to Town Network@10.55312,58.26777" t="639335097643034157" />
+  <gone k="Portal to Town Network@-47.55323,24.70972" t="639335097643035452" />
+  <gone k="Destroyed Eastham Portal@47.58042,-100.18333" t="639335097643044633" />
+  <gone k="Destroyed Glenden Wood Portal@47.63625,-100.18333" t="639335097643044667" />
+  <gone k="Destroyed Tufa Portal@47.58042,-100.225" t="639335097643044694" />
+  <gone k="Destroyed Baishi Portal@47.63625,-100.225" t="639335097643044726" />
+  <gone k="Destroyed Portal to Hebian-To@47.58042,-100.26667" t="639335097643044754" />
+  <gone k="Destroyed Portal to Neydisa Castle@47.63625,-100.26667" t="639335097643044780" />
+  <gone k="Destroyed Portal to Zaikhal@47.58042,-100.30833" t="639335097643045682" />
+  <gone k="Destroyed Plateau Portal@47.63625,-100.30833" t="639335097643045795" />
+  <gone k="Dereth@22.52361,-100.70647" t="639335097643049183" />
+  <gone k="Surface Portal@-30.27969,-101.13797" t="639335097643052146" />
+  <gone k="Surface Portal@-30.06498,-100.77481" t="639335097643052177" />
   <point n="Virindis Wisdom" ty="Dungeon" c="-66.5,-82.2" />
   <point n="Kinoko quests" ty="Custom" c="-49.3,64.5" />
   <point n="Flat Aub - Note 3" ty="Custom" c="-34.4,-68.5" />
