@@ -4,7 +4,7 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "7339831185fe8475",
+   "stamp": "6f4637ed1df711b1",
    "label": "ACGodot b859",
    "files": {
     ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "69b422a7c83e",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "f87cc9dfeb03",
+    "data/ilt_levels.json": "6451ce494e5c",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,7 +85,7 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "4e549c7520ae19cd",
+   "stamp": "0bebe9643a5f65e4",
    "label": "ACGodot b859",
    "files": {
     ".gitignore": "a3385c320223",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "f87cc9dfeb03",
+    "data/ilt_levels.json": "6451ce494e5c",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -133,13 +133,13 @@
     "fonts/NotoSans-Regular.ttf": "debc503ee0f2",
     "fonts/OFL.txt": "af866b5e7451",
     "plugins/.gdignore": "adc83b19e793",
-    "plugins/MelksQB/MelksQB.dll": "c141e34be022",
-    "plugins/MelksQB/QuestDatabase.xml": "a8265677073b",
+    "plugins/MelksQB/MelksQB.dll": "99696226dc65",
+    "plugins/MelksQB/QuestDatabase.xml": "76453f56a4f4",
     "plugins/MelksQB/Travel/ace_portals.xml": "ffda5dbb746e",
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "cb23e4e0364c",
+    "plugins/MelksTank/MelksTank.dll": "ef3466d5fc7e",
     "plugins/lib/ACGodot.DecalShim.dll": "049ce5994374",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -872,11 +872,11 @@
   "melksqb-acgodot": {
    "path": "MelksQB-ACGodot.zip",
    "top": "MelksQB",
-   "stamp": "582a3c6a62d4cc71",
-   "label": "MelksQB b77",
+   "stamp": "6a23ffd52aa708f4",
+   "label": "MelksQB b78",
    "files": {
-    "MelksQB.dll": "c141e34be022",
-    "QuestDatabase.xml": "a8265677073b",
+    "MelksQB.dll": "99696226dc65",
+    "QuestDatabase.xml": "76453f56a4f4",
     "README.md": "8984f8b594f1",
     "Travel/ace_portals.xml": "ffda5dbb746e",
     "Travel/locations.xml": "1220cbf562b1",
@@ -887,11 +887,11 @@
   "melksqb-retail": {
    "path": "MelksQB-Retail.zip",
    "top": "MelksQB",
-   "stamp": "cbd1f0b442cdcf66",
-   "label": "MelksQB b77",
+   "stamp": "7d59588b89c7b1b6",
+   "label": "MelksQB b78",
    "files": {
     "MelksQuestTracker.dll": "da9c77802c3f",
-    "MelksQuestTrackerCore.dll": "85dafb7d11c1",
+    "MelksQuestTrackerCore.dll": "1c3ccd0b5d32",
     "QuestDatabase.xml": "a8265677073b",
     "README.md": "c669bebae7b0",
     "Travel/ace_portals.xml": "ffda5dbb746e",
@@ -903,36 +903,36 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "50c79901aec64a32",
-   "label": "MelkTank b1004",
+   "stamp": "d103eb2e6507c13a",
+   "label": "MelkTank b1005",
    "files": {
-    "MelksTank.dll": "cb23e4e0364c",
+    "MelksTank.dll": "ef3466d5fc7e",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "d9adf2c6448b3bba",
-   "label": "MelkTank b1004",
+   "stamp": "c22a9dc722de4f09",
+   "label": "MelkTank b1005",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "bbfd4b793839",
+    "MelkTankCore.dll": "636e02bb2b48",
     "README.md": "802e794c3db5"
    }
   },
   "remote-linux": {
    "path": "Linux/MelkTankRemote.zip",
    "top": "MelkTankRemote",
-   "stamp": "82db1dc97649f356",
-   "label": "MelkTank Remote 2.33 (Dec 22)",
+   "stamp": "60d8cb2e8ac84fe4",
+   "label": "MelkTank Remote 2.37 (Dec 22)",
    "files": {
     "LootEditor/loot_editor.py": "4eafc4fa2253",
     "LootEditor/loot_spec.json": "9a0e43040b6b",
     "LootEditor/lootmodel.py": "f958b3fd3b0a",
     "LootEditor/mtcore.py": "307e2444f334",
     "MelkTankLogin.dll": "188255ff1388",
-    "MelkTankRemote.apk": "597def98f055",
+    "MelkTankRemote.apk": "e43acfb36048",
     "README.md": "3d1b65d72d5c",
     "launcher.py": "0745fa0d4e22",
     "launcher/ACGodot.ico": "cda300f025f7",
@@ -954,10 +954,10 @@
     "loot_spec.json": "9a0e43040b6b",
     "lootmodel.py": "f958b3fd3b0a",
     "metatypes.json": "997d41589c14",
-    "mtcore.py": "bd723533645f",
+    "mtcore.py": "b3b076e78782",
     "mtlaunch.exe": "3fce45fb8c97",
     "navmeta.py": "6661fc95cf66",
-    "service.py": "fbd8f9c262e6",
+    "service.py": "abdab71bc98d",
     "settingsmerge.py": "85a1b9083ae1",
     "setup.sh": "1f0fc0dcf8ae",
     "setupcheck.py": "0d98168bc23b",
@@ -966,12 +966,12 @@
    }
   },
   "remote-win-acgodot": {
-   "path": "Windows/MelkTankRemote_Windows_ACGodot-2.33.zip",
+   "path": "Windows/MelkTankRemote_Windows_ACGodot-2.37.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "ad2934dbe86d31a3",
-   "label": "MelkTank Remote 2.33 (Dec 22)",
+   "stamp": "e67e729c96e04748",
+   "label": "MelkTank Remote 2.37 (Dec 22)",
    "files": {
-    "MelkTankRemote.apk": "597def98f055",
+    "MelkTankRemote.apk": "e43acfb36048",
     "README.txt": "d45643a2ae73",
     "launcher.py": "0745fa0d4e22",
     "launcher/ACGodot.ico": "cda300f025f7",
@@ -994,27 +994,27 @@
     "loot_spec.json": "9a0e43040b6b",
     "lootmodel.py": "f958b3fd3b0a",
     "metatypes.json": "997d41589c14",
-    "mtcore.py": "bd723533645f",
+    "mtcore.py": "b3b076e78782",
     "navmeta.py": "6661fc95cf66",
     "restart_service.bat": "f36b513ad2af",
     "run_service.pyw": "7b95b926475f",
-    "service.py": "fbd8f9c262e6",
+    "service.py": "abdab71bc98d",
     "settingsmerge.py": "85a1b9083ae1",
     "setup.bat": "9050a41bf8f9",
     "setup.ps1": "ea71cee39cc5",
     "setupcheck.py": "0d98168bc23b",
     "updater.py": "0d0ff1e45cde",
-    "winplat.py": "7046e5a01d3b"
+    "winplat.py": "ad48d42a7019"
    }
   },
   "remote-win-retail": {
-   "path": "Windows/MelkTankRemote_Windows-2.33.zip",
+   "path": "Windows/MelkTankRemote_Windows-2.37.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "5fb80286f798fc5f",
-   "label": "MelkTank Remote 2.33 (Dec 22)",
+   "stamp": "cfe513f8353d6720",
+   "label": "MelkTank Remote 2.37 (Dec 22)",
    "files": {
     "MelkTankLogin.dll": "188255ff1388",
-    "MelkTankRemote.apk": "597def98f055",
+    "MelkTankRemote.apk": "e43acfb36048",
     "README.txt": "0d46ffac84d4",
     "launcher.py": "0745fa0d4e22",
     "launcher/ACGodot.ico": "cda300f025f7",
@@ -1037,19 +1037,19 @@
     "loot_spec.json": "9a0e43040b6b",
     "lootmodel.py": "f958b3fd3b0a",
     "metatypes.json": "997d41589c14",
-    "mtcore.py": "bd723533645f",
+    "mtcore.py": "b3b076e78782",
     "mtlaunch.exe": "3fce45fb8c97",
     "navmeta.py": "6661fc95cf66",
     "restart_service.bat": "f36b513ad2af",
     "run_service.pyw": "7b95b926475f",
-    "service.py": "fbd8f9c262e6",
+    "service.py": "abdab71bc98d",
     "settingsmerge.py": "85a1b9083ae1",
     "setup.bat": "60933fb756b1",
     "setup.ps1": "ea71cee39cc5",
     "setupcheck.py": "0d98168bc23b",
     "showdecal.exe": "267eac58ee1c",
     "updater.py": "0d0ff1e45cde",
-    "winplat.py": "7046e5a01d3b"
+    "winplat.py": "ad48d42a7019"
    }
   }
  },
@@ -1884,21 +1884,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "538cde5ac346"
+   "sha": "c6b4f0eaf5b0"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "e659b2c2b091"
+   "sha": "75020a8ad1fa"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "6427b28f0b7d"
+   "sha": "7bcdbf15185a"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1912,21 +1912,21 @@
    "plugin": "melksqb",
    "dest": "Servers/InfiniteLeaftide/MQT_Travel_InfiniteLeaftide.xml",
    "mode": "merge",
-   "sha": "fdde9ba6b54a"
+   "sha": "c2580ee0ea5e"
   },
   "InfiniteLeaftide__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "1342814a2547"
+   "sha": "0df4f9b161c7"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "57f38c3ad5b8"
+   "sha": "c760d2fb6069"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -1940,7 +1940,7 @@
    "plugin": "melksqb",
    "dest": "MQT_NewFlags.xml",
    "mode": "merge",
-   "sha": "bb770786404e"
+   "sha": "57682db3ab11"
   },
   "MelkTank_Monsters.xml": {
    "path": "Updated Settings Files/MelkTank_Monsters.xml",
@@ -1975,14 +1975,14 @@
    "plugin": "melksqb",
    "dest": "Travel/MelksQB Travel.mtnav",
    "mode": "whole",
-   "sha": "cae60d841da6"
+   "sha": "730091108e32"
   },
   "QuestDatabase.xml": {
    "path": "Updated Settings Files/QuestDatabase.xml",
    "plugin": "melksqb",
    "dest": "QuestDatabase.xml",
    "mode": "merge",
-   "sha": "a8265677073b"
+   "sha": "76453f56a4f4"
   },
   "locations.xml": {
    "path": "Updated Settings Files/locations.xml",
@@ -2476,6 +2476,32 @@
     "MelkTank DreamWeave > Classes didn't read every ability from the server (the Enhanced skills, such as Enhanced Void Magic, were left out), so its points didn't add up. It reads the plain /abilities list by name now, and each \"You learn ...\" line as it comes.",
     "Item card: a wield requirement on a base skill (\"Base Void Magic 355\") was checked against the buffed skill. It's held to the base as the server has it now - no spells, but with what the server adds itself, such as DreamWeave's Enhanced class skills (learnt from \"Your base ... skill is now N\" and from the class abilities MelkTank reads) - and shows red only when you're really short. The skill's tooltip shows the same base.",
     "MelkTank healed at full health on every visit to DreamWeave's marketplace: a character there has the very server id MelkTank keeps for \"you\" (the first character made on a server), with 99,999 health, and its health was read as your own maximum. That character now gets an id of its own everywhere (health, metas, the fellowship leader)."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "builds": {
+    "ACGodot": 859,
+    "MelkTank": 1005,
+    "MelksQB": 78,
+    "Remote": "2.37"
+   },
+   "title": "Patrol levels follow the kill task in progress, a Combat box for patrols, travel no longer loops at a portal it can't use, a live view of the PC on the phone",
+   "added": [
+    "MelkTank Patrol > Levels: the rule is now 'be where the kill task is'. While a ticked level's kill task is in progress, the levels whose task is done or not started are left out; once none is in progress (the count is there - handed in or not) every ticked level is patrolled again. Unticked levels stay out; a level with no flag just follows its tick. The quest list is asked for when the patrol starts and when a kill line shows a task taken since.",
+    "MelkTank Patrol: a Combat box beside Buffing / Looting / Summoning under 'Once it is in the dungeon, have:' (ticked by default, saved with each patrol). The four are now switched only once the character is really in the dungeon, not while it is still waiting to set off.",
+    "MelksQB travel: walks into and out of buildings - round to the door, room to room, down or up a straight staircase - for a portal that stands inside one (Colier Mine is in a cellar). Where it can't plan a way in (stairs that turn, a door high off the ground) it walks as before and the Travel tab's 'Last path' says why.",
+    "MelksQB travel: a portal auto travel couldn't get through is left out of routes for two hours (shown on the Portals list; '/ga forget failed' brings it back). DreamWeave's /dn is a travel command like /tn - use it once and it's learned.",
+    "MelkTank trips ('Find its own way' to the portal): inside a hall or dungeon the walk to the portal goes doorway by doorway on the portal's own floor instead of straight at it - in the Drift Network it goes round the ramp pit in front of The Iron Sill.",
+    "MelkTank Remote 2.34 - PC screen page: a Live switch for a running picture of the PC. Pinch, drag and double-tap to zoom - the PC sends just the part you're looking at, so zoomed-in text stays sharp. The menu picks one monitor or all (for the still screenshot too), the quality, and whether a tap clicks straight away or asks first; holding a finger down gives the full list (right click, double click, drag, click and type).",
+    "MelkTank Remote 2.34: a pull-out key panel on the right edge of the PC screen page with W, A, S, D and Space - a key is held while your finger is on it, two can be held together, and the PC lets it go by itself if the phone stops answering. Keys go to the window that has the keyboard on the PC.",
+    "MelkTank Remote: the phone's loot editor lists the vendor profiles too (Vendor/<server>/<character>/<vendor>)."
+   ],
+   "fixed": [
+    "Auto travel to a dungeon could route through the dungeon in the landblock next door (to The Iron Sill by way of Colier Mine), then try the same dead end every ten minutes all night. A dungeon asked for by its landblock now has to be reached in that landblock.",
+    "MelkTank trips: when auto travel starts and then fails, the trip now does your own recall (a spell or a command such as /dn) instead of giving up; a trip that fails the same way three times running waits 30 minutes between tries, not 10, and says so once.",
+    "'/ga landblock XXXX vN' looked for a way in using the previous trip's dungeon version.",
+    "A kill task handed in could read as done again for a few seconds at every quest-list read, and after a plugin reload."
    ]
   }
  ]

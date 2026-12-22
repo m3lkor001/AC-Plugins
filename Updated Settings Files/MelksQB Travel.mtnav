@@ -1,6 +1,6 @@
 <MelkTankRoute name="MelksQB Travel" mode="0" arrive="2.5" stuck="2" stuckback="2" stuckafter="1">
-  <Step kind="Point" ns="56.729425000000006" ew="38.454703776041654" z="120" text="" wait="1000" />
-  <Step kind="Point" ns="56.729425000000006" ew="38.46095377604168" z="120.00000000000001" text="" wait="1000" />
+  <Step kind="Point" ns="56.74885038013914" ew="38.47109282536165" z="120" text="" wait="1000" />
+  <Step kind="Point" ns="56.731508333333366" ew="38.465087890624986" z="120" text="" wait="1000" />
   <Step kind="Use" ns="56.7138" ew="38.47728" z="120" text="Colier Mine" wait="1000" />
   <Step kind="Point" ns="36.83333331938489" ew="-100.79739581743875" z="-24" text="" wait="1000" />
   <Step kind="Point" ns="36.833333319997465" ew="-100.79583331999748" z="-24" text="" wait="1000" />

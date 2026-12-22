@@ -1688,9 +1688,9 @@
     <Flag name="RustingDoorReward" firstSeen="2026-12-20T19:06:59.6913779-08:00" />
     <Flag name="AssayRowKenjiAccepted" firstSeen="2026-12-20T19:07:59.0439223-08:00" />
     <Flag name="AssayRowTourmalineTaught" firstSeen="2026-12-20T19:51:27.3548670-08:00" />
-    <Flag name="IronSillHeavyKills" firstSeen="2026-12-20T20:35:06.5634488-08:00" />
-    <Flag name="IronSillMediumKills" firstSeen="2026-12-20T20:35:06.6007066-08:00" />
-    <Flag name="IronSillLightKills" firstSeen="2026-12-20T20:35:06.6290319-08:00" />
+    <Flag name="IronSillHeavyKills" firstSeen="2026-12-22T05:39:22.1335304-08:00" />
+    <Flag name="IronSillMediumKills" firstSeen="2026-12-22T05:39:17.4952456-08:00" />
+    <Flag name="IronSillLightKills" firstSeen="2026-12-22T05:39:12.7304840-08:00" />
     <Flag name="IronSillBossKills" firstSeen="2026-12-20T20:35:06.6690363-08:00" />
     <Flag name="HeldDoorAccepted" firstSeen="2026-12-21T05:24:46.1371108-08:00" />
     <Flag name="HeldDoorSealed" firstSeen="2026-12-21T05:24:47.1334208-08:00" />
@@ -1699,4 +1699,7 @@
     <Flag name="AssayRowUlgrathAccepted" firstSeen="2026-12-21T05:37:16.1477872-08:00" />
     <Flag name="AssayRowSerpentineTaught" firstSeen="2026-12-21T05:50:38.9248741-08:00" />
     <Flag name="AssayRowYusraAccepted" firstSeen="2026-12-21T05:51:17.8290944-08:00" />
+    <Flag name="IronSillHeavy" firstSeen="2026-12-22T05:39:22.1335251-08:00" />
+    <Flag name="IronSillMedium" firstSeen="2026-12-22T05:39:17.4952505-08:00" />
+    <Flag name="IronSillBoss" firstSeen="2026-12-22T05:34:09.9313645-08:00" />
 </MQT_NewFlags>
