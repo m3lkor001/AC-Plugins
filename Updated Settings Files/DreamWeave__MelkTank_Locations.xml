@@ -31,7 +31,7 @@
   <L lb="0097" default="Son of Pooky's Den" seen="639327442435895827" updated="639327442435896856" />
   <L lb="0098" default="Unknown" seen="639327862883495485" updated="639327862883495489" />
   <L lb="009C" default="Kor-Gursha" name="Bur" seen="639327522544129663" updated="639327522544129664" />
-  <L lb="00AE" default="The Iron Sill" seen="639335717140815807" updated="639335717140815810" />
+  <L lb="00AE" default="The Iron Sill" seen="639335809557833447" updated="639335809557834522" />
   <L lb="00AF" default="Statue" name="Colosseum" seen="639334303180787007" updated="639334303180787050" />
   <L lb="00B8" default="Stronghold" seen="639331667824320432" updated="639331667824320433" />
   <L lb="00CE" default="Unknown" seen="639331424085782837" updated="639331424085782877" />
@@ -236,7 +236,7 @@
   <L lb="F418" default="Unknown" seen="639321640591454755" updated="639321640591454758" />
   <L lb="F65D" default="Unknown" seen="639314972222702754" updated="639314972222703395" />
   <L lb="F731" default="Unknown" name="Freebooter Isle" seen="639331667918241980" updated="639331667918241980" />
-  <L lb="0007" v="1" default="Unknown" seen="639335736213012378" updated="639335736213012380" />
+  <L lb="0007" v="1" default="Unknown" seen="639335801842588853" updated="639335801842588854" />
   <L lb="015A" v="1" default="Unknown" seen="639335691280747237" updated="639335691280747240" />
   <L lb="01F5" v="1" default="Unknown" seen="639335733788743175" updated="639335733788743178" />
   <L lb="02E8" v="1" default="Grain Quarry" seen="639334695361793708" updated="639334695361794392" />
