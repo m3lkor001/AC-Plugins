@@ -85,7 +85,7 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "11e48f2438de11ce",
+   "stamp": "04163eb7032b44dd",
    "label": "ACGodot b865",
    "files": {
     ".gitignore": "a3385c320223",
@@ -139,7 +139,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "e0c4e6c1cb43",
+    "plugins/MelksTank/MelksTank.dll": "49853945a37c",
     "plugins/lib/ACGodot.DecalShim.dll": "049ce5994374",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -903,21 +903,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "7422d390025df00e",
-   "label": "MelkTank b1022",
+   "stamp": "d36bdbffd9fca5f4",
+   "label": "MelkTank b1023",
    "files": {
-    "MelksTank.dll": "e0c4e6c1cb43",
+    "MelksTank.dll": "49853945a37c",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "ebdb31952e0b8c8c",
-   "label": "MelkTank b1022",
+   "stamp": "5e80a28e0f89d940",
+   "label": "MelkTank b1023",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "c42b72518afe",
+    "MelkTankCore.dll": "c370e531eb7d",
     "README.md": "802e794c3db5"
    }
   },
@@ -1926,7 +1926,7 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "d4fb68453176"
+   "sha": "817f05a5151f"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2482,7 +2482,7 @@
    "date": "2026-12-22",
    "builds": {
     "ACGodot": 864,
-    "MelkTank": 1022,
+    "MelkTank": 1023,
     "MelksQB": 78,
     "Remote": "2.37"
    },
@@ -2518,7 +2518,8 @@
     "MelkTank Pets pop-up (DreamWeave): a second pet line only shows when two pets are out; otherwise it is one pet and the mule.",
     "MelkTank: a restock trip whose first item (the marketplace gem) wouldn't work mid-fight no longer waits out the trip's 25 minutes far from the next step, over and over - it goes back to the fight and tries again in five minutes.",
     "ACGodot: shut doors stop you again. Since the 21 Dec build the client let you run through every ordinary shut door; a server that checks where you are put you back (DreamWeave's \"Blink detected, relocating to last known valid position\"). The Colosseum's arena doors are still walked up to.",
-    "ACGodot: IMPORTANT - a chat line of 256 characters or more (a pasted ItemInfo line) was sent whole. The server passes such a message on with the wrong length, so everyone on the channel got a mangled message (and clients were knocked out). The client now never sends more than 250 characters in one message: a longer line goes as several messages. Update before chatting with long lines."
+    "ACGodot: IMPORTANT - a chat line of 256 characters or more (a pasted ItemInfo line) was sent whole. The server passes such a message on with the wrong length, so everyone on the channel got a mangled message (and clients were knocked out). The client now never sends more than 250 characters in one message: a longer line goes as several messages. Update before chatting with long lines.",
+    "MelkTank: a corpse that holds a rare is looted. The server adds \"This corpse generated a rare item!\" after the killer's name, and that was read as part of the name - so the corpse was nobody's and was never opened (found by Vain)."
    ]
   }
  ]
