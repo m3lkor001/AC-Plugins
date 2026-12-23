@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "90b25be477573db6",
-   "label": "ACGodot b877",
+   "stamp": "2a13fe4c307f851e",
+   "label": "ACGodot b882",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "e1cffa2e1262",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "b512580f5dd8",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "193791f11e98",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "7b08875f4ce9",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "407101d6fad4",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "3192de08629a",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "7832129abc04",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "49fdd4bf4f53",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "70cd1ce11fb0b164",
-   "label": "ACGodot b877",
+   "stamp": "3da698f573de0096",
+   "label": "ACGodot b882",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "e1cffa2e1262",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "b512580f5dd8",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "193791f11e98",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "7b08875f4ce9",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "407101d6fad4",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "3192de08629a",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "7832129abc04",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "49fdd4bf4f53",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -139,7 +139,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "f4c884927468",
+    "plugins/MelksTank/MelksTank.dll": "7b52e4df9510",
     "plugins/lib/ACGodot.DecalShim.dll": "049ce5994374",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "ec7190578910",
+    "src/BuildInfo.cs": "30b86e2ef8f0",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -245,7 +245,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "42aed7bb6ad4",
+    "src/Main.cs": "2133ed19b115",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -263,7 +263,7 @@
     "src/Net/AcClient.cs.uid": "a22c0d035397",
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
-    "src/Net/NetGame.cs": "02228298ceb5",
+    "src/Net/NetGame.cs": "61f0a46617a0",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "3f2ba038a117",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -903,21 +903,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "7bc09f5688f5edd1",
-   "label": "MelkTank b1026",
+   "stamp": "a51f603ac201d2fe",
+   "label": "MelkTank b1027",
    "files": {
-    "MelksTank.dll": "f4c884927468",
+    "MelksTank.dll": "7b52e4df9510",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "cb63a31dd85a8a35",
-   "label": "MelkTank b1026",
+   "stamp": "b79291479fa1187b",
+   "label": "MelkTank b1027",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "2735bd842a22",
+    "MelkTankCore.dll": "7b23f90114b9",
     "README.md": "802e794c3db5"
    }
   },
@@ -1884,14 +1884,14 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "9f0121229091"
+   "sha": "40291c91a400"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "8eacea1f1f8c"
+   "sha": "c9d4d0898f62"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
@@ -1919,14 +1919,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "18936edad382"
+   "sha": "77618b5f169e"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "35cab1bae619"
+   "sha": "c40d8b994940"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2481,8 +2481,8 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 876,
-    "MelkTank": 1026,
+    "ACGodot": 881,
+    "MelkTank": 1027,
     "MelksQB": 78,
     "Remote": "2.37"
    },
@@ -2508,7 +2508,9 @@
     "MelkTank: Session > Adviser - a \"My goals\" box (kept per character; the adviser orders its advice by them) and a question box for questions of your own about the character's record. The last ten answers are kept.",
     "MelkTank: Monsters tab spell sets. The columns after S (WC FC Cp DC Cs NF) are now one of three sets, chosen with \"Spell set\" above the table: Void, Life, War (or Hidden). Life adds Bloodstone Bolt (BB), Drain Health / Stamina / Mana (DH DS DM), Martyr's Hecatomb / Tenacity / Blight (MH MT MB), Heart Rend / Harm Other (HR) and Curse of Raven Fury (RF); War adds Blast (Bl) and Wall (Wl) of the monster's element. What's ticked in a set you aren't looking at still counts. Life spells that cost you health, stamina or mana are only cast above a percent set on the Main tab, and a Drain goes first when the vital it fills is low.",
     "ACGodot: the log (acgodot-<account>.log) gets an '[fx]' line the first time each kind of effect is played on a creature, and says when no script was found so nothing is drawn. For tracking down effects that can't be seen (the Empyrean Handler's wind-up).",
-    "ACGodot: every setting is kept per character (the options - video, sound, gameplay, name tags, chat windows and colours, camera, buff bar, XP tracker, keyboard - and where the windows and the plugins' windows are, and the high-resolution textures switch). A character's first run starts from the shared settings as they were. /saveui and /loadui carry all of them, the keyboard too, so a layout saved on one character sets another the same way; loading puts the video settings back at once, the rest show up the next time the game starts. (The layout that comes back by itself when the window changes shape still only moves windows and video.)"
+    "ACGodot: every setting is kept per character (the options - video, sound, gameplay, name tags, chat windows and colours, camera, buff bar, XP tracker, keyboard - and where the windows and the plugins' windows are, and the high-resolution textures switch). A character's first run starts from the shared settings as they were. /saveui and /loadui carry all of them, the keyboard too, so a layout saved on one character sets another the same way; loading puts the video settings back at once, the rest show up the next time the game starts. (The layout that comes back by itself when the window changes shape still only moves windows and video.)",
+    "ACGodot: emotes by name - /wave, /cheer, /laugh, /bow, /nod and the rest of Configure Keyboard's Emotes list, also written between stars (*wave*, which is still said as well). /emotes lists them. They went to the server as an unknown command before.",
+    "ACGodot: /whereis <words in a name> says what the game knows of an item (where it is, its pictures, whether it counts as yours) - for items that don't show in the pack."
    ],
    "fixed": [
     "Auto travel to a dungeon could route through the dungeon in the landblock next door (to The Iron Sill by way of Colier Mine), then try the same dead end every ten minutes all night. A dungeon asked for by its landblock now has to be reached in that landblock.",
@@ -2528,7 +2530,8 @@
     "MelkTank: on servers where every spell level can be cast (DreamWeave), Bloodstone Bolt, Martyr's Hecatomb / Tenacity / Blight, Harm Other and Curse of Raven Fury were all picked as \"the strongest\" of the one family the game files them under - ticking BB cast Heart Rend. Each now uses only its own levels.",
     "Hotkeys (MelkTank Settings > Commands): only a handful of keys reached plugins, so a hotkey on F1, F4 or most letters never fired. Every letter, digit, F1-F12, punctuation and keypad key does now (ACGodot b867).",
     "Launcher: stopped looking for game processes and asking each game over HTTP on the window's own thread (Launch, Stop, Kill and Settings > Services) - that made the window go 'Not responding' on Windows. It also writes a line to the launcher log, with where it was stuck, whenever the window stops answering for 3 seconds.",
-    "The warning swirl some monsters play before a big spell (the Empyrean Handler on Infinite Leaftide: 'AetheriaLevelUp') was replaced by AC2's version, a few tiny sparkles nobody could see. It's AC1's own now - big blue, orange and purple clouds (ACGodot b874)."
+    "The warning swirl some monsters play before a big spell (the Empyrean Handler on Infinite Leaftide: 'AetheriaLevelUp') was replaced by AC2's version, a few tiny sparkles nobody could see. It's AC1's own now - big blue, orange and purple clouds (ACGodot b874).",
+    "MelkTank restock trips: only peace mode is needed before the marketplace recall - monsters attacking no longer hold the trip up (it waited up to a minute for the fight to end) or make it give up when the gem doesn't work out of peace mode."
    ]
   }
  ]
