@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "2a13fe4c307f851e",
-   "label": "ACGodot b882",
+   "stamp": "7bd99e54a9d373a5",
+   "label": "ACGodot b888",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "b512580f5dd8",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "676e84cddd9e",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "7b08875f4ce9",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "1789deb2f180",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "7832129abc04",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "49fdd4bf4f53",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "287cff66466b",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "aed5728df1a9",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "3da698f573de0096",
-   "label": "ACGodot b882",
+   "stamp": "e5d7ad2232a0f6fa",
+   "label": "ACGodot b888",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "b512580f5dd8",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "676e84cddd9e",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "7b08875f4ce9",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "1789deb2f180",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "7832129abc04",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "49fdd4bf4f53",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "287cff66466b",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "aed5728df1a9",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "30b86e2ef8f0",
+    "src/BuildInfo.cs": "dfa4f67b2045",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -245,7 +245,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "2133ed19b115",
+    "src/Main.cs": "44991229c006",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -263,7 +263,7 @@
     "src/Net/AcClient.cs.uid": "a22c0d035397",
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
-    "src/Net/NetGame.cs": "61f0a46617a0",
+    "src/Net/NetGame.cs": "160165bddfd2",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "3f2ba038a117",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -1898,7 +1898,7 @@
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "08ed1dcc0a0d"
+   "sha": "3548540b5f0e"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1919,14 +1919,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "77618b5f169e"
+   "sha": "d5cabc5ee6e6"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "c40d8b994940"
+   "sha": "4c03cff3f2e2"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2481,7 +2481,7 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 881,
+    "ACGodot": 887,
     "MelkTank": 1027,
     "MelksQB": 78,
     "Remote": "2.37"
@@ -2510,7 +2510,8 @@
     "ACGodot: the log (acgodot-<account>.log) gets an '[fx]' line the first time each kind of effect is played on a creature, and says when no script was found so nothing is drawn. For tracking down effects that can't be seen (the Empyrean Handler's wind-up).",
     "ACGodot: every setting is kept per character (the options - video, sound, gameplay, name tags, chat windows and colours, camera, buff bar, XP tracker, keyboard - and where the windows and the plugins' windows are, and the high-resolution textures switch). A character's first run starts from the shared settings as they were. /saveui and /loadui carry all of them, the keyboard too, so a layout saved on one character sets another the same way; loading puts the video settings back at once, the rest show up the next time the game starts. (The layout that comes back by itself when the window changes shape still only moves windows and video.)",
     "ACGodot: emotes by name - /wave, /cheer, /laugh, /bow, /nod and the rest of Configure Keyboard's Emotes list, also written between stars (*wave*, which is still said as well). /emotes lists them. They went to the server as an unknown command before.",
-    "ACGodot: /whereis <words in a name> says what the game knows of an item (where it is, its pictures, whether it counts as yours) - for items that don't show in the pack."
+    "ACGodot: /whereis <words in a name> says what the game knows of an item (where it is, its pictures, whether it counts as yours) - for items that don't show in the pack.",
+    "ACGodot: the game's portal sounds play going into portal space and coming out of it."
    ],
    "fixed": [
     "Auto travel to a dungeon could route through the dungeon in the landblock next door (to The Iron Sill by way of Colier Mine), then try the same dead end every ten minutes all night. A dungeon asked for by its landblock now has to be reached in that landblock.",
@@ -2531,7 +2532,11 @@
     "Hotkeys (MelkTank Settings > Commands): only a handful of keys reached plugins, so a hotkey on F1, F4 or most letters never fired. Every letter, digit, F1-F12, punctuation and keypad key does now (ACGodot b867).",
     "Launcher: stopped looking for game processes and asking each game over HTTP on the window's own thread (Launch, Stop, Kill and Settings > Services) - that made the window go 'Not responding' on Windows. It also writes a line to the launcher log, with where it was stuck, whenever the window stops answering for 3 seconds.",
     "The warning swirl some monsters play before a big spell (the Empyrean Handler on Infinite Leaftide: 'AetheriaLevelUp') was replaced by AC2's version, a few tiny sparkles nobody could see. It's AC1's own now - big blue, orange and purple clouds (ACGodot b874).",
-    "MelkTank restock trips: only peace mode is needed before the marketplace recall - monsters attacking no longer hold the trip up (it waited up to a minute for the fight to end) or make it give up when the gem doesn't work out of peace mode."
+    "MelkTank restock trips: only peace mode is needed before the marketplace recall - monsters attacking no longer hold the trip up (it waited up to a minute for the fight to end) or make it give up when the gem doesn't work out of peace mode.",
+    "Portal space (on login and after a recall or portal) lasted a fixed time or only till the client had built the area, so you could come out while the server still had you in its bubble: monsters standing still, and you unable to move. It now stays up until the client has finished loading and the server has let you out of the bubble (at most 30 s).",
+    "Login portal space now also waits for the plugins to have started (their first frames take seconds): you no longer stand in the world for 5 seconds before MelkTank, MelksQB and the rest all print at once.",
+    "A thing of the creature kind that sits in a pack or a hand is an item, not a creature (a server's own items can be made of one): it was dropped as a creature and never reached the pack. (Aimed at ILT's Oak Target Drudge kit bought from Wicked Wares, which didn't show in the bags.)",
+    "ILT's Target Drudge kit: once set down it is a creature - Use on it no longer walks up and tries to pick it up (the server refused, and the client then took the dummy off the world as 'not there any more')."
    ]
   }
  ]
