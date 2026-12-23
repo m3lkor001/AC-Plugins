@@ -1702,4 +1702,7 @@
     <Flag name="IronSillHeavy" firstSeen="2026-12-22T05:39:22.1335251-08:00" />
     <Flag name="IronSillMedium" firstSeen="2026-12-22T05:39:17.4952505-08:00" />
     <Flag name="IronSillBoss" firstSeen="2026-12-22T05:34:09.9313645-08:00" />
+    <Flag name="BluespireThinTheRunners" firstSeen="2026-12-22T22:01:43.0075237-08:00" />
+    <Flag name="BluespireStandAtTheRoadCairns" firstSeen="2026-12-22T22:10:07.2233369-08:00" />
+    <Flag name="BluespireThereWereNine" firstSeen="2026-12-22T22:22:43.4194734-08:00" />
 </MQT_NewFlags>

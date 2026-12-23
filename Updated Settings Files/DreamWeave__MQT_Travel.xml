@@ -31,7 +31,7 @@
   <portal n="Mosswart Camp" a="-100.64167,8.74167" al="35330" e="-27.5,70.5" min="10" c="8A0201CE" t="639330220385974042" />
   <portal n="Mite Maze" a="-100.68333,8.61667" al="35330" e="41,56.9" min="30" c="8A0201B6" t="639330220393521135" />
   <portal n="Banderling Camp" a="-100.51673,8.6164" al="35330" e="43.6,24.9" min="35" c="8A0201A4" t="639330220400301980" />
-  <portal n="Colier" a="-100.51663,8.78329" al="35330" e="57.13797,37.65623" min="15" c="8A0201D1" in="-" t="639335372149375595" />
+  <portal n="Colier" a="-100.51663,8.78329" al="35330" e="57,37.6" min="15" c="8A0201D1" in="-" t="639335991837380609" />
   <portal n="Folthid Estate" a="-100.68333,8.78333" al="35330" e="-8.8,53.5" min="10" c="8A0201E3" t="639330220416407224" />
   <portal n="Halls of Helm" a="-100.55833,8.825" al="35330" e="18.6,1.7" min="15" c="8A0201E6" t="639333202209739248" />
   <portal n="Haunted Mansion" a="-100.64163,8.57496" al="35330" e="5.9,43.6" min="30" c="8A0201A1" t="639334006657694708" />
@@ -310,11 +310,23 @@
   <portal n="Surface" a="17.84167,-101.61667" al="150" e="97.3,-48" c="00960323" t="639335214923762186" />
   <portal n="Surface" a="17.925,-101.575" al="150" e="97.3,-48" c="00960326" t="639335214926808067" />
   <portal n="Surface" a="17.88333,-101.65833" al="150" e="97.3,-48" c="00960100" t="639335218329806312" />
-  <portal n="Drift Network" a="93.43542,-100.96086" al="501" c="01F50226" t="639335515682423387" />
+  <portal n="Surface" a="-30.2797,-101.13797" al="346" e="-21.4,-1.9" c="015A01A6" si="v1" t="639335979277677553" />
   <portal n="Portal to Town Network" a="95.71491,-56.80525" t="639335226570199257" />
   <portal n="Destroyed Uziz Portal" a="-60.57335,-88.09413" e="-24.8,28.3" t="639335227418029266" />
   <portal n="Colossus Foundry Portal" a="-59.99139,-87.92048" c="11340149" t="639335227488353790" />
   <portal n="Portal to Town Network" a="-59.7936,-87.90936" t="639335227539221352" />
+  <portal n="Surface" a="-30.06497,-100.77481" al="346" e="-21.4,-1.9" c="015A010F" si="v1" t="639335982768491647" />
+  <portal n="Drift Network" a="93.43542,-100.96086" al="501" c="01F50226" t="639335983788155814" />
+  <portal n="Empyrean Facility Lower Level" a="-98.92976,7.85833" al="35076" min="225" c="8904024C" t="639335991344754576" />
+  <portal n="Empyrean Facility Middle Level" a="-98.92976,7.85833" al="35076" min="150" c="89040340" t="639335991348324841" />
+  <portal n="Surface" a="-98.92976,7.85833" al="35076" e="-46.1,-71.5" c="89040158" t="639335991354620311" />
+  <portal n="The Marketplace of Dereth" a="-96.76659,-101.59113" al="7" c="00070165" t="639335996107979739" />
+  <portal n="Southern Hamlet Hunters (Rec Lvl 180)" a="39.8,-75.41667" e="43.4,-85.4" t="639336024743967026" />
+  <portal n="Northern Hunters' Camp (Rec Lvl 225)" a="39.8,-75.4" e="53.4,-79.8" t="639336024751627457" />
+  <portal n="Plateau Hunters' Camp (Rec Lvl 275)" a="39.8,-75.38333" e="45.1,-75.1" t="639336024758141171" />
+  <portal n="The Marketplace of Dereth" a="39.68792,-75.29552" t="639336024766751397" />
+  <portal n="The Sealed Stair" a="39.41118,-75.33273" min="30" c="21B0013B" t="639336024774375457" />
+  <portal n="Greenspire Portal (Bluespire)" a="39.34085,-75.40691" e="43.1,-67.2" t="639336024780931705" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
@@ -330,6 +342,8 @@
   <gone k="Karlun's Hall Exit@-76.14167,-101.86667" t="639335099337819099" />
   <gone k="Surface@21.93491,-99.42519" t="639335153429313964" />
   <gone k="Surface@21.75717,-99.17526" t="639335168208647336" />
+  <gone k="Surface@-98.92976,7.85833" t="639335991347313764" />
+  <gone k="Empyrean Facility Middle Level@-98.92976,7.85833" t="639335991347313816" />
   <point n="Emissary of Asheron" ty="NPC" c="69.58,17.56" auto="1" />
   <point n="Yi Yo-Jin" ty="NPC" c="69.53,17.61" auto="1" />
   <point n="Loom" ty="NPC" c="69.53,17.64" auto="1" />
@@ -386,6 +400,79 @@
   <point n="Grand Master Scrivener of Life Magic" ty="Vendor" c="-59.87,-88.23" auto="1" />
   <point n="Agent of the Arcanum" ty="NPC" c="-59.78,-87.79" auto="1" />
   <point n="Ennio di Cinghalle" ty="NPC" c="-59.56,-87.69" auto="1" />
+  <point n="Odd Looking Vine" ty="NPC" c="-21.59,47.66" auto="1" />
+  <point n="Watcher of the Dead" ty="NPC" c="-21.61,47.65" auto="1" />
+  <point n="Scrivener of Creature Magic" ty="Vendor" c="33.48,56.58" auto="1" />
+  <point n="Scrivener of War Magic" ty="Vendor" c="33.51,56.61" auto="1" />
+  <point n="Scrivener of Item Magic" ty="Vendor" c="33.47,56.61" auto="1" />
+  <point n="Scrivener of Life Magic" ty="Vendor" c="33.49,56.58" auto="1" />
+  <point n="Shopkeep Mirinda" ty="Vendor" c="33.38,56.62" auto="1" />
+  <point n="Healer Dragando the Leech" ty="Vendor" c="33.59,56.72" auto="1" />
+  <point n="Weapon Imbue Vendor" ty="Vendor" c="33.59,56.87" auto="1" />
+  <point n="Free Weapon Vendor" ty="Vendor" c="33.61,56.93" auto="1" />
+  <point n="Melee Rare Vendor" ty="Vendor" c="33.63,56.94" auto="1" />
+  <point n="Marid" ty="Vendor" c="33.65,56.79" auto="1" />
+  <point n="Emissary of Asheron" ty="NPC" c="33.61,56.87" auto="1" />
+  <point n="Primalist" ty="NPC" c="33.35,56.78" auto="1" />
+  <point n="Professor of Void Magic" ty="NPC" c="33.53,56.56" auto="1" />
+  <point n="Professor of War Magic" ty="NPC" c="33.52,56.57" auto="1" />
+  <point n="Naturalist" ty="NPC" c="33.35,56.77" auto="1" />
+  <point n="Professor of Life Magic" ty="NPC" c="33.52,56.58" auto="1" />
+  <point n="Professor of Item Magic" ty="NPC" c="33.52,56.58" auto="1" />
+  <point n="Professor of Creature Magic" ty="NPC" c="33.52,56.6" auto="1" />
+  <point n="Necromancer" ty="NPC" c="33.35,56.79" auto="1" />
+  <point n="Thrown Weapons Mastery" ty="NPC" c="33.37,56.82" auto="1" />
+  <point n="Magic Mastery" ty="NPC" c="33.36,56.82" auto="1" />
+  <point n="Crossbow Mastery" ty="NPC" c="33.38,56.82" auto="1" />
+  <point n="Bow Mastery" ty="NPC" c="33.39,56.82" auto="1" />
+  <point n="Two Handed Combat Mastery" ty="NPC" c="33.43,56.82" auto="1" />
+  <point n="Unarmed Combat Mastery" ty="NPC" c="33.44,56.82" auto="1" />
+  <point n="Sword Mastery" ty="NPC" c="33.45,56.82" auto="1" />
+  <point n="Umbral Guard" ty="NPC" c="33.36,56.91" auto="1" />
+  <point n="Staves Mastery" ty="NPC" c="33.45,56.82" auto="1" />
+  <point n="Spears Mastery" ty="NPC" c="33.46,56.82" auto="1" />
+  <point n="Mace Mastery" ty="NPC" c="33.47,56.82" auto="1" />
+  <point n="Dagger Mastery" ty="NPC" c="33.48,56.82" auto="1" />
+  <point n="Axe Mastery" ty="NPC" c="33.48,56.82" auto="1" />
+  <point n="John" ty="NPC" c="33.59,56.74" auto="1" />
+  <point n="Varinia" ty="NPC" c="33.64,56.81" auto="1" />
+  <point n="Monroe" ty="NPC" c="33.65,56.78" auto="1" />
+  <point n="Jacob Durstan" ty="NPC" c="33.61,56.82" auto="1" />
+  <point n="Blackmoor's Page" ty="NPC" c="33.56,56.9" auto="1" />
+  <point n="Translator Aun Laokhe" ty="NPC" c="33.5,56.84" auto="1" />
+  <point n="Leather Crafter" ty="NPC" c="33.37,56.6" auto="1" />
+  <point n="Town Crier" ty="NPC" c="33.52,56.63" auto="1" />
+  <point n="Agent of the Arcanum" ty="NPC" c="33.51,56.89" auto="1" />
+  <point n="Apprentice Alchemist" ty="NPC" c="33.44,56.76" auto="1" />
+  <point n="Town Crier" ty="NPC" c="32.88,56.68" auto="1" />
+  <point n="Exploration Marker" ty="NPC" c="33.95,56.55" auto="1" />
+  <point n="Bluespire Road Cairn (West Road)" ty="NPC" c="39.34,-75.56" auto="1" />
+  <point n="Mutuona's Sky-Mark (West Ridge)" ty="NPC" c="39.48,-75.73" auto="1" />
+  <point n="Bluespire Road Cairn (North Road)" ty="NPC" c="39.75,-75.15" auto="1" />
+  <point n="Bluespire Road Cairn (Northwest Road)" ty="NPC" c="39.75,-75.56" auto="1" />
+  <point n="Hea Toneawa the Runner" ty="NPC" c="39.52,-75.33" auto="1" />
+  <point n="Hea Temenua the Elder" ty="NPC" c="39.39,-75.39" auto="1" />
+  <point n="Hea Kanokeh the Drum-Keeper" ty="NPC" c="39.42,-75.31" auto="1" />
+  <point n="Hea Mutuona the Windreave" ty="NPC" c="39.41,-75.31" auto="1" />
+  <point n="Hea Riketura the Quartermaster" ty="NPC" c="39.48,-75.48" auto="1" />
+  <point n="Hea Kiriona the Shopkeep" ty="Vendor" c="39.48,-75.53" auto="1" />
+  <point n="Hea Rangaua the Elder Shaman" ty="NPC" c="39.2,-75.22" auto="1" />
+  <point n="Hea Nyrinua the Armorer" ty="NPC" c="39.21,-75.53" auto="1" />
+  <point n="Hea Timitea the Bowyer" ty="NPC" c="39.11,-75.42" auto="1" />
+  <point n="Hea Nyrenauri the Healer" ty="NPC" c="39.5,-75.22" auto="1" />
+  <point n="Hea Onatua the Armory Clerk" ty="Vendor" c="39.21,-75.53" auto="1" />
+  <point n="Hea Rewitea the Fletcher" ty="Vendor" c="39.11,-75.41" auto="1" />
+  <point n="Hea Paretea the Apothecary" ty="Vendor" c="39.47,-75.19" auto="1" />
+  <point n="Bluespire Road Cairn" ty="NPC" c="39.54,-75.35" auto="1" />
+  <point n="Hea Rautana the Component-Keeper" ty="Vendor" c="39.2,-75.23" auto="1" />
+  <point n="Mutuona's Sky-Mark" ty="NPC" c="39.62,-75.37" auto="1" />
+  <point n="Hea Metauri the Scout" ty="NPC" c="39.51,-75.22" auto="1" />
+  <point n="Drumtaken Sable Gromnie" ty="NPC" c="39.66,-75.6" auto="1" />
+  <point n="Mutuona's Sky-Mark (North Bluff)" ty="NPC" c="39.99,-75.05" auto="1" />
+  <point n="Mutuona's Sky-Mark (East Treeline)" ty="NPC" c="39.73,-74.67" auto="1" />
+  <point n="Hea Camauri the Barkeep" ty="NPC" c="39.23,-74.99" auto="1" />
+  <point n="Hea Taukiri the Tapster" ty="Vendor" c="39.23,-74.99" auto="1" />
+  <point n="Hea Karenua the Mourner" ty="NPC" c="39.02,-75.27" auto="1" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
   <char key="DreamWeave-Melka Summoner">

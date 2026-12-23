@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "6f4637ed1df711b1",
-   "label": "ACGodot b859",
+   "stamp": "b76d91cd0d3eec3c",
+   "label": "ACGodot b865",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "69b422a7c83e",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "4889c5207985",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "164856e61305",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "c3b01e6e4929",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "ed400185e555",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "1d993f8d7dcf",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "f903811b726d",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "48ed2a4be367",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "6451ce494e5c",
+    "data/ilt_levels.json": "d2530c533c09",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "0bebe9643a5f65e4",
-   "label": "ACGodot b859",
+   "stamp": "11e48f2438de11ce",
+   "label": "ACGodot b865",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "69b422a7c83e",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "4889c5207985",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "164856e61305",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "c3b01e6e4929",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "ed400185e555",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "1d993f8d7dcf",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "f903811b726d",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "48ed2a4be367",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "6451ce494e5c",
+    "data/ilt_levels.json": "d2530c533c09",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -139,7 +139,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "ef3466d5fc7e",
+    "plugins/MelksTank/MelksTank.dll": "e0c4e6c1cb43",
     "plugins/lib/ACGodot.DecalShim.dll": "049ce5994374",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "ffd69b5f252b",
+    "src/BuildInfo.cs": "6d2d3e5a04e4",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -214,7 +214,7 @@
     "src/Combat/LevelTable.cs.uid": "b44c7fcae02e",
     "src/Combat/Rules.cs": "c88fc37b93cf",
     "src/Combat/Rules.cs.uid": "d9e94f8652a5",
-    "src/Combat/Windows.cs": "f4c7db194cd8",
+    "src/Combat/Windows.cs": "205a69372409",
     "src/Combat/Windows.cs.uid": "38dee2173648",
     "src/Creatures/CameraFeel.cs": "c5ed35c672ed",
     "src/Creatures/CreatureAssets.cs": "d2ea8d3aa9c7",
@@ -245,7 +245,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "56aa662ae987",
+    "src/Main.cs": "5638df87c990",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -263,7 +263,7 @@
     "src/Net/AcClient.cs.uid": "a22c0d035397",
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
-    "src/Net/NetGame.cs": "5e404a727f66",
+    "src/Net/NetGame.cs": "02228298ceb5",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "3f2ba038a117",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -296,7 +296,7 @@
     "src/Physics/LandblockCollision.cs.uid": "c0286540a64d",
     "src/Physics/RecordingDats.cs": "b15fe97f8f0f",
     "src/Physics/RecordingDats.cs.uid": "038db16542ff",
-    "src/Physics/WorldPhysics.cs": "3de96dd71c09",
+    "src/Physics/WorldPhysics.cs": "63b1b7e94753",
     "src/Physics/WorldPhysics.cs.uid": "65d9d984c1ca",
     "src/Plugins/BuiltIn.cs": "981eca014cb8",
     "src/Plugins/BuiltIn.cs.uid": "3fe7e7716652",
@@ -887,12 +887,12 @@
   "melksqb-retail": {
    "path": "MelksQB-Retail.zip",
    "top": "MelksQB",
-   "stamp": "7d59588b89c7b1b6",
+   "stamp": "21c06c4e8b235b5e",
    "label": "MelksQB b78",
    "files": {
     "MelksQuestTracker.dll": "da9c77802c3f",
     "MelksQuestTrackerCore.dll": "1c3ccd0b5d32",
-    "QuestDatabase.xml": "a8265677073b",
+    "QuestDatabase.xml": "76453f56a4f4",
     "README.md": "c669bebae7b0",
     "Travel/ace_portals.xml": "ffda5dbb746e",
     "Travel/locations.xml": "1220cbf562b1",
@@ -903,28 +903,28 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "d103eb2e6507c13a",
-   "label": "MelkTank b1005",
+   "stamp": "7422d390025df00e",
+   "label": "MelkTank b1022",
    "files": {
-    "MelksTank.dll": "ef3466d5fc7e",
+    "MelksTank.dll": "e0c4e6c1cb43",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "c22a9dc722de4f09",
-   "label": "MelkTank b1005",
+   "stamp": "ebdb31952e0b8c8c",
+   "label": "MelkTank b1022",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "636e02bb2b48",
+    "MelkTankCore.dll": "c42b72518afe",
     "README.md": "802e794c3db5"
    }
   },
   "remote-linux": {
    "path": "Linux/MelkTankRemote.zip",
    "top": "MelkTankRemote",
-   "stamp": "60d8cb2e8ac84fe4",
+   "stamp": "0cd441f2f1f8bdab",
    "label": "MelkTank Remote 2.37 (Dec 22)",
    "files": {
     "LootEditor/loot_editor.py": "4eafc4fa2253",
@@ -957,7 +957,7 @@
     "mtcore.py": "b3b076e78782",
     "mtlaunch.exe": "3fce45fb8c97",
     "navmeta.py": "6661fc95cf66",
-    "service.py": "abdab71bc98d",
+    "service.py": "5308b5334f8d",
     "settingsmerge.py": "85a1b9083ae1",
     "setup.sh": "1f0fc0dcf8ae",
     "setupcheck.py": "0d98168bc23b",
@@ -968,7 +968,7 @@
   "remote-win-acgodot": {
    "path": "Windows/MelkTankRemote_Windows_ACGodot-2.37.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "e67e729c96e04748",
+   "stamp": "23fda424991c7f6a",
    "label": "MelkTank Remote 2.37 (Dec 22)",
    "files": {
     "MelkTankRemote.apk": "e43acfb36048",
@@ -998,7 +998,7 @@
     "navmeta.py": "6661fc95cf66",
     "restart_service.bat": "f36b513ad2af",
     "run_service.pyw": "7b95b926475f",
-    "service.py": "abdab71bc98d",
+    "service.py": "5308b5334f8d",
     "settingsmerge.py": "85a1b9083ae1",
     "setup.bat": "9050a41bf8f9",
     "setup.ps1": "ea71cee39cc5",
@@ -1010,7 +1010,7 @@
   "remote-win-retail": {
    "path": "Windows/MelkTankRemote_Windows-2.37.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "cfe513f8353d6720",
+   "stamp": "a09679958c780c0a",
    "label": "MelkTank Remote 2.37 (Dec 22)",
    "files": {
     "MelkTankLogin.dll": "188255ff1388",
@@ -1042,7 +1042,7 @@
     "navmeta.py": "6661fc95cf66",
     "restart_service.bat": "f36b513ad2af",
     "run_service.pyw": "7b95b926475f",
-    "service.py": "abdab71bc98d",
+    "service.py": "5308b5334f8d",
     "settingsmerge.py": "85a1b9083ae1",
     "setup.bat": "60933fb756b1",
     "setup.ps1": "ea71cee39cc5",
@@ -1884,21 +1884,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "c6b4f0eaf5b0"
+   "sha": "c7a5562ae799"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "75020a8ad1fa"
+   "sha": "ddc53873e24d"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "7bcdbf15185a"
+   "sha": "7ff9117b1df5"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1919,14 +1919,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "0df4f9b161c7"
+   "sha": "78ec172c4dbe"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "c760d2fb6069"
+   "sha": "d4fb68453176"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -1940,7 +1940,7 @@
    "plugin": "melksqb",
    "dest": "MQT_NewFlags.xml",
    "mode": "merge",
-   "sha": "57682db3ab11"
+   "sha": "75c15f589e65"
   },
   "MelkTank_Monsters.xml": {
    "path": "Updated Settings Files/MelkTank_Monsters.xml",
@@ -2481,8 +2481,8 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 859,
-    "MelkTank": 1005,
+    "ACGodot": 864,
+    "MelkTank": 1022,
     "MelksQB": 78,
     "Remote": "2.37"
    },
@@ -2495,13 +2495,30 @@
     "MelkTank trips ('Find its own way' to the portal): inside a hall or dungeon the walk to the portal goes doorway by doorway on the portal's own floor instead of straight at it - in the Drift Network it goes round the ramp pit in front of The Iron Sill.",
     "MelkTank Remote 2.34 - PC screen page: a Live switch for a running picture of the PC. Pinch, drag and double-tap to zoom - the PC sends just the part you're looking at, so zoomed-in text stays sharp. The menu picks one monitor or all (for the still screenshot too), the quality, and whether a tap clicks straight away or asks first; holding a finger down gives the full list (right click, double click, drag, click and type).",
     "MelkTank Remote 2.34: a pull-out key panel on the right edge of the PC screen page with W, A, S, D and Space - a key is held while your finger is on it, two can be held together, and the PC lets it go by itself if the phone stops answering. Keys go to the window that has the keyboard on the PC.",
-    "MelkTank Remote: the phone's loot editor lists the vendor profiles too (Vendor/<server>/<character>/<vendor>)."
+    "MelkTank Remote: the phone's loot editor lists the vendor profiles too (Vendor/<server>/<character>/<vendor>).",
+    "MelkTank DreamWeave > Market: the server's player market (acdreamweave.com/Browse) as a tab - the site's search and every one of its filters, the listings (first 200, sorted as you pick) and a listing's full appraisal when you click it. Buying is done on the site: 'Open on the website' opens the listing in your browser.",
+    "Corpse and chest window: a Loot All button - takes everything in the part on show (the container's own things, or the pack of it you have open), one after another; press it again (Stop) to stop.",
+    "MelkTank patrol: after a death it walks back to the room you died in first (fighting what's on the way), loots your corpse, then patrols as usual. Nav > Patrol: 'After a death, go back to my corpse first' (on by default; Looting has to be on).",
+    "MelkTank pets: an essence with no uses left is passed over, and the next best element that has uses is summoned instead.",
+    "ACGodot: when the server logs you out on its own (for example after a burst of lost packets), the game closes after 5 seconds so the launcher can start it again, as it does for a lost connection.",
+    "MelkTank Session > History: what you earned where - time, XP, luminance and pyreals an hour, kills, deaths and loot, by place and by day, kept for good per character.",
+    "MelkTank Session > History also keeps: how the time went (fighting, healing and buffing, looting, moving, idle), loot value an hour, sales, quest rewards, and a list of deaths (what killed you and the room), finished kill tasks and gear changes.",
+    "MelkTank: Session > Adviser - sends the character's History report to a model running on your own PC (any server with the usual chat format: Unsloth, LM Studio, Ollama, llama-server) and shows what it suggests changing. The address is on the page.",
+    "MelkTank: Session > Adviser - loot filter proposals. What each loot rule picks up and what is left on corpses is now recorded; the model can propose switching a rule off or adding a rule that keeps or sells an item by name. Nothing changes until you press Approve (a .bak of the profile is kept, and Undo puts it back).",
+    "MelkTank: Session > Adviser - a \"My goals\" box (kept per character; the adviser orders its advice by them) and a question box for questions of your own about the character's record. The last ten answers are kept."
    ],
    "fixed": [
     "Auto travel to a dungeon could route through the dungeon in the landblock next door (to The Iron Sill by way of Colier Mine), then try the same dead end every ten minutes all night. A dungeon asked for by its landblock now has to be reached in that landblock.",
     "MelkTank trips: when auto travel starts and then fails, the trip now does your own recall (a spell or a command such as /dn) instead of giving up; a trip that fails the same way three times running waits 30 minutes between tries, not 10, and says so once.",
     "'/ga landblock XXXX vN' looked for a way in using the previous trip's dungeon version.",
-    "A kill task handed in could read as done again for a few seconds at every quest-list read, and after a plugin reload."
+    "A kill task handed in could read as done again for a few seconds at every quest-list read, and after a plugin reload.",
+    "MelkTank: a weapon left on your corpse was still counted as carried, so it was wielded over and over and nothing was attacked.",
+    "MelkTank: a plugin update arriving in the middle of a restock trip no longer leaves the patrol stopped at the end of it.",
+    "MelkTank pets: with no Encapsulated Spirit, the 'recharging when clear' line is said once, not every minute.",
+    "MelkTank Pets pop-up (DreamWeave): a second pet line only shows when two pets are out; otherwise it is one pet and the mule.",
+    "MelkTank: a restock trip whose first item (the marketplace gem) wouldn't work mid-fight no longer waits out the trip's 25 minutes far from the next step, over and over - it goes back to the fight and tries again in five minutes.",
+    "ACGodot: shut doors stop you again. Since the 21 Dec build the client let you run through every ordinary shut door; a server that checks where you are put you back (DreamWeave's \"Blink detected, relocating to last known valid position\"). The Colosseum's arena doors are still walked up to.",
+    "ACGodot: IMPORTANT - a chat line of 256 characters or more (a pasted ItemInfo line) was sent whole. The server passes such a message on with the wrong length, so everyone on the channel got a mangled message (and clients were knocked out). The client now never sends more than 250 characters in one message: a longer line goes as several messages. Update before chatting with long lines."
    ]
   }
  ]
