@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "39a9d30597a4ae17",
-   "label": "ACGodot b867",
+   "stamp": "90b25be477573db6",
+   "label": "ACGodot b877",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "edf9537ad7ab",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "e1cffa2e1262",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "0b36021b2057",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "193791f11e98",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "a675610ec524",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "a8b1c3b528d5",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "407101d6fad4",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "3192de08629a",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "ab33ff06f0ea",
+    "data/ilt_levels.json": "1714e33bb605",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "2e743354ab03e2a5",
-   "label": "ACGodot b867",
+   "stamp": "70cd1ce11fb0b164",
+   "label": "ACGodot b877",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "edf9537ad7ab",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "e1cffa2e1262",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "0b36021b2057",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "193791f11e98",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "a675610ec524",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "a8b1c3b528d5",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "407101d6fad4",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "3192de08629a",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "ab33ff06f0ea",
+    "data/ilt_levels.json": "1714e33bb605",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "ebfd897fb908",
+    "src/BuildInfo.cs": "ec7190578910",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -227,7 +227,7 @@
     "src/Dats.cs.uid": "45cba87777a7",
     "src/DebugLogs.cs": "bef4e3b4bde2",
     "src/DebugLogs.cs.uid": "0f2f2d7b8096",
-    "src/Effects/Ac2FxMap.cs": "6e69f7241833",
+    "src/Effects/Ac2FxMap.cs": "96ba35ca428c",
     "src/Effects/Ac2FxWorld.cs": "69ea57dfa510",
     "src/Effects/Lamps.cs": "32891ed0bb3e",
     "src/Effects/Lamps.cs.uid": "ce1c4cb79c41",
@@ -239,13 +239,13 @@
     "src/FlyCamera.cs.uid": "85b90c19e05f",
     "src/FrameWatch.cs": "4e28564b0d87",
     "src/FrameWatch.cs.uid": "d6aac44424ac",
-    "src/KeyMap.cs": "b147f84f31b0",
+    "src/KeyMap.cs": "5c293875765e",
     "src/KeyMap.cs.uid": "442a0741829d",
-    "src/Magic/MagicSystem.cs": "bf36b658dd8e",
+    "src/Magic/MagicSystem.cs": "2adc3ba12039",
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "5638df87c990",
+    "src/Main.cs": "42aed7bb6ad4",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -312,7 +312,7 @@
     "src/Plugins/PluginHost.cs.uid": "82cba221e2d6",
     "src/Plugins/PluginWatch.cs": "64df643154ec",
     "src/Plugins/PluginWatch.cs.uid": "ad4792be25b5",
-    "src/SafeConfig.cs": "57089cfc0512",
+    "src/SafeConfig.cs": "afac743c478c",
     "src/SafeConfig.cs.uid": "b83f5f846db4",
     "src/ServerKey.cs": "edb1a844b979",
     "src/Sky/Ac2Sky.cs": "a3738e18af51",
@@ -329,7 +329,7 @@
     "src/Terrain/TerrainStreamer.cs.uid": "bbcd17da750d",
     "src/Terrain/TerrainTextures.cs": "f385e9e997ad",
     "src/Terrain/TerrainTextures.cs.uid": "d0c47f7ba05f",
-    "src/TestBridge.cs": "6f4517441407",
+    "src/TestBridge.cs": "0c698e2733cc",
     "src/TestBridge.cs.uid": "46a5a7eae9b0",
     "src/TestModelSheet.cs": "a7cd4f2bc44a",
     "src/TestTrace.cs": "7073a62c240f",
@@ -361,7 +361,7 @@
     "src/UI/FpsCounter.cs.uid": "57cded02d369",
     "src/UI/HouseWindow.cs": "3e33bd5cae77",
     "src/UI/HouseWindow.cs.uid": "78d4c1c460f1",
-    "src/UI/ImGuiLayer.cs": "7b58585ebbfc",
+    "src/UI/ImGuiLayer.cs": "ef687ae791df",
     "src/UI/ImGuiLayer.cs.uid": "b8b21d9f8bc4",
     "src/UI/ItemCard.cs": "629a17fd0fc8",
     "src/UI/KeyboardWindow.cs": "764b9a78040e",
@@ -400,9 +400,9 @@
     "src/UI/NavArrow.cs.uid": "487a43347a65",
     "src/UI/OptionsTextures.cs": "b5ae631744f1",
     "src/UI/OptionsVivid.cs": "a86bd8bcc98b",
-    "src/UI/OptionsWindow.cs": "79ab6856756d",
+    "src/UI/OptionsWindow.cs": "c3af3b5e90df",
     "src/UI/OptionsWindow.cs.uid": "4ba83ca17bf2",
-    "src/UI/Places.cs": "0fcfb0b4a51c",
+    "src/UI/Places.cs": "835731954af0",
     "src/UI/Places.cs.uid": "b8e79d60f08b",
     "src/UI/PluginBar.cs": "b6ce50d7fa90",
     "src/UI/PluginBar.cs.uid": "9daa5a283df1",
@@ -439,7 +439,7 @@
     "src/UI/UiExport.cs.uid": "fa65e1069a5b",
     "src/UI/VendorWindow.cs": "ca099097a976",
     "src/UI/VendorWindow.cs.uid": "502e9bdaa846",
-    "src/UI/Video.cs": "4ff10c85e05b",
+    "src/UI/Video.cs": "52531522824c",
     "src/UI/Video.cs.uid": "c953ed1bfaaf",
     "src/UI/VideoPresets.cs": "f9abcf3fd7b8",
     "src/WarningLog.cs": "fc04fd079c4f",
@@ -1884,21 +1884,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "7442107775c0"
+   "sha": "9f0121229091"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "270fe4f136d3"
+   "sha": "8eacea1f1f8c"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "c29c387e4389"
+   "sha": "08ed1dcc0a0d"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1912,21 +1912,21 @@
    "plugin": "melksqb",
    "dest": "Servers/InfiniteLeaftide/MQT_Travel_InfiniteLeaftide.xml",
    "mode": "merge",
-   "sha": "8aa5ba3dd1b8"
+   "sha": "bb3566b04d6b"
   },
   "InfiniteLeaftide__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "24d51daece1c"
+   "sha": "18936edad382"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "0c4524e32684"
+   "sha": "35cab1bae619"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2481,7 +2481,7 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 867,
+    "ACGodot": 876,
     "MelkTank": 1026,
     "MelksQB": 78,
     "Remote": "2.37"
@@ -2506,7 +2506,9 @@
     "MelkTank: Session > Adviser - sends the character's History report to a model running on your own PC (any server with the usual chat format: Unsloth, LM Studio, Ollama, llama-server) and shows what it suggests changing. The address is on the page.",
     "MelkTank: Session > Adviser - loot filter proposals. What each loot rule picks up and what is left on corpses is now recorded; the model can propose switching a rule off or adding a rule that keeps or sells an item by name. Nothing changes until you press Approve (a .bak of the profile is kept, and Undo puts it back).",
     "MelkTank: Session > Adviser - a \"My goals\" box (kept per character; the adviser orders its advice by them) and a question box for questions of your own about the character's record. The last ten answers are kept.",
-    "MelkTank: Monsters tab spell sets. The columns after S (WC FC Cp DC Cs NF) are now one of three sets, chosen with \"Spell set\" above the table: Void, Life, War (or Hidden). Life adds Bloodstone Bolt (BB), Drain Health / Stamina / Mana (DH DS DM), Martyr's Hecatomb / Tenacity / Blight (MH MT MB), Heart Rend / Harm Other (HR) and Curse of Raven Fury (RF); War adds Blast (Bl) and Wall (Wl) of the monster's element. What's ticked in a set you aren't looking at still counts. Life spells that cost you health, stamina or mana are only cast above a percent set on the Main tab, and a Drain goes first when the vital it fills is low."
+    "MelkTank: Monsters tab spell sets. The columns after S (WC FC Cp DC Cs NF) are now one of three sets, chosen with \"Spell set\" above the table: Void, Life, War (or Hidden). Life adds Bloodstone Bolt (BB), Drain Health / Stamina / Mana (DH DS DM), Martyr's Hecatomb / Tenacity / Blight (MH MT MB), Heart Rend / Harm Other (HR) and Curse of Raven Fury (RF); War adds Blast (Bl) and Wall (Wl) of the monster's element. What's ticked in a set you aren't looking at still counts. Life spells that cost you health, stamina or mana are only cast above a percent set on the Main tab, and a Drain goes first when the vital it fills is low.",
+    "ACGodot: the log (acgodot-<account>.log) gets an '[fx]' line the first time each kind of effect is played on a creature, and says when no script was found so nothing is drawn. For tracking down effects that can't be seen (the Empyrean Handler's wind-up).",
+    "ACGodot: every setting is kept per character (the options - video, sound, gameplay, name tags, chat windows and colours, camera, buff bar, XP tracker, keyboard - and where the windows and the plugins' windows are, and the high-resolution textures switch). A character's first run starts from the shared settings as they were. /saveui and /loadui carry all of them, the keyboard too, so a layout saved on one character sets another the same way; loading puts the video settings back at once, the rest show up the next time the game starts. (The layout that comes back by itself when the window changes shape still only moves windows and video.)"
    ],
    "fixed": [
     "Auto travel to a dungeon could route through the dungeon in the landblock next door (to The Iron Sill by way of Colier Mine), then try the same dead end every ten minutes all night. A dungeon asked for by its landblock now has to be reached in that landblock.",
@@ -2525,7 +2527,8 @@
     "ACGodot: freezes of several seconds on Marae Lassel (DreamWeave). The \"Sky Rift\" there is an effect scaled 10,000 times; the client filed it into the collision of hundreds of thousands of ground cells every time the server sent it, 0.3-0.6 s each. Objects scaled over 100 are no longer put in the collision.",
     "MelkTank: on servers where every spell level can be cast (DreamWeave), Bloodstone Bolt, Martyr's Hecatomb / Tenacity / Blight, Harm Other and Curse of Raven Fury were all picked as \"the strongest\" of the one family the game files them under - ticking BB cast Heart Rend. Each now uses only its own levels.",
     "Hotkeys (MelkTank Settings > Commands): only a handful of keys reached plugins, so a hotkey on F1, F4 or most letters never fired. Every letter, digit, F1-F12, punctuation and keypad key does now (ACGodot b867).",
-    "Launcher: stopped looking for game processes and asking each game over HTTP on the window's own thread (Launch, Stop, Kill and Settings > Services) - that made the window go 'Not responding' on Windows. It also writes a line to the launcher log, with where it was stuck, whenever the window stops answering for 3 seconds."
+    "Launcher: stopped looking for game processes and asking each game over HTTP on the window's own thread (Launch, Stop, Kill and Settings > Services) - that made the window go 'Not responding' on Windows. It also writes a line to the launcher log, with where it was stuck, whenever the window stops answering for 3 seconds.",
+    "The warning swirl some monsters play before a big spell (the Empyrean Handler on Infinite Leaftide: 'AetheriaLevelUp') was replaced by AC2's version, a few tiny sparkles nobody could see. It's AC1's own now - big blue, orange and purple clouds (ACGodot b874)."
    ]
   }
  ]

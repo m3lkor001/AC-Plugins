@@ -317,12 +317,23 @@
   <portal n="Empyrean Facility Lower Level" a="-98.92976,7.85833" al="35076" min="225" c="8904024C" t="639335991344754576" />
   <portal n="Empyrean Facility Middle Level" a="-98.92976,7.85833" al="35076" min="150" c="89040340" t="639335991348324841" />
   <portal n="Surface" a="-98.92976,7.85833" al="35076" e="-46.1,-71.5" c="89040158" t="639335991354620311" />
+  <portal n="Abandoned Mine" a="93.425,-100.92247" al="501" c="01F50226" t="639336253141076933" />
   <portal n="Southern Hamlet Hunters (Rec Lvl 180)" a="39.8,-75.41667" e="43.4,-85.4" t="639336024743967026" />
   <portal n="Northern Hunters' Camp (Rec Lvl 225)" a="39.8,-75.4" e="53.4,-79.8" t="639336024751627457" />
   <portal n="Plateau Hunters' Camp (Rec Lvl 275)" a="39.8,-75.38333" e="45.1,-75.1" t="639336024758141171" />
   <portal n="The Marketplace of Dereth" a="39.68792,-75.29552" t="639336024766751397" />
   <portal n="The Sealed Stair" a="39.41118,-75.33273" min="30" c="21B0013B" t="639336024774375457" />
   <portal n="Greenspire Portal (Bluespire)" a="39.34085,-75.40691" e="43.1,-67.2" t="639336024780931705" />
+  <portal n="Drift Network" a="93.43542,-100.96086" al="501" c="01F50226" t="639336246005406719" />
+  <portal n="Portal to Town Network" a="93.41458,-100.96086" al="501" c="01F50226" t="639336253155736013" />
+  <portal n="The Marketplace of Dereth" a="-96.76659,-101.59113" al="7" c="00070165" t="639336269617124811" />
+  <portal n="Sanctum Residential Halls Portal" a="13.39378,0.58271" t="639336269747253600" />
+  <portal n="Effigy Foundry Portal" a="13.7799,0.56848" c="80900138" t="639336269754880004" />
+  <portal n="Zaikhal Meeting Hall Portal" a="13.37377,0.69408" c="8090015D" t="639336269762655074" />
+  <portal n="Portal to Town Network" a="13.59847,0.60643" t="639336269769443617" />
+  <portal n="Lair of the Ancient Queen" a="13.19941,0.81995" t="639336269777176900" />
+  <portal n="Portal to Town Network" a="-41.87312,15.81134" t="639336270037605575" />
+  <portal n="Surface" a="-34.08184,-101.3674" al="86" e="94.9,-47.1" c="00560123" t="639336270703638641" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
@@ -469,6 +480,14 @@
   <point n="Hea Camauri the Barkeep" ty="NPC" c="39.23,-74.99" auto="1" />
   <point n="Hea Taukiri the Tapster" ty="Vendor" c="39.23,-74.99" auto="1" />
   <point n="Hea Karenua the Mourner" ty="NPC" c="39.02,-75.27" auto="1" />
+  <point n="Scrivener of Life Magic" ty="Vendor" c="-41.93,15.92" auto="1" />
+  <point n="Scrivener of Creature Magic" ty="Vendor" c="-41.88,15.86" auto="1" />
+  <point n="Scrivener of War Magic" ty="Vendor" c="-41.91,15.9" auto="1" />
+  <point n="Scrivener of Item Magic" ty="Vendor" c="-41.91,15.92" auto="1" />
+  <point n="Fayza" ty="NPC" c="-41.9,15.87" auto="1" />
+  <point n="Atamarr" ty="NPC" c="-41.74,15.77" auto="1" />
+  <point n="Small Creepy Statue" ty="NPC" c="-41.81,15.89" auto="1" />
+  <point n="Aino Lunnan-Shin" ty="NPC" c="-41.71,16.12" auto="1" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
   <char key="DreamWeave-Melka Summoner">

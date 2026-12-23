@@ -4650,7 +4650,7 @@
   <vname k="5756v2" n="Tou Tou Tier 13" />
   <vname k="5649v3" n="Fiun Redoubt" />
   <vname k="6143v2" n="Arwic" />
-  <vname k="00E5v3" n="Tyrant's Quarry" />
+  <vname k="00E5v3" n="Tyrant's Quarry" v="2" />
   <vname k="013Bv2" n="Forgotten Past" />
   <vname k="02D3v1" n="Caerbannog" />
   <vname k="02F4v2" n="Breach Zero" />
@@ -4700,6 +4700,13 @@
   <char key="DreamWeave-Melka Summoner">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639330206818810405" />
   </char>
+  <char key="InfiniteLeaftide-Melkoran">
+    <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
+    <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
+    <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
+    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
+    <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
+  </char>
   <char key="InfiniteLeaftide-Melka Summoner">
     <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639300421824097012" />
     <start k="spell" n="Lifestone Sending" e="-29.03717,91.65908" t="639314070330167450" />
@@ -4710,12 +4717,5 @@
     <start k="spell" n="Primary Portal Recall" e="-25.19465,-32.52549" el="22112" in="-" t="639321864384501225" />
     <start k="spell" n="Secondary Portal Recall" e="30.51714,-40.69365" t="639309930148047343" />
     <start k="cmd" n="/hom" e="72.87415,32.75309" in="-" t="639313015832737865" />
-  </char>
-  <char key="InfiniteLeaftide-Melkoran">
-    <start k="spell" n="Portal Recall" e="79.71862,-101.66912" el="229" t="639318504170293640" />
-    <start k="gem" n="Portal Recall Gem" e="79.71862,-101.66912" el="229" t="639318504170293659" />
-    <start k="cmd" n="/mp" e="-15.68306,-100.94498" el="364" in="-" t="639308901741477569" />
-    <start k="spell" n="Lifestone Recall" e="33.59831,56.78439" t="639308902510842970" />
-    <start k="cmd" n="/hr" e="-102.14993,-8.81667" el="29696" in="-" t="639308958242131530" />
   </char>
 </MQT_Travel>

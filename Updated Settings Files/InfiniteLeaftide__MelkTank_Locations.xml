@@ -59,7 +59,7 @@
   <L lb="0164" default="Lost Distillery" seen="639329431978898002" updated="639329431978898002" />
   <L lb="0166" default="Deserted Ruin" seen="639329427708331471" updated="639329427708331474" />
   <L lb="0168" default="Water Temple" seen="639329435299096093" updated="639329435299096094" />
-  <L lb="016C" default="The Marketplace of Dereth" seen="639333206864113273" updated="639333206864113275" />
+  <L lb="016C" default="The Marketplace of Dereth" seen="639335965219898529" updated="639335965219898530" />
   <L lb="017A" default="Unknown" seen="639314607491086893" updated="639314607491087715" />
   <L lb="017B" default="Unknown" name="Wattery Grotto'" seen="639333876895358146" updated="639333876983372339" />
   <L lb="017D" default="Unknown" seen="639333901975209199" updated="639333901975211557" />
@@ -253,12 +253,12 @@
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639331626021334654" updated="639331626021334656" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639327006944652954" updated="639327006944652956" />
   <L lb="00CE" v="3" default="Unknown" seen="639331426674494464" updated="639331426674494465" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639335809547682206" updated="639335809547683795" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639335965736884938" updated="639335965736884942" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639331626190244985" updated="639331626190244987" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
   <L lb="5766" v="3" default="Unknown" name="Breach 0" seen="639323877594799176" updated="639323877594801264" />
-  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639333207299282589" updated="639333207299282593" />
+  <L lb="596A" v="3" default="Unknown" name="Vaulted Dungeon" seen="639335965665879383" updated="639335965665879386" />
   <L lb="6444" v="3" default="Unknown" name="Daily Dungeons (Seat of Knorr)" seen="639321394090710437" updated="639321394090710440" />
   <L lb="596A" v="4" default="Unknown" name="Korway" seen="639329279010171409" updated="639329279010171411" />
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
