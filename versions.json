@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "797cb80331a3cf53",
-   "label": "ACGodot b910",
+   "stamp": "845ba1086bed2605",
+   "label": "ACGodot b914",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "0b5b2e177eaf",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "2ee686d2eb13",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "08b758ac4c1e",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "c9fdd3af0991",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "189c92e2df68",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "c66e32f724a2",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "53e6d9383dc1",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "9f3b13ba128f",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "6de4f439e531",
+    "data/ilt_levels.json": "876813c89868",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "f02806e8d7ac7ffc",
-   "label": "ACGodot b910",
+   "stamp": "d1a129b2c47f60f3",
+   "label": "ACGodot b914",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "0b5b2e177eaf",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "2ee686d2eb13",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "08b758ac4c1e",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "c9fdd3af0991",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "189c92e2df68",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "c66e32f724a2",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "53e6d9383dc1",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "9f3b13ba128f",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "6de4f439e531",
+    "data/ilt_levels.json": "876813c89868",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -139,7 +139,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "91084e5811c7",
+    "plugins/MelksTank/MelksTank.dll": "fd785d9e99ae",
     "plugins/lib/ACGodot.DecalShim.dll": "049ce5994374",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "35ccfe0310cc",
+    "src/BuildInfo.cs": "3af57df0bf45",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -245,7 +245,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "e97246589561",
+    "src/Main.cs": "c89f4fd79c43",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "2d136f8206ad",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -264,7 +264,7 @@
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
     "src/Net/DwAugs.cs": "bd5f16fe0eed",
-    "src/Net/NetGame.cs": "ff26fc3b835f",
+    "src/Net/NetGame.cs": "6f700df32005",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "3f2ba038a117",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -377,7 +377,7 @@
     "src/UI/Modern/ModernHud.BuiltIns.cs.uid": "d10451f18a5b",
     "src/UI/Modern/ModernHud.CharInfo.cs": "c48d5a7f2541",
     "src/UI/Modern/ModernHud.CharInfo.cs.uid": "7d162169f476",
-    "src/UI/Modern/ModernHud.Drawers.cs": "232cec097267",
+    "src/UI/Modern/ModernHud.Drawers.cs": "752ee540eb52",
     "src/UI/Modern/ModernHud.Drawers.cs.uid": "12375b7a850e",
     "src/UI/Modern/ModernHud.OrbChain.cs": "826b530aea43",
     "src/UI/Modern/ModernHud.Pages.cs": "c5c40e268272",
@@ -425,7 +425,7 @@
     "src/UI/ShortcutBar.cs.uid": "111eccc5b1a9",
     "src/UI/SidePanels.cs": "b031a9190cd5",
     "src/UI/SidePanels.cs.uid": "ff5d872f2eaf",
-    "src/UI/SocialViews.cs": "776b9afc5952",
+    "src/UI/SocialViews.cs": "712d6e9a17f7",
     "src/UI/SocialViews.cs.uid": "c5a8804704ec",
     "src/UI/SpellBar.cs": "4d88301a060a",
     "src/UI/SpellBar.cs.uid": "7a0f011faa9e",
@@ -904,21 +904,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "bd3a3a4b9ee5eb55",
-   "label": "MelkTank b1037",
+   "stamp": "a53fb88443d80366",
+   "label": "MelkTank b1038",
    "files": {
-    "MelksTank.dll": "91084e5811c7",
+    "MelksTank.dll": "fd785d9e99ae",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "53bdb9c6e459d15a",
-   "label": "MelkTank b1037",
+   "stamp": "7ab2c2ccff19f153",
+   "label": "MelkTank b1038",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "9485ab1a5e6c",
+    "MelkTankCore.dll": "76426bece4a6",
     "README.md": "802e794c3db5"
    }
   },
@@ -1892,14 +1892,14 @@
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "f6a7ac4174ed"
+   "sha": "afb020420168"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "51e63762ff0e"
+   "sha": "489986bd97c0"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1920,14 +1920,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "178404f141fb"
+   "sha": "1411ee0630c8"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "32091c7d920d"
+   "sha": "b9c9abaee4f6"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2482,8 +2482,8 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 909,
-    "MelkTank": 1037,
+    "ACGodot": 913,
+    "MelkTank": 1038,
     "MelksQB": 79,
     "Remote": "2.39"
    },
@@ -2526,6 +2526,8 @@
     "MelkTank Looter: corpses and chests on another floor (more than 4 m above or below you - in range by the straight line, but the game can't get you to them) are left alone until you're on their floor, instead of trying to open them for about 10 s each. New 'Skip other floors (m)' next to the corpse range on Main and the Loot tab (0 = off, /mt set LootFloorGap)."
    ],
    "fixed": [
+    "ACGodot: the client froze (frames of 4-8 seconds) with the Fellowship window open in a big fellowship (about 70 people). Every fellow's health, stamina or mana change rebuilt the whole list, 35 ms each; past 30 a second it never caught up. The Social window is now made again at most twice a second (every 5 s while it's shut), and the modern HUD's Fellow page at most twice a second too. (Found and measured by Vain.) A fellow whose health, stamina or mana moved now has just their bars changed in the list (0.17 ms instead of 35 ms); the list is made again only for a new name, level, join or leave.",
+    "MelkTank restock trips: a meta that keeps you in one place (\"not in Iron Sill: go back\") took the route from under the trip the moment the marketplace gem landed, so she recalled, was sent straight back to the dungeon, and nothing was restocked. A running meta now waits while a restock trip is going (its log says 'waiting - restock trip'). And a restock whose gem never worked (used while busy looting) no longer waits out 25 minutes: after 40 s far from the next step it counts as the item not working, and the restock is tried again in five minutes.",
     "ACGodot: the client now tells the server it has arrived after every teleport the server makes, even one right after another (it used to skip the second within 2 seconds). Aimed at the Gauntlet lobby where the server ignored every portal use until a restart (Godzuki, 23 Dec).",
     "Auto travel to a dungeon could route through the dungeon in the landblock next door (to The Iron Sill by way of Colier Mine), then try the same dead end every ten minutes all night. A dungeon asked for by its landblock now has to be reached in that landblock.",
     "MelkTank trips: when auto travel starts and then fails, the trip now does your own recall (a spell or a command such as /dn) instead of giving up; a trip that fails the same way three times running waits 30 minutes between tries, not 10, and says so once.",
