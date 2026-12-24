@@ -32,7 +32,7 @@
   <L lb="0097" default="Son of Pooky's Den" seen="639327442435895827" updated="639327442435896856" />
   <L lb="0098" default="Unknown" seen="639327862883495485" updated="639327862883495489" />
   <L lb="009C" default="Kor-Gursha" name="Bur" seen="639327522544129663" updated="639327522544129664" />
-  <L lb="00AE" default="The Iron Sill" seen="639336642389464560" updated="639336642389464563" />
+  <L lb="00AE" default="The Iron Sill" seen="639336692627512204" updated="639336692627512208" />
   <L lb="00AF" default="Statue" name="Colosseum" seen="639334303180787007" updated="639334303180787050" />
   <L lb="00B8" default="Stronghold" seen="639331667824320432" updated="639331667824320433" />
   <L lb="00CE" default="Unknown" seen="639331424085782837" updated="639331424085782877" />
@@ -237,7 +237,7 @@
   <L lb="F418" default="Unknown" seen="639321640591454755" updated="639321640591454758" />
   <L lb="F65D" default="Unknown" seen="639314972222702754" updated="639314972222703395" />
   <L lb="F731" default="Unknown" name="Freebooter Isle" seen="639331667918241980" updated="639331667918241980" />
-  <L lb="0007" v="1" default="Drift Network" seen="639336642229386063" updated="639336642229386067" />
+  <L lb="0007" v="1" default="Drift Network" seen="639336691954026505" updated="639336691954026507" />
   <L lb="0021" v="1" default="Unknown" seen="639336481986654657" updated="639336481986654662" />
   <L lb="0032" v="1" default="Unknown" seen="639336477922192429" updated="639336477922192432" />
   <L lb="0043" v="1" default="Unknown" seen="639336493225610155" updated="639336493225610158" />
@@ -247,7 +247,7 @@
   <L lb="019F" v="1" default="Unknown" seen="639336482984152950" updated="639336482984152956" />
   <L lb="01A8" v="1" default="Unknown" seen="639336483511550102" updated="639336483511550105" />
   <L lb="01BA" v="1" default="Unknown" seen="639336486526732114" updated="639336486526732117" />
-  <L lb="01F5" v="1" default="Unknown" seen="639336639901580501" updated="639336639901580504" />
+  <L lb="01F5" v="1" default="Unknown" seen="639336691446632429" updated="639336691446632432" />
   <L lb="02E8" v="1" default="Grain Quarry" seen="639334695361793708" updated="639334695361794392" />
   <L lb="5649" v="1" default="Unknown" seen="639336501702010928" updated="639336501702010931" />
   <L lb="564E" v="1" default="Unknown" seen="639336474500977348" updated="639336474500977351" />

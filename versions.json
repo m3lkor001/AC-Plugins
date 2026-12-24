@@ -4,7 +4,7 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "845ba1086bed2605",
+   "stamp": "4fb4d3a4d2f0da3c",
    "label": "ACGodot b914",
    "files": {
     ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "2ee686d2eb13",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "876813c89868",
+    "data/ilt_levels.json": "dafc4d6c6735",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,7 +85,7 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "d1a129b2c47f60f3",
+   "stamp": "b62670c877f41269",
    "label": "ACGodot b914",
    "files": {
     ".gitignore": "a3385c320223",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "876813c89868",
+    "data/ilt_levels.json": "dafc4d6c6735",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -1892,14 +1892,14 @@
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "afb020420168"
+   "sha": "bae32ba8fb6f"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "489986bd97c0"
+   "sha": "fb7caab2f754"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1927,7 +1927,7 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "b9c9abaee4f6"
+   "sha": "b1c1140bcc9e"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
