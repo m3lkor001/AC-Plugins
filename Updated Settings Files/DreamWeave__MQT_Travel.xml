@@ -190,7 +190,6 @@
   <portal n="Surface" a="-44.7239,-32.38446" al="22088" c="564801F8" t="639332934127053687" />
   <portal n="Viamontian Laboratory" a="39.41118,-75.33273" min="30" c="21B0013B" t="639332945528882783" />
   <portal n="Portal to Town Network" a="39.34259,-75.40541" t="639332945535428468" />
-  <portal n="Surface" a="-40.17898,-33.15141" al="22094" c="564E022F" t="639332947456813198" />
   <portal n="Mite Maze Portal" a="41.10125,57.24292" t="639332949024317051" />
   <portal n="Surface" a="96.06934,-101.14397" al="504" e="41.1,57.3" c="01F801C0" t="639332949128319056" />
   <portal n="Portal to Town Network" a="33.4926,56.77642" t="639332973017298186" />
@@ -249,8 +248,6 @@
   <portal n="House Portal" a="-37.73333,-32.81667" al="22097" c="5651038E" t="639333988180853213" />
   <portal n="Thread Exit" a="-4.29966,-101.00672" al="379" c="017B01D1" t="639334168471926288" />
   <portal n="Thread Exit" a="-3.9331,-100.99036" al="379" e="-96.74964,-101.65816" el="7" c="017B010A" t="639334171159642533" />
-  <portal n="Surface" a="-2.85187,-100.9415" al="381" c="017D016E" t="639334185045359966" />
-  <portal n="Surface" a="-1.96492,-101.02537" al="381" c="017D0100" t="639334189474433963" />
   <portal n="Olthoi Arcade" a="39.03757,-81.17164" t="639334192932015305" />
   <portal n="Drift Network" a="39.1,-80.95417" t="639334192939104503" />
   <portal n="East Direlands Swamp" a="-8.12106,74.47454" e="-39.7,-54.1" min="12" t="639334206518938077" />
@@ -266,9 +263,7 @@
   <portal n="Tou-Tou Penninsula Cottages Portal" a="-30.47669,94.50926" e="-38.4,92" t="639334221535241650" />
   <portal n="Tou-Tou Road Villas Portal" a="-30.49195,94.52227" e="-42.2,90.8" t="639334221542887358" />
   <portal n="Surface" a="37.06958,-101.90833" al="174" e="37.04657,-101.88781" el="174" c="00AE0785" t="639334561752620564" />
-  <portal n="Surface" a="-76.14167,-101.86667" al="33" c="0021013E" t="639334562953948174" />
   <portal n="Door She Held" a="-75.6067,-101.86806" al="33" e="24.91667,-101.11667" el="415" c="00210159" t="639334569323667067" />
-  <portal n="Surface" a="24.90149,-101.11667" al="415" c="019F0100" t="639334569319383501" />
   <portal n="Surface" a="81.37083,-100.01667" al="744" c="02E80238" si="v1" t="639334960156687474" />
   <portal n="Peculiar Stone" a="-96.85,-101.72708" al="7" c="00070127" si="v1" t="639334676922111899" />
   <portal n="Unanswered Rookery" a="-96.85017,-101.59092" al="7" e="43.6,-70.4" c="00070166" si="v1" t="639334676930647602" />
@@ -323,7 +318,7 @@
   <portal n="The Marketplace of Dereth" a="39.68792,-75.29552" t="639336024766751397" />
   <portal n="The Sealed Stair" a="39.41118,-75.33273" min="30" c="21B0013B" t="639336024774375457" />
   <portal n="Greenspire Portal (Bluespire)" a="39.34085,-75.40691" e="43.1,-67.2" t="639336024780931705" />
-  <portal n="The Marketplace of Dereth" a="-96.76667,-101.59167" al="7" c="00070165" t="639336285622555370" />
+  <portal n="Drift Network" a="93.43542,-100.96086" al="501" c="01F50226" t="639336859013670117" />
   <portal n="Sanctum Residential Halls Portal" a="13.39378,0.58271" t="639336269747253600" />
   <portal n="Effigy Foundry Portal" a="13.7799,0.56848" c="80900138" t="639336269754880004" />
   <portal n="Zaikhal Meeting Hall Portal" a="13.37377,0.69408" c="8090015D" t="639336269762655074" />
@@ -331,6 +326,19 @@
   <portal n="Lair of the Ancient Queen" a="13.19941,0.81995" t="639336269777176900" />
   <portal n="Portal to Town Network" a="-41.87312,15.81134" t="639336270037605575" />
   <portal n="Surface" a="-34.08184,-101.3674" al="86" e="94.9,-47.1" c="00560123" t="639336270703638641" />
+  <portal n="Surface" a="-40.17898,-33.15141" al="22094" c="564E022F" si="v1" t="639336762496954934" />
+  <portal n="Surface" a="-2.85187,-100.9415" al="381" c="017D016E" si="v1" t="639336768114410212" />
+  <portal n="Surface" a="-1.96492,-101.02537" al="381" c="017D0100" si="v1" t="639336769298395131" />
+  <portal n="Surface" a="-76.14167,-101.86667" al="33" c="0021013E" si="v1" t="639336769982624530" />
+  <portal n="Door She Held" a="-75.55931,-101.86243" al="33" c="00210158" si="v1" t="639336770905306416" />
+  <portal n="Surface" a="24.90149,-101.11667" al="415" c="019F0100" si="v1" t="639336770980055518" />
+  <portal n="Surface" a="32.25417,-101.0375" al="424" c="01A8014E" si="v1" t="639336771708421732" />
+  <portal n="Surface" a="46.73363,-100.81683" al="442" c="01BA018F" si="v1" t="639336774522679854" />
+  <portal n="Surface" a="-49.71667,-101.95" al="67" c="00430101" si="v1" t="639336784774652114" />
+  <portal n="Drift Network" a="-70.96667,-61.47917" e="-97.02563,-101.70417" el="7" in="v1" t="639336789293160785" />
+  <portal n="Geode Field" a="-97.01667,-101.72708" al="7" e="-71,-61.5" min="70" c="0007012B" t="639336789289029732" />
+  <portal n="Surface" a="-43.75833,-32.94167" al="22089" c="5649013F" si="v1" t="639336789697971243" />
+  <portal n="Surface" a="7.56606,-101.06509" al="138" c="008A028A" si="v1" t="639336792171719830" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
@@ -485,6 +493,23 @@
   <point n="Atamarr" ty="NPC" c="-41.74,15.77" auto="1" />
   <point n="Small Creepy Statue" ty="NPC" c="-41.81,15.89" auto="1" />
   <point n="Aino Lunnan-Shin" ty="NPC" c="-41.71,16.12" auto="1" />
+  <point n="Gilded Shade" ty="NPC" c="37.18,-101.65" auto="1" />
+  <point n="Gilded Wraith" ty="NPC" c="37.16,-101.66" auto="1" />
+  <point n="Gilded Husk" ty="NPC" c="37.25,-101.65" auto="1" />
+  <point n="Gilded Husk" ty="NPC" c="36.83,-101.53" auto="1" />
+  <point n="Gilded Wraith" ty="NPC" c="37.24,-101.33" auto="1" />
+  <point n="Gilded Husk" ty="NPC" c="37.25,-101.33" auto="1" />
+  <point n="Gilded Shade" ty="NPC" c="37.22,-101.35" auto="1" />
+  <point n="Gilded Shade" ty="NPC" c="36.83,-101.39" auto="1" />
+  <point n="Gilded Wraith" ty="NPC" c="36.83,-101.4" auto="1" />
+  <point n="Iron-Gorged Harrower" ty="NPC" c="37.1,-101.32" auto="1" />
+  <point n="Gilded Husk" ty="NPC" c="36.94,-101.24" auto="1" />
+  <point n="Arch Death's Wasp" ty="NPC" c="37.02,-101.57" auto="1" />
+  <point n="Iron-Gorged Grievver" ty="NPC" c="37.09,-101.4" auto="1" />
+  <point n="Tarnished Carenzi" ty="NPC" c="37.1,-101.45" auto="1" />
+  <point n="Tarnished Stalker" ty="NPC" c="37.02,-101.54" auto="1" />
+  <point n="Tarnished Runt" ty="NPC" c="36.98,-101.32" auto="1" />
+  <point n="Tarnished Stalker" ty="NPC" c="36.96,-101.24" auto="1" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
   <char key="DreamWeave-Melka Summoner">
@@ -498,11 +523,11 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="-98.75,7.85833" el="35076" in="-" t="639336275274712612" />
+    <start k="spell" n="Portal Recall" e="37.04041,-101.93934" el="174" in="-" t="639336859372135352" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="-21.51417,-1.81708" t="639333503025032194" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="-98.75,7.85833" el="35076" in="-" t="639336275274712633" />
+    <start k="gem" n="Portal Recall Gem" e="37.04041,-101.93934" el="174" in="-" t="639336859372135798" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
   </char>
 </MQT_Travel>

@@ -1705,4 +1705,27 @@
     <Flag name="BluespireThinTheRunners" firstSeen="2026-12-22T22:01:43.0075237-08:00" />
     <Flag name="BluespireStandAtTheRoadCairns" firstSeen="2026-12-22T22:10:07.2233369-08:00" />
     <Flag name="BluespireThereWereNine" firstSeen="2026-12-22T22:22:43.4194734-08:00" />
+    <Flag name="AssayRowVesselFull" firstSeen="2026-12-23T18:35:12.6422809-08:00" />
+    <Flag name="AssayRowTigerEyeTaught" firstSeen="2026-12-23T18:35:50.9726513-08:00" />
+    <Flag name="BusyDoorComplete" firstSeen="2026-12-23T18:39:13.4358757-08:00" />
+    <Flag name="BusyDoorReward" firstSeen="2026-12-23T18:39:13.4768629-08:00" />
+    <Flag name="BreathingDoorAccepted" firstSeen="2026-12-23T18:45:30.0795692-08:00" />
+    <Flag name="BreathingDoorCaptainKill" firstSeen="2026-12-23T18:45:31.0760776-08:00" />
+    <Flag name="BreathingDoorComplete" firstSeen="2026-12-23T18:50:17.1245428-08:00" />
+    <Flag name="BreathingDoorReward" firstSeen="2026-12-23T18:50:21.2760350-08:00" />
+    <Flag name="MiscountedDoorAccepted" firstSeen="2026-12-23T18:50:34.5826555-08:00" />
+    <Flag name="MiscountedDoorMarkedKill" firstSeen="2026-12-23T18:50:34.6186673-08:00" />
+    <Flag name="MiscountedDoorTally" firstSeen="2026-12-23T18:50:34.6563691-08:00" />
+    <Flag name="MiscountedDoorReward" firstSeen="2026-12-23T19:01:08.4350607-08:00" />
+    <Flag name="MiscountedDoorComplete" firstSeen="2026-12-23T19:01:08.4615802-08:00" />
+    <Flag name="FirstPinAccepted" firstSeen="2026-12-23T19:01:34.6791843-08:00" />
+    <Flag name="FirstPinBossKill" firstSeen="2026-12-23T19:01:34.7152948-08:00" />
+    <Flag name="FirstPinReward" firstSeen="2026-12-23T19:09:21.7556276-08:00" />
+    <Flag name="FirstPinComplete" firstSeen="2026-12-23T19:09:21.7827158-08:00" />
+    <Flag name="FirstPinAbilityPoint" firstSeen="2026-12-23T19:09:21.8107514-08:00" />
+    <Flag name="AssayRowAmethystTaught" firstSeen="2026-12-23T19:15:35.6805055-08:00" />
+    <Flag name="AssayRowRinAccepted" firstSeen="2026-12-23T19:15:52.2761669-08:00" />
+    <Flag name="AssayRowObsidianTaught" firstSeen="2026-12-23T19:19:51.6639479-08:00" />
+    <Flag name="AssayRowExarchSlain" firstSeen="2026-12-23T19:19:51.6956019-08:00" />
+    <Flag name="AssayRowSuzerainSlain" firstSeen="2026-12-23T19:19:51.7242159-08:00" />
 </MQT_NewFlags>
