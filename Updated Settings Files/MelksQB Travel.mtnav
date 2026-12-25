@@ -1,9 +1,14 @@
 <MelkTankRoute name="MelksQB Travel" mode="0" arrive="2.5" stuck="2" stuckback="2" stuckafter="1">
-  <Step kind="Command" ns="0" ew="0" z="0" text="/dn" wait="10000" />
-  <Step kind="Point" ns="-96.97363" ew="-101.65208000000001" z="0" text="" wait="1000" />
-  <Step kind="Point" ns="-96.99446333333333" ew="-101.63333" z="0" text="" wait="1000" />
-  <Step kind="Point" ns="-97.04029666666666" ew="-101.63333" z="0" text="" wait="1000" />
-  <Step kind="Point" ns="-97.08404666666667" ew="-101.65833" z="0" text="" wait="1000" />
-  <Step kind="Use" ns="-97.08613" ew="-101.65833" z="0" text="The Iron Sill" wait="1000" />
-  <Step kind="Point" ns="37.040409999999994" ew="-101.93934" z="0" text="" wait="1000" />
+  <Step kind="Point" ns="44.472513302610004" ew="26.22967688119972" z="70.49797048071122" text="" wait="1000" />
+  <Step kind="Point" ns="44.42906413461037" ew="26.085134703207224" z="73.29730593585525" text="" wait="1000" />
+  <Step kind="Point" ns="44.38561496661074" ew="25.94059252521473" z="78.37629899141089" text="" wait="1000" />
+  <Step kind="Point" ns="44.342165798611106" ew="25.796050347222234" z="83.1635235444998" text="" wait="1000" />
+  <Step kind="Point" ns="44.30740559895834" ew="25.62490234375001" z="88.50195312499969" text="" wait="1000" />
+  <Step kind="Point" ns="44.272645399305574" ew="25.453754340277783" z="91.4890089152769" text="" wait="1000" />
+  <Step kind="Point" ns="44.2184787326389" ew="25.38708767361112" z="92.63042534722203" text="" wait="1000" />
+  <Step kind="Point" ns="44.18931206597223" ew="25.34750434027778" z="93.21375868055534" text="" wait="1000" />
+  <Step kind="Point" ns="44.18931206597223" ew="25.320421006944443" z="93.21375868055534" text="" wait="1000" />
+  <Step kind="Point" ns="44.14287471064815" ew="25.163614004629625" z="94.14250578703711" text="" wait="1000" />
+  <Step kind="Point" ns="44.09643735532408" ew="25.00680700231481" z="95.935112847222" text="" wait="1000" />
+  <Step kind="Point" ns="44.05" ew="24.849999999999994" z="98" text="" wait="1000" />
 </MelkTankRoute>

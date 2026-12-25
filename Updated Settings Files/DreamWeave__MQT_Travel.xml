@@ -58,7 +58,7 @@
   <portal n="Mannikin Foundry Portal" a="-21.54248,-1.70025" c="7D640150" t="639330246276713242" />
   <portal n="Yaraq Meeting Hall Portal" a="-21.80218,-1.80259" c="7D640173" t="639330246283993457" />
   <portal n="Destroyed Portal to Greenspire" a="-21.69259,-1.80313" e="43.1,-66.8" t="639330246291725190" />
-  <portal n="Portal to Town Network" a="-21.50505,-1.52084" t="639330246298374161" />
+  <portal n="Portal to Town Network" a="-21.50505,-1.52084" e="-96.64167,-101.7" el="7" in="-" t="639337288595946592" />
   <portal n="Unbidden Door of Yaraq" a="-21.34792,-1.86999" min="5" t="639330246306110839" />
   <portal n="A Red Rat Lair" a="-21.05603,-2.18605" t="639330248479452761" />
   <portal n="Green Mire Grave" a="-27.82917,71.58416" t="639330250334895532" />
@@ -160,7 +160,7 @@
   <portal n="Portal to Kryst" a="-96.59985,-101.33949" al="7" e="-74.6,84.1" c="00070185" t="639330781242355752" />
   <portal n="Portal to Silyun" a="-97.01655,-101.72667" al="7" e="87.2,-70.8" c="0007012B" t="639330781249919789" />
   <portal n="Danby's Outpost" a="-97.01667,-101.58992" al="7" e="23.1,-29.9" c="0007016A" t="639330781257508411" />
-  <portal n="Asheron's Castle" a="-97.05966,-101.65831" al="7" e="21.2,69.1" c="00070104" t="639330781265054297" />
+  <portal n="Asheron's Castle" a="-97.05966,-101.65831" al="7" e="21.2,69.1" c="00070104" in="-" t="639337597714007518" />
   <portal n="Fiun Outpost" a="-97.05841,-101.72583" al="7" e="95.8,-56.8" c="0007012C" t="639330781272659545" />
   <portal n="Portal to Eastwatch" a="-97.05856,-101.58953" al="7" e="90.2,-43.3" min="80" c="0007016B" t="639330781280324162" />
   <portal n="Candeth Keep Portal" a="-97.08485,-101.65833" al="7" e="-87.5,-67" c="0007014F" t="639330781287907318" />
@@ -318,7 +318,6 @@
   <portal n="The Marketplace of Dereth" a="39.68792,-75.29552" t="639336024766751397" />
   <portal n="The Sealed Stair" a="39.41118,-75.33273" min="30" c="21B0013B" t="639336024774375457" />
   <portal n="Greenspire Portal (Bluespire)" a="39.34085,-75.40691" e="43.1,-67.2" t="639336024780931705" />
-  <portal n="Drift Network" a="93.43542,-100.96086" al="501" c="01F50226" t="639336859013670117" />
   <portal n="Sanctum Residential Halls Portal" a="13.39378,0.58271" t="639336269747253600" />
   <portal n="Effigy Foundry Portal" a="13.7799,0.56848" c="80900138" t="639336269754880004" />
   <portal n="Zaikhal Meeting Hall Portal" a="13.37377,0.69408" c="8090015D" t="639336269762655074" />
@@ -339,6 +338,31 @@
   <portal n="Geode Field" a="-97.01667,-101.72708" al="7" e="-71,-61.5" min="70" c="0007012B" t="639336789289029732" />
   <portal n="Surface" a="-43.75833,-32.94167" al="22089" c="5649013F" si="v1" t="639336789697971243" />
   <portal n="Surface" a="7.56606,-101.06509" al="138" c="008A028A" si="v1" t="639336792171719830" />
+  <portal n="Bandit Castle Portal" a="-97.01681,-101.62964" al="7" e="64.9,49.2" c="00070107" t="639337167429688009" />
+  <portal n="Portal to Town Network" a="87.24891,-70.59661" t="639337168027342558" />
+  <portal n="Silyun Chapterhouse" a="85.38333,-70.40417" min="80" t="639337172291621085" />
+  <portal n="Portal to Town Network" a="-7.8991,72.97178" e="-96.6,-101.65833" el="7" in="-" t="639337449980644435" />
+  <portal n="Destroyed Portal to Hebian-To" a="-44.60718,15.31448" e="-38.9,82.5" t="639337290965230409" />
+  <portal n="South Tumerok Vanguard Outpost" a="-45.89058,14.22811" min="50" t="639337291277919659" />
+  <portal n="Destroyed Baishi Portal" a="-45.85001,13.88521" e="-49.3,62.8" t="639337291346721618" />
+  <portal n="Surface" a="29.25,-100.1" al="676" e="-45.9,14" c="02A4010E" t="639337291405577651" />
+  <portal n="Surface" a="26.58333,-100.1" al="676" e="-45.9,14" c="02A40101" t="639337295530435583" />
+  <portal n="Surface" a="-30.2797,-101.13797" al="346" e="-21.4,-1.9" c="015A01A6" t="639337478416166378" />
+  <portal n="Drift Tusker Den" a="-96.43333,-101.72708" al="7" min="450" c="00070122" si="v1" t="639337511342724558" />
+  <portal n="Destroyed Portal to Sanamar" a="40.81204,-83.06713" e="72,-60.9" t="639337591259211039" />
+  <portal n="Portal to Hebian-To" a="20.99458,69.30329" e="-38.9,82.5" c="D6990125" t="639337573892066019" />
+  <portal n="Asheron's Sanctum" a="21.17565,69.0918" al="54681" c="D599014C" t="639337573937375395" />
+  <portal n="Portal to Cragstone" a="20.99456,69.09658" al="54681" e="25.9,48.3" c="D5990117" t="639337573937376045" />
+  <portal n="Hilltop" a="44.30449,25.70404" e="32.7,34.6" t="639337644970737983" />
+  <portal n="Frozen Wight Lair" a="85.25,-7.52375" min="180" c="76EA0100" t="639337577263464048" />
+  <portal n="Portal to Town Network" a="40.69455,-83.22669" t="639337591260787967" />
+  <portal n="Singularity Caul" a="-63.38136,-64.96583" e="-98,-94.7" t="639337772846879838" />
+  <portal n="Open Cut" a="-96.93333,-101.72708" al="7" e="39,-80.9" min="40" c="00070129" t="639337737735578763" />
+  <portal n="Seed of Misery" a="-63.1272,-65.43617" min="180" t="639337772908044053" />
+  <portal n="Seed of Hatred" a="-63.04145,-65.48688" min="180" t="639337772969356449" />
+  <portal n="Twisted Refuge" a="-62.77309,-64.80325" min="150" t="639337772984637628" />
+  <portal n="Singularity Caul" a="-62.44519,-63.96572" e="-98,-94.7" t="639337773190913487" />
+  <portal n="The Marketplace of Dereth" a="-96.76667,-101.59167" al="7" c="00070165" t="639337775431303362" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
@@ -510,6 +534,105 @@
   <point n="Tarnished Stalker" ty="NPC" c="37.02,-101.54" auto="1" />
   <point n="Tarnished Runt" ty="NPC" c="36.98,-101.32" auto="1" />
   <point n="Tarnished Stalker" ty="NPC" c="36.96,-101.24" auto="1" />
+  <point n="Melkoras's Vault" ty="Vendor" c="85.34,-8.83" auto="1" />
+  <point n="Tumerok Collector" ty="NPC" c="-8.12,73.07" auto="1" />
+  <point n="Journeyman Alchemist" ty="NPC" c="-8.06,73.14" auto="1" />
+  <point n="Agent of the Arcanum" ty="NPC" c="-8.1,73.09" auto="1" />
+  <point n="Master Scrivener of Life Magic" ty="Vendor" c="-8.02,73.12" auto="1" />
+  <point n="Master Scrivener of Creature Magic" ty="Vendor" c="-8.01,73.11" auto="1" />
+  <point n="Master Scrivener of War Magic" ty="Vendor" c="-7.99,73.13" auto="1" />
+  <point n="Master Scrivener of Item Magic" ty="Vendor" c="-7.98,73.11" auto="1" />
+  <point n="Exploration Marker" ty="NPC" c="-7.94,73.09" auto="1" />
+  <point n="Town Crier" ty="NPC" c="-7.42,72.87" auto="1" />
+  <point n="Dark Magus" ty="NPC" c="-6.89,74.51" auto="1" />
+  <point n="Tumerok Major" ty="NPC" c="-5.73,74.43" auto="1" />
+  <point n="Exploration Marker" ty="NPC" c="-45.56,14.05" auto="1" />
+  <point n="Dark Leech" ty="NPC" c="-6.25,75.02" auto="1" />
+  <point n="Tusker Shrine Statue" ty="NPC" c="44.81,24.41" auto="1" />
+  <point n="Tusker Shrine Statue" ty="NPC" c="45.1,25.45" auto="1" />
+  <point n="Weapon Tinkering Warden of Enlightenment" ty="NPC" c="21.21,69.15" auto="1" />
+  <point n="War Magic Warden of Enlightenment" ty="NPC" c="21.15,69.09" auto="1" />
+  <point n="Void Magic Warden of Enlightenment" ty="NPC" c="21.14,69.09" auto="1" />
+  <point n="Two Handed Combat Warden of Enlightenment" ty="NPC" c="21.13,69.09" auto="1" />
+  <point n="Summoning Warden of Enlightenment" ty="NPC" c="21.11,69.09" auto="1" />
+  <point n="Shield Warden of Enlightenment" ty="NPC" c="21.08,69.09" auto="1" />
+  <point n="Run Warden of Enlightenment" ty="NPC" c="21.07,69.09" auto="1" />
+  <point n="Recklessness Warden of Enlightenment" ty="NPC" c="21.05,69.09" auto="1" />
+  <point n="Missile Weapons Warden of Enlightenment" ty="NPC" c="21.04,69.09" auto="1" />
+  <point n="Magic Item Tinkering Warden of Enlightenment" ty="NPC" c="20.99,69.16" auto="1" />
+  <point n="Magic Defense Warden of Enlightenment" ty="NPC" c="20.99,69.17" auto="1" />
+  <point n="Missile Defense Warden of Enlightenment" ty="NPC" c="21.02,69.09" auto="1" />
+  <point n="Melee Defense Warden of Enlightenment" ty="NPC" c="20.99,69.13" auto="1" />
+  <point n="Mana Conversion Warden of Enlightenment" ty="NPC" c="20.99,69.14" auto="1" />
+  <point n="Loyalty Warden of Enlightenment" ty="NPC" c="20.99,69.19" auto="1" />
+  <point n="Lockpick Warden of Enlightenment" ty="NPC" c="20.99,69.2" auto="1" />
+  <point n="Light Weapons Warden of Enlightenment" ty="NPC" c="20.99,69.22" auto="1" />
+  <point n="Life Magic Warden of Enlightenment" ty="NPC" c="20.99,69.23" auto="1" />
+  <point n="Leadership Warden of Enlightenment" ty="NPC" c="20.99,69.25" auto="1" />
+  <point n="Arcane Lore Warden of Enlightenment" ty="NPC" c="21.21,69.24" auto="1" />
+  <point n="Alchemy Warden of Enlightenment" ty="NPC" c="21.21,69.22" auto="1" />
+  <point n="Warden of Raising Self" ty="NPC" c="21.18,69.22" auto="1" />
+  <point n="Sneak Attack Warden of Enlightenment" ty="NPC" c="21.1,69.09" auto="1" />
+  <point n="Warden of Raising Focus" ty="NPC" c="21.18,69.23" auto="1" />
+  <point n="Warden of Raising Quickness" ty="NPC" c="21.18,69.24" auto="1" />
+  <point n="Strange Device" ty="NPC" c="21.24,69.23" auto="1" />
+  <point n="Emissary of Asheron" ty="NPC" c="21.14,69.22" auto="1" />
+  <point n="Asheron" ty="NPC" c="21.13,69.23" auto="1" />
+  <point n="Fianhe" ty="NPC" c="21.06,69.15" auto="1" />
+  <point n="Asheron's Servant" ty="NPC" c="21.21,69.07" auto="1" />
+  <point n="Exploration Marker" ty="NPC" c="21.22,69.19" auto="1" />
+  <point n="Token-Steward Ilsaneth" ty="Vendor" c="21.02,69.26" auto="1" />
+  <point n="Armor Tinkering Warden of Enlightenment" ty="NPC" c="21.21,69.26" auto="1" />
+  <point n="Assess Person Warden of Enlightenment" ty="NPC" c="21.18,69.31" auto="1" />
+  <point n="Item Tinkering Warden of Enlightenment" ty="NPC" c="21.03,69.31" auto="1" />
+  <point n="Jump Warden of Enlightenment" ty="NPC" c="20.99,69.26" auto="1" />
+  <point n="Heavy Weapons Warden of Enlightenment" ty="NPC" c="21.04,69.31" auto="1" />
+  <point n="Item Enchantment Warden of Enlightenment" ty="NPC" c="20.99,69.27" auto="1" />
+  <point n="Healing Warden of Enlightenment" ty="NPC" c="21.06,69.31" auto="1" />
+  <point n="Fletching Warden of Enlightenment" ty="NPC" c="21.07,69.31" auto="1" />
+  <point n="Finesse Weapons Warden of Enlightenment" ty="NPC" c="21.09,69.31" auto="1" />
+  <point n="Dual Wield Warden of Enlightenment" ty="NPC" c="21.1,69.31" auto="1" />
+  <point n="Dirty Fighting Warden of Enlightenment" ty="NPC" c="21.12,69.31" auto="1" />
+  <point n="Cooking Warden of Enlightenment" ty="NPC" c="21.16,69.31" auto="1" />
+  <point n="Assess Creature Warden of Enlightenment" ty="NPC" c="21.21,69.27" auto="1" />
+  <point n="Warden of Raising Coordination" ty="NPC" c="21.18,69.25" auto="1" />
+  <point n="Deception Warden of Enlightenment" ty="NPC" c="21.13,69.31" auto="1" />
+  <point n="Creature Enchantment Warden of Enlightenment" ty="NPC" c="21.15,69.31" auto="1" />
+  <point n="Warden of Raising Endurance" ty="NPC" c="21.18,69.26" auto="1" />
+  <point n="Warden of Raising Strength" ty="NPC" c="21.18,69.27" auto="1" />
+  <point n="Warden of Lowering Self" ty="NPC" c="21.14,69.27" auto="1" />
+  <point n="Warden of Lowering Focus" ty="NPC" c="21.14,69.28" auto="1" />
+  <point n="Warden of Lowering Endurance" ty="NPC" c="21.16,69.29" auto="1" />
+  <point n="Warden of Lowering Strength" ty="NPC" c="21.17,69.29" auto="1" />
+  <point n="Warden of Lowering Quickness" ty="NPC" c="21.14,69.28" auto="1" />
+  <point n="Warden of Lowering Coordination" ty="NPC" c="21.15,69.29" auto="1" />
+  <point n="Town Crier" ty="NPC" c="40.59,-82.99" auto="1" />
+  <point n="Bachus Flufens" ty="NPC" c="40.72,-83.02" auto="1" />
+  <point n="Cindy" ty="NPC" c="40.8,-83.3" auto="1" />
+  <point n="Envoy Draithon" ty="NPC" c="40.65,-83.18" auto="1" />
+  <point n="Envoy Donovan" ty="NPC" c="40.55,-83.13" auto="1" />
+  <point n="Envoy Adarl" ty="NPC" c="40.55,-83.24" auto="1" />
+  <point n="Tusker Shrine Statue" ty="NPC" c="43.46,23.66" auto="1" />
+  <point n="Tusker Shrine Statue" ty="NPC" c="44.29,25.79" auto="1" />
+  <point n="Tusker Shrine Statue" ty="NPC" c="44.69,25.31" auto="1" />
+  <point n="Rynthid Crystal Access Device" ty="NPC" c="-63.1,-65.49" auto="1" />
+  <point n="Lohrn" ty="NPC" c="-61.64,-63.29" auto="1" />
+  <point n="Morgethais" ty="NPC" c="-61.63,-63.34" auto="1" />
+  <point n="Rhys" ty="NPC" c="-61.64,-63.32" auto="1" />
+  <point n="Wido" ty="NPC" c="-61.64,-63.3" auto="1" />
+  <point n="Hernd" ty="NPC" c="-61.64,-63.27" auto="1" />
+  <point n="Vision of Horror" ty="NPC" c="-61.63,-63.25" auto="1" />
+  <point n="Raksaa" ty="NPC" c="-61.63,-63.23" auto="1" />
+  <point n="Ilte Krongal" ty="NPC" c="-61.6,-63.29" auto="1" />
+  <point n="Virindi Delegate" ty="NPC" c="-61.58,-63.25" auto="1" />
+  <point n="Rinne Gorber" ty="NPC" c="-61.59,-63.33" auto="1" />
+  <point n="Geilla" ty="NPC" c="-61.62,-63.32" auto="1" />
+  <point n="The Bringer of Light" ty="NPC" c="-61.59,-63.24" auto="1" />
+  <point n="Aun Ol'tra" ty="NPC" c="-61.56,-63.34" auto="1" />
+  <point n="Sylvanus" ty="NPC" c="-61.56,-63.3" auto="1" />
+  <point n="Ranulf" ty="NPC" c="-61.56,-63.32" auto="1" />
+  <point n="Marcus" ty="NPC" c="-61.56,-63.29" auto="1" />
+  <point n="Tillahan" ty="NPC" c="-61.57,-63.27" auto="1" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
   <char key="DreamWeave-Melka Summoner">
@@ -523,11 +646,11 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="37.04041,-101.93934" el="174" in="-" t="639336859372135352" />
+    <start k="spell" n="Portal Recall" e="85.33499,-8.83094" in="-" t="639337602062491135" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="-21.51417,-1.81708" t="639333503025032194" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="37.04041,-101.93934" el="174" in="-" t="639336859372135798" />
+    <start k="gem" n="Portal Recall Gem" e="-96.6,-101.65833" el="7" in="-" t="639337449980645586" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
   </char>
 </MQT_Travel>
