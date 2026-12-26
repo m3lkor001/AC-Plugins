@@ -35,7 +35,7 @@
   <portal n="Folthid Estate" a="-100.68333,8.78333" al="35330" e="-8.8,53.5" min="10" c="8A0201E3" t="639330220416407224" />
   <portal n="Halls of Helm" a="-100.55833,8.825" al="35330" e="18.6,1.7" min="15" c="8A0201E6" t="639333202209739248" />
   <portal n="Haunted Mansion" a="-100.64163,8.57496" al="35330" e="5.9,43.6" min="30" c="8A0201A1" t="639334006657694708" />
-  <portal n="Suntik" a="-100.55833,8.575" al="35330" e="16.4,3.8" min="35" c="8A02019D" t="639330220440687894" />
+  <portal n="Suntik" a="-100.55833,8.575" al="35330" e="-21.74494,47.96702" c="8A02019D" in="-" t="639338383117022947" />
   <portal n="Glenden Wood" a="-100.64167,8.825" al="35330" e="29.8,26.2" min="10" c="8A0201EA" t="639330220447364235" />
   <portal n="Blackmire Temple" a="-100.55877,8.53326" al="35330" e="-21.7,47.9" min="45" c="8A020196" t="639330220455353798" />
   <portal n="Bellig Tower Base" a="-100.64172,8.53334" al="35330" e="17.6,15.8" min="40" c="8A02019A" t="639333994381931562" />
@@ -182,7 +182,7 @@
   <portal n="Eastham Meeting Hall Portal" a="17.5995,63.51839" c="CE950172" t="639330787419235518" />
   <portal n="Patriarch's Valley" a="17.5875,63.46667" e="58.4,-10.3" t="639330787426937935" />
   <portal n="Effigy Foundry Portal" a="17.6517,63.32956" c="CE950169" t="639330787434702153" />
-  <portal n="Portal to Town Network" a="17.72816,63.36582" t="639330787446480810" />
+  <portal n="Portal to Town Network" a="17.72816,63.36582" e="-96.6,-101.65833" el="7" in="-" t="639338142143075696" />
   <portal n="Destroyed Portal to Eastwatch" a="71.24246,-61.32664" e="90.2,-43.3" t="639330788095107767" />
   <portal n="Destroyed Portal to Westwatch" a="71.22249,-61.34285" e="72.7,-73.4" t="639330788102803210" />
   <portal n="Surface Portal" a="81.55,-100.05833" al="742" e="17.3,33" c="02E602B0" t="639330788844072478" />
@@ -362,9 +362,84 @@
   <portal n="Seed of Hatred" a="-63.04145,-65.48688" min="180" t="639337772969356449" />
   <portal n="Twisted Refuge" a="-62.77309,-64.80325" min="150" t="639337772984637628" />
   <portal n="Singularity Caul" a="-62.44519,-63.96572" e="-98,-94.7" t="639337773190913487" />
-  <portal n="The Marketplace of Dereth" a="-96.76667,-101.59167" al="7" c="00070165" t="639337775431303362" />
+  <portal n="Portal to Town Network" a="2.31399,95.45557" t="639338123259698900" />
+  <portal n="Destroyed Portal to Shoushi" a="11.04208,59.25667" e="-33.5,72.7" t="639338142253128123" />
+  <portal n="Destroyed Portal to Greenspire" a="11.12989,59.58145" e="43.1,-66.8" t="639338142260655957" />
+  <portal n="Mannikin Foundry Portal" a="10.54467,58.26802" c="C88C0170" t="639338142435176364" />
+  <portal n="Martine's Retreat" a="10.61721,58.26556" t="639338142442950891" />
+  <portal n="Portal to Town Network" a="10.55313,58.26777" t="639338142450536593" />
+  <portal n="Rithwic Meeting Hall Portal" a="10.90874,58.19621" c="C88D0101" t="639338142457223826" />
+  <portal n="Martine's Study" a="-25.35934,-32.41703" al="22112" c="566001B9" t="639338142637460430" />
+  <portal n="Martine's Retreat" a="-25.55792,-32.54172" al="22112" e="-25.19465,-32.52549" el="22112" c="566001EE" in="-" t="639338143040818926" />
+  <portal n="Destroyed Portal to Rithwic" a="-25.55706,-32.51028" al="22112" e="10.7,59.2" c="566001EE" t="639338142652626601" />
+  <portal n="Surface" a="-25.3818,-32.48363" al="22112" e="9.8,59" c="566001AA" t="639338142660707785" />
+  <portal n="Subterannean Farm" a="-25.31687,-32.41584" al="22112" min="20" c="566001B8" t="639338142666857558" />
+  <portal n="Martine's Retreat" a="-47.11715,-21.87426" al="25413" c="63450208" t="639338143308181314" />
+  <portal n="Surface" a="-65.94628,-101.11231" al="45" e="93.7,-45" c="002D0372" t="639338176463573790" />
+  <portal n="Dark Design" a="93.80773,-44.91105" min="140" t="639338176658559867" />
+  <portal n="Frozen Refuge" a="93.93577,-45.43833" min="150" t="639338176665281874" />
+  <portal n="Drift Network" a="93.43542,-100.96086" al="501" c="01F50226" t="639338358389789288" />
+  <portal n="Mayoi Meeting Hall Portal" a="-61.39043,81.78656" c="E5320139" t="639338185032303160" />
+  <portal n="Lugian Meadows Settlement Portal" a="-60.76589,80.3362" e="-74.5,65.8" t="639338185304880257" />
+  <portal n="West Mayoi Mountain Villas Portal" a="-60.7929,80.36383" e="-61.1,73.6" t="639338185312484862" />
+  <portal n="Xinh Portal" a="-60.82461,80.36646" e="-78.4,60.1" t="639338185320104327" />
+  <portal n="Point Tremblant Portal" a="-60.86281,80.3384" e="96.2,7" t="639338185327684203" />
+  <portal n="Lady Maila Estates Portal" a="-60.89384,80.32158" e="74.3,-46.3" t="639338185335421044" />
+  <portal n="Inquisitor's Dale Cottages Portal" a="-60.92301,80.30929" e="26.3,-33.6" t="639338185342209082" />
+  <portal n="Shield of Valor Cottages Portal" a="-60.96789,80.31004" e="29.4,-33.5" t="639338185349868933" />
+  <portal n="Meditation Meadow Portal" a="-60.77028,80.26683" e="-49.4,84.7" t="639338185358339000" />
+  <portal n="Vesayan Overlook Portal" a="-60.76298,80.30119" e="-68,77.9" t="639338185365993505" />
+  <portal n="Font Alpa Portal" a="-60.79311,80.23911" e="-62.3,68.8" t="639338185372721058" />
+  <portal n="Shore Vista Cottages Portal" a="-60.81741,80.21517" e="11.9,-15.9" t="639338185380392583" />
+  <portal n="Songview Portal" a="-60.8388,80.19906" e="60.7,19.2" t="639338185388032754" />
+  <portal n="Sho Roadside" a="80.59974,-44.37862" e="-27.9,68.3" t="639338188091834599" />
+  <portal n="Hoshino Tower" a="80.17746,-42.4517" min="200" t="639338189080944387" />
+  <portal n="Humming Crystal Portal" a="-89.08181,-10.99104" e="-2.8,-82.8" t="639338375715932069" />
+  <portal n="The Marketplace of Dereth" a="-96.76659,-101.59113" al="7" c="00070165" t="639338377486698337" />
+  <portal n="Colossus Foundry Portal" a="1.59688,-72.05385" c="2581016A" t="639338415851751155" />
+  <portal n="Portal to Town Network" a="1.55287,-71.77113" t="639338415858464922" />
+  <portal n="Hilltop" a="1.71978,-71.47115" e="32.7,34.6" t="639338415867140642" />
+  <portal n="Tree Portal" a="-87.51458,-67.18542" e="-87.5,-67.2" t="639338427443108537" />
+  <portal n="Ground Portal" a="-87.5375,-67.1625" e="-87.6,-67.1" t="639338427450741884" />
+  <portal n="Portal to Town Network" a="-87.6795,-67.07218" t="639338427457488372" />
+  <portal n="Mammet Foundry Portal" a="68.8502,-21.59596" c="64D50130" t="639338429015759723" />
+  <portal n="Portal to Town Network" a="68.70998,-21.65108" t="639338429021882254" />
+  <portal n="Heartland" a="68.91598,-21.33782" e="22.5,37.1" t="639338429070854234" />
+  <portal n="Wisp Lake Cottages Portal" a="69.53874,-20.19821" e="83.9,-1.6" t="639338429464211547" />
+  <portal n="Lightbringer Dale Cottages Portal" a="69.66706,-20.28534" e="81.7,-17.7" t="639338429471836922" />
+  <portal n="Verena Portal" a="69.63384,-20.30114" e="60.1,-23.9" t="639338429479365058" />
+  <portal n="Hidden Valley Portal" a="69.59889,-20.30953" e="59.2,-19.1" t="639338429487134183" />
+  <portal n="Lord Cambarth Villas Portal" a="69.56917,-20.31842" e="80.9,-11.2" t="639338429493854412" />
+  <portal n="Sonel Portal" a="69.59767,-20.16096" e="76.6,-36.1" t="639338429502421308" />
+  <portal n="Desolation Beach  Portal" a="69.68021,-20.16825" e="82.3,-43.5" in="-" t="639338435655521518" />
+  <portal n="Woodshore Cottages Portal" a="69.63433,-20.1612" e="77.7,-44.2" t="639338429517571666" />
+  <portal n="Lake NemuelSettlement Portal" a="69.561,-20.15994" t="639338429525308611" />
+  <portal n="Durglen Portal" a="69.73441,-20.26063" e="42.4,4.6" t="639338429533149901" />
+  <portal n="Dires' Door Estates Portal" a="69.69993,-20.19683" e="78,-16.9" t="639338429540669977" />
+  <portal n="Seaview Ridge Cottages Portal" a="69.5387,-20.17459" e="88.1,-13.4" t="639338429548424470" />
+  <portal n="Empyrean Shore Villas Portal" a="69.7057,-20.23289" e="83.3,-40.3" t="639338429556075655" />
+  <portal n="Laiti's Villa Portal" a="69.68771,-20.26335" e="67.4,-16.8" t="639338429563689296" />
+  <portal n="Ice's Edge Cottages Portal" a="69.71761,-20.28825" e="63.9,-16.7" t="639338429570421149" />
+  <portal n="Regina Cottages Portal" a="69.74069,-20.22521" e="54.3,-19.9" t="639338429578135214" />
+  <portal n="Northfire Estates Portal" a="69.73493,-20.17919" e="83,-28" t="639338429585745630" />
+  <portal n="Thyrinn Cant Cottages Portal" a="69.71699,-20.13633" e="81.5,-20.7" t="639338429593420253" />
+  <portal n="East Morntide Settlement Portal" a="69.69007,-20.11165" e="35.2,-15.1" t="639338429601063014" />
+  <portal n="Small Hive Portal" a="46.15225,-76.99753" min="40" t="639338445923997652" />
+  <portal n="Simple Hive Portal" a="45.62944,-74.64701" min="50" t="639338449518683852" />
+  <portal n="Simple Hive Portal" a="44.93867,-75.79089" min="50" t="639338449751536687" />
+  <portal n="An Olthoi Soldier Nest" a="45.18893,-76.26526" min="30" t="639338449841354864" />
+  <portal n="Small Hive Portal" a="42.77394,-74.45403" min="40" t="639338452304954942" />
+  <portal n="Small Hive Portal" a="44.66886,-75.17546" min="40" t="639338452970926921" />
+  <portal n="Small Hive Portal" a="46.26987,-75.54792" min="40" t="639338453713384181" />
+  <portal n="Simple Hive Portal" a="47.91016,-76.95281" min="50" t="639338454924375080" />
+  <portal n="Small Hive Portal" a="45.90794,-75.94363" min="40" t="639338458137314205" />
+  <portal n="Small Hive Portal" a="44.56709,-74.04989" min="40" t="639338459867744328" />
+  <portal n="Chiming Portal" a="44.9563,-73.50686" min="180" t="639338460150506820" />
+  <portal n="Small Hive Portal" a="44.69432,-72.96547" min="40" t="639338460250476445" />
+  <portal n="Simple Hive Portal" a="45.30809,-72.70342" min="50" t="639338460763331538" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
+  <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639338427269989909" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
   <gone k="Colier@-100.51663,8.78329" t="639335099337810776" />
   <gone k="Halls of Helm@-100.55833,8.825" t="639335099337811252" />
@@ -380,6 +455,7 @@
   <gone k="Surface@21.75717,-99.17526" t="639335168208647336" />
   <gone k="Surface@-98.92976,7.85833" t="639335991347313764" />
   <gone k="Empyrean Facility Middle Level@-98.92976,7.85833" t="639335991347313816" />
+  <gone k="Portal to Town Network@10.55312,58.26777" t="639338142437070082" />
   <point n="Emissary of Asheron" ty="NPC" c="69.58,17.56" auto="1" />
   <point n="Yi Yo-Jin" ty="NPC" c="69.53,17.61" auto="1" />
   <point n="Loom" ty="NPC" c="69.53,17.64" auto="1" />
@@ -633,6 +709,87 @@
   <point n="Ranulf" ty="NPC" c="-61.56,-63.32" auto="1" />
   <point n="Marcus" ty="NPC" c="-61.56,-63.29" auto="1" />
   <point n="Tillahan" ty="NPC" c="-61.57,-63.27" auto="1" />
+  <point n="Brighteyes, the Tailor" ty="NPC" c="2.18,95.58" auto="1" />
+  <point n="Town Crier" ty="NPC" c="16.96,63.47" auto="1" />
+  <point n="Alexander's Apprentice" ty="NPC" c="17.36,63.5" auto="1" />
+  <point n="Ivory Crafter" ty="NPC" c="17.32,63.21" auto="1" />
+  <point n="Apprentice Fletcher" ty="NPC" c="17.31,63.2" auto="1" />
+  <point n="Hei Shou" ty="NPC" c="17.52,63.47" auto="1" />
+  <point n="Weary-looking Man" ty="Vendor" c="17.53,63.39" auto="1" />
+  <point n="Scrivener of Item Magic" ty="Vendor" c="17.59,63.09" auto="1" />
+  <point n="Scrivener of Creature Magic" ty="Vendor" c="17.6,63.09" auto="1" />
+  <point n="Scrivener of Life Magic" ty="Vendor" c="17.6,63.11" auto="1" />
+  <point n="Scrivener of War Magic" ty="Vendor" c="17.59,63.11" auto="1" />
+  <point n="Asheron's Investigator" ty="NPC" c="17.6,63.48" auto="1" />
+  <point n="Fishing Hole" ty="NPC" c="10.86,58.93" auto="1" />
+  <point n="Fishing Hole" ty="NPC" c="11.16,58.98" auto="1" />
+  <point n="Town Crier" ty="NPC" c="10.83,59.79" auto="1" />
+  <point n="Fishing Hole" ty="NPC" c="10.56,58.98" auto="1" />
+  <point n="Tackle Master" ty="NPC" c="10.68,58.72" auto="1" />
+  <point n="Journeyman Scrivener of War Magic" ty="Vendor" c="10.39,58.4" auto="1" />
+  <point n="Journeyman Scrivener of Item Magic" ty="Vendor" c="10.41,58.39" auto="1" />
+  <point n="Journeyman Scrivener of Creature Magic" ty="Vendor" c="10.39,58.39" auto="1" />
+  <point n="Journeyman Scrivener of Life Magic" ty="Vendor" c="10.41,58.41" auto="1" />
+  <point n="Collector" ty="NPC" c="10.56,58.22" auto="1" />
+  <point n="Apprentice Fletcher" ty="NPC" c="10.38,58.2" auto="1" />
+  <point n="Jenny" ty="NPC" c="10.33,58.29" auto="1" />
+  <point n="Agent of the Arcanum" ty="NPC" c="-61.18,81.71" auto="1" />
+  <point n="Blair" ty="NPC" c="-61.27,82.06" auto="1" />
+  <point n="Te Kenten the Barkeep" ty="Vendor" c="-61.41,81.88" auto="1" />
+  <point n="Lieutenant Takamaki" ty="NPC" c="80.71,-43" auto="1" />
+  <point n="Griffon" ty="NPC" c="80.69,-42.99" auto="1" />
+  <point n="Corporal Irashi" ty="NPC" c="80.71,-43" auto="1" />
+  <point n="Lord Eorlinde" ty="NPC" c="80.69,-42.99" auto="1" />
+  <point n="Lieutenant Roothe" ty="NPC" c="80.72,-43.03" auto="1" />
+  <point n="Sergeant Freng" ty="NPC" c="80.67,-42.99" auto="1" />
+  <point n="Lord Brem" ty="NPC" c="80.71,-43.05" auto="1" />
+  <point n="Mareeno Donn" ty="NPC" c="80.72,-42.97" auto="1" />
+  <point n="Royal Guard" ty="NPC" c="80.7,-43.03" auto="1" />
+  <point n="Hanamoto Aki'ko" ty="NPC" c="80.69,-43.01" auto="1" />
+  <point n="Lieutenant Aurin" ty="NPC" c="80.71,-42.96" auto="1" />
+  <point n="Sergeant Trebuus" ty="NPC" c="80.66,-42.96" auto="1" />
+  <point n="Aun Kirtal" ty="NPC" c="80.71,-42.96" auto="1" />
+  <point n="Mysterious Hatch" ty="NPC" c="79.21,-41.69" auto="1" />
+  <point n="Mysterious Hatch" ty="NPC" c="79.77,-41.03" auto="1" />
+  <point n="Grand Master Scrivener of Life Magic" ty="Vendor" c="1.62,-71.88" auto="1" />
+  <point n="Grand Master Scrivener of Creature Magic" ty="Vendor" c="1.62,-71.9" auto="1" />
+  <point n="Grand Master Scrivener of War Magic" ty="Vendor" c="1.61,-71.87" auto="1" />
+  <point n="Grand Master Scrivener of Item Magic" ty="Vendor" c="1.59,-71.89" auto="1" />
+  <point n="Soldier" ty="NPC" c="1.59,-71.7" auto="1" />
+  <point n="Tumerok Collector" ty="NPC" c="1.5,-71.71" auto="1" />
+  <point n="Leather Crafter" ty="NPC" c="1.5,-72.01" auto="1" />
+  <point n="Agent of the Arcanum" ty="NPC" c="1.73,-71.89" auto="1" />
+  <point n="Town Crier" ty="NPC" c="1.58,-71.65" auto="1" />
+  <point n="Small Creepy Statue" ty="NPC" c="1.65,-71.67" auto="1" />
+  <point n="Grand Master Scrivener of War Magic" ty="Vendor" c="-87.27,-67.02" auto="1" />
+  <point n="Grand Master Scrivener of Creature Magic" ty="Vendor" c="-87.3,-66.97" auto="1" />
+  <point n="Grand Master Scrivener of Item Magic" ty="Vendor" c="-87.27,-66.97" auto="1" />
+  <point n="Grand Master Scrivener of Life Magic" ty="Vendor" c="-87.3,-67.02" auto="1" />
+  <point n="Virindi Delegate" ty="NPC" c="-87.46,-66.8" auto="1" />
+  <point n="Sentry" ty="NPC" c="-87.19,-67.2" auto="1" />
+  <point n="Sentry" ty="NPC" c="-87.5,-67.51" auto="1" />
+  <point n="Morathe" ty="NPC" c="-87.63,-66.86" auto="1" />
+  <point n="Town Crier" ty="NPC" c="-87.8,-67.25" auto="1" />
+  <point n="Garbage Barrel" ty="NPC" c="-87.78,-67.35" auto="1" />
+  <point n="Sentry" ty="NPC" c="-87.6,-66.79" auto="1" />
+  <point n="Sentry" ty="NPC" c="-87.91,-67.1" auto="1" />
+  <point n="Small Creepy Statue" ty="NPC" c="-87.78,-66.88" auto="1" />
+  <point n="Archmage Ta Ri " ty="Vendor" c="69.01,-21.69" auto="1" />
+  <point n="Gerhi, Bowyer of Stonehold " ty="Vendor" c="68.9,-21.59" auto="1" />
+  <point n="Vivaina, Shopkeep of Stonehold " ty="Vendor" c="68.79,-21.72" auto="1" />
+  <point n="Corin of Stonehold" ty="Vendor" c="68.73,-21.61" auto="1" />
+  <point n="Grand Master Scrivener of Life Magic" ty="Vendor" c="68.7,-21.49" auto="1" />
+  <point n="Grand Master Scrivener of War Magic" ty="Vendor" c="68.72,-21.5" auto="1" />
+  <point n="Grand Master Scrivener of Item Magic" ty="Vendor" c="68.7,-21.52" auto="1" />
+  <point n="Grand Master Scrivener of Creature Magic" ty="Vendor" c="68.69,-21.5" auto="1" />
+  <point n="Kraytuss Nallah" ty="NPC" c="68.83,-21.68" auto="1" />
+  <point n="Agent of the Arcanum" ty="NPC" c="68.59,-21.72" auto="1" />
+  <point n="Suzuhara Baijin" ty="NPC" c="68.88,-21.76" auto="1" />
+  <point n="Cyphis Suldow" ty="NPC" c="68.77,-21.57" auto="1" />
+  <point n="Spectral Voidmage" ty="NPC" c="79.91,-40.99" auto="1" />
+  <point n="Aun Firanauri the Gate Keeper" ty="NPC" c="44.21,-78.43" auto="1" />
+  <point n="Aun Faranua" ty="NPC" c="44.17,-78.26" auto="1" />
+  <point n="Kithless Siraluun" ty="NPC" c="43.28,-75.99" auto="1" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
   <char key="DreamWeave-Melka Summoner">
@@ -646,11 +803,11 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="85.33499,-8.83094" in="-" t="639337602062491135" />
+    <start k="spell" n="Portal Recall" e="82.3853,-43.46905" in="-" t="639338429639754249" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="-21.51417,-1.81708" t="639333503025032194" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="-96.6,-101.65833" el="7" in="-" t="639337449980645586" />
+    <start k="gem" n="Portal Recall Gem" e="82.3853,-43.46905" in="-" t="639338429639754265" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
   </char>
 </MQT_Travel>

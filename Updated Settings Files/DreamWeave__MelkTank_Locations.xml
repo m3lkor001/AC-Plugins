@@ -2,7 +2,7 @@
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
   <L lb="0001" default="Remote Empyrean Vault" seen="639329456673745825" updated="639329456673745829" />
   <L lb="0002" default="Viamontian Garrison" seen="639331632532288889" updated="639331632532288893" />
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639337430578261890" updated="639337430578263984" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639338156688765555" updated="639338156688765557" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639324730218344006" updated="639324730218344007" />
   <L lb="000B" default="Unknown" seen="639329620676316339" updated="639329620676317102" />
@@ -14,6 +14,7 @@
   <L lb="0014" default="Unknown" seen="639324734062932646" updated="639324734062932647" />
   <L lb="0021" default="Hall of Karlun" seen="639334279546490256" updated="639334279546493014" />
   <L lb="002C" default="Forgotten Chasm" seen="639314003270041448" updated="639314003270041450" />
+  <L lb="002D" default="Dark Design" seen="639337888467741717" updated="639337888467741723" />
   <L lb="0030" default="Renegade Incursion" seen="639329629728751211" updated="639329629728754459" />
   <L lb="0031" default="Creepy Canyons" seen="639320070507008401" updated="639320070507008403" />
   <L lb="0032" default="Tunnel of Love" seen="639332802686500281" updated="639332802686501465" />
@@ -32,7 +33,7 @@
   <L lb="0097" default="Son of Pooky's Den" seen="639327442435895827" updated="639327442435896856" />
   <L lb="0098" default="Unknown" seen="639327862883495485" updated="639327862883495489" />
   <L lb="009C" default="Kor-Gursha" name="Bur" seen="639327522544129663" updated="639327522544129664" />
-  <L lb="00AE" default="The Iron Sill" seen="639337281773414403" updated="639337281773414405" />
+  <L lb="00AE" default="The Iron Sill" seen="639338069727534113" updated="639338069727535997" />
   <L lb="00AF" default="Statue" name="Colosseum" seen="639334303180787007" updated="639334303180787050" />
   <L lb="00B8" default="Stronghold" seen="639331667824320432" updated="639331667824320433" />
   <L lb="00CE" default="Unknown" seen="639331424085782837" updated="639331424085782877" />
@@ -72,7 +73,7 @@
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639333663753739202" updated="639333663753741838" />
   <L lb="01C2" default="Wailing Cells" seen="639301440349846035" updated="639301440349846035" />
   <L lb="01C6" default="Unknown" seen="639333134688865550" updated="639333134688865553" />
-  <L lb="01C9" default="Unknown" name="Subway" seen="639337489700531230" updated="639337489700531234" />
+  <L lb="01C9" default="Unknown" name="Subway" seen="639338154966055732" updated="639338154966055734" />
   <L lb="01CB" default="Penguin Cave Hatchery" seen="639314541406602376" updated="639314541406602377" />
   <L lb="01CC" default="Unknown" seen="639333670075951725" updated="639333670075951729" />
   <L lb="01D4" default="Unknown" seen="639333713683342265" updated="639333713683342310" />
@@ -142,6 +143,7 @@
   <L lb="1134" default="Unknown" seen="639304896225739418" updated="639304896225740043" />
   <L lb="1936" default="Archive" seen="639321686097560583" updated="639321686097560584" />
   <L lb="2176" default="Unknown" name="Gear Hunter Dungeon" seen="639323618876118584" updated="639323620739071730" />
+  <L lb="2381" default="Unknown" seen="639338134854932285" updated="639338134854933090" />
   <L lb="24C0" default="Roots of Skuld, Urd and Verdandi" seen="639314926470967563" updated="639314926470967564" />
   <L lb="2BF5" default="Unknown" name="Aerlinthe Blight Lord Lair" seen="639321562994677826" updated="639321562994677827" />
   <L lb="3150" default="Unknown" name="Temple of Harvests" seen="639320071728496387" updated="639320071728496389" />
@@ -176,7 +178,7 @@
   <L lb="5650" default="Unknown" seen="639327478292509681" updated="639327478292509683" />
   <L lb="5651" default="Mansion Dungeon" seen="639333700389047319" updated="639333700389047331" />
   <L lb="5653" default="Unknown" name="Gaerlan's Library" seen="639300137963379695" updated="639300137963379695" />
-  <L lb="5660" default="Unknown" name="Martine's Retreat" seen="639321576388186449" updated="639321576388186450" />
+  <L lb="5660" default="Unknown" name="Martine's Retreat" seen="639338138480009053" updated="639338138480009056" />
   <L lb="5756" default="Temple" seen="639320031310869264" updated="639320031310869266" />
   <L lb="5760" default="Sand Caves" seen="639316555274665227" updated="639316555274665228" />
   <L lb="5761" default="Unknown" seen="639314940248027302" updated="639314940248027303" />
@@ -204,7 +206,7 @@
   <L lb="614B" default="Unknown" seen="639327403136138783" updated="639327403136138785" />
   <L lb="614C" default="Unknown" seen="639327426127067297" updated="639327426127068091" />
   <L lb="6344" default="Unknown" name="Halls of Knorr" seen="639321635437024709" updated="639321635437024712" />
-  <L lb="6345" default="Unknown" seen="639321572429064812" updated="639321572429064813" />
+  <L lb="6345" default="Unknown" seen="639337875034962851" updated="639337875034964254" />
   <L lb="6349" default="Unknown" seen="639327020438985952" updated="639327020438986703" />
   <L lb="634A" default="Unknown" name="Lair of the Homunculus" seen="639327012813820168" updated="639327013108697467" />
   <L lb="6444" default="Unknown" seen="639321637129965667" updated="639321637129965670" />
@@ -218,7 +220,7 @@
   <L lb="7F03" default="Unknown" seen="639334298984282088" updated="639334298984282132" />
   <L lb="8602" default="Unknown" name="Tutorial Dungeon" seen="639304183279426063" updated="639304183279428101" />
   <L lb="8904" default="Empyrean Facility Upper Level" seen="639335987279574364" updated="639335987279574368" />
-  <L lb="8A02" default="Facility Hub" seen="639337335914383912" updated="639337335914383950" />
+  <L lb="8A02" default="Facility Hub" seen="639338090445448315" updated="639338090445448318" />
   <L lb="8A04" default="Disco Inferno" seen="639301952790523466" updated="639301952790523466" />
   <L lb="8C04" default="Outer Courtyard" seen="639333043709107437" updated="639333043709111261" />
   <L lb="8E4F" default="Unknown" seen="639321563410895077" updated="639321563410895079" />
@@ -237,18 +239,18 @@
   <L lb="F418" default="Unknown" seen="639321640591454755" updated="639321640591454758" />
   <L lb="F65D" default="Unknown" seen="639314972222702754" updated="639314972222703395" />
   <L lb="F731" default="Unknown" name="Freebooter Isle" seen="639331667918241980" updated="639331667918241980" />
-  <L lb="0007" v="1" default="Drift Network" seen="639337496795800083" updated="639337496795800085" />
+  <L lb="0007" v="1" default="Drift Network" seen="639338392001483548" updated="639338392001483551" />
   <L lb="0021" v="1" default="Unknown" seen="639337461752646191" updated="639337461752646192" />
-  <L lb="0032" v="1" default="Unknown" seen="639337496967224001" updated="639337496967224003" />
+  <L lb="0032" v="1" default="Unknown" seen="639338218981178104" updated="639338218981180280" />
   <L lb="0043" v="1" default="Unknown" seen="639337466350604637" updated="639337466350604638" />
   <L lb="008A" v="1" default="Unknown" seen="639336504175780423" updated="639336504175780426" />
-  <L lb="015A" v="1" default="Unknown" seen="639337302293812457" updated="639337302293814518" />
-  <L lb="017D" v="1" default="Unknown" seen="639337487777856601" updated="639337487777856603" />
+  <L lb="015A" v="1" default="Unknown" seen="639338178750946556" updated="639338178750947981" />
+  <L lb="017D" v="1" default="Unknown" seen="639338392092150245" updated="639338392092150250" />
   <L lb="019F" v="1" default="Unknown" seen="639336482984152950" updated="639336482984152956" />
   <L lb="01A8" v="1" default="Unknown" seen="639336483511550102" updated="639336483511550105" />
   <L lb="01BA" v="1" default="Unknown" seen="639337466114278278" updated="639337466114278279" />
-  <L lb="01F5" v="1" default="Unknown" seen="639337489549129619" updated="639337489549129621" />
-  <L lb="02E8" v="1" default="Grain Quarry" seen="639334695361793708" updated="639334695361794392" />
+  <L lb="01F5" v="1" default="Unknown" name="Marketplace" seen="639338172939066749" updated="639338172939066752" />
+  <L lb="02E8" v="1" default="Grain Quarry" seen="639337811363285395" updated="639337811363285397" />
   <L lb="5648" v="1" default="Unknown" seen="639337470113712018" updated="639337470113712022" />
   <L lb="5649" v="1" default="Unknown" seen="639336501702010928" updated="639336501702010931" />
   <L lb="564E" v="1" default="Unknown" seen="639337470751811995" updated="639337470751811996" />

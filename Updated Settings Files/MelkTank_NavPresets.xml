@@ -34,4 +34,10 @@
     <Step kind="Wait" ns="0" ew="0" z="0" text="" wait="1000" />
     <Step kind="Toggle" ns="0" ew="0" z="0" text="combat off" wait="1000" />
   </Preset>
+  <Preset name="Mob Pack Close" mode="0" arrive="2.5">
+    <Step kind="PlayerSkip" ns="0" ew="0" z="0" text="15" wait="1000" op="nomobs" count="3" />
+    <Step kind="Toggle" ns="0" ew="0" z="0" text="combat on" wait="1000" />
+    <Step kind="Wait" ns="0" ew="0" z="0" text="" wait="1000" />
+    <Step kind="Toggle" ns="0" ew="0" z="0" text="combat off" wait="1000" />
+  </Preset>
 </NavPresets>
