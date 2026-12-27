@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "e9955a557658fc45",
-   "label": "ACGodot b989",
+   "stamp": "057f9ec0161c95c2",
+   "label": "ACGodot b991",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "3e6415d79226",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "485723b8f87e",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "65872b8a8fec",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "2ce13f21f5dd",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "174d23624561",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "f9e0f694f109",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "538a40ef752b",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "3cacfc11deeb",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "36260f5eb596efc5",
-   "label": "ACGodot b989",
+   "stamp": "bc738a0d52b66ac3",
+   "label": "ACGodot b991",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "3e6415d79226",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "485723b8f87e",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "65872b8a8fec",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "2ce13f21f5dd",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "174d23624561",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "f9e0f694f109",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "538a40ef752b",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "3cacfc11deeb",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -139,7 +139,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "098d5623819d",
+    "plugins/MelksTank/MelksTank.dll": "2aef229c6611",
     "plugins/lib/ACGodot.DecalShim.dll": "7655f70bd879",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "2a890ee73c87",
+    "src/BuildInfo.cs": "82442f0f6e1a",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -264,7 +264,7 @@
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
     "src/Net/DwAugs.cs": "bd5f16fe0eed",
-    "src/Net/NetGame.cs": "15dd6ecbe3af",
+    "src/Net/NetGame.cs": "a3e5caf39f8e",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "3f2ba038a117",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -904,21 +904,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "f4a50951f159ba77",
-   "label": "MelkTank b1128",
+   "stamp": "4c8a4586bd9f6bca",
+   "label": "MelkTank b1130",
    "files": {
-    "MelksTank.dll": "098d5623819d",
+    "MelksTank.dll": "2aef229c6611",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "dd0988185e5a19df",
-   "label": "MelkTank b1128",
+   "stamp": "bc3ba1cdc798a2fa",
+   "label": "MelkTank b1130",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "c47fc8c38dae",
+    "MelkTankCore.dll": "3920d4126251",
     "README.md": "802e794c3db5"
    }
   },
@@ -1899,7 +1899,7 @@
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "fd03b46391e0"
+   "sha": "67fed8ee275a"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1920,14 +1920,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "925336611d05"
+   "sha": "c43234acfbed"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "e4a2d6bd8233"
+   "sha": "0856f14484f8"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2482,8 +2482,8 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 989,
-    "MelkTank": 1128,
+    "ACGodot": 990,
+    "MelkTank": 1130,
     "MelksQB": 84,
     "Remote": "2.39"
    },
@@ -2667,7 +2667,9 @@
     "Compare: a DreamWeave summoner baton is compared by its Summoner Focus (+13% vs +15% summons damage), which also counts in the damage estimate; the meaningless \"Monsters -100% vs ?\" line is gone for batons.",
     "DreamWeave's Legendary Armor / Magic / Weapon chests now show your Durable Legendary Key on the selection popup (a Key button), by the chest's name - the key table is made from another server's database.",
     "DreamWeave class skills: a class Training (Archmage Training: +10 Mana Conversion, Arcane Lore, Magic Item Tinkering at rank 1) now counts in those skills' base like the Enhanced skills do; and after a reset the old remembered '+10' (Life Magic) no longer lingers - MelkTank's newer read of your abilities wins.",
-    "Skills panel: what DreamWeave's class skills add to a skill (Archmage Training's +10 Arcane Lore, Enhanced skills) is in the number shown and used for wield requirements, as the server counts it - it only showed in the tooltip's base figure before."
+    "Skills panel: what DreamWeave's class skills add to a skill (Archmage Training's +10 Arcane Lore, Enhanced skills) is in the number shown and used for wield requirements, as the server counts it - it only showed in the tooltip's base figure before.",
+    "\"The X is locked.\" in chat now only shows for a chest or door you tried yourself (the sound goes to everyone nearby, so a portal bot standing by the Legendary Chests got the line whenever anyone else tried one). Thanks vain.",
+    "Nav, 'Back up and try again' on the way back of a there-and-back route now backs up toward the point it just came from, not to the lower-numbered steps (which are ahead on the way back). Thanks vain."
    ]
   }
  ]
