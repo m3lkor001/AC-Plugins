@@ -1728,4 +1728,14 @@
     <Flag name="AssayRowObsidianTaught" firstSeen="2026-12-23T19:19:51.6639479-08:00" />
     <Flag name="AssayRowExarchSlain" firstSeen="2026-12-23T19:19:51.6956019-08:00" />
     <Flag name="AssayRowSuzerainSlain" firstSeen="2026-12-23T19:19:51.7242159-08:00" />
+    <Flag name="DynDungeonGuide" firstSeen="2026-12-26T10:47:42.5869211-08:00" />
+    <Flag name="TepanoFeatherworkAccepted" firstSeen="2026-12-26T12:38:22.2884349-08:00" />
+    <Flag name="MaraeHuntSouthGromnieCleared" firstSeen="2026-12-26T13:46:41.4079860-08:00" />
+    <Flag name="MaraeHuntSouthSiraluunCleared" firstSeen="2026-12-26T20:02:06.4288893-08:00" />
+    <Flag name="MaraeHuntSouthCarenziCleared" firstSeen="2026-12-26T20:02:13.6023037-08:00" />
+    <Flag name="MaraeHuntSouthGolemCleared" firstSeen="2026-12-26T20:02:18.3996622-08:00" />
+    <Flag name="MaraeHuntSouthUrsuinCleared" firstSeen="2026-12-26T20:02:20.4523672-08:00" />
+    <Flag name="MaraeHuntSouthZefirCleared" firstSeen="2026-12-26T20:02:29.5811850-08:00" />
+    <Flag name="MaraeHuntSouthOlthoiCleared" firstSeen="2026-12-26T20:02:37.5769874-08:00" />
+    <Flag name="MaraeHuntSouthSiberiteCleared" firstSeen="2026-12-26T20:02:40.6758819-08:00" />
 </MQT_NewFlags>

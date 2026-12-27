@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "25bb253dac27a2fe",
-   "label": "ACGodot b968",
+   "stamp": "c93245d2721446f8",
+   "label": "ACGodot b984",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "839bb7348dc0",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "d80c6a19d326",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "6fed6fc330b0",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "0fbdf927e7dc",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "186d6343281b",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "85cad94b6368",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "3d012cbb654f",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "bad6c64f6af2",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "9278f81f8cf7",
+    "data/ilt_levels.json": "a0fb683253e9",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "9521b3c77b65a451",
-   "label": "ACGodot b968",
+   "stamp": "0d80f044c2d87273",
+   "label": "ACGodot b984",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "839bb7348dc0",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "d80c6a19d326",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "6fed6fc330b0",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "0fbdf927e7dc",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "186d6343281b",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "85cad94b6368",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "3d012cbb654f",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "bad6c64f6af2",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "9278f81f8cf7",
+    "data/ilt_levels.json": "a0fb683253e9",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -133,13 +133,13 @@
     "fonts/NotoSans-Regular.ttf": "debc503ee0f2",
     "fonts/OFL.txt": "af866b5e7451",
     "plugins/.gdignore": "adc83b19e793",
-    "plugins/MelksQB/MelksQB.dll": "3d578b9f8f77",
-    "plugins/MelksQB/QuestDatabase.xml": "76453f56a4f4",
+    "plugins/MelksQB/MelksQB.dll": "362433f2b82a",
+    "plugins/MelksQB/QuestDatabase.xml": "59dc5d211682",
     "plugins/MelksQB/Travel/ace_portals.xml": "ffda5dbb746e",
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "db2d2db272e8",
+    "plugins/MelksTank/MelksTank.dll": "f1e21ffab057",
     "plugins/lib/ACGodot.DecalShim.dll": "7655f70bd879",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "489f0e1b54f8",
+    "src/BuildInfo.cs": "92c30b39e546",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -245,7 +245,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "b0531bac0223",
+    "src/Main.cs": "ae0a6279e33f",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "35e27353f533",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -264,7 +264,7 @@
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
     "src/Net/DwAugs.cs": "bd5f16fe0eed",
-    "src/Net/NetGame.cs": "7cc6d59caa56",
+    "src/Net/NetGame.cs": "a781f7794674",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "3f2ba038a117",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -356,7 +356,7 @@
     "src/UI/CtrlDrag.cs": "9f2a0b25f43e",
     "src/UI/DragPic.cs": "0c505e310633",
     "src/UI/ExamineDump.cs": "c9c5f51e9d59",
-    "src/UI/ExaminePanel.cs": "c6ad3ea8deae",
+    "src/UI/ExaminePanel.cs": "c9866e96f84f",
     "src/UI/ExaminePanel.cs.uid": "83de514a09a1",
     "src/UI/FpsCounter.cs": "d9c4b5f4764f",
     "src/UI/FpsCounter.cs.uid": "57cded02d369",
@@ -364,7 +364,7 @@
     "src/UI/HouseWindow.cs.uid": "78d4c1c460f1",
     "src/UI/ImGuiLayer.cs": "09320a765e8d",
     "src/UI/ImGuiLayer.cs.uid": "b8b21d9f8bc4",
-    "src/UI/ItemCard.cs": "50b0993ffbed",
+    "src/UI/ItemCard.cs": "b390f7088722",
     "src/UI/KeyboardWindow.cs": "764b9a78040e",
     "src/UI/KeyboardWindow.cs.uid": "15d03ecbb224",
     "src/UI/Modern/CutPanel.cs": "09f9b441926f",
@@ -380,7 +380,7 @@
     "src/UI/Modern/ModernHud.Drawers.cs": "d97b5d37be4a",
     "src/UI/Modern/ModernHud.Drawers.cs.uid": "12375b7a850e",
     "src/UI/Modern/ModernHud.OrbChain.cs": "826b530aea43",
-    "src/UI/Modern/ModernHud.Pages.cs": "c5c40e268272",
+    "src/UI/Modern/ModernHud.Pages.cs": "1e72aefc35e2",
     "src/UI/Modern/ModernHud.Pages.cs.uid": "1fe002b8a687",
     "src/UI/Modern/ModernHud.Tools.cs": "e57a221dfc9a",
     "src/UI/Modern/ModernHud.Tools.cs.uid": "aeb5efec4392",
@@ -401,7 +401,7 @@
     "src/UI/NavArrow.cs.uid": "487a43347a65",
     "src/UI/OptionsTextures.cs": "b5ae631744f1",
     "src/UI/OptionsVivid.cs": "a86bd8bcc98b",
-    "src/UI/OptionsWindow.cs": "c3af3b5e90df",
+    "src/UI/OptionsWindow.cs": "82ec76bf51d5",
     "src/UI/OptionsWindow.cs.uid": "4ba83ca17bf2",
     "src/UI/Places.cs": "835731954af0",
     "src/UI/Places.cs.uid": "b8e79d60f08b",
@@ -425,7 +425,7 @@
     "src/UI/ShortcutBar.cs.uid": "111eccc5b1a9",
     "src/UI/SidePanels.cs": "b031a9190cd5",
     "src/UI/SidePanels.cs.uid": "ff5d872f2eaf",
-    "src/UI/SocialViews.cs": "712d6e9a17f7",
+    "src/UI/SocialViews.cs": "6aea04576f74",
     "src/UI/SocialViews.cs.uid": "c5a8804704ec",
     "src/UI/SpellBar.cs": "4d88301a060a",
     "src/UI/SpellBar.cs.uid": "7a0f011faa9e",
@@ -440,7 +440,7 @@
     "src/UI/UiExport.cs.uid": "fa65e1069a5b",
     "src/UI/VendorWindow.cs": "ca099097a976",
     "src/UI/VendorWindow.cs.uid": "502e9bdaa846",
-    "src/UI/Video.cs": "52531522824c",
+    "src/UI/Video.cs": "e820c9143682",
     "src/UI/Video.cs.uid": "c953ed1bfaaf",
     "src/UI/VideoPresets.cs": "f9abcf3fd7b8",
     "src/WarningLog.cs": "fc04fd079c4f",
@@ -873,11 +873,11 @@
   "melksqb-acgodot": {
    "path": "MelksQB-ACGodot.zip",
    "top": "MelksQB",
-   "stamp": "2cc39dc46b979cc8",
-   "label": "MelksQB b82",
+   "stamp": "2a3b44214f2d904a",
+   "label": "MelksQB b83",
    "files": {
-    "MelksQB.dll": "3d578b9f8f77",
-    "QuestDatabase.xml": "76453f56a4f4",
+    "MelksQB.dll": "362433f2b82a",
+    "QuestDatabase.xml": "59dc5d211682",
     "README.md": "8984f8b594f1",
     "Travel/ace_portals.xml": "ffda5dbb746e",
     "Travel/locations.xml": "1220cbf562b1",
@@ -888,11 +888,11 @@
   "melksqb-retail": {
    "path": "MelksQB-Retail.zip",
    "top": "MelksQB",
-   "stamp": "59a80658bdff1a1c",
-   "label": "MelksQB b82",
+   "stamp": "c4b7457c3b19833a",
+   "label": "MelksQB b83",
    "files": {
     "MelksQuestTracker.dll": "da9c77802c3f",
-    "MelksQuestTrackerCore.dll": "bb28a40bafaa",
+    "MelksQuestTrackerCore.dll": "1a968db37adc",
     "QuestDatabase.xml": "76453f56a4f4",
     "README.md": "c669bebae7b0",
     "Travel/ace_portals.xml": "ffda5dbb746e",
@@ -904,29 +904,29 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "d144710993b3b6c8",
-   "label": "MelkTank b1101",
+   "stamp": "af371767dededd02",
+   "label": "MelkTank b1123",
    "files": {
-    "MelksTank.dll": "db2d2db272e8",
+    "MelksTank.dll": "f1e21ffab057",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "4c29f20e52bb29a5",
-   "label": "MelkTank b1101",
+   "stamp": "c10887b6b11dc309",
+   "label": "MelkTank b1123",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "da9c7e37dc43",
+    "MelkTankCore.dll": "87e5e6868557",
     "README.md": "802e794c3db5"
    }
   },
   "remote-linux": {
    "path": "Linux/MelkTankRemote.zip",
    "top": "MelkTankRemote",
-   "stamp": "2eab3ee4e5f29a88",
-   "label": "MelkTank Remote 2.39 (Dec 23)",
+   "stamp": "a538ac92be6b925b",
+   "label": "MelkTank Remote 2.39 (Dec 26)",
    "files": {
     "LootEditor/loot_editor.py": "26e21396a362",
     "LootEditor/loot_spec.json": "9a0e43040b6b",
@@ -955,10 +955,10 @@
     "loot_spec.json": "9a0e43040b6b",
     "lootmodel.py": "f958b3fd3b0a",
     "metatypes.json": "997d41589c14",
-    "mtcore.py": "8409df87c807",
+    "mtcore.py": "9cfa6b28947b",
     "mtlaunch.exe": "3fce45fb8c97",
     "navmeta.py": "6661fc95cf66",
-    "service.py": "c2f6693da7d8",
+    "service.py": "63ca3c00d272",
     "settingsmerge.py": "85a1b9083ae1",
     "setup.sh": "1f0fc0dcf8ae",
     "setupcheck.py": "0d98168bc23b",
@@ -969,8 +969,8 @@
   "remote-win-acgodot": {
    "path": "Windows/MelkTankRemote_Windows_ACGodot-2.39.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "627bc670467ab618",
-   "label": "MelkTank Remote 2.39 (Dec 23)",
+   "stamp": "5bc1554d3af4548c",
+   "label": "MelkTank Remote 2.39 (Dec 26)",
    "files": {
     "MelkTankRemote.apk": "7906de08afd4",
     "README.txt": "d45643a2ae73",
@@ -995,11 +995,11 @@
     "loot_spec.json": "9a0e43040b6b",
     "lootmodel.py": "f958b3fd3b0a",
     "metatypes.json": "997d41589c14",
-    "mtcore.py": "8409df87c807",
+    "mtcore.py": "9cfa6b28947b",
     "navmeta.py": "6661fc95cf66",
     "restart_service.bat": "f36b513ad2af",
     "run_service.pyw": "7b95b926475f",
-    "service.py": "c2f6693da7d8",
+    "service.py": "63ca3c00d272",
     "settingsmerge.py": "85a1b9083ae1",
     "setup.bat": "9050a41bf8f9",
     "setup.ps1": "ea71cee39cc5",
@@ -1011,8 +1011,8 @@
   "remote-win-retail": {
    "path": "Windows/MelkTankRemote_Windows-2.39.zip",
    "top": "MelkTankRemote_Windows",
-   "stamp": "26febbe0bf218a67",
-   "label": "MelkTank Remote 2.39 (Dec 23)",
+   "stamp": "6e640e54425ba72c",
+   "label": "MelkTank Remote 2.39 (Dec 26)",
    "files": {
     "MelkTankLogin.dll": "188255ff1388",
     "MelkTankRemote.apk": "7906de08afd4",
@@ -1038,12 +1038,12 @@
     "loot_spec.json": "9a0e43040b6b",
     "lootmodel.py": "f958b3fd3b0a",
     "metatypes.json": "997d41589c14",
-    "mtcore.py": "8409df87c807",
+    "mtcore.py": "9cfa6b28947b",
     "mtlaunch.exe": "3fce45fb8c97",
     "navmeta.py": "6661fc95cf66",
     "restart_service.bat": "f36b513ad2af",
     "run_service.pyw": "7b95b926475f",
-    "service.py": "c2f6693da7d8",
+    "service.py": "63ca3c00d272",
     "settingsmerge.py": "85a1b9083ae1",
     "setup.bat": "60933fb756b1",
     "setup.ps1": "ea71cee39cc5",
@@ -1885,21 +1885,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "8ee124d707d1"
+   "sha": "56d46efdcd71"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "222f8b8365c4"
+   "sha": "5ccd6a6f4a9a"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "dba769cc81d3"
+   "sha": "60e5e61fc97f"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1913,21 +1913,21 @@
    "plugin": "melksqb",
    "dest": "Servers/InfiniteLeaftide/MQT_Travel_InfiniteLeaftide.xml",
    "mode": "merge",
-   "sha": "1c3da36cef46"
+   "sha": "c1cf97450d3b"
   },
   "InfiniteLeaftide__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "a507a5b0f0cf"
+   "sha": "9cd971892169"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "ef79e95de201"
+   "sha": "04b07185522d"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -1941,7 +1941,7 @@
    "plugin": "melksqb",
    "dest": "MQT_NewFlags.xml",
    "mode": "merge",
-   "sha": "8ef5df0ff7d2"
+   "sha": "139e2967d4f5"
   },
   "MelkTank_Monsters.xml": {
    "path": "Updated Settings Files/MelkTank_Monsters.xml",
@@ -1962,7 +1962,7 @@
    "plugin": "melktank",
    "dest": "Settings/MelkTank_SpellWords.txt",
    "mode": "merge",
-   "sha": "8ee5c3e7c77a"
+   "sha": "172d193530e2"
   },
   "MelksQB Travel (shown).mtnav": {
    "path": "Updated Settings Files/MelksQB Travel (shown).mtnav",
@@ -1976,14 +1976,14 @@
    "plugin": "melksqb",
    "dest": "Travel/MelksQB Travel.mtnav",
    "mode": "whole",
-   "sha": "ba2faca7475c"
+   "sha": "1fae97ded2e4"
   },
   "QuestDatabase.xml": {
    "path": "Updated Settings Files/QuestDatabase.xml",
    "plugin": "melksqb",
    "dest": "QuestDatabase.xml",
    "mode": "merge",
-   "sha": "76453f56a4f4"
+   "sha": "59dc5d211682"
   },
   "locations.xml": {
    "path": "Updated Settings Files/locations.xml",
@@ -2482,9 +2482,9 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 968,
-    "MelkTank": 1101,
-    "MelksQB": 82,
+    "ACGodot": 983,
+    "MelkTank": 1123,
+    "MelksQB": 83,
     "Remote": "2.39"
    },
    "title": "Patrol levels follow the kill task in progress, a Combat box for patrols, travel no longer loops at a portal it can't use, a live view of the PC on the phone",
@@ -2547,7 +2547,24 @@
     "Adviser window: coordinates in its answers are links (click opens the travel window / arrow, right click copies), `code` and code blocks copy when clicked, and each answer has a Copy button - the text can't be selected there.",
     "Your own corpses are kept until you loot them or remove them by hand (no 2-hour limit; up to 30), and each lists what you lost on it - what you carried just before dying and don't now - in chat after a death and in the Corpses tab's tooltip. A spot you stand next to with no corpse there is marked as maybe rotted away.",
     "Pets window: a TS button by each combat pet's Sum (not the mule) sends /telesummon to bring the pet next to you.",
-    "Debug log: TIER lines say what the server answered about the tier after each portal (for working out a wrong tier)."
+    "Debug log: TIER lines say what the server answered about the tier after each portal (for working out a wrong tier).",
+    "DreamWeave Market tab: a price is coloured by what you have in the bank (from the last /bank): green - you can pay it, yellow - it would leave you under 1,000,000 pyreals, red - you can't (hover for the numbers). The listing's facts and appraisal lines are in three even columns with gold labels and bright white values; item names are cyan.",
+    "Healing options: Emergency heal. Already in magic mode and health under the % set (default 40), it sends Stamina to Health Self of the level set (default 3; one you don't know: the nearest known) over and over, ahead of any healing kit and ignoring the wait after the last cast and any misses, until health is back over the %. Combat, buffing and looting wait while it does. Off by default; /mt set EmergencyHeal on.",
+    "Emergency heal: 'Revitalize after' - the highest Revitalize Self you know is cast right after each Stamina to Health lands (heal first, then revit, then the heal again).",
+    "Your corpse: dying with 'You have retained all your items. You do not need to recover your corpse!' no longer puts a corpse on the Corpses tab (nothing to go back for).",
+    "Examine panel: DreamWeave's fragments (Raw Fragment) - the long description's 'Dungeon: Any Level: 185 Loot Tier: 7 Modifiers: none Pressed: ... Experience: ... Luminance: ... Entries: 3 of 3 Unpressed' are rows on the item card now, with the text around them kept underneath.",
+    "Organize: the debug log's 'ORG  <item> to <pack>' lines say which rule moved it ([rule 11: ...]), for finding out why something went where it did.",
+    "DreamWeave > Threads (new tab, between Mule and Market): makes a Thread Gem for you at the Drift Network fountain - pick the Raw Fragment's level, up to nine components (scarab, herb, powder, potion, talisman, four tapers) from what the Reagent-Steward sells, and a Lure; Build buys each from its vendor (fragment: Fragment-Clerk, components: Reagent-Steward, lure: Lure-Steward), loads them onto the fragment, and presses it at the Fragment Press. Options: talk to the Survey-Archivist first, take an imprint (buys a Fragment Mold) before pressing, or load the blank fragment from a mold in your pack. It checks the bank first (Trade Notes are 250,000 pyreals each; Promissory Notes their own line) and stops with a message at the first thing that goes wrong. Every pressing is kept (components, lure, the modifiers the gem carries) and the tab shows what each component has given so far.",
+    "Threads tab: a pressing keeps the fragment's level and the gem's (a scarab can move it), and the tab counts the level change with each component.",
+    "Threads tab: the scarab's effect on the gem's level (Iron keeps it, Copper -5, Lead -10, Silver +5) is known and shown - 'Gem level: 175' before you press. More can be added in MelkTank_ThreadFacts.txt (Lead Scarab=gem level -10, a line each).",
+    "Options > Debug: 'Raw data for players', 'Raw data for NPCs' and 'Raw data for monsters in the ID panel' - every property the server told, under their panel (like the one that already shows it for items).",
+    "Threads tab: a scarab is only credited with the gem's level; the modifiers are credited to the other components (each is one modifier).",
+    "Support (helping fellows): the Infuse spells' seventh level - Gift of Essence (mana), Vigor (stamina) - were not counted as Infuse at all (filed under another family name); they are now, and 'Also give mine when theirs can't fill it, or I don't know it' (on by default) casts them when the Heal / Revitalize / Mana Boost spell you have can't fill what they're missing, or you don't know it, while your own is over the floor.",
+    "Examine panel: an augmentation gem shows its Augmentation Cost, with commas (2,000,000,000).",
+    "Loot rules: the multiplier fields - Attack Bonus, Melee / Missile / Magic Defense Bonus, Elemental Damage vs Monsters, Summons Damage, Damage Bonus and Damage Modifier - take a percent too: 'at least 10' is the same as 1.10 (a number of 3 or more is read as a percent; 1.10 still works).",
+    "Items tab: more than one compare weapon per group - one for each element (damage type). A looted wand, melee weapon or bow is compared (the 'vs' line, and the Damage vs Equipped rules) with the ticked one of its group that has its element, and only with the top ticked one of the group when none has. A Life wand and a Summon baton, or two elements on ILT, are each compared with their own kind. The compare weapons are looked at once every couple of seconds (and when a tick changes), not for each item.",
+    "Death message: 'You've lost your ...' fills in what was lost on the Corpses tab exactly, and 'Your corpse is located at (43.4N, 85.4W)' sets the corpse's exact spot.",
+    "ACGodot's window title now says the server: \"ACGodot - <character> @ <server>\"."
    ],
    "fixed": [
     "The mule spinning on the spot - after it lines up a shot, and for 3 s after every summon or portal: a turn the server mentioned was carried on with nobody to stop it. A mule's (and any pet's) heading is now only the server's, and for anyone else a turn ends as soon as the server's heading stops changing (or after 3 s).",
@@ -2627,7 +2644,22 @@
     "Hunt: the trip back to a tier 11+ area (auto travel) now asks for that tier's copy (v13 ...) - it used to take whichever portal gem was quickest, once the tier 11 one, leaving the hunt waiting in the wrong tier.",
     "Hunt with \"go outside the area for an alert\": after alerts take it up to 1000 m out (was 300 m) it runs back instead of starting an auto-travel trip.",
     "Routes: the 'Mob Pack' presets (Player skip: another player within N m skips the combat steps) counted your own mule as another player, so with the mule beside you the combat on / wait / combat off never ran. Your own mule is left out now - for the Player skip, and for the hunt / patrol keeping away from players.",
-    "Combat: a monster behind a wall or something in the way (or one the server said 'no line of sight' to) is still debuffed and drained now. Only the projectiles need a clear line - the bolts (Bloodstone Bolt too), arcs, streaks, rings, Martyr's, Raven Fury, Nether Fracture. Vulnerabilities, creature debuffs, the curses, Drain and Heart Rend don't, and Destructive Curse needs one on Infinite Leaftide only (a bolt there). When every monster in range is out of sight, Drain / Heart Rend (when ticked) are cast at them too."
+    "Combat: a monster behind a wall or something in the way (or one the server said 'no line of sight' to) is still debuffed and drained now. Only the projectiles need a clear line - the bolts (Bloodstone Bolt too), arcs, streaks, rings, Martyr's, Raven Fury, Nether Fracture. Vulnerabilities, creature debuffs, the curses, Drain and Heart Rend don't, and Destructive Curse needs one on Infinite Leaftide only (a bolt there). When every monster in range is out of sight, Drain / Heart Rend (when ticked) are cast at them too.",
+    "DreamWeave Market tab: a listing's description with a % in it (Cloak Weave Amplifier, Rear Guard Mantle: '100% to 200%') showed as rows of ????? - it was drawn as a format string. Drawn as plain text now (the Adviser's and History's grey notes too).",
+    "DreamWeave Market tab: the icons that were missing (items with a palette colour, and the plate / underlay / overlay layers the site stacks - drawn as the site does now), cantrips missing from a listing's spells, spells cut off at the column's edge. The listing's layout: facts on the left, description (gold) and the appraisal's lines in two columns well over to the right with bright white values, and the Rating / Set / Spells under both in coloured boxes like the website's (green for cantrips).",
+    "Banes, Impenetrability, Lures and Brogard's cast by a plugin 'on yourself' (the main banes) went onto whatever weapon or armor you had selected; they now go on you (what the game does with them) whatever is selected. Casting them yourself on a selected piece of gear is unchanged.",
+    "An item the server won't identify the first time (another player's weapon: its identify check failed) is asked again up to four more times, a second apart; the panel keeps the first answer and shows the full one when a try passes.",
+    "ID panel: another player's weapon (or any item the server deleted and made again) could not be identified - the panel shut the moment it opened, because the item stayed marked as deleted for as long as the client ran (a restart cleared it). It's unmarked when the server makes it again now.",
+    "Threads tab: the Potion slot had nothing to pick - the potions are the alchemical components (Brimstone, Cadmia, Cinnabar, Cobalt, Colcothar, Gypsum, Quicksilver, Realgar, Stibnite, Turpeth, Verdigris, Vitriol), and the Herb slot no longer lists them.",
+    "Selection box: a creature's or player's shield now shows with their weapons (the little pictures at the bottom right: click one to choose it, right click to look it over). Only the weapons were listed.",
+    "A player the server hid (coming through a portal) and then described again as visible could stay unseen - shown again now; the client log says '[players] <name> shown / hidden by the server' for each change.",
+    "Fellowship panel: a fellowship with no name (the server's 'You have joined the fellowship \"\"') showed 'You do not belong to a fellowship' and the Create box on the Social page. Being in one is told by having fellows, not by the name now.",
+    "ID panel raw data: it was added again under the panel every time the health bar refreshed (the same monsters' data piling up); it's one dump now, in place. A monster or NPC the server won't identify still shows what's known of it (where it is, its state) when the raw data option is on.",
+    "Loot: 'Damage vs Equipped %' (and the 'vs' score on an ID) now counts a weapon's Resistance Cleaving - a vulnerability of 1 + its amount for the element it names, the larger of that and its rending (the game's own rule: they don't add). A Life wand with cleaving was scored on its +% vs monsters alone. (DreamWeave gives the amount but says the element only in the item's text - read from there.)",
+    "Looting: your own corpse, opened by hand, now has everything taken off it - no loot profile needed and none of its rules asked (it was only taking what a rule wanted, like any other corpse).",
+    "Buffs: after a death the rebuff is no longer run a second time when a full cycle had already started since the death.",
+    "Picking up: something off the ground or out of a corpse/chest for a full pack now goes straight into a pack with room, and if the server turns a pick-up down it's tried once in another pack - not asked for the full one again and again.",
+    "The same character name on two servers (both logged in at once) no longer shares files: the live settings, meta variables, pack settings, pack log, gear, base stats, corpses, salvage, bounty ledger, window positions (MelkTank's and MelksQB's) and the debug/perf/memory logs now carry the server in their name, like the main settings do. A character's existing file is copied to the new name once, the first time it logs into a server. The phone reads the new name too."
    ]
   }
  ]

@@ -378,7 +378,7 @@
   <portal n="Surface" a="-65.94628,-101.11231" al="45" e="93.7,-45" c="002D0372" t="639338176463573790" />
   <portal n="Dark Design" a="93.80773,-44.91105" min="140" t="639338176658559867" />
   <portal n="Frozen Refuge" a="93.93577,-45.43833" min="150" t="639338176665281874" />
-  <portal n="Drift Network" a="93.43542,-100.96086" al="501" c="01F50226" t="639338358389789288" />
+  <portal n="Thread Exit" a="-44.72371,-32.4268" al="22088" e="-96.68589,-101.66976" el="7" c="56480129" in="v1" t="639339062894770116" />
   <portal n="Mayoi Meeting Hall Portal" a="-61.39043,81.78656" c="E5320139" t="639338185032303160" />
   <portal n="Lugian Meadows Settlement Portal" a="-60.76589,80.3362" e="-74.5,65.8" t="639338185304880257" />
   <portal n="West Mayoi Mountain Villas Portal" a="-60.7929,80.36383" e="-61.1,73.6" t="639338185312484862" />
@@ -395,7 +395,6 @@
   <portal n="Sho Roadside" a="80.59974,-44.37862" e="-27.9,68.3" t="639338188091834599" />
   <portal n="Hoshino Tower" a="80.17746,-42.4517" min="200" t="639338189080944387" />
   <portal n="Humming Crystal Portal" a="-89.08181,-10.99104" e="-2.8,-82.8" t="639338375715932069" />
-  <portal n="The Marketplace of Dereth" a="-96.76659,-101.59113" al="7" c="00070165" t="639338377486698337" />
   <portal n="Colossus Foundry Portal" a="1.59688,-72.05385" c="2581016A" t="639338415851751155" />
   <portal n="Portal to Town Network" a="1.55287,-71.77113" t="639338415858464922" />
   <portal n="Hilltop" a="1.71978,-71.47115" e="32.7,34.6" t="639338415867140642" />
@@ -437,9 +436,29 @@
   <portal n="Chiming Portal" a="44.9563,-73.50686" min="180" t="639338460150506820" />
   <portal n="Small Hive Portal" a="44.69432,-72.96547" min="40" t="639338460250476445" />
   <portal n="Simple Hive Portal" a="45.30809,-72.70342" min="50" t="639338460763331538" />
+  <portal n="Thread Exit" a="19.575,-101.49167" al="153" c="009901E2" t="639339102725131365" />
+  <portal n="Thread Exit" a="16.35605,-100.81689" al="404" c="01940117" t="639339119469760568" />
+  <portal n="Thread Exit" a="15.87515,-101.06682" al="404" c="0194010D" t="639339124309079046" />
+  <portal n="Thread Exit" a="15.98595,-101.07059" al="404" e="-96.6777,-101.65704" el="7" c="0194010A" in="v1" t="639339126522903751" />
+  <portal n="Northern Hunters' Camp (Rec Lvl 225)" a="43.50625,-85.29583" e="53.4,-79.8" t="639339137683905707" />
+  <portal n="Plateau Hunters' Camp (Rec Lvl 275)" a="43.48542,-85.3" e="45.1,-75.1" in="-" ex="45.1,-75.1@-1;43.5069,-85.38918@-1" t="639339276929385503" />
+  <portal n="Drift Network" a="93.43542,-100.96086" al="501" e="93.43908,-100.94274" el="501" c="01F50226" in="v1" t="639339183630627170" />
+  <portal n="Thread Exit" a="-33.23339,-34.31485" al="21590" e="-96.67109,-101.68447" el="7" c="5456029F" in="v1" t="639339372828174029" />
+  <portal n="Southern Hamlet Hunters (Rec Lvl 180)" a="45.08849,-75.06462" e="43.4,-85.4" in="-" t="639339408260163275" />
+  <portal n="Northern Hunters' Camp (Rec Lvl 225)" a="45.07808,-75.08337" e="53.4,-79.8" t="639339235967794069" />
+  <portal n="Southern Hamlet Hunters (Rec Lvl 180)" a="53.58234,-79.70939" e="43.4,-85.4" in="-" t="639339408072679572" />
+  <portal n="Plateau Hunters' Camp (Rec Lvl 275)" a="53.56151,-79.70314" e="45.1,-75.1" t="639339241244955580" />
+  <portal n="Thread Exit" a="-16.13746,-91.61921" e="43.5069,-85.38918" in="-" t="639339350574085443" />
+  <portal n="Thread Exit" a="32.76612,66.9453" t="639339374553517018" />
+  <portal n="Thread Exit" a="32.6401,66.62944" t="639339398541019434" />
+  <portal n="Thread Exit" a="32.65761,66.70687" t="639339398750302952" />
+  <portal n="Thread Exit" a="88.04679,-49.03604" t="639339414285330174" />
+  <portal n="Thread Exit" a="87.89757,-49.57308" t="639339428083241022" />
+  <portal n="Thread Exit" a="87.83727,-49.54161" e="-96.6778,-101.66329" el="7" in="v1" t="639339430761198130" />
+  <portal n="Thread Exit" a="87.89486,-49.51069" t="639339428097581461" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
-  <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639338427269989909" />
+  <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639339328953147016" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
   <gone k="Colier@-100.51663,8.78329" t="639335099337810776" />
   <gone k="Halls of Helm@-100.55833,8.825" t="639335099337811252" />
@@ -456,6 +475,10 @@
   <gone k="Surface@-98.92976,7.85833" t="639335991347313764" />
   <gone k="Empyrean Facility Middle Level@-98.92976,7.85833" t="639335991347313816" />
   <gone k="Portal to Town Network@10.55312,58.26777" t="639338142437070082" />
+  <gone k="Surface@19.575,-101.49167" t="639339102727864381" />
+  <gone k="Surface@16.35604,-100.81689" t="639339119471436876" />
+  <gone k="Surface@15.87515,-101.06682" t="639339124310935303" />
+  <gone k="Surface@-33.23339,-34.31485" t="639339367873960741" />
   <point n="Emissary of Asheron" ty="NPC" c="69.58,17.56" auto="1" />
   <point n="Yi Yo-Jin" ty="NPC" c="69.53,17.61" auto="1" />
   <point n="Loom" ty="NPC" c="69.53,17.64" auto="1" />
@@ -790,8 +813,53 @@
   <point n="Aun Firanauri the Gate Keeper" ty="NPC" c="44.21,-78.43" auto="1" />
   <point n="Aun Faranua" ty="NPC" c="44.17,-78.26" auto="1" />
   <point n="Kithless Siraluun" ty="NPC" c="43.28,-75.99" auto="1" />
+  <point n="Ilo Farhollow" ty="Vendor" c="43.63,-85.42" auto="1" />
+  <point n="Tepano Featherbound" ty="NPC" c="43.46,-85.43" auto="1" />
+  <point n="Coren Ashtide" ty="Vendor" c="43.47,-85.43" auto="1" />
+  <point n="Hea Raukawe the Siraluun Hunter" ty="NPC" c="43.62,-85.38" auto="1" />
+  <point n="Hea Tarekeh the Carenzi Hunter" ty="NPC" c="43.59,-85.38" auto="1" />
+  <point n="Hea Teruana the Gromnie Hunter" ty="NPC" c="43.61,-85.36" auto="1" />
+  <point n="Hea Korenuad the Golem Hunter" ty="NPC" c="43.6,-85.43" auto="1" />
+  <point n="Hea Talurea the Ursuin Hunter" ty="NPC" c="43.61,-85.42" auto="1" />
+  <point n="Hea Aroheka the Zefir Hunter" ty="NPC" c="43.63,-85.43" auto="1" />
+  <point n="Hea Mereana the Olthoi Hunter" ty="NPC" c="43.61,-85.36" auto="1" />
+  <point n="Hea Tuhiraki the Siberite Hunter" ty="NPC" c="43.57,-85.38" auto="1" />
+  <point n="Hea Wairena the Aun Hunter" ty="NPC" c="43.6,-85.43" auto="1" />
+  <point n="BLUUUUUUUU's Vault" ty="Vendor" c="-91.97,12.68" auto="1" />
+  <point n="Toe's Vault" ty="Vendor" c="-91.96,12.65" auto="1" />
+  <point n="Sinister Nightmare's Vault" ty="Vendor" c="-91.99,12.66" auto="1" />
+  <point n="Tyrhinosaurus's Vault" ty="Vendor" c="-91.99,12.69" auto="1" />
+  <point n="Plovola's Vault" ty="Vendor" c="-91.98,12.64" auto="1" />
+  <point n="Torrent's Vault" ty="Vendor" c="-91.98,12.7" auto="1" />
+  <point n="Phantom Og's Vault" ty="Vendor" c="-91.99,12.65" auto="1" />
+  <point n="Dump Salvage's Vault" ty="Vendor" c="-91.96,12.64" auto="1" />
+  <point n="Proximal's Vault" ty="Vendor" c="-91.96,12.69" auto="1" />
+  <point n="Hea Taraneki the Siraluun Hunter" ty="NPC" c="45.12,-75.08" auto="1" />
+  <point n="Hea Kurelan the Carenzi Hunter" ty="NPC" c="45.12,-75.08" auto="1" />
+  <point n="Hea Weneria the Gromnie Hunter" ty="NPC" c="45.13,-75.08" auto="1" />
+  <point n="Hea Koruani the Golem Hunter" ty="NPC" c="45.17,-75.1" auto="1" />
+  <point n="Hea Tamarau the Ursuin Hunter" ty="NPC" c="45.17,-75.11" auto="1" />
+  <point n="Hea Rukenua the Zefir Hunter" ty="NPC" c="45.17,-75.1" auto="1" />
+  <point n="Hea Varenkeh the Olthoi Hunter" ty="NPC" c="45.11,-75.09" auto="1" />
+  <point n="Hea Ruatane the Virindi Hunter" ty="NPC" c="45.12,-75.09" auto="1" />
+  <point n="Hea Kahureka the Siraluun Hunter" ty="NPC" c="53.54,-79.75" auto="1" />
+  <point n="Hea Tamaneru the Aun Hunter" ty="NPC" c="53.52,-79.77" auto="1" />
+  <point n="Hea Marenua the Carenzi Hunter" ty="NPC" c="53.53,-79.75" auto="1" />
+  <point n="Hea Pukerua the Gromnie Hunter" ty="NPC" c="53.54,-79.74" auto="1" />
+  <point n="Hea Hineroa the Golem Hunter" ty="NPC" c="53.58,-79.75" auto="1" />
+  <point n="Hea Narekua the Ursuin Hunter" ty="NPC" c="53.58,-79.76" auto="1" />
+  <point n="Hea Orewhiti the Zefir Hunter" ty="NPC" c="53.57,-79.75" auto="1" />
+  <point n="Hea Ngarekau the Mattekar Hunter" ty="NPC" c="53.53,-79.78" auto="1" />
+  <point n="Hea Hakerea the Olthoi Hunter" ty="NPC" c="53.52,-79.78" auto="1" />
+  <point n="Hea Zanuah the Siberite Hunter" ty="NPC" c="53.51,-79.77" auto="1" />
+  <point n="Skyward Trialmaster" ty="NPC" c="-15.97,-91.8" auto="1" />
+  <point n="Dormant Craftwork Golem" ty="NPC" c="-16.17,-91.21" auto="1" />
+  <point n="Skyward Trialmaster" ty="NPC" c="87.84,-48.78" auto="1" />
+  <point n="Wandering Peddler" ty="Vendor" c="87.88,-49.57" auto="1" />
+  <random k="Plateau Hunters' Camp (Rec Lvl 275)@43.48542,-85.3" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
+  <vname k="01F5v1" n="Drift Network" v="2" />
   <char key="DreamWeave-Melka Summoner">
     <start k="cmd" n="/ls" e="33.58098,56.78934" t="639332973110808524" />
     <start k="spell" n="Portal Recall" e="-37.06359,-65.84641" t="639333158042018135" />
@@ -803,11 +871,12 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="82.3853,-43.46905" in="-" t="639338429639754249" />
+    <start k="spell" n="Portal Recall" e="-96.67109,-101.68447" el="7" in="v1" t="639339372828174575" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
-    <start k="spell" n="Lifestone Sending" e="-21.51417,-1.81708" t="639333503025032194" />
+    <start k="spell" n="Lifestone Sending" e="43.5069,-85.38918" in="-" t="639339158104361140" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="82.3853,-43.46905" in="-" t="639338429639754265" />
+    <start k="gem" n="Portal Recall Gem" e="-96.67109,-101.68447" el="7" in="v1" t="639339372828174586" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
+    <start k="cmd" n="/ls" e="43.50723,-85.38941" t="639339138600770297" />
   </char>
 </MQT_Travel>

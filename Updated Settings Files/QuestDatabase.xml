@@ -32956,7 +32956,7 @@ L|1||Sam screams, Defend the town!!!
 L|1||Sam tells you, "Why does everyone keep attacking us? We are a peaceful race. All we want is to live in pea..."
 L|1||Sam tells you, "Don't worry about me! I'll be fine. Go on without me... defend the town... I..I'm counting on you!"</Wiki>
     </Quest>
-    <Quest name="Aug_Gem:_Sir_Bellas" link="https://Leaftidewiki.com/Aug_Gem:_Sir_Bellas" startTown="Fiun Outpost" questGiver="Fiun Rehlyun" repeatable="true" repeatNote="144hr" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="125.0" recLevel="125.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest name="Aug_Gem:_Sir_Bellas" link="https://Leaftidewiki.com/Aug_Gem:_Sir_Bellas" startTown="Fiun Outpost" questGiver="Fiun Rehlyun" repeatable="true" repeatNote="20hr" cooldownHours="20" possibleQb="4" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="125.0" recLevel="125.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>AugGemFlag</Flag>
         <Flag>AugmentationBlankGemAcquired</Flag>
         <Flag>AugmentationProvingGroundAccess</Flag>
