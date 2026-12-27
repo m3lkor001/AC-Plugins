@@ -871,11 +871,11 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="-96.67109,-101.68447" el="7" in="v1" t="639339372828174575" />
+    <start k="spell" n="Portal Recall" e="-98.75,7.85833" el="35076" in="-" t="639339468040017590" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="43.5069,-85.38918" in="-" t="639339158104361140" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="-96.67109,-101.68447" el="7" in="v1" t="639339372828174586" />
+    <start k="gem" n="Portal Recall Gem" e="-98.75,7.85833" el="35076" in="-" t="639339468040018204" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
     <start k="cmd" n="/ls" e="43.50723,-85.38941" t="639339138600770297" />
   </char>
