@@ -16,7 +16,7 @@
 
 ## Conditions and actions MelkTank adds
 
-- Conditions: *Expression*, *Chat capture* (a regex with named groups that become variables), *Someone's nearby*, *Bluetooth device connected*, *Phone trigger 1-4* (set from the phone app or any HTTP call to the phone service), *Vendor visit finished*, *Time left on spell*, *Burden %*, *Seconds in state (persistent)*, and more: see the list.
+- Conditions: *Expression*, *Chat capture* (a regex with named groups that become variables), *Someone's nearby*, *Bluetooth device connected*, *Phone trigger 1-5* (set from the phone app or any HTTP call to the phone service), *Vendor visit finished*, *Time left on spell*, *Burden %*, *Seconds in state (persistent)*, and more: see the list.
 - Actions: *Alert on phone*, *Hunt an area*, *Patrol a dungeon*, *Vendor at NPC*, *Load route* (by name, so editing the route changes the meta), *Create view* / *Destroy view* (a window of buttons from XML), *Get / Set MT option*.
 
 ## What's different from the old retail setup
