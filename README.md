@@ -25,6 +25,8 @@ What it can't install for you, it tells you about and opens the download page:
 Afterwards the launcher's **Setup checklist** (it opens by itself while anything is missing, and from Settings) shows
 what's ticked and has a button for whatever isn't. Updates come through Settings > Updates.
 
+**Documentation** (settings, `/mt` commands, meta conditions, actions and expressions, the ACGodot plugin API, how to report a problem, the changelog) is in [`Docs/`](Docs/README.md).
+
 The rest of this page is for installing things one at a time by hand.
 
 ## Plugins

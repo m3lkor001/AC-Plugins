@@ -15,6 +15,9 @@
 /source/*
 !/source/*.zip
 !/Updated Settings Files/
+!/Docs/
+/Docs/*
+!/Docs/*.md
 !/Install/
 /Install/*
 !/Install/Install-MelkTank.bat
