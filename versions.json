@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "38fcfb16242bfda8",
-   "label": "ACGodot b1031",
+   "stamp": "73b0972de50dd19c",
+   "label": "ACGodot b1035",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "ae6df0cb2413",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "055a32582182",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "35ab0d7923fa",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "61b6dce25269",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "f4c4331aae78",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "f539a5106ac4",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "80416ce84a5d",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "ce992eeaa8ee",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "52e0416a17ad",
+    "data/ilt_levels.json": "a7576a9d24b6",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -45,7 +45,7 @@
     "fonts/.gdignore": "adc83b19e793",
     "fonts/NotoSans-Regular.ttf": "debc503ee0f2",
     "fonts/OFL.txt": "af866b5e7451",
-    "plugins/lib/ACGodot.DecalShim.dll": "7a2cc3fc27b5",
+    "plugins/lib/ACGodot.DecalShim.dll": "7ba79e08e9be",
     "plugins/plugins.json": "ea83b9bc2ec0",
     "project.godot": "43cc93b7ea4d",
     "scenes/Main.tscn": "f2133865b8be",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "1989c615a556be2b",
-   "label": "ACGodot b1031",
+   "stamp": "8de638e8ccfdde8a",
+   "label": "ACGodot b1035",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "ae6df0cb2413",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "055a32582182",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "35ab0d7923fa",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "61b6dce25269",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "f4c4331aae78",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "f539a5106ac4",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "80416ce84a5d",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "ce992eeaa8ee",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "52e0416a17ad",
+    "data/ilt_levels.json": "a7576a9d24b6",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -133,14 +133,14 @@
     "fonts/NotoSans-Regular.ttf": "debc503ee0f2",
     "fonts/OFL.txt": "af866b5e7451",
     "plugins/.gdignore": "adc83b19e793",
-    "plugins/MelksQB/MelksQB.dll": "87e3cbeeb2e2",
+    "plugins/MelksQB/MelksQB.dll": "4f88f16bcbb3",
     "plugins/MelksQB/QuestDatabase.xml": "59dc5d211682",
     "plugins/MelksQB/Travel/ace_portals.xml": "ffda5dbb746e",
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "74f0fc90f3d5",
-    "plugins/lib/ACGodot.DecalShim.dll": "7a2cc3fc27b5",
+    "plugins/MelksTank/MelksTank.dll": "5ef6f87efb65",
+    "plugins/lib/ACGodot.DecalShim.dll": "7ba79e08e9be",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
     "scenes/Main.tscn": "f2133865b8be",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "45b3632b433f",
+    "src/BuildInfo.cs": "c1b87cff35e5",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -245,7 +245,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "a7fc32438e43",
+    "src/Main.cs": "1734b583ce82",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "012240a07108",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -264,7 +264,7 @@
     "src/Net/AcCrypto.cs": "192a5ce81740",
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
     "src/Net/DwAugs.cs": "bd5f16fe0eed",
-    "src/Net/NetGame.cs": "0b493dface51",
+    "src/Net/NetGame.cs": "79e82f21c9a5",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "3f2ba038a117",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -345,7 +345,7 @@
     "src/UI/CharSelect.cs.uid": "fb498a9e5133",
     "src/UI/CharacterSelect.cs": "1a1ca21cf0b9",
     "src/UI/CharacterSelect.cs.uid": "eda783e44479",
-    "src/UI/ChatColors.cs": "f2a796739c98",
+    "src/UI/ChatColors.cs": "cffc36504834",
     "src/UI/ChatColors.cs.uid": "4d71b9fd3870",
     "src/UI/ChatWindow.cs": "2230376d5d41",
     "src/UI/ChatWindow.cs.uid": "46df24037749",
@@ -873,10 +873,10 @@
   "melksqb-acgodot": {
    "path": "MelksQB-ACGodot.zip",
    "top": "MelksQB",
-   "stamp": "20bb70636b6d0d5d",
-   "label": "MelksQB b84",
+   "stamp": "48469b75b035d7ff",
+   "label": "MelksQB b85",
    "files": {
-    "MelksQB.dll": "87e3cbeeb2e2",
+    "MelksQB.dll": "4f88f16bcbb3",
     "QuestDatabase.xml": "59dc5d211682",
     "README.md": "8984f8b594f1",
     "Travel/ace_portals.xml": "ffda5dbb746e",
@@ -888,11 +888,11 @@
   "melksqb-retail": {
    "path": "MelksQB-Retail.zip",
    "top": "MelksQB",
-   "stamp": "dd5d4e6c2e6c0ac5",
-   "label": "MelksQB b84",
+   "stamp": "801a3d30a5365ef2",
+   "label": "MelksQB b85",
    "files": {
     "MelksQuestTracker.dll": "da9c77802c3f",
-    "MelksQuestTrackerCore.dll": "f5e4f72097bd",
+    "MelksQuestTrackerCore.dll": "056ee56fb0dd",
     "QuestDatabase.xml": "59dc5d211682",
     "README.md": "c669bebae7b0",
     "Travel/ace_portals.xml": "ffda5dbb746e",
@@ -904,21 +904,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "e343831d091506c5",
-   "label": "MelkTank b1144",
+   "stamp": "5c295cfddda25d51",
+   "label": "MelkTank b1147",
    "files": {
-    "MelksTank.dll": "74f0fc90f3d5",
+    "MelksTank.dll": "5ef6f87efb65",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "005844cb02ff9652",
-   "label": "MelkTank b1144",
+   "stamp": "3203617d3849b633",
+   "label": "MelkTank b1147",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "73100928fcca",
+    "MelkTankCore.dll": "c4100c6fa5c8",
     "README.md": "802e794c3db5"
    }
   },
@@ -1885,21 +1885,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "961a79ec7843"
+   "sha": "e1236796d5a3"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "073259040778"
+   "sha": "ea411294b2fd"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "02672ecc68df"
+   "sha": "569278f772cf"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1920,14 +1920,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "11fb2e1b52eb"
+   "sha": "3e271b54f74e"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "423ffc9ad70a"
+   "sha": "b1c2496307ff"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2482,9 +2482,9 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 1031,
-    "MelkTank": 1144,
-    "MelksQB": 84,
+    "ACGodot": 1034,
+    "MelkTank": 1147,
+    "MelksQB": 85,
     "Remote": "2.39"
    },
    "title": "Patrol levels follow the kill task in progress, a Combat box for patrols, travel no longer loops at a portal it can't use, a live view of the PC on the phone",
@@ -2577,7 +2577,8 @@
     "The Requires section also lists the second skill a magic item asks for to be activated (Missile Defense and the like), coloured by your current level.",
     "Spell Options: a 'Self buffs: the highest level you know if its chance is over 40%' option. Buffs cast on yourself use the highest known level above 40% chance instead of the chance set for everything else (heals, combat, buffs on others and items keep it). With it on, the school list adds a 'self buffs:' line where the level differs.",
     "Items - Organize: 'Stop organizing for [30] seconds when I move something' - a checkbox and a seconds box. After you move something in your packs or split a stack by hand, the organizer and the auto-stacker leave the packs alone for that long (it was a fixed 3 minutes).",
-    "DreamWeave > Tinkering tab (after Threads), from the wiki's Custom Crafting pages: pick what you want done (armor with or without ratings, weapon/caster/shield mods, Prismatic Drift Stone, Life Rending, jewelry aspects, Brewer's Cauldron, Serpentine, requirement fixes, Weaver's Loom, Hammers and the Salvage Roller) and get a recommended path; each step says whether you carry the Hammer/bag/gem and, if not, where to get it. Also: salvage table with what you carry, Hammer bags-per-skill with your own skills, the Marketplace stations with NPCs and costs, auras, aspects and commands, and buttons for the wiki pages and the Salvage Simulator."
+    "DreamWeave > Tinkering tab (after Threads), from the wiki's Custom Crafting pages: pick what you want done (armor with or without ratings, weapon/caster/shield mods, Prismatic Drift Stone, Life Rending, jewelry aspects, Brewer's Cauldron, Serpentine, requirement fixes, Weaver's Loom, Hammers and the Salvage Roller) and get a recommended path; each step says whether you carry the Hammer/bag/gem and, if not, where to get it. Also: salvage table with what you carry, Hammer bags-per-skill with your own skills, the Marketplace stations with NPCs and costs, auras, aspects and commands, and buttons for the wiki pages and the Salvage Simulator.",
+    "MelkTank: a weapon on the weapon list that isn't in your inventory is now said once in chat ('another weapon is used instead') instead of being skipped quietly."
    ],
    "fixed": [
     "The mule spinning on the spot - after it lines up a shot, and for 3 s after every summon or portal: a turn the server mentioned was carried on with nobody to stop it. A mule's (and any pet's) heading is now only the server's, and for anyone else a turn ends as soon as the server's heading stops changing (or after 3 s).",
@@ -2704,7 +2705,10 @@
     "Vendor and vault wares: each ID request and the server's answer is now written to the client log ([id] lines), to find why a vault item sometimes gets no ID.",
     "Armor numbers only turn green when the item's magic can work: not while you're short of its Arcane Lore or activation skill.",
     "Spell Options: the Item row now goes by Impenetrability and the Life row by Armor Self (they were showing the mastery spells, which are Creature spells).",
-    "Mana siphon destroyed a ring just taken off (it held 1,481 mana, no rule wanted it). It now only drains items the looter picked up for that purpose - never anything else in your packs, and never gear that was worn."
+    "Mana siphon destroyed a ring just taken off (it held 1,481 mana, no rule wanted it). It now only drains items the looter picked up for that purpose - never anything else in your packs, and never gear that was worn.",
+    "Taking off a weapon, ammo or other worn thing into a full pack made it vanish from view until the next login (ACE takes it off first, finds no room, and puts it back in the main pack without telling the client). Now a pack with room is found first (main, then side packs), and with none the thing stays on and says 'Your packs are full'; plugin moves of worn gear (off hand, ammo swaps) go the same way. If the server refuses anyway, the item is shown in the main pack, where the server keeps it. Reported by Vain on Infinite Leaftide.",
+    "DreamWeave pets: your summoned pet's and the mule's hit lines (\"Melkoras's Mule hits X for 81 damage!\", no [Pet] in front) are now pet damage - coloured by the Pet damage chat colour (they were coloured as your own melee), caught by the 'Pet status and damage' chat filter, and counted for the pet-hit timer, pet-only kills and pet summoning's 'pet is fighting'.",
+    "Commas in pet damage (Pets > Settings) now also apply to DreamWeave's pet and mule hit lines, which have no [Pet] in front."
    ]
   }
  ]

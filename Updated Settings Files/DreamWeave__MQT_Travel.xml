@@ -471,8 +471,6 @@
   <portal n="Thread Exit" a="10.69368,-100.56971" al="397" e="-96.66876,-101.67592" el="7" c="018D010E" in="v1" t="639339986822667555" />
   <portal n="Thread Exit" a="-44.70208,-83.13742" t="639340036122642061" />
   <portal n="Thread Exit" a="-45.41901,-83.23348" e="-96.66678,-101.70116" el="7" in="v1" t="639340050643811011" />
-  <portal n="Portal to Town Network" a="93.41458,-100.96086" al="501" c="01F50226" t="639340192879992168" />
-  <portal n="Abandoned Mine" a="93.425,-100.92247" al="501" c="01F50226" t="639340192888769601" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639339328953147016" />
