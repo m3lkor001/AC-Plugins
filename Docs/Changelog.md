@@ -3,7 +3,7 @@
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
 ## 2026-12-22 - Patrol levels follow the kill task in progress, a Combat box for patrols, travel no longer loops at a portal it can't use, a live view of the PC on the phone
-*Builds: ACGodot 1044, MelkTank 1155, MelksQB 85, Remote 2.39*
+*Builds: ACGodot 1045, MelkTank 1155, MelksQB 85, Remote 2.39*
 
 **Added**
 - Routes, when stuck: if what the route is set to do (keep trying, combat on, back up) leaves it stuck at the same point again, it tries other ways in turn - round what's in the way, a jump, a step to each side - then waits a minute and starts over. 'Start the route over' and 'Skip that point' work as before.

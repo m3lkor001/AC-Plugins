@@ -1927,7 +1927,7 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "626665018b69"
+   "sha": "4a4436c41614"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2482,7 +2482,7 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 1044,
+    "ACGodot": 1045,
     "MelkTank": 1155,
     "MelksQB": 85,
     "Remote": "2.39"
