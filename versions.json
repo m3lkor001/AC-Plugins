@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "73b0972de50dd19c",
-   "label": "ACGodot b1035",
+   "stamp": "1c6ba1386c43e66d",
+   "label": "ACGodot b1038",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "055a32582182",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "4c002a77ca0c",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "61b6dce25269",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "b85443f32e7e",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "80416ce84a5d",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "ce992eeaa8ee",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "51ff76a01523",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "fdb43dbe4f6f",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "a7576a9d24b6",
+    "data/ilt_levels.json": "db427c9a3610",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "8de638e8ccfdde8a",
-   "label": "ACGodot b1035",
+   "stamp": "60c512275733ad7b",
+   "label": "ACGodot b1038",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "055a32582182",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "4c002a77ca0c",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "61b6dce25269",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "b85443f32e7e",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "80416ce84a5d",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "ce992eeaa8ee",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "51ff76a01523",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "fdb43dbe4f6f",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "a7576a9d24b6",
+    "data/ilt_levels.json": "db427c9a3610",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -139,7 +139,7 @@
     "plugins/MelksQB/Travel/locations.xml": "1220cbf562b1",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "5ef6f87efb65",
+    "plugins/MelksTank/MelksTank.dll": "3580998c3239",
     "plugins/lib/ACGodot.DecalShim.dll": "7ba79e08e9be",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "c1b87cff35e5",
+    "src/BuildInfo.cs": "122df6dffa6e",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -377,16 +377,16 @@
     "src/UI/Modern/ModernHud.BuiltIns.cs.uid": "d10451f18a5b",
     "src/UI/Modern/ModernHud.CharInfo.cs": "c48d5a7f2541",
     "src/UI/Modern/ModernHud.CharInfo.cs.uid": "7d162169f476",
-    "src/UI/Modern/ModernHud.Drawers.cs": "963360cac8c1",
+    "src/UI/Modern/ModernHud.Drawers.cs": "4ae2ba808ac9",
     "src/UI/Modern/ModernHud.Drawers.cs.uid": "12375b7a850e",
     "src/UI/Modern/ModernHud.OrbChain.cs": "826b530aea43",
-    "src/UI/Modern/ModernHud.Pages.cs": "656aa0940eba",
+    "src/UI/Modern/ModernHud.Pages.cs": "366c73615036",
     "src/UI/Modern/ModernHud.Pages.cs.uid": "1fe002b8a687",
     "src/UI/Modern/ModernHud.Tools.cs": "e57a221dfc9a",
     "src/UI/Modern/ModernHud.Tools.cs.uid": "aeb5efec4392",
     "src/UI/Modern/ModernHud.Views.cs": "26bc7354c4b7",
     "src/UI/Modern/ModernHud.Views.cs.uid": "3dd85be74a40",
-    "src/UI/Modern/ModernHud.cs": "492b5b2bc291",
+    "src/UI/Modern/ModernHud.cs": "cc7982c3d82d",
     "src/UI/Modern/ModernHud.cs.uid": "eef528ea0af2",
     "src/UI/Modern/ModernSkin.cs": "197800f72786",
     "src/UI/Modern/ModernSkin.cs.uid": "f60d4da1a166",
@@ -904,21 +904,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "5c295cfddda25d51",
-   "label": "MelkTank b1147",
+   "stamp": "ee8cd95847423bd3",
+   "label": "MelkTank b1151",
    "files": {
-    "MelksTank.dll": "5ef6f87efb65",
+    "MelksTank.dll": "3580998c3239",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "3203617d3849b633",
-   "label": "MelkTank b1147",
+   "stamp": "d7edf2c6feca10c0",
+   "label": "MelkTank b1151",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "c4100c6fa5c8",
+    "MelkTankCore.dll": "11eb88d18060",
     "README.md": "802e794c3db5"
    }
   },
@@ -1885,21 +1885,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "e1236796d5a3"
+   "sha": "43725e78ab8c"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "ea411294b2fd"
+   "sha": "a25bf1938c65"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "569278f772cf"
+   "sha": "f319d60cbb0c"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1920,14 +1920,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "3e271b54f74e"
+   "sha": "a8f6092f9c57"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "b1c2496307ff"
+   "sha": "8e1936f03919"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2482,8 +2482,8 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 1034,
-    "MelkTank": 1147,
+    "ACGodot": 1037,
+    "MelkTank": 1151,
     "MelksQB": 85,
     "Remote": "2.39"
    },
@@ -2578,7 +2578,13 @@
     "Spell Options: a 'Self buffs: the highest level you know if its chance is over 40%' option. Buffs cast on yourself use the highest known level above 40% chance instead of the chance set for everything else (heals, combat, buffs on others and items keep it). With it on, the school list adds a 'self buffs:' line where the level differs.",
     "Items - Organize: 'Stop organizing for [30] seconds when I move something' - a checkbox and a seconds box. After you move something in your packs or split a stack by hand, the organizer and the auto-stacker leave the packs alone for that long (it was a fixed 3 minutes).",
     "DreamWeave > Tinkering tab (after Threads), from the wiki's Custom Crafting pages: pick what you want done (armor with or without ratings, weapon/caster/shield mods, Prismatic Drift Stone, Life Rending, jewelry aspects, Brewer's Cauldron, Serpentine, requirement fixes, Weaver's Loom, Hammers and the Salvage Roller) and get a recommended path; each step says whether you carry the Hammer/bag/gem and, if not, where to get it. Also: salvage table with what you carry, Hammer bags-per-skill with your own skills, the Marketplace stations with NPCs and costs, auras, aspects and commands, and buttons for the wiki pages and the Salvage Simulator.",
-    "MelkTank: a weapon on the weapon list that isn't in your inventory is now said once in chat ('another weapon is used instead') instead of being skipped quietly."
+    "MelkTank: a weapon on the weapon list that isn't in your inventory is now said once in chat ('another weapon is used instead') instead of being skipped quietly.",
+    "Looting: 'Loot spell scrolls I don't know' has an 'Only one of each' box (on): a scroll of a spell you don't know is left when you already carry a scroll of it, or picked one up in the last two minutes - no stack of duplicates.",
+    "Settings > Healing: 'Top off health / stamina / mana to [slider] %' - keeps a vital up between its 'below' line and the top-off line. A dropdown under each picks how: Drain (default - a Drain Health / Stamina / Mana Other at the monster in front of you, whatever its DH / DS / DM box says; not one under 25% health, past 9.5 m or that resisted a drain), a spell, or a kit / potion. All off by default, so nothing changes for anyone who doesn't tick them.",
+    "Spell Options: 'Level 1 drain' beside the other level 1 boxes - Drain Health / Stamina / Mana Other at level 1 (the fast cast) instead of 8, for the Monsters tab's drains and for top-off by drain.",
+    "DreamWeave monster database: the server admin's VTank pack merged in - the real damage-type order for 359 DreamWeave monsters (75 existing entries updated, 284 added with their species and health). Only this server's file; what you learned from real appraisals (species, health) is kept.",
+    "Modern HUD: the Info button (off the item bar's bottom left) is a plain backpack outline, and its whole box goes yellow, then red (from twice your limit), as your burden goes over 100% of what you can carry. Under 100% it looks as before.",
+    "Modern HUD: the 'ON YOU' chips and Spells > Active show Vitae with what it costs you - 'Vitae 3%'."
    ],
    "fixed": [
     "The mule spinning on the spot - after it lines up a shot, and for 3 s after every summon or portal: a turn the server mentioned was carried on with nobody to stop it. A mule's (and any pet's) heading is now only the server's, and for anyone else a turn ends as soon as the server's heading stops changing (or after 3 s).",
@@ -2708,7 +2714,9 @@
     "Mana siphon destroyed a ring just taken off (it held 1,481 mana, no rule wanted it). It now only drains items the looter picked up for that purpose - never anything else in your packs, and never gear that was worn.",
     "Taking off a weapon, ammo or other worn thing into a full pack made it vanish from view until the next login (ACE takes it off first, finds no room, and puts it back in the main pack without telling the client). Now a pack with room is found first (main, then side packs), and with none the thing stays on and says 'Your packs are full'; plugin moves of worn gear (off hand, ammo swaps) go the same way. If the server refuses anyway, the item is shown in the main pack, where the server keeps it. Reported by Vain on Infinite Leaftide.",
     "DreamWeave pets: your summoned pet's and the mule's hit lines (\"Melkoras's Mule hits X for 81 damage!\", no [Pet] in front) are now pet damage - coloured by the Pet damage chat colour (they were coloured as your own melee), caught by the 'Pet status and damage' chat filter, and counted for the pet-hit timer, pet-only kills and pet summoning's 'pet is fighting'.",
-    "Commas in pet damage (Pets > Settings) now also apply to DreamWeave's pet and mule hit lines, which have no [Pet] in front."
+    "Commas in pet damage (Pets > Settings) now also apply to DreamWeave's pet and mule hit lines, which have no [Pet] in front.",
+    "Session stats: your pets' hits (ILT's [Pet] lines and DreamWeave's own pet/mule lines) were counted in the 'DoTs (estimated)' share, because that is the monster health taken minus the hits it recognised. Pet damage is now its own source and taken out of the DoT estimate.",
+    "Top off by drain: the drain was only considered once a monster's debuffs were all up, so with debuffs being recast it never fired. It now goes ahead of the debuffs whenever health is between the two lines and a monster is in reach."
    ]
   }
  ]

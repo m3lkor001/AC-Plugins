@@ -194,6 +194,7 @@
   <L lb="5770" default="Frozen Refuge" seen="639315639554994214" updated="639315639554994217" />
   <L lb="5772" default="Unknown" seen="639327150640015418" updated="639327150640015419" />
   <L lb="5943" default="Unknown" seen="639315604665213827" updated="639315604665213829" />
+  <L lb="5949" default="Unknown" seen="639340461829011938" updated="639340461829013067" />
   <L lb="596A" default="Fowl Basement" name="Vaulted Dungeons Hub" seen="639301726132794917" updated="639301726132794917" />
   <L lb="5A48" default="Unknown" seen="639333634220430795" updated="639333634220433403" />
   <L lb="5A4A" default="Tusker Pits" seen="639333854546409087" updated="639333854546411861" />
@@ -226,7 +227,7 @@
   <L lb="7F03" default="Unknown" seen="639334298984282088" updated="639334298984282132" />
   <L lb="8602" default="Unknown" name="Tutorial Dungeon" seen="639304183279426063" updated="639304183279428101" />
   <L lb="8904" default="Empyrean Facility Upper Level" seen="639339180174753839" updated="639339180174753842" />
-  <L lb="8A02" default="Facility Hub" seen="639339040772537616" updated="639339040772537617" />
+  <L lb="8A02" default="Facility Hub" seen="639340321742857627" updated="639340321742857662" />
   <L lb="8A04" default="Disco Inferno" seen="639301952790523466" updated="639301952790523466" />
   <L lb="8C04" default="Outer Courtyard" seen="639333043709107437" updated="639333043709111261" />
   <L lb="8E4F" default="Unknown" seen="639321563410895077" updated="639321563410895079" />
