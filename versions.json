@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "e68dbbdda59e7296",
-   "label": "ACGodot b1045",
+   "stamp": "2cf1925a159768ef",
+   "label": "ACGodot b1047",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "2652611a888f",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "74a5d3e7b36f",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "c19966b3be2b",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "36a870e975ff",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "1c2f0f640aee",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "9a9aa57b52c1",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "b72efd6e7b51",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "c0a187b88a01",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "18c2e1edb35d1db4",
-   "label": "ACGodot b1045",
+   "stamp": "76285af22b1492d2",
+   "label": "ACGodot b1047",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "2652611a888f",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "74a5d3e7b36f",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "c19966b3be2b",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "36a870e975ff",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "1c2f0f640aee",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "9a9aa57b52c1",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "b72efd6e7b51",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "c0a187b88a01",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "83375b835d53",
+    "src/BuildInfo.cs": "b5dd4efc71d9",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -208,7 +208,7 @@
     "src/Combat/CombatHud.cs.uid": "d51d63ac059c",
     "src/Combat/CombatSystem.cs": "ad6afc05b242",
     "src/Combat/CombatSystem.cs.uid": "581d889c6ef8",
-    "src/Combat/Items.cs": "45b5272f79f0",
+    "src/Combat/Items.cs": "4525afc9e602",
     "src/Combat/Items.cs.uid": "be688a9cdeb1",
     "src/Combat/LevelTable.cs": "8e65b7c16e2e",
     "src/Combat/LevelTable.cs.uid": "b44c7fcae02e",
@@ -1927,7 +1927,7 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "4a4436c41614"
+   "sha": "64462364ff03"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2482,7 +2482,7 @@
   {
    "date": "2026-12-22",
    "builds": {
-    "ACGodot": 1045,
+    "ACGodot": 1047,
     "MelkTank": 1155,
     "MelksQB": 85,
     "Remote": "2.39"
@@ -2741,7 +2741,8 @@
     "MelkTank metas: 'Get MT option' gives the option's real value (attackdistance and the like came out as 0), and 'Set MT option' takes a number or any expression, not just a $variable read as on / off.",
     "MelkTank routes: a VTank .nav with an old-style portal waypoint no longer has every step after it read wrong. The waypoint is kept as a point.",
     "MelkTank routes: a .nav written from a route says whether a step uses a portal, an NPC or a container (every one was written as a portal).",
-    "ACGodot: a monster that had died without the server's word of it reaching us turned into a yellow NPC and stood there for good. It's now asked about twice and taken off the screen."
+    "ACGodot: a monster that had died without the server's word of it reaching us turned into a yellow NPC and stood there for good. It's now asked about twice and taken off the screen.",
+    "ACGodot: weapons with a rend, Critical Strike or Crippling Blow, and rares, no longer get the blue magic outline on their icons - it covered the coloured background that says which one it is."
    ]
   }
  ]

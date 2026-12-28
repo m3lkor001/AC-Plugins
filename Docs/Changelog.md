@@ -3,7 +3,7 @@
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
 ## 2026-12-22 - Patrol levels follow the kill task in progress, a Combat box for patrols, travel no longer loops at a portal it can't use, a live view of the PC on the phone
-*Builds: ACGodot 1045, MelkTank 1155, MelksQB 85, Remote 2.39*
+*Builds: ACGodot 1047, MelkTank 1155, MelksQB 85, Remote 2.39*
 
 **Added**
 - Routes, when stuck: if what the route is set to do (keep trying, combat on, back up) leaves it stuck at the same point again, it tries other ways in turn - round what's in the way, a jump, a step to each side - then waits a minute and starts over. 'Start the route over' and 'Skip that point' work as before.
@@ -259,6 +259,7 @@ Newest first. Generated from the changelog the in-game 'what's new' list uses.
 - MelkTank routes: a VTank .nav with an old-style portal waypoint no longer has every step after it read wrong. The waypoint is kept as a point.
 - MelkTank routes: a .nav written from a route says whether a step uses a portal, an NPC or a container (every one was written as a portal).
 - ACGodot: a monster that had died without the server's word of it reaching us turned into a yellow NPC and stood there for good. It's now asked about twice and taken off the screen.
+- ACGodot: weapons with a rend, Critical Strike or Crippling Blow, and rares, no longer get the blue magic outline on their icons - it covered the coloured background that says which one it is.
 
 ## 2026-12-21 - Every server its own data, the Drift Network map, the stock world's portals
 *Builds: ACGodot 859, MelkTank 1004, MelksQB 77*
