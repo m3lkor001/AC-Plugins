@@ -3,9 +3,16 @@
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
 ## 2026-12-22 - Patrol levels follow the kill task in progress, a Combat box for patrols, travel no longer loops at a portal it can't use, a live view of the PC on the phone
-*Builds: ACGodot 1037, MelkTank 1151, MelksQB 85, Remote 2.39*
+*Builds: ACGodot 1044, MelkTank 1155, MelksQB 85, Remote 2.39*
 
 **Added**
+- Routes, when stuck: if what the route is set to do (keep trying, combat on, back up) leaves it stuck at the same point again, it tries other ways in turn - round what's in the way, a jump, a step to each side - then waits a minute and starts over. 'Start the route over' and 'Skip that point' work as before.
+- Patrol a dungeon: portals are walked round. Where there's no room to pass one, that doorway is left out until the next lap; monsters standing at a portal are left for 2 minutes.
+- DreamWeave: Patrol a dungeon is off in Threads. Started in one, it says so and turns Nav off.
+- Salvage tab: the chance of every tinker before you start. Each item in the list shows the chance of everything going on and its worst step; point at it for each step with the bag it would use. Worked out by the game's own sum from your skill, the item's and the bag's workmanship and the tinkers so far; the few salvages of a server's own say 'not known'. The game's question still has the last word, and the log says so when the two differ.
+- Salvage tab: 'Save the good bags' - uses the lowest-workmanship bag that still has the chance you set (99% to start with) instead of always the best one. Off to start with.
+- Options > Video: 'Light as the game's' (on). Rooms no longer take sunlight through the rock, nights and dusk are as dark as the game's, midday isn't washed out, and lamps are stronger pools with an edge. 'Dungeon light' sets how light a dungeon is away from its lamps (45%; the game's own is 20%). Untick it for how it was before.
+- Loot rules: VTank's buffed damage rules (median, missile, tinkered, tinkered target melee) and, in ACGodot, its armor colour rules now work - they never matched before. The buffed number and decimal rules count the item's own cantrips, as VTank does.
 - Patrol a dungeon: block passages by hand. With 'Show route' on (or the patrol running), right-click a purple line on the map's dungeon view > 'Patrol: block this passage'. The patrol never goes down it, and rooms only reachable past it are left out. Blocked passages are red; right-click one > 'Patrol: use this passage again'. Kept per character (/mtank patrol blocks, /mtank patrol unblock all).
 - Patrol a dungeon: a 'Show route' button (beside 'Show the patrol path on the map') - draws the rooms the patrol would walk from where you stand on the map's dungeon view, with the patrol off. Purple: it will walk it; grey: left out (short dead ends, other levels). Click again to hide.
 - Hunting an area, Alert monsters: 'Go outside the area for an alert' - an alert outside the hunt area (and past its landblock) is gone after too, up to 300 m away and out of the avoid zones, fought on the way as the Alert option says (straight there, or fighting on the way). Afterwards the hunt walks back into the area as it usually does (with 'Combat off while roaming' as set), and the trip to the area isn't started for a short way out.
@@ -102,8 +109,20 @@ Newest first. Generated from the changelog the in-game 'what's new' list uses.
 - DreamWeave monster database: the server admin's VTank pack merged in - the real damage-type order for 359 DreamWeave monsters (75 existing entries updated, 284 added with their species and health). Only this server's file; what you learned from real appraisals (species, health) is kept.
 - Modern HUD: the Info button (off the item bar's bottom left) is a plain backpack outline, and its whole box goes yellow, then red (from twice your limit), as your burden goes over 100% of what you can carry. Under 100% it looks as before.
 - Modern HUD: the 'ON YOU' chips and Spells > Active show Vitae with what it costs you - 'Vitae 3%'.
+- MelkTank vendoring: 'Never sell rare, attuned, retained, tinkered or imbued items' (Items > Vendor, on by default). They stay in your packs even when a Sell rule matches, and chat says what was kept back. What's about to be sold is identified first; anything that can't be is kept back too.
 
 **Fixed**
+- Monster weaknesses: the built-in table had Slash, Pierce and Bludgeon mixed up (skeletons were down as weakest to Pierce; it's Bludgeon). Your vtank_gameinfo.txt is put right by itself; lines you changed are kept. Your own Monster DB entries were never affected.
+- Routes: backing up and coming again counted as stuck after 5 seconds however well it was going.
+- Logging in: the request is sent again until the server answers. One lost packet left the client on 'Connecting' for good.
+- Casting: only a cast's own 'done' frees the next cast. A healing kit or anything else used while casting let the next one go too soon ('You're too busy!').
+- The client waits 60 seconds of silence before giving a connection up, as long as the server does (it was 30).
+- At login the server is told you've arrived once the world round you is built, as after a portal.
+- Loot All: a thing the server was too busy to give is asked for again instead of being left behind.
+- Some trees, rocks and bushes leaned the wrong way.
+- Going through a portal: the server is told you've arrived once the place is built on your side (8 seconds at most), not the moment you're put there - so monsters aren't at you while the screen is still the tunnel. Nothing about your movement is sent until then.
+- Other players: one first seen coming out of a portal disappeared the next time they changed what they wore. Messages about how a player used to be (from before they logged in again, or an older place) are let go by, and someone teleported is put there instead of sliding across.
+- Salvage: a bag's workmanship was read as the total of everything in it, not the average - so the 'best' bag wasn't always picked.
 - The mule spinning on the spot - after it lines up a shot, and for 3 s after every summon or portal: a turn the server mentioned was carried on with nobody to stop it. A mule's (and any pet's) heading is now only the server's, and for anyone else a turn ends as soon as the server's heading stops changing (or after 3 s).
 - Gear mana top-up: a second mana stone went on right after the first when one item still read short (Doublet at 80%) - the stone had already said 'Your items are fully charged'. The items the stone names (all of them once it says fully charged) are now taken as full till their mana reading changes.
 - Buffing the mule was much slower than buffing yourself: it waited a full second after each spell landed, and 1.5 s before asking again. It now goes the moment a spell lands and asks again every 0.3 s until the incantation is heard - the self buffs' timers (with 'Don't ask for a cast again while it's going' on, the Buff cast asked again after setting).
@@ -234,6 +253,12 @@ Newest first. Generated from the changelog the in-game 'what's new' list uses.
 - Commas in pet damage (Pets > Settings) now also apply to DreamWeave's pet and mule hit lines, which have no [Pet] in front.
 - Session stats: your pets' hits (ILT's [Pet] lines and DreamWeave's own pet/mule lines) were counted in the 'DoTs (estimated)' share, because that is the monster health taken minus the hits it recognised. Pet damage is now its own source and taken out of the DoT estimate.
 - Top off by drain: the drain was only considered once a monster's debuffs were all up, so with debuffs being recast it never fired. It now goes ahead of the debuffs whenever health is between the two lines and a monster is in reach.
+- ACGodot: when the last packet of a burst from the server was lost, it wasn't asked for until the server next sent something. The server's plain acknowledgements say how far it has got, so it's now asked for right away.
+- MelkTank metas: 'Distance to any route point' from a VTank meta was always true. It's read, and saved, the way VTank writes it.
+- MelkTank metas: 'Get MT option' gives the option's real value (attackdistance and the like came out as 0), and 'Set MT option' takes a number or any expression, not just a $variable read as on / off.
+- MelkTank routes: a VTank .nav with an old-style portal waypoint no longer has every step after it read wrong. The waypoint is kept as a point.
+- MelkTank routes: a .nav written from a route says whether a step uses a portal, an NPC or a container (every one was written as a portal).
+- ACGodot: a monster that had died without the server's word of it reaching us turned into a yellow NPC and stood there for good. It's now asked about twice and taken off the screen.
 
 ## 2026-12-21 - Every server its own data, the Drift Network map, the stock world's portals
 *Builds: ACGodot 859, MelkTank 1004, MelksQB 77*

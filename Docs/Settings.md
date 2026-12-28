@@ -1,6 +1,6 @@
 # MelkTank settings
 
-Generated from the source of MelkTank b1151. Every setting can be set in the window, or from the chat box with
+Generated from the source of MelkTank b1155. Every setting can be set in the window, or from the chat box with
 `/mt set <Name> <value>` (`on` / `off` for switches) and read back with `/mt get <part of the name>`.
 `/mt navset` is the same but is put back when Nav is switched off (for a meta's start state).
 
@@ -141,6 +141,7 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 | `VendorSayBuyList` | Say in chat what's put on the buy list | true |  |
 | `VendorSayBought` | Say in chat what was bought | true |  |
 | `VendorSellOverKeep` | Sell anything over the Keep-up-to count | - |  |
+| `VendorNeverSellSpecial` | Never sell rare, attuned, retained, tinkered or imbued items | true |  |
 | `VendorIltDeposit` | Deposit pyreals with /b d after a visit (Infinite Leaftide) | true |  |
 | `VendorBankPay` | Buy with the pyreals in the bank (DreamWeave) | true |  |
 | `VendorPayWithNotes` | Pay with trade notes when pyreals run short | true |  |

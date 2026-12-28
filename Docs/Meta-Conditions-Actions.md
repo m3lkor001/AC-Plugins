@@ -1,6 +1,6 @@
 # MelkTank metas: conditions and actions
 
-Generated from MelkTank b1151. A meta is a set of *states*; each state has *rules* (a condition and an action). Rules are checked top to bottom every tick, and the first whose condition is true runs its action.
+Generated from MelkTank b1155. A meta is a set of *states*; each state has *rules* (a condition and an action). Rules are checked top to bottom every tick, and the first whose condition is true runs its action.
 
 Types: `s` text, `i` whole number, `d` decimal, `hex` hex number, `ba` bytes (embedded data), `kids` = child conditions/actions listed under it. `kv` = it has named fields, listed below it. The numbers are the ids saved in `.met` files.
 
@@ -126,7 +126,9 @@ Your burden is at least this %.
 
 ### Distance to any route point >=  (id 25)
 
-You're at least this far from every point of the route.
+You're at least this far (metres) from every point of the route.
+
+Fields: `dist=distance (d)`
 
 ### Expression  (id 26)
 
