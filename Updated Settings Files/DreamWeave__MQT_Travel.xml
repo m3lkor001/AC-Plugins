@@ -66,7 +66,7 @@
   <portal n="Surface" a="80.92191,-100.85472" al="485" e="-27.8,71.5" c="01E50205" t="639330250448735731" />
   <portal n="Surface" a="80.99476,-100.77861" al="485" e="-27.8,71.5" c="01E50214" t="639332996349829436" />
   <portal n="Surface" a="80.92028,-100.78024" al="485" e="-27.8,71.5" c="01E50216" t="639330250462902797" />
-  <portal n="The Marketplace of Dereth" a="58.71584,-100.87083" al="457" c="01C9022D" t="639330264732247961" />
+  <portal n="The Marketplace of Dereth" a="58.71584,-100.87083" al="457" e="58.72417,-100.84625" el="457" c="01C9022D" in="-" t="639339865246206231" />
   <portal n="Portal to Town Network" a="58.73708,-100.87083" al="457" c="01C9022D" t="639330264739973677" />
   <portal n="The Colosseum" a="58.67334,-100.86771" al="457" c="01C9022E" t="639330264747515864" />
   <portal n="Drift Network" a="58.69458,-100.87083" al="457" c="01C9022E" t="639330264754259857" />
@@ -456,6 +456,23 @@
   <portal n="Thread Exit" a="87.89757,-49.57308" t="639339428083241022" />
   <portal n="Thread Exit" a="87.83727,-49.54161" e="-96.6778,-101.66329" el="7" in="v1" t="639339430761198130" />
   <portal n="Thread Exit" a="87.89486,-49.51069" t="639339428097581461" />
+  <portal n="Thread Exit" a="-11.21553,-101.825" al="114" c="007201FE" t="639339883088861351" />
+  <portal n="Thread Exit" a="50.63438,-100.98329" al="447" c="01BF01A2" t="639339869631898383" />
+  <portal n="Thread Exit" a="50.60286,-101.00752" al="447" e="-96.6771,-101.65582" el="7" c="01BF0101" in="v1" t="639339877901149867" />
+  <portal n="Thread Exit" a="-11.05717,-101.77582" al="114" c="0072014E" t="639339891114929258" />
+  <portal n="Thread Exit" a="-11.13379,-101.83884" al="114" e="93.56087,-100.93639" el="501" c="00720123" in="v1" t="639339895507094322" />
+  <portal n="Thread Exit" a="-94.1235,-101.75684" al="10" e="93.57725,-100.94326" el="501" c="000A0107" in="v1" t="639339933330647189" />
+  <portal n="Thread Exit" a="50.72606,-100.75448" al="447" e="93.54131,-100.94587" el="501" c="01BF0156" in="v1" t="639339910873833381" />
+  <portal n="Thread Exit" a="-94.40833,-101.90833" al="10" c="000A0155" t="639339917980980079" />
+  <portal n="Thread Exit" a="-93.95,-101.78333" al="10" c="000A0181" t="639339920939311036" />
+  <portal n="Thread Exit" a="81.55,-100.05833" al="742" c="02E602B0" t="639339946598652026" />
+  <portal n="Thread Exit" a="10.80833,-100.9" al="397" c="018D01C2" t="639339977628415364" />
+  <portal n="Thread Exit" a="10.80833,-100.56667" al="397" c="018D0109" t="639339983771189311" />
+  <portal n="Thread Exit" a="10.69368,-100.56971" al="397" e="-96.66876,-101.67592" el="7" c="018D010E" in="v1" t="639339986822667555" />
+  <portal n="Thread Exit" a="-44.70208,-83.13742" t="639340036122642061" />
+  <portal n="Thread Exit" a="-45.41901,-83.23348" e="-96.66678,-101.70116" el="7" in="v1" t="639340050643811011" />
+  <portal n="Portal to Town Network" a="93.41458,-100.96086" al="501" c="01F50226" t="639340192879992168" />
+  <portal n="Abandoned Mine" a="93.425,-100.92247" al="501" c="01F50226" t="639340192888769601" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639339328953147016" />
@@ -479,6 +496,13 @@
   <gone k="Surface@16.35604,-100.81689" t="639339119471436876" />
   <gone k="Surface@15.87515,-101.06682" t="639339124310935303" />
   <gone k="Surface@-33.23339,-34.31485" t="639339367873960741" />
+  <gone k="Surface@50.63438,-100.98329" t="639339869633799837" />
+  <gone k="Surface@-11.21553,-101.825" t="639339883090351944" />
+  <gone k="Surface@-11.05717,-101.77582" t="639339891116782239" />
+  <gone k="Surface@-94.40833,-101.90833" t="639339917982958801" />
+  <gone k="Fortified Vault Sewers@-93.95,-101.78333" t="639339920941065904" />
+  <gone k="Surface@10.80833,-100.9" t="639339977630179984" />
+  <gone k="Deeper Catacombs@10.80833,-100.56667" t="639339983773109876" />
   <point n="Emissary of Asheron" ty="NPC" c="69.58,17.56" auto="1" />
   <point n="Yi Yo-Jin" ty="NPC" c="69.53,17.61" auto="1" />
   <point n="Loom" ty="NPC" c="69.53,17.64" auto="1" />
@@ -856,6 +880,20 @@
   <point n="Dormant Craftwork Golem" ty="NPC" c="-16.17,-91.21" auto="1" />
   <point n="Skyward Trialmaster" ty="NPC" c="87.84,-48.78" auto="1" />
   <point n="Wandering Peddler" ty="Vendor" c="87.88,-49.57" auto="1" />
+  <point n="Drudge Balloon" ty="NPC" c="-21.64,-1.29" auto="1" />
+  <point n="Drumtaken Kirit Zefir" ty="NPC" c="44.2,-84.97" auto="1" />
+  <point n="Drumtaken Kirit Zefir" ty="NPC" c="44.5,-85.22" auto="1" />
+  <point n="Drumtaken Lesser Littoral Siraluun" ty="NPC" c="43.96,-84.89" auto="1" />
+  <point n="Olthoi Servant" ty="NPC" c="44.3,-85.64" auto="1" />
+  <point n="Drumtaken Carenzi Sentry" ty="NPC" c="44.25,-85.05" auto="1" />
+  <point n="Drumtaken Sable Gromnie" ty="NPC" c="43.92,-85.49" auto="1" />
+  <point n="Drumtaken Carenzi Sentry" ty="NPC" c="44.5,-85.71" auto="1" />
+  <point n="Drumtaken Lesser Sable Gromnie" ty="NPC" c="44.41,-85.01" auto="1" />
+  <point n="Lock" ty="NPC" c="79.1,-41.45" auto="1" />
+  <point n="Envoy Draithon" ty="NPC" c="68.75,-21.69" auto="1" />
+  <point n="Envoy Donovan" ty="NPC" c="68.65,-21.63" auto="1" />
+  <point n="Envoy Adarl" ty="NPC" c="68.65,-21.74" auto="1" />
+  <point n="Allegiance Avatar" ty="Vendor" c="68.75,-21.71" auto="1" />
   <random k="Plateau Hunters' Camp (Rec Lvl 275)@43.48542,-85.3" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
@@ -871,11 +909,11 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="-98.75,7.85833" el="35076" in="-" t="639339468040017590" />
+    <start k="spell" n="Portal Recall" e="68.65833,-21.825" in="-" t="639340185251988468" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="43.5069,-85.38918" in="-" t="639339158104361140" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="-98.75,7.85833" el="35076" in="-" t="639339468040018204" />
+    <start k="gem" n="Portal Recall Gem" e="-96.66876,-101.67592" el="7" in="v1" t="639339986822672548" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
     <start k="cmd" n="/ls" e="43.50723,-85.38941" t="639339138600770297" />
   </char>
