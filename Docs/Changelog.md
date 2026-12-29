@@ -3,7 +3,7 @@
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
 ## 2026-12-29 - Last corpse on the info panel, skills that stay maxed, DreamWeave command buttons, more phone keys
-*Builds: ACGodot 1064, MelkTank 1159, MelksQB 85, Remote 2.40*
+*Builds: ACGodot 1065, MelkTank 1159, MelksQB 85, Remote 2.40*
 
 **Added**
 - Character Information shows your last corpse, with a link to click: coordinates or the dungeon's name, an arrow or MelkTank's directions. On DreamWeave it is where the server put it; on the other servers, what MelkTank kept.
@@ -19,6 +19,7 @@ Newest first. Generated from the changelog the in-game 'what's new' list uses.
 - MelkTank: a hunt whose Getting there landblock isn't where it is hunted no longer sends you on a new trip every few seconds - after three tries it waits ten minutes.
 - MelkTank: after a death where nothing was lost, the empty corpse is no longer kept as one to go back for.
 - MelkTank on DreamWeave: the Fellowship panel's Landblock now and Leave buttons send the commands the server has (addlandblock, quit).
+- Your own melee swing is always seen: when the blow the server picks isn't one your character has in the stance taken from the weapon, the server's stance is used, or a blow of your own - and the mismatch is noted in the character's warnings log.
 
 ## 2026-12-28 - Floating damage numbers, volume sliders, the game's own cursor, and more of what the server directs shown as it says
 *Builds: ACGodot 1051, MelkTank 1155, MelksQB 85, Remote 2.39*
