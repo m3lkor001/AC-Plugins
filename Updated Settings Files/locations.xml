@@ -346,7 +346,7 @@ Restrictions: 60+</loc>
     <loc id="273" name="Reedshark Lair" type="Dungeon" NS="-12.3" EW="48.3" dungeonId="508">Quest(s): The Writings of Jhong Mi. This dungeon contains one of the Writings of Jhong Mi. It is also the only dungeon in game that contains a spawn of Spiny Armoredillos, they drop Small Armoredillo Hides which are used to make Armoredillo Hide Bracers - one of the house purchasing items. Thank you, GreenEyes.
 
 Restrictions: 4+</loc>
-    <loc id="274" name="Saadia`s Retreat" type="Dungeon" NS="-53.6" EW="76.6" dungeonId="319">Quest(s): Undead Mechanic. The Alloy Implement that is used in the Undead Mechanic is found in a dead end near the pit.</loc>
+    <loc id="274" name="Saadia's Retreat" type="Dungeon" NS="-53.6" EW="76.6" dungeonId="319">Quest(s): Undead Mechanic. The Alloy Implement that is used in the Undead Mechanic is found in a dead end near the pit.</loc>
     <loc id="275" name="Sclavus Keep" type="Dungeon" NS="-38.9" EW="-48.4" dungeonId="390">The strange lizard men - the Sclavus - hold this place.  Be wary of the Zefirs that can also be found here.</loc>
     <loc id="276" name="Seaside Lair" type="Dungeon" NS="17.2" EW="65.9" dungeonId="432">Gromnies can be found here.</loc>
     <loc id="277" name="Dungeon of Shadows" type="Dungeon" NS="21.5" EW="44.1" dungeonId="493">This dungeon has two parts. The top part is populated mainly by Mosswarts and Rats. The bottom cave-like area is populated by Shreths and Rats. Near the end of the dungeon you will find 2 Shadow Children (hence why its called the "Dungeon of Shadows") and a Ghost Wisp. .</loc>
@@ -378,7 +378,7 @@ Restrictions: 5+</loc>
     <loc id="302" name="Northern Pass Watchtower Lifestone" type="Lifestone" NS="52.1" EW="3.1"></loc>
     <loc id="303" name="Northern Pass to Cragstone" type="TownPortal" NS="52.1" EW="3" exitNS="25.3" exitEW="47.7"></loc>
     <loc id="304" name="Stonehold Lifestone" type="Lifestone" NS="68.5" EW="-21.1"></loc>
-    <loc id="305" name="Thieves` Den" type="Dungeon" NS="17.7" EW="65" dungeonId="481">Quest(s): Gertarh's Dagger, Undead Mechanic. The Alloy Cogwheel that is used in the Undead Mechanic quest spawns at the very bottom of this dungeon. Jump into various pits to get to it. Used to contain the Banderling NPC Gertarh who sold Gertarh's Dagger (now retired because Gertarh was killed by Oswald during the Thorns Of The Hopeslayer Event). The dagger was also found in the Ancient Lighthouse behind a locked door.</loc>
+    <loc id="305" name="Thieves' Den" type="Dungeon" NS="17.7" EW="65" dungeonId="481">Quest(s): Gertarh's Dagger, Undead Mechanic. The Alloy Cogwheel that is used in the Undead Mechanic quest spawns at the very bottom of this dungeon. Jump into various pits to get to it. Used to contain the Banderling NPC Gertarh who sold Gertarh's Dagger (now retired because Gertarh was killed by Oswald during the Thorns Of The Hopeslayer Event). The dagger was also found in the Ancient Lighthouse behind a locked door.</loc>
     <loc id="306" name="Trothyr's Rest" type="Dungeon" NS="10.4" EW="54.9" dungeonId="509">Quest(s): Trothyr's Rest. - Bryan G.</loc>
     <loc id="307" name="Tumerok Base" type="Dungeon" NS="9" EW="-65.8" dungeonId="417">Contains tumeroks, golems, reedsharsk, banderlings, and drudges.</loc>
     <loc id="308" name="Tumerok Chamber" type="Dungeon" NS="-81.6" EW="-36.6" dungeonId="444">Contains tumeroks and drudges.</loc>
@@ -1990,7 +1990,7 @@ Purchase Item: Swamp Stone</loc>
     <loc id="1467" name="Zaikhal to Maitland" type="SettlementPortal" NS="12.7" EW="-1.7" exitNS="25.5" exitEW="6.7"></loc>
     <loc id="1468" name="Zaikhal to Sanai" type="SettlementPortal" NS="12.7" EW="-1.7" exitNS="19.2" exitEW="-18.3"></loc>
     <loc id="1469" name="Zaikhal to Tiofor Deeps" type="SettlementPortal" NS="12.7" EW="-1.7" exitNS="40.7" exitEW="-5.5"></loc>
-    <loc id="1470" name="Hollow Lair near Lythelthorpe" type="Dungeon" NS="-2.2" EW="50.7" dungeonId="924">Quest(s): Arcanum Furniture. This dungeon contains the means to aquire the elusive Garden Drudge and Fountains, both decorations that are useful in raising the property value on your home.
+    <loc id="1470" name="Hollow Lair near Lytelthorpe" type="Dungeon" NS="-2.2" EW="50.7" dungeonId="924">Quest(s): Arcanum Furniture. This dungeon contains the means to aquire the elusive Garden Drudge and Fountains, both decorations that are useful in raising the property value on your home.
 
 Restrictions: 20+</loc>
     <loc id="1471" name="Menhir Ring (3)" type="Landmark" NS="46.5" EW="-75.8" customized="True">Quest(s): Olthoi Queen. Hand Aun Kahmaula a Pyreal Bell to break the Menhir Ring and spawn the Drummer at Menhir Ring #2.</loc>

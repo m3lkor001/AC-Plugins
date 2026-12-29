@@ -1,6 +1,6 @@
 # MelkTank settings
 
-Generated from the source of MelkTank b1159. Every setting can be set in the window, or from the chat box with
+Generated from the source of MelkTank b1165. Every setting can be set in the window, or from the chat box with
 `/mt set <Name> <value>` (`on` / `off` for switches) and read back with `/mt get <part of the name>`.
 `/mt navset` is the same but is put back when Nav is switched off (for a meta's start state).
 

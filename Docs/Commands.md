@@ -1,6 +1,6 @@
 # MelkTank chat commands
 
-Generated from MelkTank b1159. Type these in the game's chat box. `/mt` and `/mtank` are the same; `@mt` works too.
+Generated from MelkTank b1165. Type these in the game's chat box. `/mt` and `/mtank` are the same; `@mt` works too.
 
 ## The list MelkTank prints for itself
 

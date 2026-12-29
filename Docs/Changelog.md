@@ -2,14 +2,19 @@
 
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
-## 2026-12-29 - Last corpse on the info panel, skills that stay maxed, DreamWeave command buttons, more phone keys
-*Builds: ACGodot 1065, MelkTank 1159, MelksQB 85, Remote 2.40*
+## 2026-12-29 - Combat advice from the Adviser, a support zip, pack fill bars, restock when the game says the packs are full, more landblock names
+*Builds: ACGodot 1069, MelkTank 1165, MelksQB 86, Remote 2.41*
 
 **Added**
 - Character Information shows your last corpse, with a link to click: coordinates or the dungeon's name, an arrow or MelkTank's directions. On DreamWeave it is where the server put it; on the other servers, what MelkTank kept.
 - MelkTank on DreamWeave: buttons for the server's own commands - Threads (Thread Cache, Thread status, lower a Knot), the Fellowship panel (details, invite or join by landblock, join password, close, leech prevention), Pets > Summons (summon and damage-line switches, bring them to me), Market (your listings, history, vault, list and take down) and Classes (/abilities points, info, enhanced, unlearn, buy points).
 - Phone app 2.40: more pull-out key panels on the PC screen page - the arrow keys and the full number pad on the right edge (a little below and above W A S D), M N B I C and R F T at the bottom left, and a ~ key beside W.
 - MelksQB: the Bonk Bats quest (Infinite Leaftide) is in the quest database, with the six bats' damage, where the Wiffle Ball Bat comes from and a stamp for each level.
+- MelkTank Adviser: after-combat recommendations. Session > Adviser has Last 10 minutes, Last hour and This session buttons; the adviser looks at the fights (damage by spell, cast timing, switching between mobs, what the pets did, damage taken, healing, deaths) and recommends changes to healing, attack settings, spell timing and pet targeting. Recommendations only - nothing is changed for you.
+- Phone app 2.41: the same three combat advice buttons on the Adviser page.
+- Options > Plugins > Debug: 'Collect logs for support' makes a zip of the logs, system details and (optionally) the plugin settings in the game's support folder, to send when something goes wrong. Passwords and tokens are left out; nothing is uploaded.
+- Pack icons show how full each pack is: an upright bar on the right, green under 60%, yellow up to 95%, red above (the classic panel's bars use the same colours).
+- MelkTank and MelksQB: about 540 more dungeon names in the landblock list.
 
 **Fixed**
 - Skills, attributes and vitals: the price of the next rank now follows what the server has already taken, so a skill you've raised to the last rank stays raised instead of coming back to be paid again.
@@ -20,6 +25,10 @@ Newest first. Generated from the changelog the in-game 'what's new' list uses.
 - MelkTank: after a death where nothing was lost, the empty corpse is no longer kept as one to go back for.
 - MelkTank on DreamWeave: the Fellowship panel's Landblock now and Leave buttons send the commands the server has (addlandblock, quit).
 - Your own melee swing is always seen: when the blow the server picks isn't one your character has in the stance taken from the weapon, the server's stance is used, or a blow of your own - and the mismatch is noted in the character's warnings log.
+- MelkTank: when the game answers a pick-up with 'Unable to put ... into container' the packs now count as full - looting pauses and a restock trip starts.
+- MelkTank on DreamWeave: the mule is no longer called again while it is already out (no more 'Your mule is in combat. You can summon it again...' every time a pet is summoned in a fight).
+- MelkTank Adviser: places where loot is sold and supplies bought (the marketplace) are no longer reported as losses or advised against.
+- Three place names in the travel list: Saadia's Retreat, Thieves' Den and Hollow Lair near Lytelthorpe.
 
 ## 2026-12-28 - Floating damage numbers, volume sliders, the game's own cursor, and more of what the server directs shown as it says
 *Builds: ACGodot 1051, MelkTank 1155, MelksQB 85, Remote 2.39*
