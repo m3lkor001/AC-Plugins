@@ -64130,32 +64130,48 @@ H3|Completing a Kill Task</Wiki>
     <Quest name="Daily - Bonecrunch" link="" startTown="" questGiver="" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="1" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>DefeatedBonecrunchRepeat</Flag>
     </Quest>
-    <Quest name="Bonk Bats" link="" startTown="" questGiver="" repeatable="false" repeatNote="" possibleQb="6" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
+    <Quest server="Leaftide" name="Bonk Bats" link="https://www.leaftidewiki.com/Bonk_Bats" startTown="Lin" questGiver="Tamantha the Tamer" repeatable="false" repeatNote="" possibleQb="6" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>MonsterBONK</Flag>
         <Flag>MonsterBONK_Enterprise</Flag>
         <Flag>MonsterBONK_Plus</Flag>
         <Flag>MonsterBONK_Pro</Flag>
         <Flag>MonsterBONK_ProPlusGold</Flag>
         <Flag>MonsterBONK_Started</Flag>
-        <Wiki page="Tamantha the Tamer">P|Tamantha the Tamer is the NPC in «Lin» who provides various levels of Bonk bat in exchange for a «Wiffle Ball Bat of Beatings»
-
-P|Level 1 is on the ground by them, the «Baby Bonk Bat»
-L|1|•|⟦MonsterBONK_Started⟧
-
-P|Level 2 is the «Bonk Starter Bat»
-L|1|•|⟦MonsterBONK⟧
-
-P|Level 3 is the «Bonk Plus Bat»
-L|1|•|⟦MonsterBONK_Plus⟧
-
-P|Level 4 is the «Bonk Pro Bat»
-L|1|•|⟦MonsterBONK_Pro⟧
-
-P|Level 5 is the «Bonk Pro Plus Gold Bat»
-L|1|•|⟦MonsterBONK_ProPlusGold⟧
-
-P|Level 6 is the «Bonk Enterprise Bat»
-L|1|•|⟦MonsterBONK_Enterprise⟧</Wiki>
+        <Wiki page="Bonk Bats">I|Type|Solo
+I|Starts At|«Lin» Speak with «Tamantha the Tamer» in Ruggan's camp, by Prof. Ruggan (54.7S, 73.6E)
+H2|Overview
+P|**Bonk Bats** are a line of six bludgeon bats, from the Baby Bonk Bat up to the Bonk Enterprise Bat. You get the first one free from «Tamantha the Tamer», and trade a «Wiffle Ball Bat of Beatings» to him for the next one up.
+P|**Bonk Bats ignore all melee buffs and item buff spells.** What you see in the table is what the bat does.
+TH|Level	Bat	Damage	Type
+TR|1	Baby Bonk Bat	0-10	Bludgeon
+TR|2	Bonk Starter Bat	1-50	Bludgeon
+TR|3	Bonk Plus Bat	10-100	Bludgeon
+TR|4	Bonk Pro Bat	50-500	Bludgeon
+TR|5	Bonk Pro Plus Gold Bat	100-1,000	Bludgeon
+TR|6	Bonk Enterprise Bat	250-2,500	Bludgeon
+TE
+L|1|•|Every bat has a value of 50 and a burden of 135.
+L|1|•|The bats are needed for «Elmer's Summon Essence Refill Charm»: the monsters in its dungeon can't be hurt without one. You can skip them if you go in with a group who have the bats.
+H2|Walkthrough &amp; Notes
+L|1|1.|Go to «Lin» and talk to «Tamantha the Tamer». The Baby Bonk Bat is on the ground at his feet: pick it up. ⟦MonsterBONK_Started⟧
+L|1|2.|Kill Styrofoam Golems around Yaraq and Holtburg until one drops a Styrofoam Key.
+L|1|3.|Use the key on the Styrofoam Chest in Sanamar (to the left of the town entrance, against a wall) and take the Wiffle Ball Bat of Beatings from it.
+L|1|4.|Give the Wiffle Ball Bat to Tamantha for the next Bonk Bat.
+H3|Quest stamps, by level
+L|1|•|Level 2, Bonk Starter Bat: ⟦MonsterBONK⟧
+L|1|•|Level 3, Bonk Plus Bat: ⟦MonsterBONK_Plus⟧
+L|1|•|Level 4, Bonk Pro Bat: ⟦MonsterBONK_Pro⟧
+L|1|•|Level 5, Bonk Pro Plus Gold Bat: ⟦MonsterBONK_ProPlusGold⟧
+L|1|•|Level 6, Bonk Enterprise Bat: ⟦MonsterBONK_Enterprise⟧
+H3|Styrofoam Golem, Key and Chest
+L|1|•|Styrofoam Golems spawn around Yaraq and Holtburg and drop the Styrofoam Key.
+L|1|•|The Styrofoam Chest is in Sanamar. The key opens it, and inside is 1 Wiffle Ball Bat of Beatings.
+H3|Wiffle Ball Bat of Beatings
+P|A two-handed bludgeon weapon with Rend. Damage 30-60, +20% melee defense, +20% attack skill, Legendary Blood Thirst, Armor Cleaving (20% armor ignored), Bludgeon Rend +150%, Cleaving (+2 targets), Critical Strike +50%, Critical Blow 3x.
+R|Give a Wiffle Ball Bat of Beatings to Tamantha the Tamer
+RK|Items|
+RI|Bonk Starter Bat, then Bonk Plus Bat, Bonk Pro Bat, Bonk Pro Plus Gold Bat, Bonk Enterprise Bat (the next one at each turn-in; the Baby Bonk Bat is free)
+RE</Wiki>
     </Quest>
     <Quest name="Daily - Nightmare Minion" link="" startTown="" questGiver="" repeatable="true" repeatNote="" cooldownHours="20" possibleQb="1" lockpickRequired="false" fellowRequired="false" aceRequired="false" hasOptionalQb="false" minLevel="0.0" recLevel="0.0" timeMinutes="0.0" notes="" needsReview="false">
         <Flag>A_Nightmare_Comes_To_An_End</Flag>
