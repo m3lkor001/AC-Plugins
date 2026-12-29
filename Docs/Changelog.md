@@ -2,6 +2,27 @@
 
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
+## 2026-12-28 - Floating damage numbers, volume sliders, the game's own cursor, and more of what the server directs shown as it says
+*Builds: ACGodot 1051, MelkTank 1155, MelksQB 85, Remote 2.39*
+
+**Added**
+- Floating damage numbers over targets and over you: your damage, your pets' (in the chat's pet damage color), damage taken, damage and healing over time, healing, evades and resists, kills; critical hits bigger. Options > Character > Damage numbers has switches for each kind, position, direction, distance, time, size and colors, and a button that shows examples.
+- Sound section at the top of Options > Character: sliders for all sound, effects, ambient and interface, with the sound check boxes moved there from Display.
+- Cursor section under it: use the game's own cursor, sized from 100% to 300%, in a color you pick. Off, your desktop's cursor is used as before.
+- Event fog and sounds sent by the server (colored fog, howls, thunder) are shown and heard.
+
+**Fixed**
+- Your own sounds the server sends (gear put on, bow drawn and released, blows) are now heard.
+- Your melee swing is the one the server says you made, at its speed, instead of a guess.
+- NPCs and creatures told to walk now walk, and turn to face the way they're told to at the end.
+- Changing gear no longer makes other characters start their movement over.
+- Doors swing and sound when the server moves them.
+- The purple effect shows when something hides or appears.
+- Arrows point along their flight, and thrown weapons tumble.
+- Radar and map dots use the server's color and rules for what has a dot (a color you've picked yourself still wins).
+- Magic item icons: the blue outline we added is gone; icons show the effect the server gives the item, as the original game does.
+- An item's icon effect, its dot and lights change as the server changes them.
+
 ## 2026-12-22 - Patrol levels follow the kill task in progress, a Combat box for patrols, travel no longer loops at a portal it can't use, a live view of the PC on the phone
 *Builds: ACGodot 1047, MelkTank 1155, MelksQB 85, Remote 2.39*
 
