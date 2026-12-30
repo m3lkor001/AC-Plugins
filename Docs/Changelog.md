@@ -2,6 +2,14 @@
 
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
+## 2026-12-30 - Adviser: weapons, rotation and who does what
+*Builds: ACGodot 1092, MelkTank 1188, MelksQB 86, Remote 2.42*
+
+**Added**
+- MelkTank Adviser: the combat report now lists the weapons in hand and the spells ticked for each monster row (debuffs in cast order, then attacks), and which spells went on which mob.
+- MelkTank Adviser: the report notes when the weapons in hand or the default row's rotation change and shows each stretch separately (damage per fighting minute, pets, casts, resists, fizzles), so two wands or two rotations can be compared.
+- MelkTank Adviser: the combat mule's damage is shown apart from the summoned pet's, in the per-minute figures, the Pets list and each stretch.
+
 ## 2026-12-30 - Salvage between casts, partial bags combined, "What was sent" for the Adviser, and the new UI's pop-ups
 *Builds: ACGodot 1092, MelkTank 1186, MelksQB 86, Remote 2.42*
 

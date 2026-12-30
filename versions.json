@@ -4,7 +4,7 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "4940103947960fc2",
+   "stamp": "f0ab346e7351b152",
    "label": "ACGodot b1092",
    "files": {
     ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "52b29a0c8855",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "33175d389098",
+    "data/ilt_levels.json": "638f057b3679",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,7 +85,7 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "8d49f0d4706d8dda",
+   "stamp": "c514026a0942253e",
    "label": "ACGodot b1092",
    "files": {
     ".gitignore": "a3385c320223",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "33175d389098",
+    "data/ilt_levels.json": "638f057b3679",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -139,7 +139,7 @@
     "plugins/MelksQB/Travel/locations.xml": "12a2f28f3a5b",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "a3df31558089",
+    "plugins/MelksTank/MelksTank.dll": "1ad4008bf20c",
     "plugins/lib/ACGodot.DecalShim.dll": "7e791ccf2b07",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -911,21 +911,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "3dbfae378c0d9269",
-   "label": "MelkTank b1186",
+   "stamp": "01a040d2d366361d",
+   "label": "MelkTank b1188",
    "files": {
-    "MelksTank.dll": "a3df31558089",
+    "MelksTank.dll": "1ad4008bf20c",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "b485d09d79bd10e8",
-   "label": "MelkTank b1186",
+   "stamp": "b0aa5a86a1ca7dfa",
+   "label": "MelkTank b1188",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "04052a05570f",
+    "MelkTankCore.dll": "8ce121314bf9",
     "README.md": "802e794c3db5"
    }
   },
@@ -1892,21 +1892,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "77509393af59"
+   "sha": "73e9a0898018"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "bab7367f3066"
+   "sha": "a288ab48c24b"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "94fc58f22fef"
+   "sha": "ace1b62fb2e6"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1927,14 +1927,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "5085061d6479"
+   "sha": "89966c745ace"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "90f5e7c1e0e1"
+   "sha": "a37b785198af"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2857,6 +2857,22 @@
    "builds": {
     "ACGodot": 1092,
     "MelkTank": 1186,
+    "MelksQB": 86,
+    "Remote": "2.42"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Adviser: weapons, rotation and who does what",
+   "added": [
+    "MelkTank Adviser: the combat report now lists the weapons in hand and the spells ticked for each monster row (debuffs in cast order, then attacks), and which spells went on which mob.",
+    "MelkTank Adviser: the report notes when the weapons in hand or the default row's rotation change and shows each stretch separately (damage per fighting minute, pets, casts, resists, fizzles), so two wands or two rotations can be compared.",
+    "MelkTank Adviser: the combat mule's damage is shown apart from the summoned pet's, in the per-minute figures, the Pets list and each stretch."
+   ],
+   "fixed": [],
+   "builds": {
+    "ACGodot": 1092,
+    "MelkTank": 1188,
     "MelksQB": 86,
     "Remote": "2.42"
    }

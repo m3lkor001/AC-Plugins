@@ -482,7 +482,7 @@
   <portal n="Thread Exit" a="7.63425,-99.89167" al="649" c="028902BA" t="639342075617536926" />
   <portal n="Thread Exit" a="-33.53189,-34.45516" al="21590" c="54560124" t="639342352155874610" />
   <portal n="Thread Exit" a="-33.54485,-34.36333" al="21590" e="-33.52528,-34.34614" el="21590" c="54560104" in="-" t="639342360571175225" />
-  <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
+  <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" in="v1" t="639342488886658722" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639339328953147016" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
