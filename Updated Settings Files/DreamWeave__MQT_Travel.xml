@@ -471,6 +471,15 @@
   <portal n="Thread Exit" a="10.69368,-100.56971" al="397" e="-96.66876,-101.67592" el="7" c="018D010E" in="v1" t="639339986822667555" />
   <portal n="Thread Exit" a="-44.70208,-83.13742" t="639340036122642061" />
   <portal n="Thread Exit" a="-45.41901,-83.23348" e="-96.66678,-101.70116" el="7" in="v1" t="639340050643811011" />
+  <portal n="Thread Exit" a="26.85,-100.65" al="417" c="01A1016D" t="639342020625155262" />
+  <portal n="Thread Exit" a="26.72254,-100.99578" al="417" c="01A1013E" t="639342028003017301" />
+  <portal n="Thread Exit" a="26.73206,-101.04693" al="417" e="-96.6687,-101.67726" el="7" c="01A1013B" in="v1" t="639342030095433319" />
+  <portal n="Thread Exit" a="41.88833,34.05596" t="639342031750208242" />
+  <portal n="Thread Exit" a="42.69691,33.79915" c="A9B40138" t="639342043327753601" />
+  <portal n="Thread Exit" a="42.636,33.77241" e="-96.66981,-101.67353" el="7" in="v1" t="639342045663353238" />
+  <portal n="Thread Exit" a="-63.61417,-66.8455" t="639342047242974590" />
+  <portal n="Thread Exit" a="-63.94054,-66.55725" e="-96.6781,-101.67166" el="7" in="v1" t="639342067947401408" />
+  <portal n="Thread Exit" a="7.63425,-99.89167" al="649" c="028902BA" t="639342075617536926" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639339328953147016" />
@@ -501,6 +510,8 @@
   <gone k="Fortified Vault Sewers@-93.95,-101.78333" t="639339920941065904" />
   <gone k="Surface@10.80833,-100.9" t="639339977630179984" />
   <gone k="Deeper Catacombs@10.80833,-100.56667" t="639339983773109876" />
+  <gone k="Surface@26.85,-100.65" t="639342020627715655" />
+  <gone k="Surface Portal@7.63425,-99.89167" t="639342075620278197" />
   <point n="Emissary of Asheron" ty="NPC" c="69.58,17.56" auto="1" />
   <point n="Yi Yo-Jin" ty="NPC" c="69.53,17.61" auto="1" />
   <point n="Loom" ty="NPC" c="69.53,17.64" auto="1" />
@@ -892,6 +903,7 @@
   <point n="Envoy Donovan" ty="NPC" c="68.65,-21.63" auto="1" />
   <point n="Envoy Adarl" ty="NPC" c="68.65,-21.74" auto="1" />
   <point n="Allegiance Avatar" ty="Vendor" c="68.75,-21.71" auto="1" />
+  <point n="Dormant Craftwork Golem" ty="NPC" c="42.03,33.99" auto="1" />
   <random k="Plateau Hunters' Camp (Rec Lvl 275)@43.48542,-85.3" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
@@ -907,7 +919,7 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="68.65833,-21.825" in="-" t="639340185251988468" />
+    <start k="spell" n="Portal Recall" e="-96.6687,-101.67726" el="7" in="v1" t="639342030095434597" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="43.5069,-85.38918" in="-" t="639339158104361140" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
