@@ -2,6 +2,19 @@
 
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
+## 2026-12-30 - Salvage All on chests and corpses, a resizable Salvage window, and the pack items that went missing from view
+*Builds: ACGodot 1087, MelkTank 1177, MelksQB 86, Remote 2.41*
+
+**Added**
+- Chests and corpses: a Salvage All button loots everything salvageable (and gems) and puts only those items into the Ust - the ones in the chest when you press it. A Salvage now button salvages what you've picked up so far, for when there's little room. Part-used salvage bags of the same materials are added too.
+- The Salvage window can be resized, Ctrl+click on a pack item adds it to the window, and dragging a bag onto it (the main pack too) adds everything salvageable in that bag.
+- MelkTank: restock starts at once during a hunt or patrol - the moment burden is over the limit, and between casts when supplies are low or the packs are full - instead of waiting for a quiet moment in fast spawns.
+
+**Fixed**
+- Stacks or ground items the server refused only because it was busy ("You're too busy!") are no longer dropped from your pack list: they were still in the server's pack, which then counted as fuller than it looked ("Unable to put ... into container" while the packs looked half empty) and showed up again at the next login.
+- Anything the server puts in your pack without describing it now shows as "(unknown item)" and is looked up, instead of being missing from the list.
+- MelkTank on DreamWeave: the Pets pop-up no longer shows the mule as out after the server says you have none, and the mule is no longer sent away again for a minute after it has gone.
+
 ## 2026-12-29 - Combat advice from the Adviser, a support zip, pack fill bars, restock when the game says the packs are full, more landblock names
 *Builds: ACGodot 1069, MelkTank 1165, MelksQB 86, Remote 2.41*
 

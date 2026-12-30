@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "5d79572bcbdbfc90",
-   "label": "ACGodot b1085",
+   "stamp": "2191d16f0c55268d",
+   "label": "ACGodot b1087",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "c1bbe66936d7",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7c00e3fb8f89",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "5229a634c52b",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "4bff02078abe",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "e47ceaefa25a",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "4aacf186bfc5",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "7cce21ae76cb",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "53882afc0b00",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -34,7 +34,7 @@
     "README.md": "d590e9d8f3c8",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "8c48cd8fd6ab",
+    "data/ilt_levels.json": "33175d389098",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "3a1f92e55f901506",
-   "label": "ACGodot b1085",
+   "stamp": "78380fe74e29e1d6",
+   "label": "ACGodot b1087",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "c1bbe66936d7",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "7c00e3fb8f89",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "5229a634c52b",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "4bff02078abe",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "e47ceaefa25a",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "4aacf186bfc5",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "7cce21ae76cb",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "53882afc0b00",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -121,7 +121,7 @@
     "Start ACGodot.bat": "a2beecdb6e1f",
     "data/.gdignore": "aa70764bedd9",
     "data/default.keymap": "bca173713f5c",
-    "data/ilt_levels.json": "8c48cd8fd6ab",
+    "data/ilt_levels.json": "33175d389098",
     "data/lockkeys.json": "2d388aed95b2",
     "data/map/MQT_Travel.xml": "5c80336bd524",
     "data/map/ace_portals.xml": "ffda5dbb746e",
@@ -198,7 +198,7 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "bcfa64df95e6",
+    "src/BuildInfo.cs": "0f6612555e6e",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
@@ -214,7 +214,7 @@
     "src/Combat/LevelTable.cs.uid": "b44c7fcae02e",
     "src/Combat/Rules.cs": "c213dd4305bd",
     "src/Combat/Rules.cs.uid": "d9e94f8652a5",
-    "src/Combat/Windows.cs": "d40b82c7ea89",
+    "src/Combat/Windows.cs": "6439e55e1fa6",
     "src/Combat/Windows.cs.uid": "38dee2173648",
     "src/Creatures/CameraFeel.cs": "c5ed35c672ed",
     "src/Creatures/CreatureAssets.cs": "00fb164423d8",
@@ -245,7 +245,7 @@
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "86d16b93b6cd",
+    "src/Main.cs": "aaf2381e6926",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "012240a07108",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -265,7 +265,7 @@
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
     "src/Net/DreamFeeds.cs": "d443f13cf5d8",
     "src/Net/DwAugs.cs": "bd5f16fe0eed",
-    "src/Net/NetGame.cs": "2c218ee76ef8",
+    "src/Net/NetGame.cs": "e804f72f6979",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "3f2ba038a117",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -421,7 +421,7 @@
     "src/UI/RetailUi.cs.uid": "dd38c21d72c5",
     "src/UI/RetailWindow.cs": "ce17bf084cea",
     "src/UI/RetailWindow.cs.uid": "926e2751e03f",
-    "src/UI/SalvageWindow.cs": "90daefa9a085",
+    "src/UI/SalvageWindow.cs": "0d48acad9f37",
     "src/UI/SalvageWindow.cs.uid": "6af7b6ecc574",
     "src/UI/SelectionMarks.cs": "51871cac67c5",
     "src/UI/SelectionMarks.cs.uid": "ca4797a12926",
@@ -1892,21 +1892,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "f65b0b06c971"
+   "sha": "77509393af59"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "0550041c116f"
+   "sha": "bcf15da0f527"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "4aed30798803"
+   "sha": "b6a10b1ca2c0"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1934,7 +1934,7 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "162fc298c66a"
+   "sha": "301504ad0b51"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -2816,6 +2816,26 @@
    "builds": {
     "ACGodot": 1069,
     "MelkTank": 1165,
+    "MelksQB": 86,
+    "Remote": "2.41"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Salvage All on chests and corpses, a resizable Salvage window, and the pack items that went missing from view",
+   "added": [
+    "Chests and corpses: a Salvage All button loots everything salvageable (and gems) and puts only those items into the Ust - the ones in the chest when you press it. A Salvage now button salvages what you've picked up so far, for when there's little room. Part-used salvage bags of the same materials are added too.",
+    "The Salvage window can be resized, Ctrl+click on a pack item adds it to the window, and dragging a bag onto it (the main pack too) adds everything salvageable in that bag.",
+    "MelkTank: restock starts at once during a hunt or patrol - the moment burden is over the limit, and between casts when supplies are low or the packs are full - instead of waiting for a quiet moment in fast spawns."
+   ],
+   "fixed": [
+    "Stacks or ground items the server refused only because it was busy (\"You're too busy!\") are no longer dropped from your pack list: they were still in the server's pack, which then counted as fuller than it looked (\"Unable to put ... into container\" while the packs looked half empty) and showed up again at the next login.",
+    "Anything the server puts in your pack without describing it now shows as \"(unknown item)\" and is looked up, instead of being missing from the list.",
+    "MelkTank on DreamWeave: the Pets pop-up no longer shows the mule as out after the server says you have none, and the mule is no longer sent away again for a minute after it has gone."
+   ],
+   "builds": {
+    "ACGodot": 1087,
+    "MelkTank": 1177,
     "MelksQB": 86,
     "Remote": "2.41"
    }

@@ -480,6 +480,8 @@
   <portal n="Thread Exit" a="-63.61417,-66.8455" t="639342047242974590" />
   <portal n="Thread Exit" a="-63.94054,-66.55725" e="-96.6781,-101.67166" el="7" in="v1" t="639342067947401408" />
   <portal n="Thread Exit" a="7.63425,-99.89167" al="649" c="028902BA" t="639342075617536926" />
+  <portal n="Thread Exit" a="-33.53189,-34.45516" al="21590" c="54560124" t="639342352155874610" />
+  <portal n="Thread Exit" a="-33.54485,-34.36333" al="21590" e="-33.52528,-34.34614" el="21590" c="54560104" in="-" t="639342360571175225" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" t="639333956902568915" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639339328953147016" />
@@ -904,6 +906,26 @@
   <point n="Envoy Adarl" ty="NPC" c="68.65,-21.74" auto="1" />
   <point n="Allegiance Avatar" ty="Vendor" c="68.75,-21.71" auto="1" />
   <point n="Dormant Craftwork Golem" ty="NPC" c="42.03,33.99" auto="1" />
+  <point n="Barkeeper Ghazi al-Barbasin" ty="Vendor" c="13.8,0.73" auto="1" />
+  <point n="Apprentice Scrivener of Item and War Magic" ty="Vendor" c="13.63,0.71" auto="1" />
+  <point n="Apprentice Scrivener of Life Magic" ty="Vendor" c="13.59,0.73" auto="1" />
+  <point n="Apprentice Scrivener of Creature Magic" ty="Vendor" c="13.57,0.7" auto="1" />
+  <point n="Journeyman Scrivener of Life Magic" ty="Vendor" c="13.63,0.7" auto="1" />
+  <point n="Scrivener of Life Magic" ty="Vendor" c="13.63,0.71" auto="1" />
+  <point n="Scrivener of Creature Magic" ty="Vendor" c="13.6,0.74" auto="1" />
+  <point n="Journeyman Scrivener of Creature Magic" ty="Vendor" c="13.59,0.73" auto="1" />
+  <point n="Journeyman Scrivener of War Magic" ty="Vendor" c="13.57,0.7" auto="1" />
+  <point n="Scrivener of War Magic" ty="Vendor" c="13.57,0.69" auto="1" />
+  <point n="Scrivener of Item Magic" ty="Vendor" c="13.61,0.71" auto="1" />
+  <point n="Journeyman Scrivener of Item Magic" ty="Vendor" c="13.59,0.71" auto="1" />
+  <point n="Kilaf" ty="NPC" c="13.73,0.7" auto="1" />
+  <point n="Garbage Barrel" ty="NPC" c="13.31,0.48" auto="1" />
+  <point n="Component Exchanger" ty="NPC" c="13.41,0.51" auto="1" />
+  <point n="Stone Collector" ty="NPC" c="13.92,0.67" auto="1" />
+  <point n="Ivory Crafter" ty="NPC" c="13.83,0.72" auto="1" />
+  <point n="Town Crier" ty="NPC" c="13.51,0.7" auto="1" />
+  <point n="Sign" ty="NPC" c="13.54,0.7" auto="1" />
+  <point n="Coman ibn Rashid" ty="NPC" c="13.57,0.73" auto="1" />
   <random k="Plateau Hunters' Camp (Rec Lvl 275)@43.48542,-85.3" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
@@ -919,11 +941,11 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="-96.6687,-101.67726" el="7" in="v1" t="639342030095434597" />
+    <start k="spell" n="Portal Recall" e="-33.52528,-34.34614" el="21590" in="-" t="639342360571178262" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="43.5069,-85.38918" in="-" t="639339158104361140" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="-96.66876,-101.67592" el="7" in="v1" t="639339986822672548" />
+    <start k="gem" n="Portal Recall Gem" e="-33.52528,-34.34614" el="21590" in="-" t="639342360571178360" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
     <start k="cmd" n="/ls" e="43.50723,-85.38941" t="639339138600770297" />
   </char>
