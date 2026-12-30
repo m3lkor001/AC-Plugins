@@ -2,6 +2,20 @@
 
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
+## 2026-12-30 - Salvage between casts, partial bags combined, "What was sent" for the Adviser, and the new UI's pop-ups
+*Builds: ACGodot 1092, MelkTank 1186, MelksQB 86, Remote 2.42*
+
+**Added**
+- MelkTank: the Adviser panel and the phone app show what each Adviser button looked at and when it was asked, with a "What was sent" link that opens the full report in a text window (phone app 2.42).
+- MelkTank: auto salvage now runs between casts once items have waited about 20 seconds, and the "partial bags" option combines part-used bags of the same material even when no items are waiting.
+- MelkTank in the new UI: the Tracking > Items pop-up and the Bounty pop-up (Infinite Leaftide) are panels of their own again, and the Items panel resizes to fit what is ticked.
+- MelkTank in the new UI: "Show the mini control window" and /mtank mini open and shut the Control panel (the rail button sets it back), and /mtank mini reset puts the panel back where it first opens.
+
+**Fixed**
+- MelkTank Adviser: it no longer recommends the opposite of what the fights show - Debuff All First only when pets are wasting about every second cast, never turning Cast Early off, healing changes only when the fight cost something, and an easy area now suggests moving on first.
+- Dragging the main pack onto the Salvage window now adds only what is directly in the main pack: salvageable items and every part-used bag of salvage, not one of each kind.
+- Spell projectiles the server shows standing still (stuck Whirling Blades on Infinite Leaftide) are no longer drawn, which had left a column of blue lightning on the floor.
+
 ## 2026-12-30 - Salvage All on chests and corpses, a resizable Salvage window, and the pack items that went missing from view
 *Builds: ACGodot 1087, MelkTank 1177, MelksQB 86, Remote 2.41*
 
