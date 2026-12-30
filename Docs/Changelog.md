@@ -15,6 +15,9 @@ Newest first. Generated from the changelog the in-game 'what's new' list uses.
 - Options > Plugins > Debug: 'Collect logs for support' makes a zip of the logs, system details and (optionally) the plugin settings in the game's support folder, to send when something goes wrong. Passwords and tokens are left out; nothing is uploaded.
 - Pack icons show how full each pack is: an upright bar on the right, green under 60%, yellow up to 95%, red above (the classic panel's bars use the same colours).
 - MelkTank and MelksQB: about 540 more dungeon names in the landblock list.
+- The new interface now closes the old plugin windows (the MelkTank and MelksQB windows, the pop-ups and bars): none flash up at login any more, and the Windows-at-login setting isn't needed for them. Hotkeys, the maps, the item window and the portal gem bar can still be opened.
+- Pop-outs (Pets, Day/Night and the others) come back at login: opening one from the left rail counts as turning it on, and /saveui and /loadui save and restore which are open.
+- MelkTank on DreamWeave: Restock when overburdened (Nav > Restock) sends you to restock when your burden passes a percentage you choose.
 
 **Fixed**
 - Skills, attributes and vitals: the price of the next rank now follows what the server has already taken, so a skill you've raised to the last rank stays raised instead of coming back to be paid again.
@@ -29,6 +32,8 @@ Newest first. Generated from the changelog the in-game 'what's new' list uses.
 - MelkTank on DreamWeave: the mule is no longer called again while it is already out (no more 'Your mule is in combat. You can summon it again...' every time a pet is summoned in a fight).
 - MelkTank Adviser: places where loot is sold and supplies bought (the marketplace) are no longer reported as losses or advised against.
 - Three place names in the travel list: Saadia's Retreat, Thieves' Den and Hollow Lair near Lytelthorpe.
+- Inventory on DreamWeave: when the server says the main pack is full, the game learns its real room, and pick-ups from the ground, corpses and chests go into another pack instead of being refused.
+- MelkTank Adviser: it reads the settings reference, your goals and build notes, and vitae; moving to the next mob after a kill is no longer counted as switching; and it no longer recommends PrimeFocus or turning CastEarly off to reduce fizzles.
 
 ## 2026-12-28 - Floating damage numbers, volume sliders, the game's own cursor, and more of what the server directs shown as it says
 *Builds: ACGodot 1051, MelkTank 1155, MelksQB 85, Remote 2.39*

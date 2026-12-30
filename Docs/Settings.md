@@ -1,6 +1,6 @@
 # MelkTank settings
 
-Generated from the source of MelkTank b1165. Every setting can be set in the window, or from the chat box with
+Generated from the source of MelkTank b1174. Every setting can be set in the window, or from the chat box with
 `/mt set <Name> <value>` (`on` / `off` for switches) and read back with `/mt get <part of the name>`.
 `/mt navset` is the same but is put back when Nav is switched off (for a meta's start state).
 
@@ -338,6 +338,8 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 |---|---|---|---|
 | `RestockOn` | Restock when supplies run low | false |  |
 | `RestockOnFull` | Restock when the packs are nearly full | false |  |
+| `RestockOnBurden` | Restock when overburdened | false |  |
+| `RestockBurdenPct` | Overburdened means a burden at or over this % of what you can carry | 100 |  |
 | `RestockFreeMin` | Nearly full means fewer than this many free pack slots | 1 |  |
 | `RestockRoute` | The route that does the restocking | - |  |
 | `RestockList` | What to keep, and how many (Name=Min;Name=Min) | - |  |
@@ -454,7 +456,7 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 | `FractureMinOn` | Only prime when at least | true | /mt set FractureMinOn on\|off |
 | `FractureReprime` | Prime again after each release | false | On: after its Nether Streak the three DoTs are cast again and it's released again after the delay - for monsters that live long. Off: one release per monster, then it's attacked as usual. /mt set FractureReprime on\|off |
 | `PrimeEveryNF` | Prime every NF monster yourself - higher priority first, then the furthest from it | false | Every NF monster gets Corruption, Destructive Curse and Corrosion cast on it by hand (copies from the void spread don't count - they don't prime it), so each one is primed and released. Order: the highest priority first, then the ones furthest from it (from the first one primed, if they're all the same priority), then the closer ones. The 'at least N within 5 m' check still applies. /mt set PrimeEveryNF on\|off |
-| `PrimeFocus` | Prime the focused monster | false | The monster you focus (Focus selected) always gets Corruption, Destructive Curse and Corrosion cast on it by hand - even if it has them from the void spread - so it's primed, then released with Nether Streak after the delay. Its NF column doesn't need to be ticked, and the 'at least N monsters within 5 m' check doesn't apply. /mt set PrimeFocus on\|off |
+| `PrimeFocus` | Prime the focused monster | false | For the Infinite Leaftide nether DoT build only (Corruption, Destructive Curse, Corrosion, Nether Streak) - it is not a way to stick to one monster. The monster you focus (Focus selected) always gets Corruption, Destructive Curse and Corrosion cast on it by hand - even if it has them from the void spread - so it's primed, then released with Nether Streak after the delay. Its NF column doesn't need to be ticked, and the 'at least N monsters within 5 m' check doesn't apply. /mt set PrimeFocus on\|off |
 | `PrimeHigh` | Always prime monsters with priority at least | false | /mt set PrimeHigh on\|off |
 | `PrimeHighMin` | Always prime monsters with priority at least | 2 | /mt set PrimeHighMin <number> |
 | `PrimeOnePerWand` | One prime per wand (mixed packs) | true | Monsters that use the same wand (its slayer is for them) get one of them primed and released - the big one (forced / highest priority), else the nearest - instead of each one. Then the next wand's monsters the same way, then streaks (wand in hand first), swapping back for any left. Forced ones (focus, priority at least N) are still primed. /mt set PrimeOnePerWand on\|off |
@@ -511,7 +513,7 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 | `TopOffStaminaOn` | Top off stamina | false |  |
 | `TopOffManaOn` | Top off mana | false |  |
 | `EmergencyHeal` | Emergency heal (Stamina to Health spam in magic mode) | false | Already in magic mode and health under the % set: Stamina to Health Self (the level set) is sent over and over, ahead of any healing kit, ignoring the wait after the last cast and any misses - it just keeps pushing it until health is back over the %. Nothing else (combat, buffing, looting) goes on while it does. Not in melee or missile mode. /mt set EmergencyHeal on\|off |
-| `EmergencyHealPct` | Emergency heal under this health % | 40 | /mt set EmergencyHealPct <number> |
+| `EmergencyHealPct` | Emergency heal under this health % | 40 | Under this health % the emergency heal takes over from everything else (see the checkbox's hover text). Higher = it steps in earlier. /mt set EmergencyHealPct <number> |
 | `EmergencyHealLevel` | Emergency heal: Stamina to Health level | 3 | The Stamina to Health Self of this level (8 = the Incantation). One you don't know: the nearest known below it, else the lowest above. /mt set EmergencyHealLevel <1-8> |
 | `DeathStopBuff` | Buffing | true | When you die, buffing is switched off (and stays off until you turn it back on). /mt set DeathStopBuff on\|off |
 | `DeathStopCombat` | Combat | true | When you die, combat is switched off (and stays off until you turn it back on). /mt set DeathStopCombat on\|off |
@@ -520,7 +522,7 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 | `DeathStopNav` | Nav | false | When you die, nav is switched off (and stays off until you turn it back on). /mt set DeathStopNav on\|off |
 | `DeathStopMeta` | Meta | false | When you die, a running meta is stopped (start it again from Nav > Meta). Off by default: a meta can have its own death rules. /mt set DeathStopMeta on\|off |
 | `HealEnabled` | Heal with kit below | false | /mt set HealEnabled on\|off |
-| `HealPercent` | Heal with kit below (%) | 60 | /mt set HealPercent <number> |
+| `HealPercent` | Heal with kit below (%) | 60 | A heal starts when health falls under this %: HIGHER = heals earlier and more often (uses more kit, stamina or mana and takes time from attacking), LOWER = later. If heals come late or the character dies, raise it. /mt set HealPercent <number> |
 
 ## Settings - Item Hover
 
@@ -588,11 +590,11 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 | Setting (`/mt set`) | What it is | Default | More |
 |---|---|---|---|
 | `Level1Drain` | Level 1 drain | false | Drain Health / Stamina / Mana Other at level 1 (the fast cast) instead of level 8 - for the drains on the Monsters tab and for 'Top off' with Drain. If the chosen level isn't in your spellbook, the nearest known level is used. /mt set Level1Drain on\|off |
-| `CastRecoveryMs` | Cast recovery (ms) | 1000 | /mt set CastRecoveryMs <number> |
+| `CastRecoveryMs` | Cast recovery (ms) | 1000 | How long to wait after a cast before the next one is sent, in milliseconds. Lower = faster casting but more casts sent while the game is still busy (they fail or are ignored); higher = slower. With 'Cast as soon as the game is done' on, this becomes the longest wait. /mt set CastRecoveryMs <number> |
 | `CastEarly` | Cast as soon as the game is done | false | ACGodot: the next cast goes once the game says the last one is over (Advanced > Casting: 'Next cast once the game is done') instead of waiting out the whole recovery above - which becomes the longest wait. Nothing is sent while the game says a cast is still going either way. /mt set CastEarly on\|off |
-| `Level1Dot` | Level 1 DoT | false | /mt set Level1Dot on\|off |
+| `Level1Dot` | Level 1 DoT | false | Casts damage-over-time spells at level 1 (the fast cast) instead of the highest level you know: quicker and easier to land, but weaker. /mt set Level1Dot on\|off |
 | `Level1Void` | Level 1 void | false | If the chosen level isn't in your spellbook, the nearest known level is used. /mt set Level1Void on\|off |
-| `Level1Vuln` | Level 1 vuln | false | /mt set Level1Vuln on\|off |
+| `Level1Vuln` | Level 1 vuln | false | Casts the vulnerability spell at level 1 (the fast cast) instead of the highest level you know. Vulnerabilities and imperils raise the damage whatever hits the monster does (pets and melee build included); whether they help a given build's own spells depends on the server and the build. /mt set Level1Vuln on\|off |
 | `Level1War` | Level 1 war | false | /mt set Level1War on\|off |
 | `UseBolts` | Bolts instead of arcs | false | Unticked: the A column casts arcs. Ticked: it casts bolts. /mt set UseBolts on\|off |
 
