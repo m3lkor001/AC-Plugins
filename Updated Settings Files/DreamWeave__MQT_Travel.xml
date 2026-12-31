@@ -160,7 +160,7 @@
   <portal n="Portal to Kryst" a="-96.59985,-101.33949" al="7" e="-74.6,84.1" c="00070185" t="639330781242355752" />
   <portal n="Portal to Silyun" a="-97.01655,-101.72667" al="7" e="87.2,-70.8" c="0007012B" t="639330781249919789" />
   <portal n="Danby's Outpost" a="-97.01667,-101.58992" al="7" e="23.1,-29.9" c="0007016A" t="639330781257508411" />
-  <portal n="Asheron's Castle" a="-97.05966,-101.65831" al="7" e="21.2,69.1" c="00070104" in="-" t="639337597714007518" />
+  <portal n="Asheron's Castle" a="-97.05966,-101.65831" al="7" e="21.2,69.1" c="00070104" in="-" t="639342911776915724" />
   <portal n="Fiun Outpost" a="-97.05841,-101.72583" al="7" e="95.8,-56.8" c="0007012C" t="639330781272659545" />
   <portal n="Portal to Eastwatch" a="-97.05856,-101.58953" al="7" e="90.2,-43.3" min="80" c="0007016B" t="639330781280324162" />
   <portal n="Candeth Keep Portal" a="-97.08485,-101.65833" al="7" e="-87.5,-67" c="0007014F" t="639330781287907318" />
@@ -180,7 +180,7 @@
   <portal n="Prismatic Ziggurat" a="17.08722,62.99559" min="150" c="CE940107" t="639330787403604808" />
   <portal n="Proving Grounds Uber" a="17.17879,63.01654" min="150" c="CE940102" t="639330787411452005" />
   <portal n="Eastham Meeting Hall Portal" a="17.5995,63.51839" c="CE950172" t="639330787419235518" />
-  <portal n="Patriarch's Valley" a="17.5875,63.46667" e="58.4,-10.3" t="639330787426937935" />
+  <portal n="Patriarch's Valley" a="17.5875,63.46667" e="58.49583,-10.3" in="-" t="639342894188444564" />
   <portal n="Effigy Foundry Portal" a="17.6517,63.32956" c="CE950169" t="639330787434702153" />
   <portal n="Portal to Town Network" a="17.72816,63.36582" e="-96.6,-101.65833" el="7" in="-" t="639338142143075696" />
   <portal n="Destroyed Portal to Eastwatch" a="71.24246,-61.32664" e="90.2,-43.3" t="639330788095107767" />
@@ -482,10 +482,54 @@
   <portal n="Thread Exit" a="7.63425,-99.89167" al="649" c="028902BA" t="639342075617536926" />
   <portal n="Thread Exit" a="-33.53189,-34.45516" al="21590" c="54560124" t="639342352155874610" />
   <portal n="Thread Exit" a="-33.54485,-34.36333" al="21590" e="-33.52528,-34.34614" el="21590" c="54560104" in="-" t="639342360571175225" />
+  <portal n="Thread Exit" a="-6.92305,-100.30658" al="632" c="02780109" t="639342798211213711" />
+  <portal n="Thread Exit" a="-6.31813,-99.64229" al="632" e="-96.67136,-101.67128" el="7" c="02780200" in="v1" t="639342826165085307" />
+  <portal n="Portal to Town Network" a="69.56247,17.55806" t="639342882502928978" />
+  <portal n="Olthoi Tunnel" a="69.83628,18.79993" e="64,82.4" c="96D6010A" t="639342882681884951" />
+  <portal n="Lost Ruins" a="-82.55773,94.83162" min="150" t="639342888024169606" />
+  <portal n="Catacombs of Ithaenc Portal" a="-82.41972,93.39884" t="639342888587235907" />
+  <portal n="Heartland" a="85.53595,-8.09119" e="22.5,37.1" t="639342893481791819" />
+  <portal n="Frozen Tomb" a="85.82949,-6.96934" min="200" c="76E901B1" t="639342904796947432" />
+  <portal n="Surface" a="83.00277,-6.64931" al="30695" c="77E702E7" t="639342904926247691" />
+  <portal n="Surface" a="82.5173,-6.46729" al="30695" c="77E70128" t="639342906316499346" />
+  <portal n="Sanctum Residential Halls Portal" a="25.47749,48.72197" t="639342911979802975" />
+  <portal n="Cragstone Meeting Hall Portal" a="25.99565,49.0951" c="BC9F0169" t="639342912000183407" />
+  <portal n="Effigy Foundry Portal" a="25.72757,49.20558" c="BC9F0165" t="639342912030694522" />
+  <portal n="Portal to Town Network" a="25.57834,49.19341" t="639342912038355911" />
+  <portal n="Thread Exit" a="-9.23979,-63.05446" e="-96.66227,-101.68775" el="7" in="v1" t="639342917266672554" />
+  <portal n="Thread Exit" a="-38.95667,82.84333" t="639342919468610058" />
+  <portal n="Thread Exit" a="-38.77168,83.24867" t="639342930402059445" />
+  <portal n="Thread Exit" a="-38.61386,83.30755" e="-96.6525,-101.68703" el="7" in="v1" t="639342937954432475" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" in="v1" t="639342488886658722" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639339328953147016" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
+  <avoid k="Olthoi Tunnel@69.83628,18.79994" />
+  <avoid k="Olthoi Tunnel@64.0814,82.51948" />
+  <avoid k="Olthoi Tunnel@69.83628,18.79993" />
+  <avoid k="Olthoi Tunnel@-14.16344,43.1" />
+  <avoid k="Olthoi Tunnel@-75.06193,21.49934" />
+  <avoid k="Olthoi Tunnel@12.538,-0.00034" />
+  <avoid k="Olthoi Tunnel@-93.26347,-50.40006" />
+  <avoid k="Olthoi Tunnel@86.23716,-52.29975" />
+  <avoid k="Olthoi Tunnel@-87.66336,-65.10009" />
+  <avoid k="Olthoi Tunnel@65.67312,80.28689" />
+  <avoid k="Olthoi Tunnel@32.43659,56.30008" />
+  <avoid k="Olthoi Tunnel@85.43816,57.29965" />
+  <avoid k="Olthoi Tunnel@66.52243,80.18241" />
+  <avoid k="Olthoi Tunnel@-26.76163,94.90049" />
+  <avoid k="Olthoi Tunnel@67.50588,79.80741" />
+  <avoid k="Olthoi Tunnel@67.3892,80.33362" />
+  <avoid k="Olthoi Tunnels@48.0681,52.98462" />
+  <avoid k="Olthoi Tunnel@65.18624,80.71278" />
+  <avoid k="Olthoi Tunnel@63.46808,81.89077" />
+  <avoid k="Olthoi Tunnel@65.18035,82.00611" />
+  <avoid k="Olthoi Tunnel@65.38993,83.59601" />
+  <avoid k="Olthoi Tunnel@42.13784,-82.70007" />
+  <avoid k="Olthoi Tunnel@-62.76366,96.20041" />
+  <avoid k="Olthoi Tunnel@64.12425,80.57554" />
+  <avoid k="Olthoi Tunnel@69.4047,80.30571" />
+  <avoid k="Olthoi Tunnel@68.49927,79.68726" />
   <gone k="Colier@-100.51663,8.78329" t="639335099337810776" />
   <gone k="Halls of Helm@-100.55833,8.825" t="639335099337811252" />
   <gone k="Surface Portal@-30.27969,-101.13797" t="639335099337815538" />
@@ -514,6 +558,7 @@
   <gone k="Deeper Catacombs@10.80833,-100.56667" t="639339983773109876" />
   <gone k="Surface@26.85,-100.65" t="639342020627715655" />
   <gone k="Surface Portal@7.63425,-99.89167" t="639342075620278197" />
+  <gone k="Portal to Burun Fortress@-6.92305,-100.30658" t="639342798213118213" />
   <point n="Emissary of Asheron" ty="NPC" c="69.58,17.56" auto="1" />
   <point n="Yi Yo-Jin" ty="NPC" c="69.53,17.61" auto="1" />
   <point n="Loom" ty="NPC" c="69.53,17.64" auto="1" />
@@ -926,6 +971,65 @@
   <point n="Town Crier" ty="NPC" c="13.51,0.7" auto="1" />
   <point n="Sign" ty="NPC" c="13.54,0.7" auto="1" />
   <point n="Coman ibn Rashid" ty="NPC" c="13.57,0.73" auto="1" />
+  <point n="Melkoras's Vault" ty="Vendor" c="82.39,-43.47" auto="1" />
+  <point n="Emissary of Asheron" ty="NPC" c="-12.33,-74.99" auto="1" />
+  <point n="San Ming" ty="NPC" c="-33.54,72.76" auto="1" />
+  <point n="Sacmisi" ty="Vendor" c="-33.83,72.63" auto="1" />
+  <point n="Contract Broker" ty="Vendor" c="-33.48,72.98" auto="1" />
+  <point n="Shard of First Light" ty="NPC" c="-33.75,72.89" auto="1" />
+  <point n="Ando Shiraiwa" ty="NPC" c="-33.75,72.86" auto="1" />
+  <point n="Driftwarden Provisioner" ty="Vendor" c="-33.74,72.89" auto="1" />
+  <point n="Oi-Tong Ye " ty="NPC" c="-33.52,73" auto="1" />
+  <point n="Apprentice Alchemist" ty="NPC" c="-33.31,72.77" auto="1" />
+  <point n="Tailor's Apprentice" ty="NPC" c="-33.69,72.78" auto="1" />
+  <point n="Collector" ty="NPC" c="-33.52,72.93" auto="1" />
+  <point n="Trophy Smith" ty="NPC" c="-33.53,72.58" auto="1" />
+  <point n="Lou Ka" ty="NPC" c="-33.49,73.01" auto="1" />
+  <point n="Cooking Forge" ty="NPC" c="-33.24,73.1" auto="1" />
+  <point n="Salvaging Forge" ty="NPC" c="-33.61,72.61" auto="1" />
+  <point n="Fletching Forge" ty="NPC" c="-33.32,72.5" auto="1" />
+  <point n="Alchemy Forge" ty="NPC" c="-33.79,72.68" auto="1" />
+  <point n="Lockpick Forge" ty="NPC" c="-33.42,72.97" auto="1" />
+  <point n="Stephanie" ty="NPC" c="-33.18,72.7" auto="1" />
+  <point n="Gonjoku Den" ty="NPC" c="-33.41,73.27" auto="1" />
+  <point n="Apprentice Scrivener of Item and War Magic" ty="Vendor" c="-33.59,73.38" auto="1" />
+  <point n="Wedding Planner" ty="Vendor" c="42.09,33.93" auto="1" />
+  <point n="Novedion the Gem Seller" ty="Vendor" c="42.18,33.77" auto="1" />
+  <point n="Contract Broker" ty="Vendor" c="42.2,33.73" auto="1" />
+  <point n="Bottle" ty="NPC" c="42.21,33.7" auto="1" />
+  <point n="Cooking Forge" ty="NPC" c="42.21,33.63" auto="1" />
+  <point n="Lockpick Forge" ty="NPC" c="42.1,33.76" auto="1" />
+  <point n="Agent of the Arcanum" ty="NPC" c="42.07,33.93" auto="1" />
+  <point n="Apprentice Alchemist" ty="NPC" c="42.08,33.83" auto="1" />
+  <point n="Arcanum Refurbisher" ty="NPC" c="42.07,33.92" auto="1" />
+  <point n="Exploration Marker" ty="NPC" c="42.24,33.72" auto="1" />
+  <point n="Shard of First Light" ty="NPC" c="41.91,33.55" auto="1" />
+  <point n="Driftwarden Provisioner" ty="Vendor" c="41.92,33.54" auto="1" />
+  <point n="Edda Coleward" ty="NPC" c="41.92,33.51" auto="1" />
+  <point n="Town Crier" ty="NPC" c="41.98,33.37" auto="1" />
+  <point n="Fletching Forge" ty="NPC" c="42.59,33.69" auto="1" />
+  <point n="Asenala" ty="Vendor" c="42.59,33.9" auto="1" />
+  <point n="Grand Sentinel Ehcac" ty="NPC" c="-82,94.77" auto="1" />
+  <point n="Ithaenc Quiddity Seed" ty="NPC" c="-82.72,93.39" auto="1" />
+  <point n="Exploration Marker" ty="NPC" c="-83.03,93.19" auto="1" />
+  <point n="Royal Scout" ty="NPC" c="58.52,-10.31" auto="1" />
+  <point n="Captain Tulmada" ty="NPC" c="59.26,-10.35" auto="1" />
+  <point n="Garbage Barrel" ty="NPC" c="25.72,48.21" auto="1" />
+  <point n="Component Exchanger" ty="NPC" c="25.69,48.31" auto="1" />
+  <point n="Town Crier" ty="NPC" c="25.93,48.38" auto="1" />
+  <point n="Glysander Cartoth" ty="NPC" c="25.72,48.53" auto="1" />
+  <point n="Magrom the Red, Barkeeper" ty="Vendor" c="25.7,48.79" auto="1" />
+  <point n="Town Crier" ty="NPC" c="25.61,48.75" auto="1" />
+  <point n="Ivory Crafter" ty="NPC" c="25.66,48.78" auto="1" />
+  <point n="Town Crier" ty="NPC" c="25.52,49.1" auto="1" />
+  <point n="Leather Crafter" ty="NPC" c="25.77,49.2" auto="1" />
+  <point n="Wing Collector" ty="NPC" c="25.51,49.2" auto="1" />
+  <point n="Sign" ty="NPC" c="25.41,49.18" auto="1" />
+  <point n="Barnar the Tinker" ty="NPC" c="25.31,49.08" auto="1" />
+  <point n="Janet" ty="NPC" c="25.31,49.2" auto="1" />
+  <point n="Town Crier" ty="NPC" c="25.17,48.42" auto="1" />
+  <point n="Ember Ward" ty="NPC" c="-9.57,-63" auto="1" />
+  <point n="Dormant Craftwork Golem" ty="NPC" c="-39.12,83.16" auto="1" />
   <random k="Plateau Hunters' Camp (Rec Lvl 275)@43.48542,-85.3" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
@@ -941,11 +1045,11 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="-33.52528,-34.34614" el="21590" in="-" t="639342360571178262" />
+    <start k="spell" n="Portal Recall" e="-96.66227,-101.68775" el="7" in="v1" t="639342917266673033" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="43.5069,-85.38918" in="-" t="639339158104361140" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="-33.52528,-34.34614" el="21590" in="-" t="639342360571178360" />
+    <start k="gem" n="Portal Recall Gem" e="-96.66227,-101.68775" el="7" in="v1" t="639342917266673051" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
     <start k="cmd" n="/ls" e="43.50723,-85.38941" t="639339138600770297" />
   </char>

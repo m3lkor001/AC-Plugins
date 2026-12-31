@@ -2,6 +2,18 @@
 
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
+## 2026-12-30 - Ctrl and Shift click into the Ust and vendors, a Not known filter for crafting spells, and salvage and vendor fixes
+*Builds: ACGodot 1136, MelkTank 1194, MelksQB 90, Remote 2.42*
+
+**Added**
+- Ctrl+click on a pack item puts it into the open Salvage window or vendor's sell row (or takes it off again); Shift+click puts in every item of the same kind from the main pack and all bags - every glyph, scroll, ink or quill of the family, or all salvage of one material (only part-used bags go in the Ust). The phone app's tap menu has both (phone app 2.42).
+- MelkTank Crafting: a "Not known" checkbox for the Spell lists (War, Item, Life, Creature, Void) shows only the spells you haven't learned yet. Aura scrolls and Spirit Drinker Self are matched to the spell they teach.
+
+**Fixed**
+- The vendor window no longer flashes or jumps its scroll bar on long lists: it is only drawn again when something shown changes, and picking a ware keeps the list and its scroll where they are. The mule's Sell list also stays scrolled where you left it.
+- Chest and corpse Salvage buttons now follow your pack: Salvage now lights up as the taken items arrive, a run cut short by a full pack no longer leaves Salvage All stuck, and a salvage the server didn't do keeps its list so Salvage now can retry it.
+- MelkTank Buffs: after a death the full rebuff is skipped when your spells are still on you (Enduring Enchantment is not always told to the plugin).
+
 ## 2026-12-30 - Adviser: weapons, rotation and who does what
 *Builds: ACGodot 1092, MelkTank 1188, MelksQB 86, Remote 2.42*
 
