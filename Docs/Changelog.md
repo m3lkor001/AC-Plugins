@@ -2,6 +2,23 @@
 
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
+## 2027-01-01 - Infinite Leaftide storage and strongboxes, Ctrl / Shift click with chests, settings that follow the character, corrected skill numbers
+*Builds: ACGodot 1161, MelkTank 1220, MelksQB 91, Remote 2.42*
+
+**Added**
+- Infinite Leaftide account storage: the Storage pack is shown last in the pack column, with its strongboxes inside. Double-click a strongbox to open it like a chest, or drop things on one. What is in storage doesn't count as carried, and looting and the plugins leave it alone.
+- With a chest or strongbox open, Ctrl+click moves that one thing in or out, and Shift+click moves everything of the same kind, from any pack. On corpses the clicks only take things out.
+- Window places and key bindings are now those of the character you pick at the character screen, not the one the game was started with.
+- MelkTank: two checkboxes to have pets (Main page, Pet Options) or your mule (Mule page) out before a fight starts. The fight waits 8 seconds at most.
+
+**Fixed**
+- Skill numbers match the server: trained skills read 5 too high, so an item could look wieldable when the server refused it. Base skills now include the specialized bonus and the all-skills aura.
+- Switching character at the character screen now loads that character's MelkTank and MelksQB settings; before, the second character played on the first one's and saved over them.
+- Doors the server makes as creatures (Xi Ru's Sanctum, the Bandit Hideout bookcase, the Sealed Doors) open on screen.
+- Weakened Blood on monster plates has its own name and icon, and stays up when it is renewed.
+- Your mule's hits are no longer coloured as kills in chat, and the "Role: ... Element: ..." line no longer keeps appearing.
+- No crouch when taking things out of a strongbox.
+
 ## 2026-12-31 - Class ability stacks on screen, mule role / element / look, Weakened Blood on plates, DreamWeave levels past 275
 *Builds: ACGodot 1148, MelkTank 1217, MelksQB 90, Remote 2.42*
 

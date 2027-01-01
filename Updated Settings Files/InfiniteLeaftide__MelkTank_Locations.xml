@@ -207,14 +207,14 @@
   <L lb="6444" default="Unknown" seen="639321637129965667" updated="639321637129965670" />
   <L lb="6448" default="Unknown" name="Mount Ingot" seen="639320454055817282" updated="639320454055817284" />
   <L lb="6548" default="Unknown" seen="639327836256115410" updated="639327836256115420" />
-  <L lb="7400" default="Unknown" name="Mellas Court Appartments" seen="639332385194000175" updated="639332385194000218" />
+  <L lb="7400" default="Unknown" name="Mellas Court Appartments" seen="639343511593990384" updated="639343511593991614" />
   <L lb="77E7" default="Frozen Tomb" seen="639301931610916671" updated="639301931610916671" />
   <L lb="7D64" default="Unknown" seen="639333113234653277" updated="639333113234655296" />
   <L lb="7E02" default="The Shadows" seen="639321652098528144" updated="639321652098528147" />
   <L lb="7E04" default="Unknown" seen="639321596952095369" updated="639321596952095372" />
   <L lb="7F03" default="Unknown" seen="639334298984282088" updated="639334298984282132" />
   <L lb="8602" default="Unknown" name="Tutorial Dungeon" seen="639304183279426063" updated="639304183279428101" />
-  <L lb="8A02" default="Facility Hub" seen="639334548284817994" updated="639334548284817998" />
+  <L lb="8A02" default="Facility Hub" seen="639343512250579478" updated="639343512250579481" />
   <L lb="8A04" default="Disco Inferno" seen="639301952790523466" updated="639301952790523466" />
   <L lb="8C04" default="Outer Courtyard" seen="639333043709107437" updated="639333043709111261" />
   <L lb="8E4F" default="Unknown" seen="639321563410895077" updated="639321563410895079" />
@@ -254,7 +254,7 @@
   <L lb="6143" v="2" default="Unknown" name="Penthouse Penthouse" seen="639331626021334654" updated="639331626021334656" />
   <L lb="8A02" v="2" default="Unknown" name="Enlightened Facility Hub" seen="639327006944652954" updated="639327006944652956" />
   <L lb="00CE" v="3" default="Unknown" seen="639342155047430637" updated="639342155047432486" />
-  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639343356034358523" updated="639343356034361020" />
+  <L lb="00E5" v="3" default="Tyrant's Quarry" name="Tyrant's Quarry" seen="639343534523012461" updated="639343534523013913" />
   <L lb="01C2" v="3" default="Wailing Cells" name="Wailing Cells" seen="639324752001017656" updated="639324752001017657" />
   <L lb="02FA" v="3" default="Unknown" name="7500 QB Lounge" seen="639331626190244985" updated="639331626190244987" />
   <L lb="5649" v="3" default="Unknown" name="Chamber of Idols" seen="639308677292078678" updated="639308677292080776" />
@@ -265,5 +265,5 @@
   <L lb="614B" v="4" default="Unknown" name="Dusty Hovel" seen="639301757738949756" updated="639301757782180018" />
   <L lb="012F" v="5" default="Unknown" name="Halls of Introduction" seen="639321393975743580" updated="639321393975743582" />
   <L lb="F25B" v="12" default="Unknown" name="T12 Bunker &amp; LS" seen="639328687506420030" updated="639328687506420723" />
-  <L lb="F25B" v="13" default="Unknown" seen="639338389867224004" updated="639338389867224932" />
+  <L lb="F25B" v="13" default="Unknown" seen="639343518997036858" updated="639343518997038665" />
 </Locations>

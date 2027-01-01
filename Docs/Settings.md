@@ -1,6 +1,6 @@
 # MelkTank settings
 
-Generated from the source of MelkTank b1217. Every setting can be set in the window, or from the chat box with
+Generated from the source of MelkTank b1220. Every setting can be set in the window, or from the chat box with
 `/mt set <Name> <value>` (`on` / `off` for switches) and read back with `/mt get <part of the name>`.
 `/mt navset` is the same but is put back when Nav is switched off (for a meta's start state).
 
@@ -99,6 +99,7 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 
 | Setting (`/mt set`) | What it is | Default | More |
 |---|---|---|---|
+| `MuleBeforeFight` | Mule out before fighting | - |  |
 | `MuleHeal` | Heal the mule | - |  |
 | `MuleHealPct` | Heal the mule when its health is under (%) | 60 |  |
 | `MuleHealPriority` | Heal the mule before anything else (after me, the one I follow and the fellowship) | - |  |
@@ -219,6 +220,7 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 | Setting (`/mt set`) | What it is | Default | More |
 |---|---|---|---|
 | `PetNoSummonInFight` | Summon before the fight only | false | No summons (or pet swaps) once a fight has started - Combat on with monsters in range or a cast going. The pet comes out on the way in: the summoner looks |
+| `PetBeforeFight` | Pets out before fighting | false | No attack while no pet is out and one can be summoned: the essence is used at once (no waiting for a gap in casting), and the fight starts when the pet shows. The same when the pet's time runs out in the middle of a fight. It never waits long: with no essence ready, a pet that just died, or no pet within 8 s, the fight goes on. Pets are summoned from the attack range at least, so the pet range can't hold them back. /mt set PetBeforeFight on\|off |
 | `PetOnlyInCombat` | Only summon while Combat is on | false | While Combat is off (or MelkTank is off), nothing is summoned - not even a pet it was about to swap in. It carries on as soon as Combat is back on. Pets already out stay out; recharging still happens. /mt set PetOnlyInCombat on\|off |
 | `PetRechargeBetweenPacks` | Recharge pets between packs only | false | A pet that needs recharging waits until the fight is over (nothing in range) - even the 'after 90 s anyway' - so casting doesn't wait on it. /mt set PetRechargeBetweenPacks on\|off |
 

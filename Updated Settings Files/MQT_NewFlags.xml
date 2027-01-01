@@ -1742,4 +1742,12 @@
     <Flag name="LoyalToShadeOfLadyAdja" firstSeen="2026-12-30T21:16:41.4073906-08:00" />
     <Flag name="MaraeHuntNorthOlthoiCleared" firstSeen="2026-12-31T10:58:26.1446320-08:00" />
     <Flag name="MaraeHuntNorthGolemCleared" firstSeen="2026-12-31T10:58:42.5106291-08:00" />
+    <Flag name="MaraeHuntNorthCarenziCleared" firstSeen="2026-12-31T18:17:27.3936379-08:00" />
+    <Flag name="MaraeHuntNorthSiraluunCleared" firstSeen="2026-12-31T18:17:30.4473664-08:00" />
+    <Flag name="MaraeHuntNorthGromnieCleared" firstSeen="2026-12-31T18:17:32.0613955-08:00" />
+    <Flag name="MaraeHuntNorthZefirCleared" firstSeen="2026-12-31T18:17:35.8411490-08:00" />
+    <Flag name="MaraeHuntNorthUrsuinCleared" firstSeen="2026-12-31T18:17:39.6329010-08:00" />
+    <Flag name="MaraeHuntPlateauZefirCleared" firstSeen="2026-12-31T21:40:48.9483883-08:00" />
+    <Flag name="MaraeHuntPlateauSiraluunCleared" firstSeen="2026-12-31T21:40:55.4232867-08:00" />
+    <Flag name="MaraeHuntPlateauVirindiCleared" firstSeen="2026-12-31T21:41:00.9044377-08:00" />
 </MQT_NewFlags>

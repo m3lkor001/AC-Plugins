@@ -514,6 +514,7 @@
   <portal n="Thread Exit" a="-21.37004,-1.93921" e="-96.65836,-101.68917" el="7" in="v1" t="639343496499085100" />
   <portal n="Thread Exit" a="-99.56877,-101.46555" al="3" e="-96.67452,-101.6651" el="7" c="0003019E" in="v1" t="639343505102153684" />
   <portal n="Samurai Hausu" a="79.61935,-40.80037" min="200" c="4CE20102" t="639343531921129870" />
+  <portal n="Hoshino Tower" a="79.20085,-40.41952" min="200" t="639343832630479752" />
   <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" in="v1" t="639343429676863784" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639343506563240534" />
@@ -1050,6 +1051,7 @@
   <point n="Dormant Craftwork Golem" ty="NPC" c="-39.12,83.16" auto="1" />
   <point n="Earth Ward" ty="NPC" c="-63.78,-66.95" auto="1" />
   <point n="Dormant Craftwork Golem" ty="NPC" c="-21.8,-2.06" auto="1" />
+  <point n="Mysterious Hatch" ty="NPC" c="78.63,-40.6" auto="1" />
   <random k="Plateau Hunters' Camp (Rec Lvl 275)@43.48542,-85.3" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
@@ -1065,12 +1067,12 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="93.43343,-100.9433" el="501" t="639343631348545204" />
+    <start k="spell" n="Portal Recall" e="82.3853,-43.46905" in="-" t="639343838878798404" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
-    <start k="spell" n="Lifestone Sending" e="53.49235,-79.8385" in="-" t="639343048540079065" />
+    <start k="spell" n="Lifestone Sending" e="45.23563,-75.04292" in="-" t="639343739100905392" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
     <start k="gem" n="Portal Recall Gem" e="93.43343,-100.9433" el="501" t="639343631348548495" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
-    <start k="cmd" n="/ls" e="53.49235,-79.8385" t="639342968218913060" />
+    <start k="cmd" n="/ls" e="53.50568,-79.84322" t="639343863008302302" />
   </char>
 </MQT_Travel>

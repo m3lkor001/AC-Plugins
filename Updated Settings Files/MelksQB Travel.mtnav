@@ -1,6 +1,11 @@
 <MelkTankRoute name="MelksQB Travel" mode="0" arrive="2.5" stuck="2" stuckback="2" stuckafter="1">
-  <Step kind="Point" ns="53.15691650547251" ew="-80.27051510747911" z="47.20777427146519" text="" wait="1000" />
-  <Step kind="Point" ns="53.05461100364834" ew="-80.43034340498608" z="41.23536112127311" text="" wait="1000" />
-  <Step kind="Point" ns="52.95230550182418" ew="-80.59017170249304" z="30.85089702371614" text="" wait="1000" />
-  <Step kind="Point" ns="52.85000000000001" ew="-80.75" z="24.000000000000153" text="" wait="1000" />
+  <Step kind="Point" ns="45.249112171865434" ew="-75.03312391404721" z="92.00599322556417" text="" wait="1000" />
+  <Step kind="Point" ns="45.35750325520833" ew="-74.95437825520834" z="95.53130981657226" text="" wait="1000" />
+  <Step kind="Point" ns="45.474169921875" ew="-74.908544921875" z="92.00000000000001" text="" wait="1000" />
+  <Step kind="Point" ns="45.59083658854168" ew="-74.86271158854169" z="93.3220047950741" text="" wait="1000" />
+  <Step kind="Point" ns="45.770627170138894" ew="-74.75048828125" z="92" text="" wait="1000" />
+  <Step kind="Point" ns="45.97896050347224" ew="-74.64840494791667" z="91.40736629344782" text="" wait="1000" />
+  <Step kind="Point" ns="46.17958441840277" ew="-74.50076497395833" z="90" text="" wait="1000" />
+  <Step kind="Point" ns="46.314792209201386" ew="-74.42538248697916" z="90" text="" wait="1000" />
+  <Step kind="Point" ns="46.45" ew="-74.35" z="90" text="" wait="1000" />
 </MelkTankRoute>
