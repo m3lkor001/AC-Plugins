@@ -160,7 +160,7 @@
   <portal n="Portal to Kryst" a="-96.59985,-101.33949" al="7" e="-74.6,84.1" c="00070185" t="639330781242355752" />
   <portal n="Portal to Silyun" a="-97.01655,-101.72667" al="7" e="87.2,-70.8" c="0007012B" t="639330781249919789" />
   <portal n="Danby's Outpost" a="-97.01667,-101.58992" al="7" e="23.1,-29.9" c="0007016A" t="639330781257508411" />
-  <portal n="Asheron's Castle" a="-97.05966,-101.65831" al="7" e="21.2,69.1" c="00070104" in="-" t="639342911776915724" />
+  <portal n="Asheron's Castle" a="-97.05966,-101.65831" al="7" e="21.25505,69.1875" c="00070104" in="-" t="639343528472676880" />
   <portal n="Fiun Outpost" a="-97.05841,-101.72583" al="7" e="95.8,-56.8" c="0007012C" t="639330781272659545" />
   <portal n="Portal to Eastwatch" a="-97.05856,-101.58953" al="7" e="90.2,-43.3" min="80" c="0007016B" t="639330781280324162" />
   <portal n="Candeth Keep Portal" a="-97.08485,-101.65833" al="7" e="-87.5,-67" c="0007014F" t="639330781287907318" />
@@ -500,9 +500,23 @@
   <portal n="Thread Exit" a="-38.95667,82.84333" t="639342919468610058" />
   <portal n="Thread Exit" a="-38.77168,83.24867" t="639342930402059445" />
   <portal n="Thread Exit" a="-38.61386,83.30755" e="-96.6525,-101.68703" el="7" in="v1" t="639342937954432475" />
-  <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" in="v1" t="639342488886658722" />
+  <portal n="Thread Exit" a="18.14399,-99.81499" al="407" c="0197035C" t="639343449536548027" />
+  <portal n="Thread Exit" a="17.84987,-100.99703" al="407" c="01970108" t="639343457946703970" />
+  <portal n="Thread Exit" a="17.83669,-101.02922" al="407" e="-96.66727,-101.67574" el="7" c="01970107" in="v1" t="639343459962138135" />
+  <portal n="Thread Exit" a="-17.96267,-100.71464" al="361" c="0169017E" t="639343463784065791" />
+  <portal n="Thread Exit" a="-18.07569,-100.55009" al="361" c="0169019C" t="639343468240742413" />
+  <portal n="Thread Exit" a="23.75,-99.175" al="928" c="03A00280" t="639343472435664157" />
+  <portal n="Thread Exit" a="25.86248,-99.14314" al="928" c="03A0014A" t="639343478236907003" />
+  <portal n="Thread Exit" a="25.3969,-99.17688" al="928" e="-96.67194,-101.68257" el="7" c="03A00139" in="v1" t="639343478993112241" />
+  <portal n="Thread Exit" a="-63.97915,-66.437" t="639343484693820593" />
+  <portal n="Thread Exit" a="-63.80692,-66.71829" e="-96.67042,-101.68437" el="7" in="v1" t="639343488018927324" />
+  <portal n="Thread Exit" a="-21.42021,-1.88487" t="639343488639537582" />
+  <portal n="Thread Exit" a="-21.37004,-1.93921" e="-96.65836,-101.68917" el="7" in="v1" t="639343496499085100" />
+  <portal n="Thread Exit" a="-99.56877,-101.46555" al="3" e="-96.67452,-101.6651" el="7" c="0003019E" in="v1" t="639343505102153684" />
+  <portal n="Samurai Hausu" a="79.61935,-40.80037" min="200" c="4CE20102" t="639343531921129870" />
+  <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" in="v1" t="639343429676863784" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
-  <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639339328953147016" />
+  <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639343506563240534" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
   <avoid k="Olthoi Tunnel@69.83628,18.79994" />
   <avoid k="Olthoi Tunnel@64.0814,82.51948" />
@@ -559,6 +573,10 @@
   <gone k="Surface@26.85,-100.65" t="639342020627715655" />
   <gone k="Surface Portal@7.63425,-99.89167" t="639342075620278197" />
   <gone k="Portal to Burun Fortress@-6.92305,-100.30658" t="639342798213118213" />
+  <gone k="Surface@18.14399,-99.81499" t="639343449538594021" />
+  <gone k="Surface@17.84987,-100.99703" t="639343457948557233" />
+  <gone k="Surface Portal@-17.96267,-100.71464" t="639343463785920841" />
+  <gone k="Surface Portal@23.75,-99.175" t="639343472437191615" />
   <point n="Emissary of Asheron" ty="NPC" c="69.58,17.56" auto="1" />
   <point n="Yi Yo-Jin" ty="NPC" c="69.53,17.61" auto="1" />
   <point n="Loom" ty="NPC" c="69.53,17.64" auto="1" />
@@ -1030,6 +1048,8 @@
   <point n="Town Crier" ty="NPC" c="25.17,48.42" auto="1" />
   <point n="Ember Ward" ty="NPC" c="-9.57,-63" auto="1" />
   <point n="Dormant Craftwork Golem" ty="NPC" c="-39.12,83.16" auto="1" />
+  <point n="Earth Ward" ty="NPC" c="-63.78,-66.95" auto="1" />
+  <point n="Dormant Craftwork Golem" ty="NPC" c="-21.8,-2.06" auto="1" />
   <random k="Plateau Hunters' Camp (Rec Lvl 275)@43.48542,-85.3" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
@@ -1045,11 +1065,11 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="-96.66227,-101.68775" el="7" in="v1" t="639342917266673033" />
+    <start k="spell" n="Portal Recall" e="93.43343,-100.9433" el="501" t="639343631348545204" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
     <start k="spell" n="Lifestone Sending" e="53.49235,-79.8385" in="-" t="639343048540079065" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="-96.66227,-101.68775" el="7" in="v1" t="639342917266673051" />
+    <start k="gem" n="Portal Recall Gem" e="93.43343,-100.9433" el="501" t="639343631348548495" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
     <start k="cmd" n="/ls" e="53.49235,-79.8385" t="639342968218913060" />
   </char>

@@ -4,15 +4,15 @@
   "acgodot-linux": {
    "path": "Linux/ACGodot-Client.zip",
    "top": "ACGodot",
-   "stamp": "d8f3687411abc70f",
-   "label": "ACGodot b1136",
+   "stamp": "3b53a8a077d68343",
+   "label": "ACGodot b1148",
    "files": {
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "71e03effba26",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "40c0392faa41",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "0833efb6cf55",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "99ffc1b6c413",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "a22bcf2a7e68",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "2c72cd8b9459",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "87efd10303a9",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "4dc1034cedce",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -85,17 +85,17 @@
   "acgodot-win": {
    "path": "Windows/ACGodotWin-Client.zip",
    "top": "ACGodotWin",
-   "stamp": "48c9a43cdae37257",
-   "label": "ACGodot b1136",
+   "stamp": "331f6b1617708122",
+   "label": "ACGodot b1148",
    "files": {
     ".gitignore": "a3385c320223",
     ".godot/.gdignore": "adc83b19e793",
-    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "71e03effba26",
+    ".godot/mono/temp/bin/Debug/ACE.Loot.dll": "40c0392faa41",
     ".godot/mono/temp/bin/Debug/ACGodot.deps.json": "4bf6a3a1e838",
-    ".godot/mono/temp/bin/Debug/ACGodot.dll": "0833efb6cf55",
+    ".godot/mono/temp/bin/Debug/ACGodot.dll": "99ffc1b6c413",
     ".godot/mono/temp/bin/Debug/ACGodot.runtimeconfig.json": "a591b46a49fb",
-    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "a22bcf2a7e68",
-    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "2c72cd8b9459",
+    ".godot/mono/temp/bin/Debug/AcDream.Core.dll": "87efd10303a9",
+    ".godot/mono/temp/bin/Debug/AcDream.Plugin.Abstractions.dll": "4dc1034cedce",
     ".godot/mono/temp/bin/Debug/BCnEncoder.dll": "8d55633820c1",
     ".godot/mono/temp/bin/Debug/CommunityToolkit.HighPerformance.dll": "aea69acdbbbf",
     ".godot/mono/temp/bin/Debug/DatReaderWriter.dll": "bb00113cc21f",
@@ -139,7 +139,7 @@
     "plugins/MelksQB/Travel/locations.xml": "12a2f28f3a5b",
     "plugins/MelksQB/Travel/sea.bin": "62b393247c31",
     "plugins/MelksQB/Travel/sea2.bin": "ab3409cca9fb",
-    "plugins/MelksTank/MelksTank.dll": "8002d1373628",
+    "plugins/MelksTank/MelksTank.dll": "5994e2121438",
     "plugins/lib/ACGodot.DecalShim.dll": "7e791ccf2b07",
     "plugins/plugins.json": "5db505407ef9",
     "project.godot": "a2a7bfbd24fb",
@@ -198,11 +198,11 @@
     "src/Audio/WorldAudio.cs.uid": "93f24e3377d2",
     "src/Backups.cs": "b6bd561c2b14",
     "src/Backups.cs.uid": "e7b7db1e97d4",
-    "src/BuildInfo.cs": "60e90562b4d2",
+    "src/BuildInfo.cs": "46057456fec2",
     "src/BuildInfo.cs.uid": "dfde3413d1bc",
     "src/Combat/Augs.cs": "91f41fc3d4ba",
     "src/Combat/Augs.cs.uid": "5dc081140d92",
-    "src/Combat/Character.cs": "88442c1023ff",
+    "src/Combat/Character.cs": "2a3c95f2a121",
     "src/Combat/Character.cs.uid": "dc0b0492ca8b",
     "src/Combat/CombatHud.cs": "5194e4e7a0fa",
     "src/Combat/CombatHud.cs.uid": "d51d63ac059c",
@@ -210,7 +210,7 @@
     "src/Combat/CombatSystem.cs.uid": "581d889c6ef8",
     "src/Combat/Items.cs": "ca134aa6b95f",
     "src/Combat/Items.cs.uid": "be688a9cdeb1",
-    "src/Combat/LevelTable.cs": "d8974bdb739a",
+    "src/Combat/LevelTable.cs": "d8d32c5e86e2",
     "src/Combat/LevelTable.cs.uid": "b44c7fcae02e",
     "src/Combat/Rules.cs": "c213dd4305bd",
     "src/Combat/Rules.cs.uid": "d9e94f8652a5",
@@ -241,11 +241,11 @@
     "src/FrameWatch.cs.uid": "d6aac44424ac",
     "src/KeyMap.cs": "5c293875765e",
     "src/KeyMap.cs.uid": "442a0741829d",
-    "src/Magic/MagicSystem.cs": "33d2dcca37bf",
+    "src/Magic/MagicSystem.cs": "a388ab1e6cc7",
     "src/Magic/MagicSystem.cs.uid": "6572173f92ae",
     "src/Magic/SpellbookWindow.cs": "69eddb2066b8",
     "src/Magic/SpellbookWindow.cs.uid": "eb69e825b899",
-    "src/Main.cs": "09d61a6f0be2",
+    "src/Main.cs": "792a8139d159",
     "src/Main.cs.uid": "0f95ea76f216",
     "src/MainModern.cs": "6c0b28087537",
     "src/MainModern.cs.uid": "3a20533a0741",
@@ -266,7 +266,7 @@
     "src/Net/AcCrypto.cs.uid": "c057c9c9d2fe",
     "src/Net/DreamFeeds.cs": "d443f13cf5d8",
     "src/Net/DwAugs.cs": "bd5f16fe0eed",
-    "src/Net/NetGame.cs": "34801890d370",
+    "src/Net/NetGame.cs": "3c5caed8be38",
     "src/Net/NetGame.cs.uid": "b490413322b4",
     "src/Net/NetSettings.cs": "3f2ba038a117",
     "src/Net/NetSettings.cs.uid": "b7fee65f190d",
@@ -370,7 +370,7 @@
     "src/UI/HouseWindow.cs.uid": "78d4c1c460f1",
     "src/UI/ImGuiLayer.cs": "09320a765e8d",
     "src/UI/ImGuiLayer.cs.uid": "b8b21d9f8bc4",
-    "src/UI/ItemCard.cs": "ee0b1e27bc2b",
+    "src/UI/ItemCard.cs": "f845f19221ec",
     "src/UI/KeyboardWindow.cs": "764b9a78040e",
     "src/UI/KeyboardWindow.cs.uid": "15d03ecbb224",
     "src/UI/Modern/CutPanel.cs": "f88373d2b732",
@@ -386,7 +386,7 @@
     "src/UI/Modern/ModernHud.Drawers.cs": "7193442c18d9",
     "src/UI/Modern/ModernHud.Drawers.cs.uid": "12375b7a850e",
     "src/UI/Modern/ModernHud.OrbChain.cs": "826b530aea43",
-    "src/UI/Modern/ModernHud.Pages.cs": "dc5302589d21",
+    "src/UI/Modern/ModernHud.Pages.cs": "7e47bb9047fd",
     "src/UI/Modern/ModernHud.Pages.cs.uid": "1fe002b8a687",
     "src/UI/Modern/ModernHud.Tools.cs": "8c5b2501485b",
     "src/UI/Modern/ModernHud.Tools.cs.uid": "aeb5efec4392",
@@ -401,7 +401,7 @@
     "src/UI/Modern/StaticUi.cs": "445d77aac135",
     "src/UI/Modern/Widgets.cs": "b67576074b7d",
     "src/UI/Modern/Widgets.cs.uid": "ee83ecf4ab0f",
-    "src/UI/NameTags.cs": "5526e75584b7",
+    "src/UI/NameTags.cs": "f1f33e311e9e",
     "src/UI/NameTags.cs.uid": "37732c872acc",
     "src/UI/NavArrow.cs": "8dc8105a68d8",
     "src/UI/NavArrow.cs.uid": "487a43347a65",
@@ -423,7 +423,7 @@
     "src/UI/RetailUi.cs.uid": "dd38c21d72c5",
     "src/UI/RetailWindow.cs": "ce17bf084cea",
     "src/UI/RetailWindow.cs.uid": "926e2751e03f",
-    "src/UI/SalvageWindow.cs": "2c936722894c",
+    "src/UI/SalvageWindow.cs": "5fe8aa2ffc15",
     "src/UI/SalvageWindow.cs.uid": "6af7b6ecc574",
     "src/UI/SelectionMarks.cs": "51871cac67c5",
     "src/UI/SelectionMarks.cs.uid": "ca4797a12926",
@@ -435,6 +435,7 @@
     "src/UI/SocialViews.cs.uid": "c5a8804704ec",
     "src/UI/SpellBar.cs": "4d88301a060a",
     "src/UI/SpellBar.cs.uid": "7a0f011faa9e",
+    "src/UI/StackMeters.cs": "829a68afe103",
     "src/UI/StatusLine.cs": "858457947b58",
     "src/UI/StatusLine.cs.uid": "6f03d62353d9",
     "src/UI/TargetCrosshair.cs": "002654d8b297",
@@ -915,21 +916,21 @@
   "melktank-acgodot": {
    "path": "MelkTank-ACGodot.zip",
    "top": "MelksTank",
-   "stamp": "c0fe8ca6cd634a99",
-   "label": "MelkTank b1194",
+   "stamp": "561d63447e807f56",
+   "label": "MelkTank b1217",
    "files": {
-    "MelksTank.dll": "8002d1373628",
+    "MelksTank.dll": "5994e2121438",
     "README.md": "45c9dd6133be"
    }
   },
   "melktank-retail": {
    "path": "MelkTank-Retail.zip",
    "top": "MelksTank",
-   "stamp": "6a1c754e8f2e5945",
-   "label": "MelkTank b1194",
+   "stamp": "cecdd750b09fa1b6",
+   "label": "MelkTank b1217",
    "files": {
     "MelkTank.dll": "24294c889ae0",
-    "MelkTankCore.dll": "d01eca10f6ea",
+    "MelkTankCore.dll": "e1c1d629baa5",
     "README.md": "802e794c3db5"
    }
   },
@@ -1896,21 +1897,21 @@
    "plugin": "melksqb",
    "dest": "Servers/DreamWeave/MQT_Travel_DreamWeave.xml",
    "mode": "merge",
-   "sha": "dc27bf3bcd57"
+   "sha": "99d7e69f4fe1"
   },
   "DreamWeave__MelkTank_Locations.xml": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_Locations.xml",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "068b05a4e7c3"
+   "sha": "88a0603cc211"
   },
   "DreamWeave__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/DreamWeave__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/DreamWeave/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "b4e1a457861c"
+   "sha": "a1edca9c9e20"
   },
   "InfiniteLeaftide__MQT_PortalBots.xml": {
    "path": "Updated Settings Files/InfiniteLeaftide__MQT_PortalBots.xml",
@@ -1931,14 +1932,14 @@
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_Locations.xml",
    "mode": "merge",
-   "sha": "2346b8505873"
+   "sha": "1e806a30fd74"
   },
   "InfiniteLeaftide__MelkTank_MonsterDb.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_MonsterDb.txt",
    "plugin": "melktank",
    "dest": "Servers/InfiniteLeaftide/MelkTank_MonsterDb.txt",
    "mode": "merge",
-   "sha": "b9f13109ac61"
+   "sha": "a958b9b3ba46"
   },
   "InfiniteLeaftide__MelkTank_ZoneLandblocks.txt": {
    "path": "Updated Settings Files/InfiniteLeaftide__MelkTank_ZoneLandblocks.txt",
@@ -1952,7 +1953,7 @@
    "plugin": "melksqb",
    "dest": "MQT_NewFlags.xml",
    "mode": "merge",
-   "sha": "59393d86d0e6"
+   "sha": "8f48847ab04d"
   },
   "MelkTank_Monsters.xml": {
    "path": "Updated Settings Files/MelkTank_Monsters.xml",
@@ -1987,7 +1988,7 @@
    "plugin": "melksqb",
    "dest": "Travel/MelksQB Travel.mtnav",
    "mode": "whole",
-   "sha": "d97ceec30f10"
+   "sha": "9aea0daa63a0"
   },
   "QuestDatabase.xml": {
    "path": "Updated Settings Files/QuestDatabase.xml",
@@ -2896,6 +2897,31 @@
    "builds": {
     "ACGodot": 1136,
     "MelkTank": 1194,
+    "MelksQB": 90,
+    "Remote": "2.42"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Class ability stacks on screen, mule role / element / look, Weakened Blood on plates, DreamWeave levels past 275",
+   "added": [
+    "Class ability stacks and charges on screen (DreamWeave): on the Classes page, Sanguine Reserve, Mana Rush, Frenzy, Resonance, Spellsurge and Kinetic Charge each get a tick, a colour with its opacity, a place (over your head in a half circle, or a column left or right of you) and sliders for distance and height. Blood Charges are orbs; the rest are segmented bars. Blood Charges are exact; Mana Rush is counted from your casts and set by the server's peak and fade lines; the others show empty or full.",
+    "MelkTank Mule page: Role and Element drop-downs (read quietly when the page opens), and a Look drop-down of your finished Beast Effigies with their levels and a Set button (in the marketplace only). Beast Effigies read Kills Until Ready, green at 50.",
+    "Weakened Blood (Blood Mage) shows on monster plates for its 20 seconds.",
+    "MelkTank Classes tab: hovering an ability shows the DreamWeave planner's text, its ranks and limits, and the skill that affects it with the rate it gives for that skill's training (untrained red, trained yellow, specialized green).",
+    "DreamWeave levels past 275: the XP bar and level numbers follow the server's own rule for levels beyond its chart.",
+    "MelkTank Items: a 'Salvage them now' button for the waiting list; Salvage now also takes pack items the loot profile marks Salvage. Dispel can cast Nullify or Eradicate when you have no dispel item. Character panel: spell total beside the number.",
+    "Loot rule 'empty pack slots' counts all your packs, not only the main one."
+   ],
+   "fixed": [
+    "Salvage no longer tries to salvage a hammer that has uses, or merge it as a partial bag; auto salvage closes the Ust window; the Ust in a side pack is found; /mt autosalvage and /mt salvagenow work.",
+    "Classes tab: the Buy button now buys one-rank abilities such as Summon 2x, and the earned points figure is right when nothing is learned yet.",
+    "An item taken from the vault or mule no longer shows (unknown item) for several seconds; using a thing just out of reach no longer loops.",
+    "Not known filter no longer lists Spirit Drinker Self; buff order puts Life Magic Mastery before the regens."
+   ],
+   "builds": {
+    "ACGodot": 1148,
+    "MelkTank": 1217,
     "MelksQB": 90,
     "Remote": "2.42"
    }

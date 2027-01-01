@@ -1,6 +1,6 @@
 # MelkTank settings
 
-Generated from the source of MelkTank b1194. Every setting can be set in the window, or from the chat box with
+Generated from the source of MelkTank b1217. Every setting can be set in the window, or from the chat box with
 `/mt set <Name> <value>` (`on` / `off` for switches) and read back with `/mt get <part of the name>`.
 `/mt navset` is the same but is put back when Nav is switched off (for a meta's start state).
 
@@ -192,6 +192,7 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 |---|---|---|---|
 | `DispelCooldownS` | Auto dispel (s between uses) | 7 |  |
 | `DispelOn` | Auto dispel | false |  |
+| `DispelSpells` | Auto dispel: cast a dispel spell when there is no item | false |  |
 
 ## Main - Fellowship Options
 

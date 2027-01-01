@@ -1740,4 +1740,6 @@
     <Flag name="MaraeHuntSouthSiberiteCleared" firstSeen="2026-12-26T20:02:40.6758819-08:00" />
     <Flag name="DriftSummoningReward" firstSeen="2026-12-30T21:00:30.5998636-08:00" />
     <Flag name="LoyalToShadeOfLadyAdja" firstSeen="2026-12-30T21:16:41.4073906-08:00" />
+    <Flag name="MaraeHuntNorthOlthoiCleared" firstSeen="2026-12-31T10:58:26.1446320-08:00" />
+    <Flag name="MaraeHuntNorthGolemCleared" firstSeen="2026-12-31T10:58:42.5106291-08:00" />
 </MQT_NewFlags>

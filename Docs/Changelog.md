@@ -2,6 +2,24 @@
 
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
+## 2026-12-31 - Class ability stacks on screen, mule role / element / look, Weakened Blood on plates, DreamWeave levels past 275
+*Builds: ACGodot 1148, MelkTank 1217, MelksQB 90, Remote 2.42*
+
+**Added**
+- Class ability stacks and charges on screen (DreamWeave): on the Classes page, Sanguine Reserve, Mana Rush, Frenzy, Resonance, Spellsurge and Kinetic Charge each get a tick, a colour with its opacity, a place (over your head in a half circle, or a column left or right of you) and sliders for distance and height. Blood Charges are orbs; the rest are segmented bars. Blood Charges are exact; Mana Rush is counted from your casts and set by the server's peak and fade lines; the others show empty or full.
+- MelkTank Mule page: Role and Element drop-downs (read quietly when the page opens), and a Look drop-down of your finished Beast Effigies with their levels and a Set button (in the marketplace only). Beast Effigies read Kills Until Ready, green at 50.
+- Weakened Blood (Blood Mage) shows on monster plates for its 20 seconds.
+- MelkTank Classes tab: hovering an ability shows the DreamWeave planner's text, its ranks and limits, and the skill that affects it with the rate it gives for that skill's training (untrained red, trained yellow, specialized green).
+- DreamWeave levels past 275: the XP bar and level numbers follow the server's own rule for levels beyond its chart.
+- MelkTank Items: a 'Salvage them now' button for the waiting list; Salvage now also takes pack items the loot profile marks Salvage. Dispel can cast Nullify or Eradicate when you have no dispel item. Character panel: spell total beside the number.
+- Loot rule 'empty pack slots' counts all your packs, not only the main one.
+
+**Fixed**
+- Salvage no longer tries to salvage a hammer that has uses, or merge it as a partial bag; auto salvage closes the Ust window; the Ust in a side pack is found; /mt autosalvage and /mt salvagenow work.
+- Classes tab: the Buy button now buys one-rank abilities such as Summon 2x, and the earned points figure is right when nothing is learned yet.
+- An item taken from the vault or mule no longer shows (unknown item) for several seconds; using a thing just out of reach no longer loops.
+- Not known filter no longer lists Spirit Drinker Self; buff order puts Life Magic Mastery before the regens.
+
 ## 2026-12-30 - Ctrl and Shift click into the Ust and vendors, a Not known filter for crafting spells, and salvage and vendor fixes
 *Builds: ACGodot 1136, MelkTank 1194, MelksQB 90, Remote 2.42*
 

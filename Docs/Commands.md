@@ -1,6 +1,6 @@
 # MelkTank chat commands
 
-Generated from MelkTank b1194. Type these in the game's chat box. `/mt` and `/mtank` are the same; `@mt` works too.
+Generated from MelkTank b1217. Type these in the game's chat box. `/mt` and `/mtank` are the same; `@mt` works too.
 
 ## The list MelkTank prints for itself
 
@@ -29,6 +29,7 @@ Generated from MelkTank b1194. Type these in the game's chat box. `/mt` and `/mt
 - `/mt dismiss on|off`
 - `/mt vendor [dry] <npc> [/ profile]`
 - `/mt vendor stop`
+- `/mt autosalvage (or salvagenow: salvage what's waiting)`
 - `/mt vendor auto on|off`
 - `/mt vendor notes on|off`
 - `/mt vendor bank on|off`

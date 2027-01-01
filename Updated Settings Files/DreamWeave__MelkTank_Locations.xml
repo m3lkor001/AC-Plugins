@@ -2,7 +2,8 @@
 <Locations note="MelkTank dungeon names (Nav tab &gt; Locations). name = yours, default = learned / built in.">
   <L lb="0001" default="Remote Empyrean Vault" seen="639329456673745825" updated="639329456673745829" />
   <L lb="0002" default="Viamontian Garrison" seen="639331632532288889" updated="639331632532288893" />
-  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639342623419129325" updated="639342623419129328" />
+  <L lb="0003" default="Niffis Fighting Pits" seen="639343209500949062" updated="639343209500949065" />
+  <L lb="0007" default="Inner Sanctum" name="Town Network" seen="639343241462230956" updated="639343241462230959" />
   <L lb="0008" default="Unknown" seen="639324736583590374" updated="639324736583590375" />
   <L lb="000A" default="Unknown" seen="639339638207497283" updated="639339638207497286" />
   <L lb="000B" default="Unknown" seen="639329620676316339" updated="639329620676317102" />
@@ -22,7 +23,7 @@
   <L lb="0044" default="Collegium Occultus" seen="639321637260422544" updated="639321637260422547" />
   <L lb="004C" default="Mukkir Nest" seen="639327413480336777" updated="639327413480336779" />
   <L lb="004F" default="Temple of the Black Spear" seen="639314669324416874" updated="639314669324416875" />
-  <L lb="0056" default="Augmentation Realm Main Level" seen="639342449285707058" updated="639342449285707061" />
+  <L lb="0056" default="Augmentation Realm Main Level" seen="639343239465755527" updated="639343239465755529" />
   <L lb="005E" default="Unknown" seen="639333848614963490" updated="639333848614963491" />
   <L lb="0070" default="Unknown" name="Harbringers Liar" seen="639333850956601609" updated="639333850956601610" />
   <L lb="0072" default="Falatacot Vault" seen="639339653748090748" updated="639339653748090752" />
@@ -64,6 +65,7 @@
   <L lb="0164" default="Lost Distillery" seen="639329431978898002" updated="639329431978898002" />
   <L lb="0166" default="Deserted Ruin" seen="639329427708331471" updated="639329427708331474" />
   <L lb="0168" default="Water Temple" seen="639329435299096093" updated="639329435299096094" />
+  <L lb="0169" default="Mattekar Cave" seen="639343175797961210" updated="639343175797961213" />
   <L lb="016C" default="The Marketplace of Dereth" seen="639333206864113273" updated="639333206864113275" />
   <L lb="017A" default="Unknown" seen="639314607491086893" updated="639314607491087715" />
   <L lb="017B" default="Unknown" name="Wattery Grotto'" seen="639333876895358146" updated="639333876983372339" />
@@ -73,13 +75,14 @@
   <L lb="018D" default="Unknown" seen="639339689636610639" updated="639339689636610644" />
   <L lb="0191" default="Unknown" seen="639337198071985422" updated="639337198071985424" />
   <L lb="0194" default="Ruined Empyrean Vault" seen="639338831478561194" updated="639338831478561196" />
+  <L lb="0197" default="Marauder's Lair" seen="639343161554603877" updated="639343161554603880" />
   <L lb="019F" default="Door She Held" seen="639334281527420432" updated="639334281527420444" />
   <L lb="01A1" default="Tumerok Base" seen="639341732640481816" updated="639341732640481820" />
   <L lb="01AE" default="Unknown" name="Colier Mine" seen="639333663753739202" updated="639333663753741838" />
   <L lb="01BF" default="Unknown" seen="639339611471710320" updated="639339611471711705" />
   <L lb="01C2" default="Wailing Cells" seen="639301440349846035" updated="639301440349846035" />
   <L lb="01C6" default="Unknown" seen="639333134688865550" updated="639333134688865553" />
-  <L lb="01C9" default="Unknown" name="Subway" seen="639342612779708353" updated="639342612779708356" />
+  <L lb="01C9" default="Unknown" name="Subway" seen="639343242860007178" updated="639343242860007181" />
   <L lb="01CB" default="Penguin Cave Hatchery" seen="639314541406602376" updated="639314541406602377" />
   <L lb="01CC" default="Unknown" seen="639333670075951725" updated="639333670075951729" />
   <L lb="01D4" default="Unknown" seen="639333713683342265" updated="639333713683342310" />
@@ -146,6 +149,7 @@
   <L lb="039B" default="Steaming Hovel" seen="639334900804833994" updated="639334900804833995" />
   <L lb="039C" default="Unknown" name="Hollow Lair" seen="639321566302458670" updated="639321570071046125" />
   <L lb="039F" default="Unknown" seen="639315845302698441" updated="639315845302698443" />
+  <L lb="03A0" default="Singular Chorizite Repository" seen="639343184450976276" updated="639343184450976278" />
   <L lb="0C09" default="Unknown" seen="639314107874924220" updated="639314107874924222" />
   <L lb="1134" default="Unknown" seen="639304896225739418" updated="639304896225740043" />
   <L lb="1936" default="Archive" seen="639321686097560583" updated="639321686097560584" />
@@ -248,7 +252,7 @@
   <L lb="F418" default="Unknown" seen="639321640591454755" updated="639321640591454758" />
   <L lb="F65D" default="Unknown" seen="639314972222702754" updated="639314972222703395" />
   <L lb="F731" default="Unknown" name="Freebooter Isle" seen="639331667918241980" updated="639331667918241980" />
-  <L lb="0007" v="1" default="Drift Network" seen="639342649958178095" updated="639342649958178098" />
+  <L lb="0007" v="1" default="Drift Network" seen="639343269979235825" updated="639343269979236851" />
   <L lb="0021" v="1" default="Unknown" seen="639337461752646191" updated="639337461752646192" />
   <L lb="0032" v="1" default="Unknown" seen="639338218981178104" updated="639338218981180280" />
   <L lb="0043" v="1" default="Unknown" seen="639337466350604637" updated="639337466350604638" />
@@ -258,7 +262,7 @@
   <L lb="019F" v="1" default="Unknown" seen="639336482984152950" updated="639336482984152956" />
   <L lb="01A8" v="1" default="Unknown" seen="639336483511550102" updated="639336483511550105" />
   <L lb="01BA" v="1" default="Unknown" seen="639337466114278278" updated="639337466114278279" />
-  <L lb="01F5" v="1" default="Thread Exit" name="Marketplace" seen="639342840189833006" updated="639342840189833009" />
+  <L lb="01F5" v="1" default="Thread Exit" name="Marketplace" seen="639343343372835139" updated="639343343372836129" />
   <L lb="02E8" v="1" default="Grain Quarry" seen="639337811363285395" updated="639337811363285397" />
   <L lb="5648" v="1" default="Unknown" seen="639337470113712018" updated="639337470113712022" />
   <L lb="5649" v="1" default="Unknown" seen="639336501702010928" updated="639336501702010931" />
