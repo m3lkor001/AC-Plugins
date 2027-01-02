@@ -332,7 +332,7 @@ M	Drumtaken Elariwood Golem	13	3770	0	Blade,Fire,Acid,Lightning,Pierce,Bludgeon,
 M	Drumtaken Enku Zefir	29	3300	240	Blade,Bludgeon,Pierce,Acid,Cold,Lightning,Fire			639344349576723909	2	639344349576701069
 M	Drumtaken Feral Carenzi	55	1365	0	Bludgeon,Acid,Cold,Blade,Pierce,Lightning,Fire			0	0	639340404944326656
 M	Drumtaken Ferocious Ursuin	46	3770	220	Pierce,Fire,Bludgeon,Blade,Acid,Lightning,Cold			639343322256796805	2	639343322256796806
-M	Drumtaken Granite Golem	13	9570	265	Acid,Cold,Fire,Bludgeon,Lightning,Pierce,Blade			639344453087877671	3	639344453087877672
+M	Drumtaken Granite Golem	13	9570	265	Acid,Cold,Fire,Bludgeon,Lightning,Pierce,Blade			639344456777067028	4	639344456770169076
 M	Drumtaken Greater Canescent Mattekar	23	4200	0	Fire,Pierce,Bludgeon,Acid,Blade,Lightning,Cold			0	0	639340404944326656
 M	Drumtaken Greater Elariwood Golem	13	7540	0	Blade,Fire,Acid,Lightning,Pierce,Bludgeon,Cold			0	0	639340404944326656
 M	Drumtaken Greater Feral Carenzi	55	2730	0	Bludgeon,Acid,Cold,Blade,Pierce,Lightning,Fire			0	0	639340404944326656
@@ -357,7 +357,7 @@ M	Drumtaken Savage Carenzi	55	2145	0	Bludgeon,Acid,Cold,Blade,Pierce,Lightning,F
 M	Drumtaken Strand Siraluun	56	2401	200	Acid,Cold,Bludgeon,Blade,Pierce,Lightning,Fire			639335795577559704	1	639340404944326656
 M	Drumtaken Tidal Siraluun	56	585	185	Bludgeon,Acid,Cold,Blade,Fire,Pierce,Lightning			639340019820650254	2	639340404944326656
 M	Drumtaken Timber Siraluun	56	1365	0	Bludgeon,Acid,Cold,Blade,Fire,Pierce,Lightning			0	0	639340404944326656
-M	Drumtaken Untamed Siraluun	56	2145	240	Acid,Cold,Bludgeon,Blade,Pierce,Lightning,Fire			639344354374950378	2	639344354364836753
+M	Drumtaken Untamed Siraluun	56	2145	240	Acid,Cold,Bludgeon,Blade,Pierce,Lightning,Fire			639344456763752488	3	639344456725836340
 M	Drumtaken Ursuin Slicer	46	9570	0	Pierce,Fire,Bludgeon,Blade,Acid,Lightning,Cold			0	0	639340404944326656
 M	Drumtaken Verdigris Golem	13	9570	0	Bludgeon,Acid,Cold,Fire,Pierce,Blade,Lightning			0	0	639340404944326656
 M	Drumtaken Woodland Ursuin	46	3770	0	Pierce,Fire,Bludgeon,Blade,Acid,Lightning,Cold			0	0	639340404944326656
@@ -681,9 +681,9 @@ M	Melkoras's Golem	0	870	125				639339518891653496	4	639339516997702124
 M	Melkoras's Ossuary Adept	0	1370	150				639342642791238256	99	639342625750581740
 M	Melkoras's Ossuary Archmagus	0	1530	200				639343171299189668	4	639343161988509460
 M	Melkoras's Ossuary Magus	0	1370	180				639343037786787041	6	639342908689961397
-M	Melkoras's Revenant Lich	0	1696	300				639344453078632132	32	639344438950602284
+M	Melkoras's Revenant Lich	0	1859	300				639344588111975524	34	639344583558627761
 M	Melkoras's Revenant Warden (Bludgeoning)	0	5875	300				639343899598854722	15	639343881655413318
-M	Melkoras's Revenant Warden (Slashing)	0	5880	300				639344453078631848	16	639344449834013885
+M	Melkoras's Revenant Warden (Slashing)	0	6424	300				639344588142312182	18	639344588142312186
 M	Melkoras's Spectre	0	430	50				639333906950563744	1	639333906950563746
 M	Melkoras's Wasp	0	430	50				639333896172057246	1	639333896172045792
 M	Menhir Drummer	57	2538	0				0	0	639340404944326656
@@ -1164,7 +1164,7 @@ M	Virindi Paradox	19	165500	620				639293663129118048	2	639293663127278028
 M	Virindi Profane	19	500	100				639296921313828875	1	639296921313818875
 M	Virindi Quidiox	19	185500	620				639293664681514868	2	639293664681514868
 M	Virindi Recursor	19	11250	0	Blade,Acid,Fire,Pierce,Bludgeon,Lightning,Cold			0	0	639340404944326656
-M	Virindi Sentry	0	3300	240				639343574064470479	3	639343574064470480
+M	Virindi Sentry	0	3300	240				639344469140881162	5	639344469140881163
 M	Virindi Servant	19	125	40				639297581853957544	1	639297581530173312
 M	Virindi Squallbinder	19	12950	0	Blade,Acid,Fire,Pierce,Bludgeon,Lightning,Cold			0	0	639340404944326656
 M	Virindi Tesseract	19	9400	0	Blade,Pierce,Bludgeon,Acid,Lightning,Cold,Fire			0	0	639340404944326656
