@@ -123,7 +123,6 @@
   <portal n="Portal to Town Network" a="-33.56554,72.72576" t="639330266637004437" />
   <portal n="Unbidden Door of Shoushi" a="-33.74561,72.87127" min="5" t="639330266644592098" />
   <portal n="Destroyed Portal to Greenspire" a="-33.57626,72.4091" e="43.1,-66.8" t="639330266652299739" />
-  <portal n="Surface" a="-45.14908,-27.95987" al="23623" e="-33.7,72.8" c="5C470100" t="639330766185211179" />
   <portal n="Lytelthorpe Portal" a="-96.43333,-101.72748" al="7" e="1,51.6" c="00070122" t="639330766592588716" />
   <portal n="Portal to Zaikhal" a="-96.57422,-101.90859" al="7" e="13.4,0.6" c="0007010D" t="639330766622988532" />
   <portal n="Eastham Portal" a="-96.43346,-101.58962" al="7" e="16.8,63.4" c="00070161" t="639330766630542091" />
@@ -515,7 +514,33 @@
   <portal n="Thread Exit" a="-99.56877,-101.46555" al="3" e="-96.67452,-101.6651" el="7" c="0003019E" in="v1" t="639343505102153684" />
   <portal n="Samurai Hausu" a="79.61935,-40.80037" min="200" c="4CE20102" t="639343531921129870" />
   <portal n="Hoshino Tower" a="79.20085,-40.41952" min="200" t="639343832630479752" />
-  <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" in="v1" t="639343429676863784" />
+  <portal n="Thread Exit" a="-45.1491,-27.95986" al="23623" c="5C470100" t="639344164901290671" />
+  <portal n="Thread Exit" a="-45.2278,-27.95735" al="23623" e="-96.65083,-101.68716" el="7" c="5C470102" in="v1" t="639344167481437399" />
+  <portal n="Thread Exit" a="86.76227,57.70505" t="639344169479417937" />
+  <portal n="Thread Exit" a="86.96108,56.98075" e="-96.65808,-101.68545" el="7" in="v1" t="639344176388905942" />
+  <portal n="Thread Exit" a="68.88338,-21.93879" t="639344178192371624" />
+  <portal n="Thread Exit" a="68.9637,-21.69421" e="-96.65152,-101.69479" el="7" in="v1" t="639344189032544666" />
+  <portal n="Aun Papileona's Shrine to Raeta (Bluespire)" a="38.87617,-76.28967" t="639344296794899132" />
+  <portal n="Surface" a="6.03634,-100.01567" al="647" e="38.8,-76.3" c="02870215" si="v1" t="639344296939413591" />
+  <portal n="Surface" a="5.79921,-99.9471" al="647" e="38.8,-76.3" c="0287018A" si="v1" t="639344297544072640" />
+  <portal n="Surface" a="-19.40406,-101.78388" al="104" e="39.3,-75.3" c="00680187" si="v1" t="639344307661460628" />
+  <portal n="Surface" a="-18.79167,-101.74167" al="104" e="39.3,-75.3" c="00680103" si="v1" t="639344309345537868" />
+  <portal n="Mannikin Foundry Portal" a="42.70415,33.57902" c="A9B40176" t="639344320998807157" />
+  <portal n="Portal to Town Network" a="-39.16589,83.13459" t="639344321261652748" />
+  <portal n="Hebian-to Meeting Hall Portal" a="-39.30911,83.29904" c="E74E01C9" t="639344321316374988" />
+  <portal n="Effigy Foundry Portal" a="-39.40749,83.1403" c="E74E01A6" t="639344321332016001" />
+  <portal n="Thread Exit" a="-61.60882,96.64559" t="639344527629178605" />
+  <portal n="Thread Exit" a="-61.77456,96.29106" e="-96.66042,-101.68203" el="7" in="v1" t="639344543377638651" />
+  <portal n="Thread Exit" a="-24.51379,77.11587" t="639344548744617552" />
+  <portal n="Thread Exit" a="-24.31256,76.79674" e="-96.66049,-101.68234" el="7" c="DF610117" in="v1" t="639344563465728602" />
+  <portal n="Thread Exit" a="10.69395,-100.59622" al="397" e="-96.65707,-101.69198" el="7" c="018D0107" in="v1" t="639344576217552859" />
+  <portal n="Surface" a="-45.14908,-27.95987" al="23623" e="-33.7,72.8" c="5C470100" si="v1" t="639344674083458865" />
+  <portal n="The Marketplace of Dereth" a="-96.76659,-101.59113" al="7" c="00070165" t="639344698020509003" />
+  <portal n="Eotensfang Portal" a="64.97507,49.29767" e="42.2,60.4" t="639344706272455439" />
+  <portal n="Portal to Town Network" a="66.29486,49.93649" t="639344706588487044" />
+  <portal n="Bandit Castle Prison" a="66.39541,49.93875" c="BDD20128" t="639344706616605347" />
+  <portal n="KEEP OUT!" a="66.59035,49.89438" e="-76,-67.1" t="639344706682118735" />
+  <start k="gem" n="Stamped Marketplace Gem" e="93.49743,-100.94167" el="501" in="v1" t="639344585231761508" />
   <start k="gem" n="Facility Hub Portal Gem" e="-100.72468,8.69433" el="35330" t="639333957069393321" />
   <start k="gem" n="Stamped Town Network Gem" e="-96.68333,-101.65833" el="7" in="-" t="639343506563240534" />
   <avoid k="Tusker Barracks@-100.51667,8.78333" />
@@ -578,13 +603,13 @@
   <gone k="Surface@17.84987,-100.99703" t="639343457948557233" />
   <gone k="Surface Portal@-17.96267,-100.71464" t="639343463785920841" />
   <gone k="Surface Portal@23.75,-99.175" t="639343472437191615" />
+  <gone k="Aun Papileona's Shrine to Raeta@38.87615,-76.28966" t="639344296796789851" />
+  <gone k="Surface@-45.1491,-27.95985" t="639344681695889169" />
   <point n="Emissary of Asheron" ty="NPC" c="69.58,17.56" auto="1" />
   <point n="Yi Yo-Jin" ty="NPC" c="69.53,17.61" auto="1" />
   <point n="Loom" ty="NPC" c="69.53,17.64" auto="1" />
   <point n="Journeyman Cook" ty="NPC" c="69.54,17.67" auto="1" />
   <point n="Allegiance Avatar" ty="Vendor" c="-91.93,12.66" auto="1" />
-  <point n="Melkoras's Vault" ty="Vendor" c="-91.92,12.65" auto="1" />
-  <point n="Gones's Vault" ty="Vendor" c="-91.96,12.66" auto="1" />
   <point n="Small Creepy Statue" ty="NPC" c="-30.31,94.83" auto="1" />
   <point n="Leather Crafter" ty="NPC" c="-30.31,94.69" auto="1" />
   <point n="Royal Guard" ty="NPC" c="-30.27,94.82" auto="1" />
@@ -609,11 +634,6 @@
   <point n="Fletching Forge" ty="NPC" c="-21.48,-1.55" auto="1" />
   <point n="Lockpick Forge" ty="NPC" c="-21.4,-1.55" auto="1" />
   <point n="Kim" ty="NPC" c="-21.79,-1.58" auto="1" />
-  <point n="Nordern Lites's Vault" ty="Vendor" c="-91.97,12.68" auto="1" />
-  <point n="Roki's Vault" ty="Vendor" c="-91.97,12.65" auto="1" />
-  <point n="Dunjungai's Vault" ty="Vendor" c="-91.95,12.66" auto="1" />
-  <point n="Darshma's Vault" ty="Vendor" c="-91.97,12.65" auto="1" />
-  <point n="Lifestone Tours Inc's Vault" ty="Vendor" c="-91.98,12.67" auto="1" />
   <point n="Scrivener of Void Magic" ty="Vendor" c="-21.47,-1.33" auto="1" />
   <point n="Apprentice Scrivener of Item and War Magic" ty="Vendor" c="-21.49,-1.33" auto="1" />
   <point n="Apprentice Scrivener of Life Magic" ty="Vendor" c="-21.46,-1.3" auto="1" />
@@ -732,7 +752,6 @@
   <point n="Tarnished Stalker" ty="NPC" c="37.02,-101.54" auto="1" />
   <point n="Tarnished Runt" ty="NPC" c="36.98,-101.32" auto="1" />
   <point n="Tarnished Stalker" ty="NPC" c="36.96,-101.24" auto="1" />
-  <point n="Melkoras's Vault" ty="Vendor" c="85.34,-8.83" auto="1" />
   <point n="Tumerok Collector" ty="NPC" c="-8.12,73.07" auto="1" />
   <point n="Journeyman Alchemist" ty="NPC" c="-8.06,73.14" auto="1" />
   <point n="Agent of the Arcanum" ty="NPC" c="-8.1,73.09" auto="1" />
@@ -924,15 +943,6 @@
   <point n="Hea Mereana the Olthoi Hunter" ty="NPC" c="43.61,-85.36" auto="1" />
   <point n="Hea Tuhiraki the Siberite Hunter" ty="NPC" c="43.57,-85.38" auto="1" />
   <point n="Hea Wairena the Aun Hunter" ty="NPC" c="43.6,-85.43" auto="1" />
-  <point n="BLUUUUUUUU's Vault" ty="Vendor" c="-91.97,12.68" auto="1" />
-  <point n="Toe's Vault" ty="Vendor" c="-91.96,12.65" auto="1" />
-  <point n="Sinister Nightmare's Vault" ty="Vendor" c="-91.99,12.66" auto="1" />
-  <point n="Tyrhinosaurus's Vault" ty="Vendor" c="-91.99,12.69" auto="1" />
-  <point n="Plovola's Vault" ty="Vendor" c="-91.98,12.64" auto="1" />
-  <point n="Torrent's Vault" ty="Vendor" c="-91.98,12.7" auto="1" />
-  <point n="Phantom Og's Vault" ty="Vendor" c="-91.99,12.65" auto="1" />
-  <point n="Dump Salvage's Vault" ty="Vendor" c="-91.96,12.64" auto="1" />
-  <point n="Proximal's Vault" ty="Vendor" c="-91.96,12.69" auto="1" />
   <point n="Hea Taraneki the Siraluun Hunter" ty="NPC" c="45.12,-75.08" auto="1" />
   <point n="Hea Kurelan the Carenzi Hunter" ty="NPC" c="45.12,-75.08" auto="1" />
   <point n="Hea Weneria the Gromnie Hunter" ty="NPC" c="45.13,-75.08" auto="1" />
@@ -990,7 +1000,6 @@
   <point n="Town Crier" ty="NPC" c="13.51,0.7" auto="1" />
   <point n="Sign" ty="NPC" c="13.54,0.7" auto="1" />
   <point n="Coman ibn Rashid" ty="NPC" c="13.57,0.73" auto="1" />
-  <point n="Melkoras's Vault" ty="Vendor" c="82.39,-43.47" auto="1" />
   <point n="Emissary of Asheron" ty="NPC" c="-12.33,-74.99" auto="1" />
   <point n="San Ming" ty="NPC" c="-33.54,72.76" auto="1" />
   <point n="Sacmisi" ty="Vendor" c="-33.83,72.63" auto="1" />
@@ -1052,6 +1061,32 @@
   <point n="Earth Ward" ty="NPC" c="-63.78,-66.95" auto="1" />
   <point n="Dormant Craftwork Golem" ty="NPC" c="-21.8,-2.06" auto="1" />
   <point n="Mysterious Hatch" ty="NPC" c="78.63,-40.6" auto="1" />
+  <point n="Earth Ward" ty="NPC" c="68.9,-22.1" auto="1" />
+  <point n="Lock" ty="NPC" c="79.85,-42.4" auto="1" />
+  <point n="Mutuona's Sky-Mark (Southwest Headland)" ty="NPC" c="38.68,-75.93" auto="1" />
+  <point n="The Ahurenga Ruin" ty="NPC" c="40.13,-76.07" auto="1" />
+  <point n="Rayeesh the Holiday Planner" ty="NPC" c="42.18,33.72" auto="1" />
+  <point n="Sign" ty="NPC" c="-38.98,82.91" auto="1" />
+  <point n="Jewel Collector" ty="NPC" c="-38.89,83.16" auto="1" />
+  <point n="Apprentice Scrivener of Creature Magic" ty="Vendor" c="-39.39,82.98" auto="1" />
+  <point n="Apprentice Scrivener of Life Magic" ty="Vendor" c="-39.39,82.99" auto="1" />
+  <point n="Journeyman Scrivener of Life Magic" ty="Vendor" c="-39.37,83.02" auto="1" />
+  <point n="Scrivener of Life Magic" ty="Vendor" c="-39.39,82.98" auto="1" />
+  <point n="Scrivener of Item Magic" ty="Vendor" c="-39.39,83.02" auto="1" />
+  <point n="Journeyman Scrivener of Item Magic" ty="Vendor" c="-39.38,83.01" auto="1" />
+  <point n="Apprentice Scrivener of Item and War Magic" ty="Vendor" c="-39.41,83.02" auto="1" />
+  <point n="Scrivener of Creature Magic" ty="Vendor" c="-39.42,82.98" auto="1" />
+  <point n="Journeyman Scrivener of Creature Magic" ty="Vendor" c="-39.41,83.02" auto="1" />
+  <point n="Scrivener of War Magic" ty="Vendor" c="-39.43,82.98" auto="1" />
+  <point n="Journeyman Scrivener of War Magic" ty="Vendor" c="-39.44,83.04" auto="1" />
+  <point n="Trophy Smith" ty="NPC" c="-39.49,83.12" auto="1" />
+  <point n="Jubei's Apprentice Craftsman" ty="Vendor" c="-39.38,82.81" auto="1" />
+  <point n="Agent of the Arcanum" ty="NPC" c="13.22,0.31" auto="1" />
+  <point n="Mutuona's Sky-Mark (Menhir Ring)" ty="NPC" c="46.42,-75.97" auto="1" />
+  <point n="The Long Drum's Echo" ty="NPC" c="46.51,-75.91" auto="1" />
+  <point n="Rime Ward" ty="NPC" c="-24.13,77.11" auto="1" />
+  <point n="Tree" ty="NPC" c="65.76,49.51" auto="1" />
+  <point n="Journeyman Cook" ty="NPC" c="66.49,49.99" auto="1" />
   <random k="Plateau Hunters' Camp (Rec Lvl 275)@43.48542,-85.3" />
   <flag k="goarrow-imported" />
   <vname k="0007v1" n="Drift Network" v="2" />
@@ -1067,12 +1102,13 @@
   </char>
   <char key="DreamWeave-Melkoras">
     <start k="cmd" n="/mp" e="93.49743,-100.94167" el="501" t="639333350187542567" />
-    <start k="spell" n="Portal Recall" e="82.3853,-43.46905" in="-" t="639343838878798404" />
+    <start k="spell" n="Portal Recall" e="42.07959,33.6" in="-" t="639344698848871160" />
     <start k="cmd" n="/tn" e="-96.68333,-101.65833" el="7" t="639333413133789907" />
-    <start k="spell" n="Lifestone Sending" e="53.50568,-79.84322" in="-" t="639344011233138074" />
+    <start k="spell" n="Lifestone Sending" e="45.21745,-75.04311" in="-" t="639344349038180387" />
     <start k="spell" n="Lifestone Recall" e="93.30028,-100.94192" el="501" t="639333503917149107" />
-    <start k="gem" n="Portal Recall Gem" e="93.43343,-100.9433" el="501" t="639343631348548495" />
+    <start k="gem" n="Portal Recall Gem" e="-96.65083,-101.68716" el="7" in="v1" t="639344167481438690" />
     <start k="cmd" n="/dn" e="-96.70417,-101.65833" el="7" in="v1" t="639335516172121892" />
-    <start k="cmd" n="/ls" e="53.50568,-79.84322" t="639343863008302302" />
+    <start k="cmd" n="/ls" e="45.21745,-75.04311" t="639344348477766904" />
+    <start k="spell" n="Primary Portal Recall" e="82.3853,-43.46905" in="-" t="639344194189039482" />
   </char>
 </MQT_Travel>

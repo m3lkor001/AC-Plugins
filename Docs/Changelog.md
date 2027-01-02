@@ -2,6 +2,27 @@
 
 Newest first. Generated from the changelog the in-game 'what's new' list uses.
 
+## 2027-01-02 - Spell Bars tab, pets on the DreamWeave radar, second weapon by drag, no double debuffs
+*Builds: ACGodot 1182, MelkTank 1237, MelksQB 93, Remote 2.42*
+
+**Added**
+- MelkTank: a Spell Bars tab in Settings. Save all your spell bars as a named set, or one bar by itself, and load them back later, all at once or into any one bar. Clear one bar or all of them; Undo takes back the last load or clear. The saved sets are shared by all your characters.
+- DreamWeave: pets and mules are shown on the radar, in the pets' colour.
+- MelkTank (DreamWeave): a vulnerability your pet, your mule or another player already put on the monster isn't cast again (Debuffs / DoTs, 'Skip vulns already on it', on by default).
+- MelkTank (DreamWeave): Frenzy fills up hit by hit, and Killer Instinct has its own orbs. The displays over your head can be moved left and right, and only show for abilities you have learned.
+- MelkTank (DreamWeave): clicking a class ability fills its name into the server command box, in the short form the server wants.
+
+**Fixed**
+- A second weapon can be dragged onto the off hand slot.
+- Single slashes, thrusts and backhands show their swing.
+- A boss that starts out friendly and turns hostile gets its health bar.
+- Players' mule vaults are no longer put on the world map as vendors.
+- MelkTank: with 'Bolts instead of arcs' off, arcs are cast on DreamWeave; the strongest spell picked could be a bolt.
+- MelkTank (DreamWeave): damage over time that Nether Bloom spreads to another monster is counted as being on it, so it isn't cast again straight away.
+- MelkTank: mule buffs use level 8 spells when you know them, and are cast again when they fizzle or don't land.
+- MelkTank: after turning to another facet your class abilities are read again.
+- MelkTank: the Items pop-up is as tall as its list, without a scroll bar.
+
 ## 2027-01-01 - Infinite Leaftide storage and strongboxes, Ctrl / Shift click with chests, settings that follow the character, corrected skill numbers
 *Builds: ACGodot 1161, MelkTank 1220, MelksQB 91, Remote 2.42*
 

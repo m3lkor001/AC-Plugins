@@ -1,6 +1,6 @@
 # MelkTank settings
 
-Generated from the source of MelkTank b1220. Every setting can be set in the window, or from the chat box with
+Generated from the source of MelkTank b1237. Every setting can be set in the window, or from the chat box with
 `/mt set <Name> <value>` (`on` / `off` for switches) and read back with `/mt get <part of the name>`.
 `/mt navset` is the same but is put back when Nav is switched off (for a meta's start state).
 
@@ -467,6 +467,7 @@ Settings are saved per character, per server, in `Settings/<Character>/`. A runn
 | `RefreshDots` | Refresh DoTs | true | /mt set RefreshDots on\|off |
 | `RefreshLeadSeconds` | Reapply seconds before it ends | 5 | /mt set RefreshLeadSeconds <number> |
 | `RefreshVulns` | Refresh vulns | true | /mt set RefreshVulns on\|off |
+| `SkipVulnsOn` | Skip vulns already on it (pet, mule, others) | true | The server tells which vulns are on each monster, whoever cast them. (For vulns only: void DoTs that Nether Bloom spreads are left alone by themselves.) With this on, a vuln (or Imperil, Yield...) isn't cast while the monster has the same one at your level or higher. A weaker one is still cast over, and with 'Refresh vulns' on it's cast when the one on it is about to run out. DreamWeave only. DoTs are always your own. /mt set SkipVulnsOn on\|off |
 | `StreakDotted` | ... and anything with all three void DoTs (from the spread) | false | Also streak monsters that have Corruption, Destructive Curse and Corrosion but were never primed - the ones that got them from the void spread (with 'Trust the void spread' on, they aren't cast on, so they're never primed). /mt set StreakDotted on\|off |
 | `StreakPrimed` | Nether Streak anything primed, until it's dead | false | Like ticking S on its row, for every monster the game has said is primed (it was cast on by hand), even after its prime is used up: once there's nothing else to cast (debuffs up), it's attacked with Nether Streak until it dies. Not while its Nether Fracture delay is running (a Streak releases the burst - too early and it's a small one). /mt set StreakPrimed on\|off |
 | `TrustSpread` | Trust the void spread within | false | /mt set TrustSpread on\|off |

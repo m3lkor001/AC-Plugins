@@ -1750,4 +1750,33 @@
     <Flag name="MaraeHuntPlateauZefirCleared" firstSeen="2026-12-31T21:40:48.9483883-08:00" />
     <Flag name="MaraeHuntPlateauSiraluunCleared" firstSeen="2026-12-31T21:40:55.4232867-08:00" />
     <Flag name="MaraeHuntPlateauVirindiCleared" firstSeen="2026-12-31T21:41:00.9044377-08:00" />
+    <Flag name="MaraeHuntNorthAunCleared" firstSeen="2027-01-01T09:28:14.0641402-08:00" />
+    <Flag name="MaraeHuntSouthAunCleared" firstSeen="2027-01-01T11:32:59.8397452-08:00" />
+    <Flag name="BluespireTimiteasStandingOrder" firstSeen="2027-01-01T11:42:25.6885311-08:00" />
+    <Flag name="BluespireHuntingMaterialSold" firstSeen="2027-01-01T11:42:25.7528347-08:00" />
+    <Flag name="BluespireNyrinuasHideOrder" firstSeen="2027-01-01T11:43:23.9626059-08:00" />
+    <Flag name="BluespireRiketuraSeen" firstSeen="2027-01-01T11:44:25.7530674-08:00" />
+    <Flag name="BluespireRiketurasBounty" firstSeen="2027-01-01T11:44:25.7881468-08:00" />
+    <Flag name="BluespireLookUnderTheWatchTower" firstSeen="2027-01-01T11:45:26.8310244-08:00" />
+    <Flag name="BluespireTemenuasCharge" firstSeen="2027-01-01T11:46:08.4796720-08:00" />
+    <Flag name="BluespireAunPriestOfRaeta" firstSeen="2027-01-01T11:46:08.5118718-08:00" />
+    <Flag name="BluespireShrineTaken" firstSeen="2027-01-01T12:03:19.6909065-08:00" />
+    <Flag name="BluespireAhurengaRuinExamined" firstSeen="2027-01-01T12:04:31.9400042-08:00" />
+    <Flag name="BluespireDrumRackShown" firstSeen="2027-01-01T12:05:40.2620152-08:00" />
+    <Flag name="BluespireLaboratoryStairUnsealed" firstSeen="2027-01-01T12:05:40.3260176-08:00" />
+    <Flag name="BluespireSiberiteAccretionDestroyed" firstSeen="2027-01-01T12:05:40.3683110-08:00" />
+    <Flag name="BluespireKanokehsCharge" firstSeen="2027-01-01T12:12:02.3833512-08:00" />
+    <Flag name="BluespireMenhirDrummer" firstSeen="2027-01-01T12:12:02.4476103-08:00" />
+    <Flag name="BluespireNothingComesBackUp" firstSeen="2027-01-01T12:12:06.6179981-08:00" />
+    <Flag name="BluespireCamaurisShelf" firstSeen="2027-01-01T12:49:30.1353877-08:00" />
+    <Flag name="BluespireHoldStoneTuraenga" firstSeen="2027-01-01T12:49:43.6389318-08:00" />
+    <Flag name="BluespireCamauriHoldStones" firstSeen="2027-01-01T12:49:43.7155172-08:00" />
+    <Flag name="BluespireCamauriHasPaid" firstSeen="2027-01-01T12:49:43.7768739-08:00" />
+    <Flag name="BluespireHoldStoneWharenga" firstSeen="2027-01-01T12:49:48.7661190-08:00" />
+    <Flag name="BluespireLaboratoryStrongboxNotes" firstSeen="2027-01-01T12:56:16.1355194-08:00" />
+    <Flag name="BluespireLaboratoryStrongbox" firstSeen="2027-01-01T12:56:21.6745389-08:00" />
+    <Flag name="BluespireLaboratoryStrongboxNotesPayout" firstSeen="2027-01-01T12:57:09.4200445-08:00" />
+    <Flag name="BluespireReadTheSkyMarks" firstSeen="2027-01-01T13:01:13.3700861-08:00" />
+    <Flag name="BluespireItSitsLowerThanItDid" firstSeen="2027-01-01T13:05:18.3171611-08:00" />
+    <Flag name="MaraeHuntPlateauGolemCleared" firstSeen="2027-01-01T17:37:37.5255530-08:00" />
 </MQT_NewFlags>
